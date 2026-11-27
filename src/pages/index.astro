@@ -1,0 +1,190 @@
+---
+import Base from '../layouts/Base.astro';
+import ArchFrame from '../components/ArchFrame.astro';
+import ChronicleList from '../components/ChronicleList.astro';
+import { getCharacters, getChronicles } from '../lib/content';
+import { classLine } from '../lib/dnd';
+import { SITE } from '../site';
+
+const characters = await getCharacters();
+const chronicles = await getChronicles();
+const featured = characters[0];
+---
+
+<Base>
+  <section class="wrap hero">
+    <div class="hero-text">
+      <h1>{SITE.title}</h1>
+      <p class="hero-en latin">{SITE.titleEn}</p>
+      <p class="lede">{SITE.description}</p>
+      <p class="links">
+        <a href="/characters/">翻阅人物</a>
+        <a href="/chronicles/">阅读编年史</a>
+      </p>
+    </div>
+    {
+      featured && (
+        <a class="featured" href={`/characters/${featured.id}/`}>
+          <ArchFrame
+            image={featured.data.portrait}
+            alt={`${featured.data.name}立绘`}
+            initial={featured.data.nameEn?.[0] ?? featured.data.name[0]}
+            loading="eager"
+            reveal
+            sizes="(max-width: 860px) 80vw, 400px"
+          />
+          <span class="f-epithet">{featured.data.epithet}</span>
+          <span class="f-name">{featured.data.name}</span>
+          <span class="f-cls">{classLine(featured.data.classes)}</span>
+        </a>
+      )
+    }
+  </section>
+
+  {
+    characters.length > 1 && (
+      <section class="wrap block">
+        <div class="gilt-rule" aria-hidden="true">
+          <span />
+        </div>
+        <h2 class="block-title">人物</h2>
+        <ul class="roster">
+          {characters.map((c) => (
+            <li>
+              <a href={`/characters/${c.id}/`}>
+                <span class="r-name">{c.data.name}</span>
+                <span class="r-meta">{c.data.epithet ?? classLine(c.data.classes)}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )
+  }
+
+  {
+    chronicles.length > 0 && (
+      <section class="wrap block">
+        <div class="gilt-rule" aria-hidden="true">
+          <span />
+        </div>
+        <h2 class="block-title">编年史</h2>
+        <ChronicleList items={chronicles} />
+      </section>
+    )
+  }
+</Base>
+
+<style>
+  .hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 24rem);
+    gap: clamp(2rem, 6vw, 6rem);
+    align-items: center;
+    padding-top: clamp(3rem, 8vw, 6rem);
+  }
+  h1 {
+    font-size: clamp(3.4rem, 10vw, 7.5rem);
+    line-height: 1;
+    letter-spacing: 0.08em;
+    /* 金箔字：纵向渐变模拟受光 */
+    background: linear-gradient(180deg, #f3dc9a 0%, var(--gilt) 55%, #8f6f25 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .hero-en {
+    font-style: italic;
+    font-size: var(--step-3);
+    color: var(--vellum-dim);
+    margin: 0.75rem 0 0;
+  }
+  .lede {
+    font-size: var(--step-1);
+    max-width: 24em;
+    margin: 2rem 0 0;
+  }
+  .links {
+    display: flex;
+    gap: 1rem;
+    margin: 2.25rem 0 0;
+    flex-wrap: wrap;
+  }
+  .links a {
+    text-decoration: none;
+    border: 1px solid var(--gilt);
+    padding: 0.55rem 1.5rem;
+    letter-spacing: 0.2em;
+  }
+  .links a:first-child {
+    background: var(--gilt);
+    color: var(--lapis-night);
+    font-weight: 700;
+  }
+  .links a:first-child:hover {
+    background: #e2bf62;
+  }
+  .featured {
+    display: grid;
+    gap: 0.25rem;
+    text-align: center;
+    text-decoration: none;
+  }
+  .featured :global(.arch) {
+    margin-bottom: 1.25rem;
+  }
+  .f-epithet {
+    color: var(--gilt);
+    letter-spacing: 0.3em;
+    font-size: 0.85rem;
+  }
+  .f-name {
+    font-size: var(--step-2);
+    font-weight: 900;
+  }
+  .f-cls {
+    color: var(--vellum-dim);
+    font-size: 0.9rem;
+  }
+  .featured:hover .f-name {
+    color: var(--gilt);
+  }
+  .block-title {
+    text-align: center;
+    font-size: var(--step-3);
+    letter-spacing: 0.4em;
+    margin: -1rem 0 2rem;
+  }
+  .roster {
+    list-style: none;
+    padding: 0;
+    margin: 0 auto;
+    max-width: 52rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr));
+    gap: 1rem 2rem;
+  }
+  .roster a {
+    display: grid;
+    text-decoration: none;
+    padding: 0.75rem 0;
+    border-bottom: 1px solid var(--lapis-line);
+  }
+  .r-name {
+    font-weight: 700;
+  }
+  .r-meta {
+    color: var(--vellum-dim);
+    font-size: 0.85rem;
+  }
+  @media (max-width: 860px) {
+    .hero {
+      grid-template-columns: 1fr;
+    }
+    .featured {
+      max-width: 22rem;
+      margin-inline: auto;
+      width: 100%;
+    }
+  }
+</style>

@@ -1,0 +1,11 @@
+{
+  // Cloudflare 部署配置：把 Astro 构建出的 dist/ 作为静态站点发布
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "chronicles-of-the-realm",
+  "compatibility_date": "2026-11-27",
+  "assets": {
+    "directory": "./dist",
+    // 找不到页面时返回 dist/404.html
+    "not_found_handling": "404-page"
+  }
+}

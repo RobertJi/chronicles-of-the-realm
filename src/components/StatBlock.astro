@@ -1,0 +1,550 @@
+---
+/**
+ * 数据卡。
+ * - 传 data：显示完整人物卡（含身份、神性信息）。
+ * - 传 prev：和上一阶段对比，数值变化标出增量，新增条目标「新」。
+ */
+import type { CollectionEntry } from 'astro:content';
+import { ABILITY_LABELS, modifier, signed, classLine, totalLevel, type AbilityKey } from '../lib/dnd';
+
+type Character = CollectionEntry<'characters'>['data'];
+type Stats = Pick<
+  Character,
+  | 'abilities'
+  | 'hp'
+  | 'hitDice'
+  | 'ac'
+  | 'acDetail'
+  | 'bab'
+  | 'initiative'
+  | 'speed'
+  | 'saves'
+  | 'attacks'
+  | 'skills'
+  | 'feats'
+  | 'specials'
+  | 'equipment'
+  | 'spells'
+> & { classes?: Character['classes'] };
+
+interface Props {
+  stats: Stats;
+  data?: Character; // 完整人物卡时传入，用于身份与神性信息
+  prev?: Stats; // 上一阶段，用于对比
+  title?: string;
+  subtitle?: string;
+  notes?: string[];
+  uid?: string;
+}
+const { stats, data, prev, title = '数据卡', subtitle = 'D&D 3.5 · Character Record', notes = [], uid = 'sheet' } = Astro.props;
+const keys = Object.keys(ABILITY_LABELS) as AbilityKey[];
+
+/** 取字符串里的第一个整数，如 "+22/+17" → 22 */
+const firstInt = (s?: string) => {
+  const m = s?.match(/[+-]?\d+/);
+  return m ? Number(m[0]) : undefined;
+};
+const diff = (now?: number, before?: number) => {
+  if (!prev || now == null || before == null || now === before) return undefined;
+  const d = now - before;
+  return d > 0 ? `↑${d}` : `↓${-d}`;
+};
+
+const classes = stats.classes ?? data?.classes;
+const prevLevel = prev?.classes ? totalLevel(prev.classes) : undefined;
+
+const identity = data
+  ? ([
+      ['种族', data.race],
+      ['职业', `${classLine(data.classes)}（${totalLevel(data.classes)} 级）`],
+      ['阵营', data.alignment],
+      ['信仰', data.deity],
+      ['性别', data.gender],
+      ['年龄', data.age],
+      ['身高', data.height],
+      ['故乡', data.homeland],
+      ['状态', data.status],
+    ].filter(([, v]) => v) as [string, string][])
+  : [];
+
+const combat = [
+  {
+    k: '生命值',
+    v: stats.hp != null ? `${stats.hp}${stats.hitDice ? `（${stats.hitDice}）` : ''}` : undefined,
+    d: diff(stats.hp, prev?.hp),
+  },
+  {
+    k: '护甲等级',
+    v: stats.ac != null ? `${stats.ac}${stats.acDetail ? `（${stats.acDetail}）` : ''}` : undefined,
+    d: diff(stats.ac, prev?.ac),
+  },
+  { k: '基本攻击加值', v: stats.bab, d: diff(firstInt(stats.bab), firstInt(prev?.bab)) },
+  { k: '先攻', v: stats.initiative, d: diff(firstInt(stats.initiative), firstInt(prev?.initiative)) },
+  { k: '速度', v: stats.speed, d: undefined },
+].filter((c) => c.v);
+
+const prevSkills = new Map(prev?.skills.map((s) => [s.name, firstInt(s.rank)]));
+const skillItems = stats.skills.map((s) => ({
+  text: `${s.name} ${s.rank}`,
+  isNew: !!prev && !prevSkills.has(s.name),
+  d: prevSkills.has(s.name) ? diff(firstInt(s.rank), prevSkills.get(s.name)) : undefined,
+}));
+
+const markNew = (items: string[], before?: string[]) => {
+  const set = new Set(before ?? []);
+  return items.map((text) => ({ text, isNew: !!prev && !set.has(text), d: undefined as string | undefined }));
+};
+
+const lists = [
+  { title: '技能', items: skillItems },
+  { title: '专长', items: markNew(stats.feats, prev?.feats) },
+  { title: '特殊能力', items: markNew(stats.specials, prev?.specials) },
+  { title: '装备', items: markNew(stats.equipment, prev?.equipment) },
+].filter((l) => l.items.length);
+
+const saveRows = stats.saves
+  ? ([
+      ['强韧', stats.saves.fort, prev?.saves?.fort],
+      ['反射', stats.saves.ref, prev?.saves?.ref],
+      ['意志', stats.saves.will, prev?.saves?.will],
+    ] as const)
+  : [];
+---
+
+<section class:list={['sheet', { compact: !data }]} aria-labelledby={`${uid}-title`}>
+  <header class="sheet-head">
+    <h2 id={`${uid}-title`}>{title}</h2>
+    <p class="latin">{subtitle}</p>
+  </header>
+
+  {
+    identity.length > 0 && (
+      <dl class="identity">
+        {identity.map(([k, v]) => (
+          <div>
+            <dt>{k}</dt>
+            <dd>{v}</dd>
+          </div>
+        ))}
+      </dl>
+    )
+  }
+
+  {
+    !data && classes && (
+      <p class="classline">
+        {classLine(classes)}（{totalLevel(classes)} 级）
+        {prevLevel != null && totalLevel(classes) !== prevLevel && (
+          <span class="delta">↑{totalLevel(classes) - prevLevel} 级</span>
+        )}
+      </p>
+    )
+  }
+
+  {
+    data?.divine && (
+      <dl class="identity divine">
+        <div>
+          <dt>神格</dt>
+          <dd>{data.divine.rank}</dd>
+        </div>
+        {data.divine.pantheon && (
+          <div>
+            <dt>神系</dt>
+            <dd>{data.divine.pantheon}</dd>
+          </div>
+        )}
+        <div class="wide">
+          <dt>神职</dt>
+          <dd>{data.divine.portfolio}</dd>
+        </div>
+        <div class="wide">
+          <dt>领域</dt>
+          <dd>{data.divine.domains.join('、')}</dd>
+        </div>
+        {data.divine.favoredWeapon && (
+          <div>
+            <dt>偏好武器</dt>
+            <dd>{data.divine.favoredWeapon}</dd>
+          </div>
+        )}
+        {data.divine.realm && (
+          <div>
+            <dt>神域</dt>
+            <dd>{data.divine.realm}</dd>
+          </div>
+        )}
+      </dl>
+    )
+  }
+
+  <ol class="abilities" aria-label="六项属性">
+    {
+      keys.map((k) => {
+        const score = stats.abilities[k];
+        const d = diff(score, prev?.abilities[k]);
+        return (
+          <li class:list={{ up: d }}>
+            <span class="ab-zh">{ABILITY_LABELS[k].zh}</span>
+            <span class="ab-en latin">{ABILITY_LABELS[k].en.toLowerCase()}</span>
+            <span class="ab-score">{score}</span>
+            <span class="ab-mod">{signed(modifier(score))}</span>
+            {d && <span class="ab-delta">{d}</span>}
+          </li>
+        );
+      })
+    }
+  </ol>
+
+  {
+    (combat.length > 0 || saveRows.length > 0) && (
+      <dl class="combat">
+        {combat.map((c) => (
+          <div>
+            <dt>{c.k}</dt>
+            <dd>
+              {c.v}
+              {c.d && <span class="delta">{c.d}</span>}
+            </dd>
+          </div>
+        ))}
+        {saveRows.length > 0 && (
+          <div class="saves">
+            <dt>豁免</dt>
+            <dd>
+              {saveRows.map(([name, now, before], i) => (
+                <span>
+                  {i > 0 && '，'}
+                  {name} {signed(now)}
+                  {diff(now, before) && <span class="delta">{diff(now, before)}</span>}
+                </span>
+              ))}
+            </dd>
+          </div>
+        )}
+      </dl>
+    )
+  }
+
+  {
+    stats.attacks.length > 0 && (
+      <div class="table-wrap">
+        <table class="attacks">
+          <caption>攻击</caption>
+          <thead>
+            <tr>
+              <th scope="col">武器 / 方式</th>
+              <th scope="col">攻击加值</th>
+              <th scope="col">伤害</th>
+            </tr>
+          </thead>
+          <tbody>
+            {stats.attacks.map((a) => (
+              <tr>
+                <th scope="row">{a.name}</th>
+                <td>{a.bonus}</td>
+                <td>{a.damage}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    )
+  }
+
+  <div class="lists">
+    {
+      lists.map((l) => (
+        <section>
+          <h3>{l.title}</h3>
+          <ul class="tags">
+            {l.items.map((it) => (
+              <li class:list={{ new: it.isNew }}>
+                {it.text}
+                {it.d && <span class="delta">{it.d}</span>}
+                {it.isNew && <span class="new-mark">新</span>}
+              </li>
+            ))}
+          </ul>
+        </section>
+      ))
+    }
+    {
+      stats.spells.length > 0 && (
+        <section>
+          <h3>每日法术</h3>
+          <ul class="spells">
+            {stats.spells.map((s) => (
+              <li>
+                <span>{s.level}</span>
+                {s.list.join('、')}
+              </li>
+            ))}
+          </ul>
+        </section>
+      )
+    }
+  </div>
+
+  {
+    notes.length > 0 && (
+      <ul class="notes">
+        {notes.map((n) => (
+          <li>{n}</li>
+        ))}
+      </ul>
+    )
+  }
+</section>
+
+<style>
+  .sheet {
+    position: relative;
+    border: 1px solid var(--gilt-soft);
+    background:
+      linear-gradient(180deg, rgba(207, 169, 74, 0.05), transparent 30%),
+      var(--lapis);
+    padding: clamp(1.25rem, 3vw, 2.25rem);
+    font-size: 0.95rem;
+    line-height: 1.7;
+  }
+  .sheet::before {
+    content: '';
+    position: absolute;
+    inset: 6px;
+    border: 1px solid rgba(207, 169, 74, 0.15);
+    pointer-events: none;
+  }
+  .sheet.compact {
+    padding: clamp(1rem, 2.5vw, 1.75rem);
+    font-size: 0.9rem;
+  }
+  .sheet-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 1rem;
+    border-bottom: 1px solid var(--gilt-soft);
+    padding-bottom: 0.75rem;
+    margin-bottom: 1.25rem;
+  }
+  .sheet-head h2 {
+    font-size: var(--step-1);
+    letter-spacing: 0.3em;
+    color: var(--gilt);
+  }
+  .compact .sheet-head h2 {
+    font-size: var(--step-0);
+    letter-spacing: 0.2em;
+  }
+  .sheet-head p {
+    margin: 0;
+    color: var(--vellum-dim);
+    font-style: italic;
+  }
+  .classline {
+    margin: 0 0 0.25rem;
+    color: var(--verdigris);
+  }
+  dl {
+    margin: 0;
+  }
+  dt {
+    color: var(--vellum-dim);
+    font-size: 0.8rem;
+    letter-spacing: 0.15em;
+  }
+  dd {
+    margin: 0;
+  }
+  .identity {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(12rem, 1fr));
+    gap: 0.75rem 1.5rem;
+  }
+  .identity .wide {
+    grid-column: 1 / -1;
+  }
+  .divine {
+    margin-top: 1.25rem;
+    padding-top: 1.25rem;
+    border-top: 1px dashed var(--lapis-line);
+  }
+  .divine dd {
+    color: #f3e6bd;
+  }
+
+  /* 增量标记：铜绿色小字 */
+  .delta {
+    display: inline-block;
+    margin-left: 0.4em;
+    font-size: 0.8em;
+    color: var(--verdigris);
+    font-family: var(--fell), var(--serif);
+  }
+
+  .abilities {
+    list-style: none;
+    padding: 0;
+    margin: 1.5rem 0;
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    border-top: 1px solid var(--gilt-soft);
+    border-bottom: 1px solid var(--gilt-soft);
+  }
+  .abilities li {
+    position: relative;
+    display: grid;
+    justify-items: center;
+    padding: 0.9rem 0.25rem;
+    line-height: 1.2;
+  }
+  .abilities li + li {
+    border-left: 1px solid var(--lapis-line);
+  }
+  .abilities li.up {
+    background: linear-gradient(180deg, rgba(111, 174, 157, 0.12), transparent 70%);
+  }
+  .ab-zh {
+    font-weight: 700;
+    letter-spacing: 0.1em;
+  }
+  .ab-en {
+    font-family: var(--fell-sc);
+    color: var(--vellum-dim);
+    font-size: 0.85rem;
+  }
+  .ab-score {
+    font-family: var(--fell);
+    font-size: 2.1rem;
+    color: var(--vellum);
+    margin-top: 0.3rem;
+  }
+  .compact .ab-score {
+    font-size: 1.75rem;
+  }
+  .ab-mod {
+    font-family: var(--fell);
+    color: var(--vellum-dim);
+    font-size: 1.05rem;
+  }
+  .ab-delta {
+    margin-top: 0.25rem;
+    font-family: var(--fell);
+    font-size: 0.85rem;
+    color: var(--verdigris);
+  }
+
+  .combat {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr));
+    gap: 0.75rem 1.5rem;
+  }
+  .combat .saves {
+    grid-column: 1 / -1;
+  }
+
+  .table-wrap {
+    overflow-x: auto;
+    margin-top: 1.5rem;
+  }
+  .attacks {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+  }
+  .attacks caption {
+    text-align: left;
+    color: var(--vellum-dim);
+    font-size: 0.8rem;
+    letter-spacing: 0.15em;
+    padding-bottom: 0.4rem;
+  }
+  .attacks th,
+  .attacks td {
+    text-align: left;
+    padding: 0.5rem 0.75rem 0.5rem 0;
+    border-bottom: 1px solid var(--lapis-line);
+    vertical-align: top;
+    font-weight: 400;
+  }
+  .attacks thead th {
+    color: var(--vellum-dim);
+    font-size: 0.8rem;
+  }
+  .attacks tbody th {
+    color: var(--vellum);
+  }
+  .attacks td {
+    color: var(--verdigris);
+  }
+
+  .lists {
+    margin-top: 1.5rem;
+    display: grid;
+    gap: 1.1rem;
+  }
+  .lists h3 {
+    font-size: 0.8rem;
+    font-weight: 400;
+    color: var(--vellum-dim);
+    letter-spacing: 0.15em;
+    margin-bottom: 0.35rem;
+  }
+  .tags {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.2rem 0;
+  }
+  .tags li:not(:last-child)::after {
+    content: '；';
+    color: var(--vellum-dim);
+  }
+  .tags li.new {
+    color: #f3e6bd;
+  }
+  .new-mark {
+    display: inline-block;
+    margin-left: 0.3em;
+    padding: 0 0.3em;
+    font-size: 0.7em;
+    line-height: 1.5;
+    vertical-align: 0.15em;
+    color: var(--lapis-night);
+    background: var(--verdigris);
+    border-radius: 2px;
+  }
+  .spells {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .spells span {
+    display: inline-block;
+    min-width: 5.5em;
+    color: var(--gilt);
+  }
+  .notes {
+    margin: 1.5rem 0 0;
+    padding: 1rem 0 0 1.1em;
+    border-top: 1px dashed var(--lapis-line);
+    color: var(--vellum-dim);
+    font-size: 0.8rem;
+    line-height: 1.7;
+  }
+
+  @media (max-width: 560px) {
+    .abilities {
+      grid-template-columns: repeat(3, 1fr);
+    }
+    .abilities li:nth-child(4) {
+      border-left: 0;
+    }
+    .abilities li:nth-child(n + 4) {
+      border-top: 1px solid var(--lapis-line);
+    }
+  }
+</style>

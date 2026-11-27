@@ -1,0 +1,24 @@
+---
+import Base from '../layouts/Base.astro';
+---
+
+<Base title="找不到这一页">
+  <section class="wrap lost">
+    <h1>这一页不在编年史里</h1>
+    <p>链接可能写错了，或者这页还没有写出来。</p>
+    <p><a href="/">回到首页</a></p>
+  </section>
+</Base>
+
+<style>
+  .lost {
+    padding: 8rem 0;
+    text-align: center;
+  }
+  h1 {
+    font-size: var(--step-3);
+  }
+  p {
+    color: var(--vellum-dim);
+  }
+</style>

@@ -1,0 +1,137 @@
+---
+/** 装备图鉴：每件装备一张卡，图、规则数据、市价、来历 */
+import { Image } from 'astro:assets';
+import type { CollectionEntry } from 'astro:content';
+
+type Item = CollectionEntry<'characters'>['data']['phases'][number]['items'][number];
+
+interface Props {
+  items: Item[];
+  uid: string;
+}
+const { items, uid } = Astro.props;
+---
+
+<section class="armory" aria-labelledby={`${uid}-armory`}>
+  <h4 id={`${uid}-armory`}>装备图鉴</h4>
+  <ul class="cards">
+    {
+      items.map((it) => (
+        <li class="card">
+          {it.image && (
+            <figure>
+              <Image src={it.image} alt={it.name} widths={[320, 480, 640]} sizes="(max-width: 720px) 88vw, 320px" />
+            </figure>
+          )}
+          <div class="body">
+            <p class="kind">{it.kind}</p>
+            <h5>{it.name}</h5>
+            {it.nameEn && <p class="en latin">{it.nameEn}</p>}
+            {it.properties.length > 0 && (
+              <ul class="props">
+                {it.properties.map((p) => (
+                  <li>{p}</li>
+                ))}
+              </ul>
+            )}
+            {it.price && <p class="price">市价 {it.price}</p>}
+            <p class="text">{it.text}</p>
+          </div>
+        </li>
+      ))
+    }
+  </ul>
+</section>
+
+<style>
+  .armory {
+    margin-top: 2.5rem;
+  }
+  h4 {
+    font-size: var(--step-0);
+    letter-spacing: 0.2em;
+    color: var(--gilt);
+    padding-bottom: 0.75rem;
+    margin-bottom: 1.25rem;
+    border-bottom: 1px solid var(--gilt-soft);
+  }
+  .cards {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+    gap: 1.75rem;
+  }
+  .card {
+    display: grid;
+    grid-template-rows: auto 1fr;
+    border: 1px solid var(--lapis-line);
+    background: rgba(37, 43, 69, 0.55);
+  }
+  figure {
+    margin: 0;
+    border-bottom: 1px solid var(--gilt-soft);
+  }
+  figure :global(img) {
+    width: 100%;
+    aspect-ratio: 1;
+    object-fit: cover;
+  }
+  .body {
+    padding: 1rem 1.1rem 1.25rem;
+    font-size: 0.88rem;
+    line-height: 1.75;
+  }
+  .kind {
+    margin: 0;
+    font-size: 0.75rem;
+    letter-spacing: 0.2em;
+    color: var(--vellum-dim);
+  }
+  h5 {
+    margin: 0.15rem 0 0;
+    font-size: var(--step-1);
+    font-weight: 900;
+    line-height: 1.35;
+  }
+  .en {
+    margin: 0;
+    font-style: italic;
+    color: var(--vellum-dim);
+  }
+  .props {
+    list-style: none;
+    margin: 0.75rem 0 0;
+    padding: 0.6rem 0 0;
+    border-top: 1px dashed var(--lapis-line);
+    color: var(--verdigris);
+  }
+  .props li {
+    position: relative;
+    padding-left: 1em;
+  }
+  .props li + li {
+    margin-top: 0.3rem;
+  }
+  .props li::before {
+    content: '';
+    position: absolute;
+    left: 0.1em;
+    top: 0.72em;
+    width: 0.32em;
+    height: 0.32em;
+    transform: rotate(45deg);
+    background: var(--gilt-soft);
+  }
+  .price {
+    margin: 0.4rem 0 0;
+    color: var(--gilt);
+    font-size: 0.82rem;
+  }
+  .text {
+    margin: 0.75rem 0 0;
+    color: var(--vellum);
+    text-align: justify;
+  }
+</style>

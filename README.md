@@ -1,0 +1,81 @@
+# 国度编年史 · Chronicles of the Realm
+
+D&D 3E 人物志与编年史的静态网站，用 Astro 搭建。内容都是 Markdown，推送到 GitHub 后由 GitHub Actions 自动发布到 Cloudflare。
+
+## 本地运行
+
+需要 Node 22.23 或更高版本（Astro 7 的要求）。
+
+```bash
+npm install
+npm run dev      # 本地预览 http://localhost:4321
+npm run build    # 生成静态文件到 dist/
+```
+
+## 目录
+
+```
+src/
+  content/
+    characters/      人物卡，一个 .md 文件一个人物
+    chronicles/      编年史，一个 .md 文件一章故事
+  assets/            立绘与插图，按人物分文件夹
+  content.config.ts  人物卡与编年史的字段定义
+  components/        尖拱画框、数据卡、人物变迁时间线
+  pages/             页面路由
+  site.ts            站名、简介、页脚文字
+```
+
+## 新增一个人物
+
+1. 把立绘放进 `src/assets/<人物名>/`。
+2. 新建 `src/content/characters/<人物名>.md`，可以复制 `aurelia.md` 改。
+3. 文件名就是网址：`aurelia.md` 对应 `/characters/aurelia/`。
+
+字段说明见 `src/content.config.ts`。常用的几个：
+
+- `portrait`：立绘，写相对路径，如 `../../assets/aurelia/ascended.jpg`。不填就显示首字纹章。
+- `portraitPrompt`：画像提示词，页面上可展开复制，方便重新生图。
+- `classes`：职业与等级，总等级会自动算。
+- `abilities`：六项属性，调整值自动算。
+- `divine`：神祇才需要填，包括神格、神职、领域。
+- `phases`：人物变迁，按时间顺序写，每个阶段可以配一张图。
+- `draft: true`：草稿，只在本地 `npm run dev` 时显示。
+
+正文写人物传记或设定，支持 Markdown 标题、引用、列表和插图。
+
+## 新增一章编年史
+
+新建 `src/content/chronicles/<文件名>.md`：
+
+```yaml
+---
+title: 林梢之女
+series: 星穹之矢传        # 同一部传记的章节会归在一起
+chapter: 第一章
+summary: 一句话简介
+period: 1212 DR · 坠星谷   # 世界内时间
+order: 1                  # 越小越靠前，决定上一章 / 下一章
+cover: ../../assets/aurelia/phase1.jpg
+coverCaption: 插图说明
+characters: [aurelia]     # 关联人物，填人物文件名
+---
+```
+
+## 部署
+
+推送到 GitHub 的 `main` 分支后，`.github/workflows/deploy.yml` 会自动构建，并通过 `wrangler.jsonc` 发布到 Cloudflare。
+
+第一次需要准备：
+
+1. 在 Cloudflare 后台「管理账户 → 账户 API 令牌」创建令牌，模板选「编辑 Cloudflare Workers」。
+2. 在 Cloudflare 后台首页右侧复制「账户 ID」。
+3. 在 GitHub 仓库「Settings → Secrets and variables → Actions」添加两个密钥：`CLOUDFLARE_API_TOKEN` 和 `CLOUDFLARE_ACCOUNT_ID`。
+
+之后每次 `git push` 都会自动更新网站，也可以在 GitHub 的 Actions 页面手动运行。
+
+首次发布后，网址是 `https://chronicles-of-the-realm.<你的子域>.workers.dev`。`workers.dev` 在国内通常打不开，建议在 Cloudflare 后台给这个 Worker 绑定自己的域名，再把 `astro.config.mjs` 里的 `site` 改成这个域名。
+
+## 字体
+
+字体随站点一起打包（思源宋体与 IM Fell English），不依赖 Google Fonts，在国内也能正常加载。

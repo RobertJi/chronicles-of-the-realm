@@ -1,0 +1,126 @@
+---
+/**
+ * 尖拱画框：哥特式窗棂的轮廓 + 金箔描边。
+ * 没有立绘时显示首字纹章作为占位。
+ */
+import { Image } from 'astro:assets';
+import type { ImageMetadata } from 'astro';
+
+interface Props {
+  image?: ImageMetadata;
+  alt: string;
+  initial?: string;
+  widths?: number[];
+  sizes?: string;
+  loading?: 'eager' | 'lazy';
+  reveal?: boolean; // 页面载入时描金动画
+}
+const {
+  image,
+  alt,
+  initial = '?',
+  widths = [360, 540, 720, 960],
+  sizes = '(max-width: 720px) 90vw, 420px',
+  loading = 'lazy',
+  reveal = false,
+} = Astro.props;
+---
+
+<figure class:list={['arch', { reveal }]}>
+  <div class="arch-window">
+    {
+      image ? (
+        <Image src={image} alt={alt} widths={widths} sizes={sizes} loading={loading} class="arch-img" />
+      ) : (
+        <div class="arch-empty" role="img" aria-label={`${alt}（尚无立绘）`}>
+          <span>{initial}</span>
+        </div>
+      )
+    }
+  </div>
+  <svg class="arch-line" viewBox="0 0 100 140" preserveAspectRatio="none" aria-hidden="true">
+    <path
+      pathLength="1"
+      d="M1 139 V52 A 74 74 0 0 1 50 1 A 74 74 0 0 1 99 52 V139 Z"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="0.35"></path>
+  </svg>
+</figure>
+
+<style>
+  .arch {
+    position: relative;
+    margin: 0;
+    aspect-ratio: 5 / 7;
+    color: var(--gilt);
+  }
+  .arch-window {
+    position: absolute;
+    inset: 0;
+    background: var(--lapis);
+    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 140' preserveAspectRatio='none'%3E%3Cpath d='M1 139 V52 A 74 74 0 0 1 50 1 A 74 74 0 0 1 99 52 V139 Z'/%3E%3C/svg%3E")
+      center / 100% 100% no-repeat;
+  }
+  .arch-window :global(.arch-img) {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 20%;
+  }
+  .arch-empty {
+    width: 100%;
+    height: 100%;
+    display: grid;
+    place-items: center;
+    background:
+      radial-gradient(circle at 50% 35%, rgba(207, 169, 74, 0.18), transparent 60%),
+      repeating-linear-gradient(45deg, transparent 0 14px, rgba(207, 169, 74, 0.05) 14px 15px),
+      var(--lapis);
+  }
+  .arch-empty span {
+    font-family: var(--fell);
+    font-size: clamp(4rem, 12vw, 7rem);
+    color: var(--gilt);
+    opacity: 0.8;
+  }
+  .arch-line {
+    position: absolute;
+    inset: -6px;
+    width: calc(100% + 12px);
+    height: calc(100% + 12px);
+    overflow: visible;
+    pointer-events: none;
+  }
+
+  /* 唯一的入场动画：金线沿拱形描出，画面随后显现 */
+  .reveal .arch-line path {
+    stroke-dasharray: 1;
+    stroke-dashoffset: 1;
+    animation: draw 1.6s cubic-bezier(0.6, 0, 0.2, 1) 0.2s forwards;
+  }
+  .reveal .arch-window {
+    opacity: 0;
+    animation: fade 1.2s ease-out 0.9s forwards;
+  }
+  @keyframes draw {
+    to {
+      stroke-dashoffset: 0;
+    }
+  }
+  @keyframes fade {
+    to {
+      opacity: 1;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .reveal .arch-line path {
+      stroke-dashoffset: 0;
+      animation: none;
+    }
+    .reveal .arch-window {
+      opacity: 1;
+      animation: none;
+    }
+  }
+</style>

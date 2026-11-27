@@ -1,0 +1,98 @@
+---
+import Base from '../../layouts/Base.astro';
+import ArchFrame from '../../components/ArchFrame.astro';
+import { getCharacters } from '../../lib/content';
+import { classLine } from '../../lib/dnd';
+
+const characters = await getCharacters();
+---
+
+<Base title="人物" description="国度里的人物卡与立绘。">
+  <section class="wrap page">
+    <header class="page-head">
+      <h1>人物</h1>
+      <p>每一张人物卡，都记着一个人走过的岁月。</p>
+    </header>
+
+    {
+      characters.length === 0 ? (
+        <p class="empty">还没有人物。在 src/content/characters/ 下新建一个 Markdown 文件，就会出现在这里。</p>
+      ) : (
+        <ul class="grid">
+          {characters.map((c) => (
+            <li>
+              <a href={`/characters/${c.id}/`}>
+                <ArchFrame
+                  image={c.data.portrait}
+                  alt={`${c.data.name}立绘`}
+                  initial={c.data.nameEn?.[0] ?? c.data.name[0]}
+                  sizes="(max-width: 640px) 80vw, 300px"
+                />
+                <span class="epithet">{c.data.epithet}</span>
+                <span class="name">{c.data.name}</span>
+                <span class="cls">
+                  {c.data.race}　{classLine(c.data.classes)}
+                </span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      )
+    }
+  </section>
+</Base>
+
+<style>
+  .page {
+    padding-top: clamp(2.5rem, 6vw, 5rem);
+  }
+  .page-head {
+    margin-bottom: 3.5rem;
+  }
+  h1 {
+    font-size: var(--step-4);
+    letter-spacing: 0.3em;
+  }
+  .page-head p {
+    color: var(--vellum-dim);
+    margin: 0.75rem 0 0;
+  }
+  .grid {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+    gap: 3.5rem clamp(1.5rem, 4vw, 3rem);
+  }
+  a {
+    display: grid;
+    gap: 0.3rem;
+    text-decoration: none;
+    text-align: center;
+  }
+  a :global(.arch) {
+    margin: 0 0.5rem 1.25rem;
+  }
+  .epithet {
+    color: var(--gilt);
+    font-size: 0.85rem;
+    letter-spacing: 0.25em;
+    min-height: 1.4em;
+  }
+  .name {
+    font-size: var(--step-2);
+    font-weight: 900;
+    letter-spacing: 0.08em;
+  }
+  .cls {
+    color: var(--vellum-dim);
+    font-size: 0.9rem;
+  }
+  a:hover .name {
+    color: var(--gilt);
+  }
+  .empty {
+    color: var(--vellum-dim);
+  }
+</style>

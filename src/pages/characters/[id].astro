@@ -1,0 +1,166 @@
+---
+import { render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import ArchFrame from '../../components/ArchFrame.astro';
+import StatBlock from '../../components/StatBlock.astro';
+import PhaseTimeline from '../../components/PhaseTimeline.astro';
+import PromptNote from '../../components/PromptNote.astro';
+import ChronicleList from '../../components/ChronicleList.astro';
+import { getCharacters, getChronicles } from '../../lib/content';
+import { classLine } from '../../lib/dnd';
+
+export async function getStaticPaths() {
+  const characters = await getCharacters();
+  return characters.map((entry) => ({ params: { id: entry.id }, props: { entry } }));
+}
+
+const { entry } = Astro.props;
+const { data } = entry;
+const { Content } = await render(entry);
+const related = (await getChronicles()).filter((c) => c.data.characters.some((r) => r.id === entry.id));
+---
+
+<Base title={data.name} description={data.summary}>
+  <article>
+    <header class="wrap hero">
+      <div class="portrait">
+        <ArchFrame
+          image={data.portrait}
+          alt={`${data.name}立绘`}
+          initial={data.nameEn?.[0] ?? data.name[0]}
+          loading="eager"
+          reveal
+          sizes="(max-width: 860px) 80vw, 420px"
+        />
+        <PromptNote prompt={data.portraitPrompt} />
+      </div>
+
+      <div class="title-block">
+        {data.epithet && <p class="epithet">{data.epithet}</p>}
+        <h1>{data.name}</h1>
+        {data.nameEn && <p class="name-en latin">{data.nameEn}</p>}
+        <p class="classline">
+          {data.race}　{classLine(data.classes)}　{data.alignment}
+        </p>
+        <p class="summary">{data.summary}</p>
+        {
+          data.phases.length > 0 && (
+            <nav class="phase-jump" aria-label="人物变迁">
+              {data.phases.map((p, i) => (
+                <a href={`#phase-${i + 1}`}>{p.title}</a>
+              ))}
+            </nav>
+          )
+        }
+        <StatBlock data={data} stats={data} notes={data.notes} />
+      </div>
+    </header>
+
+    {
+      data.phases.length > 0 && (
+        <section class="wrap block" aria-labelledby="phases-title">
+          <div class="gilt-rule" aria-hidden="true">
+            <span />
+          </div>
+          <h2 id="phases-title" class="block-title">人物变迁</h2>
+          <PhaseTimeline name={data.name} phases={data.phases} />
+        </section>
+      )
+    }
+
+    <section class="wrap block" aria-labelledby="lore-title">
+      <div class="gilt-rule" aria-hidden="true"><span></span></div>
+      <h2 id="lore-title" class="block-title">传记与设定</h2>
+      <div class="prose illuminated lore">
+        <Content />
+      </div>
+    </section>
+
+    {
+      related.length > 0 && (
+        <section class="wrap block" aria-labelledby="related-title">
+          <div class="gilt-rule" aria-hidden="true">
+            <span />
+          </div>
+          <h2 id="related-title" class="block-title">编年史</h2>
+          <ChronicleList items={related} />
+        </section>
+      )
+    }
+  </article>
+</Base>
+
+<style>
+  .hero {
+    display: grid;
+    grid-template-columns: minmax(0, 26rem) minmax(0, 1fr);
+    gap: clamp(2rem, 5vw, 5rem);
+    padding-top: clamp(2.5rem, 6vw, 5rem);
+    align-items: start;
+  }
+  .portrait {
+    position: sticky;
+    top: 6.5rem;
+  }
+  .epithet {
+    margin: 0 0 0.6rem;
+    color: var(--gilt);
+    letter-spacing: 0.35em;
+    font-size: var(--step-0);
+  }
+  h1 {
+    font-size: var(--step-5);
+    line-height: 1.05;
+    letter-spacing: 0.06em;
+  }
+  .name-en {
+    margin: 0.5rem 0 0;
+    font-style: italic;
+    font-size: var(--step-2);
+    color: var(--vellum-dim);
+  }
+  .classline {
+    margin: 1.5rem 0 0;
+    color: var(--verdigris);
+  }
+  .summary {
+    margin: 1rem 0 0;
+    font-size: var(--step-1);
+    line-height: 1.8;
+    max-width: 30em;
+  }
+  .phase-jump {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.5rem;
+    margin: 1.5rem 0 2.5rem;
+    font-size: 0.9rem;
+  }
+  .phase-jump a {
+    color: var(--vellum-dim);
+  }
+  .block {
+    padding-top: 1rem;
+  }
+  .block-title {
+    text-align: center;
+    font-size: var(--step-3);
+    letter-spacing: 0.4em;
+    margin: -1rem 0 3rem;
+  }
+  .lore {
+    margin-inline: auto;
+  }
+
+  @media (max-width: 860px) {
+    .hero {
+      grid-template-columns: 1fr;
+    }
+    .portrait {
+      position: static;
+      max-width: 24rem;
+      margin-inline: auto;
+      width: 100%;
+    }
+  }
+</style>

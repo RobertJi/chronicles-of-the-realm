@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.astro/
+.env
+.DS_Store
+.vercel/
+.wrangler/
+
+# Claude 传文件时留下的副本
+Claude outputs/

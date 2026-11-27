@@ -1,0 +1,62 @@
+---
+import Base from '../../layouts/Base.astro';
+import ChronicleList from '../../components/ChronicleList.astro';
+import { getChronicles } from '../../lib/content';
+
+const chronicles = await getChronicles();
+// 按传记分组，保留先后顺序
+const groups = new Map<string, typeof chronicles>();
+for (const c of chronicles) {
+  const key = c.data.series ?? '散篇';
+  groups.set(key, [...(groups.get(key) ?? []), c]);
+}
+---
+
+<Base title="编年史" description="按时间先后排列的故事与冒险记录。">
+  <section class="wrap page">
+    <header class="page-head">
+      <h1>编年史</h1>
+      <p>故事按世界内的时间先后排列。</p>
+    </header>
+    {
+      chronicles.length === 0 ? (
+        <p class="empty">还没有故事。在 src/content/chronicles/ 下新建一个 Markdown 文件即可。</p>
+      ) : (
+        [...groups].map(([series, items]) => (
+          <section class="series">
+            <h2>{series}</h2>
+            <ChronicleList items={items} />
+          </section>
+        ))
+      )
+    }
+  </section>
+</Base>
+
+<style>
+  .page {
+    padding-top: clamp(2.5rem, 6vw, 5rem);
+  }
+  .page-head {
+    margin-bottom: 3rem;
+  }
+  h1 {
+    font-size: var(--step-4);
+    letter-spacing: 0.3em;
+  }
+  .page-head p,
+  .empty {
+    color: var(--vellum-dim);
+    margin: 0.75rem 0 0;
+  }
+  .series + .series {
+    margin-top: 4rem;
+  }
+  .series h2 {
+    max-width: 52rem;
+    margin: 0 auto 0.5rem;
+    font-size: var(--step-1);
+    color: var(--gilt);
+    letter-spacing: 0.3em;
+  }
+</style>

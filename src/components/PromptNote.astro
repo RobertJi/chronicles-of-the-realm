@@ -1,0 +1,42 @@
+---
+/** 折叠显示画像提示词，方便复制到绘图工具重新生成 */
+interface Props {
+  prompt?: string;
+  label?: string;
+}
+const { prompt, label = '画像提示词' } = Astro.props;
+---
+
+{
+  prompt && (
+    <details class="prompt-note">
+      <summary>{label}</summary>
+      <p>{prompt}</p>
+    </details>
+  )
+}
+
+<style>
+  .prompt-note {
+    margin-top: 1.5rem;
+    font-size: 0.85rem;
+    color: var(--vellum-dim);
+  }
+  summary {
+    cursor: pointer;
+    width: fit-content;
+    letter-spacing: 0.1em;
+  }
+  summary:hover {
+    color: var(--gilt);
+  }
+  p {
+    margin: 0.6rem 0 0;
+    padding: 0.8rem 1rem;
+    border-left: 2px solid var(--lapis-line);
+    background: rgba(0, 0, 0, 0.15);
+    font-family: var(--fell), var(--serif);
+    line-height: 1.6;
+    user-select: all;
+  }
+</style>

@@ -1,0 +1,170 @@
+---
+import { Image } from 'astro:assets';
+import { getEntries, render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import PromptNote from '../../components/PromptNote.astro';
+import { getChronicles } from '../../lib/content';
+
+export async function getStaticPaths() {
+  const list = await getChronicles();
+  return list.map((entry, i) => ({
+    params: { id: entry.id },
+    props: { entry, prev: list[i - 1], next: list[i + 1] },
+  }));
+}
+
+const { entry, prev, next } = Astro.props;
+const { data } = entry;
+const { Content } = await render(entry);
+const people = await getEntries(data.characters);
+---
+
+<Base title={data.title} description={data.summary}>
+  <article class="wrap chronicle">
+    <header class="head">
+      <p class="kicker">
+        {data.series && <span>{data.series}</span>}
+        {data.chapter && <span>{data.chapter}</span>}
+      </p>
+      <h1>{data.title}</h1>
+      <p class="period">{data.period}</p>
+      {
+        people.length > 0 && (
+          <p class="people">
+            {people.map((p) => (
+              <a href={`/characters/${p.id}/`}>{p.data.name}</a>
+            ))}
+          </p>
+        )
+      }
+    </header>
+
+    {
+      data.cover && (
+        <figure class:list={['cover', { wide: data.cover.width > data.cover.height }]}>
+          <Image
+            src={data.cover}
+            alt={data.coverCaption ?? data.title}
+            widths={[480, 720, 960]}
+            sizes="(max-width: 720px) 92vw, 832px"
+            loading="eager"
+          />
+          {data.coverCaption && <figcaption>{data.coverCaption}</figcaption>}
+          <PromptNote prompt={data.coverPrompt} label="插图提示词" />
+        </figure>
+      )
+    }
+
+    <div class="prose illuminated body">
+      <Content />
+    </div>
+
+    <nav class="pager" aria-label="上一章与下一章">
+      {
+        prev ? (
+          <a href={`/chronicles/${prev.id}/`} class="prev">
+            <span>上一章</span>
+            {prev.data.title}
+          </a>
+        ) : (
+          <span />
+        )
+      }
+      {
+        next && (
+          <a href={`/chronicles/${next.id}/`} class="next">
+            <span>下一章</span>
+            {next.data.title}
+          </a>
+        )
+      }
+    </nav>
+  </article>
+</Base>
+
+<style>
+  .chronicle {
+    padding-top: clamp(2.5rem, 6vw, 5rem);
+  }
+  .head {
+    text-align: center;
+    max-width: 40rem;
+    margin: 0 auto 3rem;
+  }
+  .kicker {
+    display: flex;
+    justify-content: center;
+    gap: 1.5em;
+    margin: 0 0 1rem;
+    color: var(--gilt);
+    letter-spacing: 0.3em;
+    font-size: 0.9rem;
+  }
+  h1 {
+    font-size: var(--step-4);
+    letter-spacing: 0.12em;
+  }
+  .period {
+    margin: 1rem 0 0;
+    color: var(--vellum-dim);
+  }
+  .people {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin: 1rem 0 0;
+    font-size: 0.9rem;
+  }
+  .people a {
+    border: 1px solid var(--lapis-line);
+    padding: 0.1rem 0.9rem;
+    text-decoration: none;
+    border-radius: 999px;
+  }
+  .cover {
+    margin: 0 auto 3.5rem;
+    max-width: 24rem;
+  }
+  .cover.wide {
+    max-width: 52rem;
+  }
+  .cover :global(img) {
+    width: 100%;
+    border: 1px solid var(--gilt-soft);
+    padding: 6px;
+    background: var(--lapis);
+  }
+  figcaption {
+    text-align: center;
+    color: var(--vellum-dim);
+    font-size: 0.85rem;
+    margin-top: 0.75rem;
+  }
+  .body {
+    margin-inline: auto;
+  }
+  .pager {
+    max-width: var(--measure);
+    margin: 4rem auto 0;
+    padding-top: 2rem;
+    border-top: 1px solid var(--lapis-line);
+    display: flex;
+    justify-content: space-between;
+    gap: 2rem;
+  }
+  .pager a {
+    display: grid;
+    gap: 0.2rem;
+    text-decoration: none;
+    font-weight: 700;
+  }
+  .pager span {
+    color: var(--vellum-dim);
+    font-weight: 400;
+    font-size: 0.85rem;
+  }
+  .next {
+    text-align: right;
+    margin-left: auto;
+  }
+</style>

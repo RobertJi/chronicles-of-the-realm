@@ -1,0 +1,253 @@
+---
+import { Image } from 'astro:assets';
+import type { CollectionEntry } from 'astro:content';
+import StatBlock from './StatBlock.astro';
+import ItemCards from './ItemCards.astro';
+import PhaseEvents from './PhaseEvents.astro';
+import { GAIN_KINDS } from '../lib/dnd';
+
+type Phase = CollectionEntry<'characters'>['data']['phases'][number];
+
+interface Props {
+  name: string;
+  phases: Phase[];
+}
+const { name, phases } = Astro.props;
+const ROMAN = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII'];
+
+/** 按 GAIN_KINDS 的顺序分组 */
+const groupGains = (gains: Phase['gains']) =>
+  GAIN_KINDS.map((kind) => ({ kind, items: gains.filter((g) => g.kind === kind) })).filter((g) => g.items.length);
+
+// 上一阶段的数据卡：跳过没有数据卡的阶段，往前找最近的一张
+const prevStats = phases.map((_, i) => {
+  for (let j = i - 1; j >= 0; j--) if (phases[j].stats) return phases[j].stats;
+  return undefined;
+});
+---
+
+<ol class="phases">
+  {
+    phases.map((p, i) => {
+      const groups = groupGains(p.gains);
+      const hasDetail = p.stats || groups.length > 0;
+      return (
+        <li class="phase" id={`phase-${i + 1}`}>
+          <div class="rail" aria-hidden="true">
+            <span class="numeral latin">{ROMAN[i] ?? i + 1}</span>
+          </div>
+
+          <div class="phase-content">
+            <div class:list={['phase-head', { 'no-img': !p.portrait }]}>
+              {p.portrait && (
+                <figure class="phase-img">
+                  <Image
+                    src={p.portrait}
+                    alt={`${name}·${p.title}`}
+                    widths={[320, 480, 640]}
+                    sizes="(max-width: 720px) 88vw, 300px"
+                  />
+                </figure>
+              )}
+              <div class="phase-body">
+                <p class="period">{p.period}</p>
+                <h3>{p.title}</h3>
+                {p.level && <p class="level">{p.level}</p>}
+                <p class="text">{p.text}</p>
+              </div>
+            </div>
+
+            {p.events.length > 0 && <PhaseEvents events={p.events} uid={`phase-${i + 1}`} />}
+
+            {hasDetail && (
+              <div class="phase-detail">
+                {p.stats && (
+                  <StatBlock
+                    stats={p.stats}
+                    prev={prevStats[i]}
+                    title={`第 ${ROMAN[i] ?? i + 1} 阶段数据卡`}
+                    subtitle={prevStats[i] ? '标出的数字为比上一阶段的提升' : '起点'}
+                    uid={`phase-${i + 1}-sheet`}
+                  />
+                )}
+                {groups.length > 0 && (
+                  <section class="gains" aria-labelledby={`phase-${i + 1}-gains`}>
+                    <h4 id={`phase-${i + 1}-gains`}>{i === 0 ? '起点' : '这一阶段的成长'}</h4>
+                    {groups.map((g) => (
+                      <div class="gain-group">
+                        <p class="gain-kind">{g.kind}</p>
+                        <ul>
+                          {g.items.map((it) => (
+                            <li>
+                              <strong>{it.title}</strong>
+                              {it.detail && <span>{it.detail}</span>}
+                            </li>
+                          ))}
+                        </ul>
+                      </div>
+                    ))}
+                  </section>
+                )}
+              </div>
+            )}
+
+            {p.items.length > 0 && <ItemCards items={p.items} uid={`phase-${i + 1}`} />}
+          </div>
+        </li>
+      );
+    })
+  }
+</ol>
+
+<style>
+  .phases {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .phase {
+    display: grid;
+    grid-template-columns: 3.5rem minmax(0, 1fr);
+    gap: 0 clamp(1.25rem, 3vw, 2.5rem);
+    padding-bottom: 5rem;
+  }
+  .rail {
+    position: relative;
+    display: flex;
+    justify-content: center;
+  }
+  .rail::after {
+    content: '';
+    position: absolute;
+    top: 3.4rem;
+    bottom: -0.5rem;
+    width: 1px;
+    background: linear-gradient(var(--gilt-soft), rgba(207, 169, 74, 0.05));
+  }
+  .phase:last-child .rail::after {
+    display: none;
+  }
+  .numeral {
+    width: 3rem;
+    height: 3rem;
+    display: grid;
+    place-items: center;
+    border: 1px solid var(--gilt);
+    border-radius: 50%;
+    color: var(--gilt);
+    font-size: 1.15rem;
+    background: var(--lapis-night);
+  }
+
+  .phase-head {
+    display: grid;
+    grid-template-columns: minmax(0, 18rem) minmax(0, 1fr);
+    gap: clamp(1.25rem, 3vw, 2.5rem);
+  }
+  .phase-head.no-img {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .phase-img {
+    margin: 0;
+    border: 1px solid var(--gilt-soft);
+    padding: 5px;
+    background: var(--lapis);
+    align-self: start;
+  }
+  .phase-img :global(img) {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+  }
+  .period {
+    margin: 0.4rem 0 0.2rem;
+    color: var(--vellum-dim);
+    font-size: 0.85rem;
+    letter-spacing: 0.1em;
+  }
+  h3 {
+    font-size: var(--step-2);
+  }
+  .level {
+    margin: 0.4rem 0 1rem;
+    color: var(--verdigris);
+    font-size: 0.95rem;
+  }
+  .text {
+    margin: 0;
+    max-width: 32em;
+    text-align: justify;
+  }
+
+  .phase-detail {
+    margin-top: 2rem;
+    display: grid;
+    grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+    gap: clamp(1.5rem, 3vw, 2.5rem);
+    align-items: start;
+  }
+  .gains h4 {
+    font-size: var(--step-0);
+    letter-spacing: 0.2em;
+    color: var(--gilt);
+    padding-bottom: 0.75rem;
+    margin-bottom: 1rem;
+    border-bottom: 1px solid var(--gilt-soft);
+  }
+  .gain-group + .gain-group {
+    margin-top: 1.25rem;
+  }
+  .gain-kind {
+    margin: 0 0 0.4rem;
+    font-size: 0.8rem;
+    letter-spacing: 0.15em;
+    color: var(--vellum-dim);
+  }
+  .gains ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 0.7rem;
+  }
+  .gains li {
+    padding-left: 0.9rem;
+    border-left: 2px solid var(--lapis-line);
+    font-size: 0.9rem;
+    line-height: 1.75;
+  }
+  .gains strong {
+    display: block;
+    font-weight: 700;
+    color: var(--vellum);
+  }
+  .gains li span {
+    color: var(--vellum-dim);
+  }
+
+  @media (max-width: 1100px) {
+    .phase-detail {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+  @media (max-width: 760px) {
+    .phase {
+      grid-template-columns: 2.75rem minmax(0, 1fr);
+      gap: 0 1rem;
+    }
+    .numeral {
+      width: 2.5rem;
+      height: 2.5rem;
+      font-size: 1rem;
+    }
+    .rail::after {
+      top: 2.9rem;
+    }
+    .phase-head {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .phase-img {
+      max-width: 22rem;
+    }
+  }
+</style>

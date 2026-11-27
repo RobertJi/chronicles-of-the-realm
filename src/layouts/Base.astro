@@ -1,0 +1,158 @@
+---
+import '@fontsource/noto-serif-sc/400.css';
+import '@fontsource/noto-serif-sc/700.css';
+import '@fontsource/noto-serif-sc/900.css';
+import '@fontsource/im-fell-english/400.css';
+import '@fontsource/im-fell-english/400-italic.css';
+import '@fontsource/im-fell-english-sc/400.css';
+import '../styles/global.css';
+import { SITE } from '../site';
+
+interface Props {
+  title?: string;
+  description?: string;
+}
+const { title, description = SITE.description } = Astro.props;
+const fullTitle = title ? `${title}｜${SITE.title}` : `${SITE.title} · ${SITE.titleEn}`;
+const path = Astro.url.pathname;
+const nav = [
+  { href: '/characters/', label: '人物' },
+  { href: '/chronicles/', label: '编年史' },
+];
+---
+
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <a class="skip" href="#main">跳到正文</a>
+    <header class="site-header">
+      <div class="wrap bar">
+        <a class="brand" href="/" aria-label="返回首页">
+          <svg class="brand-mark" viewBox="0 0 32 40" aria-hidden="true">
+            <path d="M2 39V16C2 8 8 2 16 1c8 1 14 7 14 15v23Z" fill="none" stroke="currentColor" stroke-width="1.5" />
+            <path d="M16 9l2.2 6.8H25l-5.5 4 2.1 6.8L16 22.5l-5.6 4.1 2.1-6.8-5.5-4h6.8Z" fill="currentColor" />
+          </svg>
+          <span class="brand-text">
+            <span class="brand-zh">{SITE.title}</span>
+            <span class="brand-en latin">{SITE.titleEn}</span>
+          </span>
+        </a>
+        <nav aria-label="主导航">
+          <ul>
+            {
+              nav.map((item) => (
+                <li>
+                  <a href={item.href} aria-current={path.startsWith(item.href) ? 'page' : undefined}>
+                    {item.label}
+                  </a>
+                </li>
+              ))
+            }
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <slot />
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="gilt-rule" aria-hidden="true"><span></span></div>
+        <p>{SITE.footer}</p>
+      </div>
+    </footer>
+  </body>
+</html>
+
+<style>
+  .skip {
+    position: absolute;
+    left: -999px;
+    top: 0.5rem;
+    background: var(--gilt);
+    color: var(--lapis-night);
+    padding: 0.4rem 0.8rem;
+    z-index: 10;
+  }
+  .skip:focus {
+    left: 0.5rem;
+  }
+  .site-header {
+    border-bottom: 1px solid var(--lapis-line);
+    background: rgba(27, 31, 51, 0.82);
+    backdrop-filter: blur(8px);
+    position: sticky;
+    top: 0;
+    z-index: 5;
+  }
+  .bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    min-height: 4.25rem;
+  }
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    text-decoration: none;
+  }
+  .brand-mark {
+    width: 1.5rem;
+    color: var(--gilt);
+    flex: none;
+  }
+  .brand-text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.2;
+  }
+  .brand-zh {
+    font-weight: 900;
+    letter-spacing: 0.18em;
+    font-size: 1.05rem;
+  }
+  .brand-en {
+    font-style: italic;
+    color: var(--vellum-dim);
+    font-size: 0.85rem;
+  }
+  nav ul {
+    display: flex;
+    gap: clamp(1rem, 3vw, 2.25rem);
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  nav a {
+    text-decoration: none;
+    letter-spacing: 0.2em;
+    padding: 0.4rem 0;
+    border-bottom: 1px solid transparent;
+  }
+  nav a[aria-current='page'] {
+    color: var(--gilt);
+    border-bottom-color: var(--gilt);
+  }
+  main {
+    min-height: 70vh;
+  }
+  .site-footer {
+    padding: 1rem 0 3rem;
+    text-align: center;
+    color: var(--vellum-dim);
+    font-size: var(--step--1);
+  }
+</style>
