@@ -84,9 +84,10 @@ const featured = characters[0];
     padding-top: clamp(3rem, 8vw, 6rem);
   }
   h1 {
-    font-size: clamp(3.4rem, 10vw, 7.5rem);
+    font-size: clamp(2.6rem, 12vw, 7.5rem);
     line-height: 1;
     letter-spacing: 0.08em;
+    white-space: nowrap;
     /* 金箔字：纵向渐变模拟受光 */
     background: linear-gradient(180deg, #f3dc9a 0%, var(--gilt) 55%, #8f6f25 100%);
     -webkit-background-clip: text;
@@ -177,7 +178,7 @@ const featured = characters[0];
     color: var(--vellum-dim);
     font-size: 0.85rem;
   }
-  @media (max-width: 860px) {
+  @media (max-width: 1279px) {
     .hero {
       grid-template-columns: 1fr;
     }
