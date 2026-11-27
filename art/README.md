@@ -48,10 +48,21 @@
 
 模型容易把配角也画成铜红头发。配角提示词里写明发色，并加上 `do not copy the woman`。
 
-## 现有图片
+## 上传方法
 
-已完成的图放在仓库根目录的 `art-output/` 里，文件路径与 key 一致，这个文件夹不进 git。首次部署前，把整个文件夹按相对路径上传到 R2，例如：
+在仓库主人的电脑上运行，用本机已登录的 wrangler 上传，不需要另配密钥。如果提示未登录，请仓库主人运行一次 `npx wrangler login`。
+
+上传或覆盖一张图（在项目根目录运行）：
 
 ```bash
-npx wrangler r2 object put chronicles-assets/aurelia/portrait.webp --file art-output/aurelia/portrait.webp --remote
+npx wrangler r2 object put chronicles-assets/aurelia/lore/holy-symbol.webp \
+  --file art-output/aurelia/lore/holy-symbol.webp --content-type image/webp --remote
 ```
+
+先把新图按 key 保存到 `art-output/` 下的同名路径，再上传，这样本地留有一份与 R2 一致的副本。
+
+同名覆盖后，网站不用重新部署。浏览器和 Cloudflare 可能缓存旧图一段时间，确认时在网址后加 `?v=2` 之类的参数。
+
+## 现有图片
+
+已完成的图放在仓库根目录的 `art-output/` 里，文件路径与 key 一致，这个文件夹不进 git。已于首次部署前全部上传到 R2。
