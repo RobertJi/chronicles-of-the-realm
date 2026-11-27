@@ -1,0 +1,32 @@
+---
+/**
+ * 专题的图位：底下垫一幅占位示意画，真图盖在上面。
+ * 图还没上传到 R2 时，加载失败的 <img> 会被移除，露出示意画和「待绘」标记。
+ */
+import { asset } from '../../lib/assets';
+
+interface Props {
+  image?: string; // R2 路径
+  art: string; // 占位示意画（SVG 字符串）
+  alt?: string;
+  shape?: 'wide' | 'ev' | 'sq' | 'thumb' | 'hero-img' | 'emblem';
+  width: number;
+  height: number;
+  caption?: boolean; // 是否显示「待绘」标记
+  loading?: 'eager' | 'lazy';
+}
+const { image, art, alt = '', shape = 'wide', width, height, caption = true, loading = 'lazy' } = Astro.props;
+---
+
+<figure class:list={['plate', shape]}>
+  <Fragment set:html={art} />
+  {image && <img src={asset(image)} alt={alt} width={width} height={height} loading={loading} decoding="async" onerror="this.remove()" />}
+  {
+    caption && image && (
+      <figcaption>
+        <span>待绘</span>
+        {image}
+      </figcaption>
+    )
+  }
+</figure>

@@ -147,4 +147,111 @@ const chronicles = defineCollection({
     }),
 });
 
-export const collections = { characters, chronicles };
+/* ───────── 无底深渊专题 ───────── */
+
+const pair = z.tuple([z.string(), z.string()]);
+const triple = z.tuple([z.string(), z.string(), z.string()]);
+const palette = z.tuple([z.string(), z.string()]); // 占位示意画的两个主色
+
+/** 层面：一个 Markdown 文件 = 一层，正文写这一层的样子 */
+const abyssLayers = defineCollection({
+  loader: glob({ pattern: '*.md', base: './src/content/abyss/layers' }),
+  schema: z.object({
+    slug: z.string(),
+    order: z.number(), // 排序用的层号
+    number: z.string(), // 显示用的层号，如「45–47」
+    name: z.string(),
+    en: z.string(),
+    alias: z.string(),
+    rulers: z.array(z.string()).default([]), // 领主的 slug
+    rulerText: z.string(),
+    traits: z.array(z.string()).default([]),
+    tagline: z.string(),
+    cover: z.string(), // R2 路径
+    palette,
+    sites: z.array(z.object({ name: z.string(), en: z.string().default(''), text: z.string() })).default([]),
+    hooks: z.array(z.string()).default([]),
+  }),
+});
+
+/** 恶魔领主的 3.5 版数据卡（精简版） */
+const demonStat = z.object({
+  type: z.string(),
+  hd: z.number().int(),
+  hp: z.number().int(),
+  init: z.string(),
+  senses: z.string(),
+  speed: z.string(),
+  ac: z.number().int(),
+  touch: z.number().int(),
+  flat: z.number().int(),
+  acNote: z.string(),
+  bab: z.string(),
+  grapple: z.string(),
+  space: z.string(),
+  fort: z.string(),
+  ref: z.string(),
+  will: z.string(),
+  abilities: z.array(z.number().int().nullable()).length(6), // 力敏体智感魅；虚体生物的力量为 null
+  defenses: z.array(z.string()),
+  attacks: z.array(triple), // 攻击、加值、伤害
+  sla: z.array(pair), // 频率、法术列表
+  specials: z.array(pair), // 名称、说明
+  gear: z.string().optional(),
+  note: z.string().optional(),
+});
+
+/** 领主：一个 Markdown 文件 = 一位，正文写来历 */
+const abyssLords = defineCollection({
+  loader: glob({ pattern: '*.md', base: './src/content/abyss/lords' }),
+  schema: z.object({
+    slug: z.string(),
+    order: z.number(),
+    name: z.string(),
+    en: z.string(),
+    epithet: z.string(),
+    titles: z.string(),
+    race: z.string(),
+    layers: z.array(z.string()), // 层面的 slug
+    realm: z.string(),
+    portrait: z.string(), // R2 路径
+    emblem: z.string(), // R2 路径
+    symbol: z.string(),
+    domains: z.string(),
+    palette,
+    tagline: z.string(),
+    cr: z.number().int().nullable(),
+    stat: demonStat.nullable(),
+    tactics: z.string().default(''),
+    relations: z.array(pair).default([]),
+  }),
+});
+
+/** 专题首页：综述、历史、血战等，都在 hub.yaml 一个文件里 */
+const abyss = defineCollection({
+  loader: glob({ pattern: 'hub.yaml', base: './src/content/abyss' }),
+  schema: z.object({
+    title: z.string(),
+    en: z.string(),
+    sub: z.string(),
+    kicker: z.string(),
+    lede: z.string(),
+    cover: z.string(),
+    coverAlt: z.string(),
+    overview: z.array(z.object({ heading: z.string(), body: z.string() })),
+    traits: z.array(pair),
+    history: z.array(z.object({ era: z.string(), title: z.string(), image: z.string(), alt: z.string(), body: z.string() })),
+    bloodwar: z.object({ image: z.string(), alt: z.string(), body: z.string() }),
+    denizens: z.array(z.object({ name: z.string(), en: z.string(), image: z.string(), alt: z.string(), body: z.string() })),
+    others: z.array(pair),
+    ladder: z.object({ intro: z.string(), rungs: z.array(z.tuple([z.number(), z.string()])) }),
+    hazards: z.array(z.object({ name: z.string(), en: z.string(), cr: z.number(), body: z.string() })),
+    politics: z.array(z.tuple([z.string(), z.string(), z.string(), z.string()])), // 关系、领主甲、领主乙、缘由
+    faerun: z.object({ title: z.string(), body: z.string(), link: z.string(), linkText: z.string() }),
+    minor: z.object({ intro: z.string(), rows: z.array(z.tuple([z.string(), z.string(), z.string(), z.string(), z.string()])) }),
+    sources: z.array(z.string()),
+    notes: z.array(z.string()),
+  }),
+});
+
+export const collections = { characters, chronicles, abyss, abyssLayers, abyssLords };

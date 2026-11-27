@@ -1,0 +1,1109 @@
+/* ============================================================
+   无底深渊专题 · 样式
+   沿用站点的青金石、金箔、牛血红、铜绿，另加一味余烬橙。
+   所有规则都收在 .abyss 之下，不影响别的页面。
+   ============================================================ */
+
+.abyss {
+  --ember: #c9682e;
+  --pit: #12141f;
+}
+html:has(.abyss) {
+  scroll-padding-top: 8rem;
+}
+body:has(.abyss) {
+  background:
+    radial-gradient(ellipse 90% 50% at 50% -10%, rgba(122, 38, 48, 0.22), transparent 70%),
+    radial-gradient(ellipse 70% 50% at 100% 100%, rgba(201, 104, 46, 0.08), transparent 70%),
+    var(--lapis-night);
+  background-attachment: fixed;
+}
+.abyss .gilt-rule {
+  margin: 4rem auto 3rem;
+}
+.abyss p {
+  margin:0;
+}
+.abyss ul, .abyss ol, .abyss dl, .abyss dd {
+  margin:0;
+  padding:0;
+}
+.abyss ul, .abyss ol {
+  list-style:none;
+}
+.abyss .plate {
+  --pad:5px;
+  border:1px solid var(--gilt-soft);
+  background:var(--lapis);
+  margin:0;
+  padding:var(--pad);
+  position:relative;
+  overflow:hidden;
+}
+.abyss .plate svg {
+  display:block;
+  width:100%;
+  height:100%;
+}
+.abyss .plate svg .f {
+  fill:var(--f);
+  stroke:none;
+}
+.abyss .plate figcaption {
+  position:absolute;
+  left:5px;
+  bottom:5px;
+  right:5px;
+  padding:.2rem .6rem;
+  font-size:.68rem;
+  line-height:1.6;
+  letter-spacing:.04em;
+  color:#ece3ccb8;
+  background:linear-gradient(90deg,#0d0f1acc,#0d0f1a00 85%);
+  font-family:ui-monospace,Menlo,Consolas,monospace;
+  white-space:nowrap;
+  overflow:hidden;
+  text-overflow:ellipsis;
+}
+.abyss .plate figcaption span {
+  font-family:var(--serif);
+  color:var(--gilt);
+  letter-spacing:.2em;
+  margin-right:.7em;
+}
+.abyss .plate.wide {
+  aspect-ratio:16/7;
+}
+.abyss .plate.ev {
+  aspect-ratio:3/2;
+}
+.abyss .plate.sq {
+  aspect-ratio:1;
+}
+.abyss .plate.thumb {
+  aspect-ratio:16/9;
+  --pad:3px;
+}
+.abyss .plate.hero-img {
+  aspect-ratio:20/13;
+}
+.abyss .plate.arch {
+  aspect-ratio:3/4;
+  border-radius:999px 999px 0 0;
+  padding:6px;
+}
+.abyss .plate.arch svg {
+  border-radius:999px 999px 0 0;
+}
+.abyss .plate.emblem {
+  width:3.5rem;
+  aspect-ratio:1;
+  --pad:2px;
+  border-radius:50%;
+  flex:none;
+}
+.abyss .plate.emblem svg {
+  border-radius:50%;
+}
+.abyss .hero {
+  grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);
+  align-items:center;
+  gap:clamp(2rem,5vw,4.5rem);
+  padding-top:clamp(2.5rem,6vw,4.5rem);
+  display:grid;
+}
+.abyss .kicker {
+  color:var(--ember);
+  letter-spacing:.5em;
+  font-size:.9rem;
+  margin-bottom:.8rem;
+}
+.abyss .hero h1 {
+  font-size:var(--step-5);
+  letter-spacing:.08em;
+  line-height:1.05;
+}
+.abyss .hero-en {
+  font-style:italic;
+  font-size:var(--step-2);
+  color:var(--vellum-dim);
+  margin-top:.5rem;
+}
+.abyss .lede {
+  font-size:var(--step-1);
+  line-height:1.8;
+  max-width:26em;
+  margin-top:1.5rem;
+}
+.abyss .counts {
+  display:flex;
+  flex-wrap:wrap;
+  gap:.5rem 2rem;
+  margin-top:2rem;
+  color:var(--vellum-dim);
+  font-size:.9rem;
+  letter-spacing:.15em;
+}
+.abyss .counts b {
+  display:block;
+  font-size:2rem;
+  font-weight:400;
+  color:var(--gilt);
+  line-height:1.1;
+}
+.abyss .subnav {
+  position:sticky;
+  top:4.25rem;
+  z-index:5;
+  margin-top:3rem;
+  border-block:1px solid var(--lapis-line);
+  background:#1b1f33e6;
+  backdrop-filter:blur(8px);
+}
+.abyss .subnav .wrap {
+  display:flex;
+  gap:clamp(1rem,2.5vw,2rem);
+  overflow-x:auto;
+  scrollbar-width:none;
+}
+.abyss .subnav a {
+  flex:none;
+  padding:.7rem 0;
+  font-size:.9rem;
+  letter-spacing:.2em;
+  text-decoration:none;
+  color:var(--vellum-dim);
+}
+.abyss .subnav a:hover {
+  color:var(--gilt);
+}
+.abyss .block {
+  padding-top:1rem;
+}
+.abyss .block-title {
+  text-align:center;
+  font-size:var(--step-3);
+  letter-spacing:.4em;
+  margin:0 0 2.5rem;
+}
+.abyss .block-lede {
+  text-align:center;
+  color:var(--vellum-dim);
+  margin:-1.5rem 0 2.5rem;
+}
+.abyss .sub {
+  font-size:var(--step-0);
+  letter-spacing:.2em;
+  color:var(--gilt);
+  border-bottom:1px solid var(--gilt-soft);
+  margin:2rem 0 1rem;
+  padding-bottom:.6rem;
+}
+.abyss .sub small {
+  margin-left:.8em;
+  color:var(--vellum-dim);
+  font-size:1rem;
+}
+.abyss .prose h2:first-child {
+  margin-top:0;
+}
+.abyss .prose.cols {
+  max-width:none;
+  columns:2 22em;
+  column-gap:3rem;
+  margin-top:2.5rem;
+}
+.abyss .split {
+  grid-template-columns:minmax(0,1fr) minmax(0,22rem);
+  gap:clamp(2rem,5vw,4rem);
+  align-items:start;
+  padding-top:4rem;
+  display:grid;
+}
+.abyss .sheet {
+  border:1px solid var(--gilt-soft);
+  background:linear-gradient(180deg,#cfa94a0d,transparent 30%),var(--lapis);
+  padding:clamp(1.25rem,3vw,2.25rem);
+  font-size:.95rem;
+  line-height:1.7;
+  position:relative;
+}
+.abyss .sheet:before {
+  content:"";
+  pointer-events:none;
+  border:1px solid #cfa94a26;
+  position:absolute;
+  inset:6px;
+}
+.abyss .sheet-head {
+  border-bottom:1px solid var(--gilt-soft);
+  justify-content:space-between;
+  align-items:baseline;
+  gap:1rem;
+  margin-bottom:1.25rem;
+  padding-bottom:.75rem;
+  display:flex;
+}
+.abyss .sheet-head h2 {
+  font-size:var(--step-1);
+  letter-spacing:.3em;
+  color:var(--gilt);
+}
+.abyss .sheet-head p {
+  color:var(--vellum-dim);
+  font-style:italic;
+}
+.abyss .classline {
+  color:var(--verdigris);
+  margin:0 0 .25rem;
+}
+.abyss dt {
+  color:var(--vellum-dim);
+  letter-spacing:.15em;
+  font-size:.8rem;
+}
+.abyss .abilities {
+  border-block:1px solid var(--gilt-soft);
+  grid-template-columns:repeat(6,1fr);
+  margin:1.5rem 0;
+  display:grid;
+}
+.abyss .abilities li {
+  justify-items:center;
+  padding:.9rem .25rem;
+  line-height:1.2;
+  display:grid;
+}
+.abyss .abilities li+li {
+  border-left:1px solid var(--lapis-line);
+}
+.abyss .ab-zh {
+  letter-spacing:.1em;
+  font-weight:700;
+}
+.abyss .ab-en {
+  font-family:var(--fell-sc);
+  color:var(--vellum-dim);
+  font-size:.85rem;
+}
+.abyss .ab-score {
+  font-family:var(--fell);
+  margin-top:.3rem;
+  font-size:2.1rem;
+}
+.abyss .ab-mod {
+  font-family:var(--fell);
+  color:var(--vellum-dim);
+  font-size:1.05rem;
+}
+.abyss .combat {
+  grid-template-columns:repeat(auto-fill,minmax(11rem,1fr));
+  gap:.75rem 1.5rem;
+  display:grid;
+}
+.abyss .combat .wide {
+  grid-column:1/-1;
+}
+.abyss .combat .latin {
+  font-size:1.15em;
+}
+.abyss .combat small {
+  color:var(--vellum-dim);
+}
+.abyss .table-wrap {
+  margin-top:1.5rem;
+  overflow-x:auto;
+}
+.abyss .attacks {
+  border-collapse:collapse;
+  width:100%;
+  font-size:.9rem;
+}
+.abyss .attacks caption {
+  text-align:left;
+  color:var(--vellum-dim);
+  letter-spacing:.15em;
+  padding-bottom:.4rem;
+  font-size:.8rem;
+}
+.abyss .attacks th, .abyss .attacks td {
+  text-align:left;
+  border-bottom:1px solid var(--lapis-line);
+  vertical-align:top;
+  padding:.5rem .75rem .5rem 0;
+  font-weight:400;
+}
+.abyss .attacks thead th {
+  color:var(--vellum-dim);
+  font-size:.8rem;
+}
+.abyss .attacks td {
+  color:var(--verdigris);
+}
+.abyss .attacks td.latin {
+  font-size:1.05rem;
+  white-space:nowrap;
+}
+.abyss .lists {
+  gap:1.25rem;
+  margin-top:1.5rem;
+  display:grid;
+}
+.abyss .lists h3 {
+  color:var(--vellum-dim);
+  letter-spacing:.15em;
+  margin-bottom:.35rem;
+  font-size:.8rem;
+  font-weight:400;
+}
+.abyss .tags {
+  flex-wrap:wrap;
+  gap:.2rem 0;
+  display:flex;
+}
+.abyss .tags li:not(:last-child):after {
+  content:"；";
+  color:var(--vellum-dim);
+}
+.abyss .spells span {
+  min-width:5.5em;
+  color:var(--gilt);
+  display:inline-block;
+}
+.abyss .specials {
+  display:grid;
+  gap:.8rem;
+}
+.abyss .specials div {
+  border-left:2px solid var(--lapis-line);
+  padding-left:.9rem;
+}
+.abyss .specials dt {
+  color:#f3e6bd;
+  font-size:.95rem;
+  letter-spacing:.1em;
+  font-weight:700;
+}
+.abyss .notes {
+  border-top:1px dashed var(--lapis-line);
+  color:var(--vellum-dim);
+  margin-top:1.5rem;
+  padding-top:1rem;
+  font-size:.8rem;
+}
+.abyss .kv {
+  display:grid;
+  gap:.8rem;
+}
+.abyss .kv dd {
+  font-size:.92rem;
+  line-height:1.7;
+}
+.abyss .others {
+  grid-template-columns:repeat(auto-fit,minmax(18rem,1fr));
+  gap:1.5rem 2.5rem;
+  margin-top:2.5rem;
+}
+.abyss .others div {
+  border-top:1px solid var(--lapis-line);
+  padding-top:.9rem;
+}
+.abyss .events li {
+  border-bottom:1px solid var(--lapis-line);
+  grid-template-columns:7rem minmax(0,1fr);
+  align-items:start;
+  gap:1.5rem;
+  padding:2rem 0;
+  display:grid;
+}
+.abyss .events li.has-img {
+  grid-template-columns:7rem minmax(0,20rem) minmax(0,1fr);
+}
+.abyss .when {
+  color:var(--ember);
+  letter-spacing:.2em;
+  font-size:.9rem;
+  margin-top:.2rem;
+}
+.abyss .events h3 {
+  font-size:var(--step-1);
+  margin-bottom:.5rem;
+}
+.abyss .events p {
+  text-align:justify;
+  line-height:1.95;
+  max-width:34em;
+}
+.abyss .events div p+p {
+  margin-top:.9em;
+}
+.abyss .cards {
+  gap:1.75rem;
+  display:grid;
+}
+.abyss .cards.three {
+  grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));
+}
+.abyss .card {
+  border:1px solid var(--lapis-line);
+  background:#252b458c;
+  display:grid;
+  grid-template-rows:auto 1fr;
+}
+.abyss .card .plate {
+  border:0;
+  border-bottom:1px solid var(--gilt-soft);
+  --pad:0px;
+}
+.abyss .card .body {
+  padding:1rem 1.1rem 1.25rem;
+  font-size:.9rem;
+  line-height:1.8;
+}
+.abyss .card h3 {
+  font-size:var(--step-1);
+}
+.abyss .en {
+  color:var(--vellum-dim);
+  font-style:italic;
+  margin-bottom:.5rem;
+}
+.abyss .ladder {
+  margin-top:3rem;
+}
+.abyss .ladder>p {
+  color:var(--vellum-dim);
+  font-size:.9rem;
+  margin-bottom:1rem;
+}
+.abyss .ladder ol {
+  display:flex;
+  flex-wrap:wrap;
+  gap:.5rem;
+}
+.abyss .ladder li {
+  border:1px solid var(--lapis-line);
+  padding:.3rem .8rem .35rem;
+  font-size:.85rem;
+  display:flex;
+  gap:.6rem;
+  align-items:baseline;
+}
+.abyss .ladder li span {
+  color:var(--gilt);
+  font-size:1.15rem;
+}
+.abyss .ladder li.top {
+  border-color:var(--oxblood);
+  background:#7a263040;
+}
+.abyss .hazards {
+  grid-template-columns:repeat(auto-fit,minmax(17rem,1fr));
+  gap:1.5rem;
+  display:grid;
+}
+.abyss .hazards li {
+  border-top:2px solid var(--oxblood);
+  background:#252b4566;
+  padding:1.1rem 1.2rem 1.3rem;
+  font-size:.9rem;
+  line-height:1.8;
+  position:relative;
+}
+.abyss .hazards h3 {
+  font-size:var(--step-1);
+}
+.abyss .cr {
+  position:absolute;
+  top:1rem;
+  right:1.2rem;
+  color:var(--ember);
+  font-size:1.05rem;
+}
+.abyss .descent {
+  --rail:linear-gradient(var(--gilt),var(--ember) 45%,var(--oxblood) 85%,#7a263000);
+}
+.abyss .descent li {
+  grid-template-columns:4.5rem minmax(0,1fr);
+  gap:0 clamp(1rem,2.5vw,2rem);
+  display:grid;
+}
+.abyss .descent .rail {
+  justify-content:center;
+  display:flex;
+  position:relative;
+}
+.abyss .descent .rail:after {
+  content:"";
+  background:var(--gilt-soft);
+  width:1px;
+  position:absolute;
+  top:3.6rem;
+  bottom:-.4rem;
+}
+.abyss .descent li:nth-child(n+8) .rail:after {
+  background:#c9682e66;
+}
+.abyss .descent li:nth-child(n+15) .rail:after {
+  background:#7a2630b3;
+}
+.abyss .descent li.end .rail:after {
+  display:none;
+}
+.abyss .numeral {
+  border:1px solid var(--gilt);
+  min-width:3.2rem;
+  height:3.2rem;
+  padding:0 .5rem;
+  color:var(--gilt);
+  background:var(--lapis-night);
+  border-radius:999px;
+  place-items:center;
+  font-size:1.2rem;
+  display:grid;
+  white-space:nowrap;
+}
+.abyss .descent li:nth-child(n+8) .numeral {
+  border-color:var(--ember);
+  color:var(--ember);
+}
+.abyss .descent li:nth-child(n+15) .numeral {
+  border-color:#b04350;
+  color:#d0707c;
+}
+.abyss .stop {
+  grid-template-columns:minmax(0,1fr) minmax(0,13rem);
+  gap:1.5rem;
+  align-items:center;
+  text-decoration:none;
+  padding:.4rem 1rem 2.2rem 0;
+  display:grid;
+}
+.abyss .stop h3 {
+  font-size:var(--step-2);
+  transition:color .2s;
+}
+.abyss .stop h3 span {
+  font-size:1.1rem;
+  font-weight:400;
+  font-style:italic;
+  color:var(--vellum-dim);
+  margin-left:.8em;
+}
+.abyss .stop:hover h3 {
+  color:var(--gilt);
+}
+.abyss .who {
+  color:var(--verdigris);
+  font-size:.92rem;
+  margin-top:.15rem;
+}
+.abyss .tag {
+  color:var(--vellum-dim);
+  margin-top:.25rem;
+  max-width:34em;
+}
+.abyss .stop .plate {
+  transition:border-color .2s;
+}
+.abyss .stop:hover .plate {
+  border-color:var(--gilt);
+}
+.abyss .stop-end {
+  color:var(--vellum-dim);
+  padding:.6rem 0 0;
+}
+.abyss .gallery {
+  grid-template-columns:repeat(auto-fill,minmax(11.5rem,1fr));
+  gap:2.5rem 1.75rem;
+  display:grid;
+}
+.abyss .gallery a {
+  text-decoration:none;
+  display:grid;
+  justify-items:center;
+  text-align:center;
+  line-height:1.4;
+}
+.abyss .gallery .plate {
+  width:100%;
+  transition:border-color .2s,transform .3s;
+}
+.abyss .gallery a:hover .plate {
+  border-color:var(--gilt);
+  transform:translateY(-4px);
+}
+.abyss .g-epithet {
+  color:var(--gilt);
+  letter-spacing:.3em;
+  font-size:.82rem;
+  margin-top:1rem;
+}
+.abyss .g-name {
+  font-size:var(--step-1);
+  font-weight:900;
+  letter-spacing:.05em;
+}
+.abyss .g-en {
+  font-style:italic;
+  color:var(--vellum-dim);
+}
+.abyss .g-meta {
+  color:var(--vellum-dim);
+  font-size:.78rem;
+  margin-top:.3rem;
+}
+.abyss .g-meta b {
+  color:var(--ember);
+  font-weight:400;
+  font-size:1rem;
+}
+.abyss .politics {
+  max-width:54rem;
+  margin-inline:auto;
+}
+.abyss .politics li {
+  border-bottom:1px solid var(--lapis-line);
+  grid-template-columns:2.2rem minmax(13rem,auto) minmax(0,1fr);
+  gap:1rem;
+  align-items:baseline;
+  padding:.75rem 0;
+  display:grid;
+}
+.abyss .rel-kind {
+  border:1px solid;
+  width:1.9rem;
+  height:1.9rem;
+  border-radius:50%;
+  place-items:center;
+  font-size:.8rem;
+  display:grid;
+}
+.abyss .k-foe {
+  color:#d0707c;
+}
+.abyss .k-ally {
+  color:var(--verdigris);
+}
+.abyss .k-love {
+  color:#d99ab0;
+}
+.abyss .k-near {
+  color:var(--vellum-dim);
+}
+.abyss .pair {
+  font-weight:700;
+}
+.abyss .pair i {
+  font-style:normal;
+  color:var(--vellum-dim);
+  margin:0 .5em;
+  font-weight:400;
+}
+.abyss .why {
+  color:var(--vellum-dim);
+  font-size:.92rem;
+}
+.abyss .callout {
+  border:1px solid var(--gilt-soft);
+  border-left:3px solid var(--gilt);
+  background:#cfa94a0d;
+  max-width:54rem;
+  margin:3.5rem auto 0;
+  padding:1.5rem 1.75rem;
+}
+.abyss .callout h3 {
+  color:var(--gilt);
+  letter-spacing:.2em;
+  font-size:var(--step-0);
+  margin-bottom:.8rem;
+}
+.abyss .callout p+p {
+  margin-top:.8em;
+}
+.abyss .minor {
+  border-collapse:collapse;
+  width:100%;
+  font-size:.92rem;
+  min-width:40rem;
+}
+.abyss .minor th, .abyss .minor td {
+  text-align:left;
+  border-bottom:1px solid var(--lapis-line);
+  vertical-align:top;
+  padding:.6rem 1rem .6rem 0;
+  font-weight:400;
+}
+.abyss .minor thead th {
+  color:var(--vellum-dim);
+  font-size:.8rem;
+  letter-spacing:.15em;
+}
+.abyss .minor tbody th {
+  font-weight:700;
+  white-space:nowrap;
+}
+.abyss .minor tbody th span {
+  display:block;
+  font-weight:400;
+  font-style:italic;
+  color:var(--vellum-dim);
+  font-size:.9rem;
+}
+.abyss .minor .n {
+  color:var(--gilt);
+  font-size:1.1rem;
+  white-space:nowrap;
+  font-variant-numeric:tabular-nums;
+}
+.abyss .minor td:last-child {
+  color:var(--vellum-dim);
+}
+.abyss .art .key {
+  font-family:ui-monospace,Menlo,Consolas,monospace;
+  font-size:.78rem;
+  color:var(--verdigris);
+  white-space:nowrap;
+}
+.abyss .art td:last-child {
+  color:var(--vellum);
+  min-width:20rem;
+}
+.abyss .src {
+  grid-template-columns:repeat(auto-fit,minmax(18rem,1fr));
+  gap:2.5rem;
+  font-size:.92rem;
+  display:grid;
+}
+.abyss .src h3 {
+  color:var(--gilt);
+  letter-spacing:.2em;
+  font-size:var(--step-0);
+  margin-bottom:.8rem;
+}
+.abyss .src li {
+  padding-left:1.1em;
+  position:relative;
+  margin-bottom:.6rem;
+  color:var(--vellum-dim);
+}
+.abyss .src li:before {
+  content:"";
+  background:var(--gilt-soft);
+  width:.32em;
+  height:.32em;
+  position:absolute;
+  top:.8em;
+  left:.1em;
+  transform:rotate(45deg);
+}
+.abyss .src p {
+  margin-top:1.2rem;
+}
+.abyss .crumb {
+  color:var(--vellum-dim);
+  font-size:.85rem;
+  letter-spacing:.15em;
+  padding-top:2rem;
+}
+.abyss .crumb span {
+  margin:0 .7em;
+}
+.abyss .crumb a {
+  text-decoration:none;
+}
+.abyss .layer-head {
+  align-items:end;
+  gap:clamp(1.25rem,3vw,2.5rem);
+  padding:1.5rem 0 2rem;
+  display:flex;
+}
+.abyss .depth {
+  color:var(--ember);
+  line-height:.9;
+  display:flex;
+  align-items:baseline;
+  gap:.4rem;
+  flex:none;
+}
+.abyss .depth .latin {
+  font-size:clamp(4rem,11vw,8rem);
+}
+.abyss .depth small {
+  letter-spacing:.3em;
+  color:var(--vellum-dim);
+  font-size:1rem;
+}
+.abyss .layer-head h1 {
+  font-size:var(--step-4);
+  letter-spacing:.08em;
+}
+.abyss .name-en {
+  font-style:italic;
+  font-size:var(--step-2);
+  color:var(--vellum-dim);
+}
+.abyss .alias {
+  color:var(--verdigris);
+  margin-top:.3rem;
+}
+.abyss .layer-body {
+  grid-template-columns:minmax(0,1fr) minmax(0,21rem);
+  gap:clamp(2rem,5vw,4.5rem);
+  align-items:start;
+  padding-top:3rem;
+  display:grid;
+}
+.abyss .layer-body aside .sub:first-child {
+  margin-top:0;
+}
+.abyss .rulertext {
+  font-size:.95rem;
+}
+.abyss .ruler {
+  display:flex;
+  align-items:center;
+  gap:.9rem;
+  text-decoration:none;
+  margin-top:.9rem;
+  font-weight:900;
+  font-size:var(--step-1);
+  line-height:1.3;
+}
+.abyss .ruler small {
+  display:block;
+  font-weight:400;
+  font-size:.8rem;
+  letter-spacing:.25em;
+  color:var(--gilt);
+}
+.abyss .traits li, .abyss .hooks li {
+  border-left:2px solid var(--lapis-line);
+  padding-left:.9rem;
+  font-size:.92rem;
+  line-height:1.75;
+}
+.abyss .traits li+li, .abyss .hooks li+li {
+  margin-top:.6rem;
+}
+.abyss .traits li {
+  color:var(--verdigris);
+}
+.abyss .sites {
+  grid-template-columns:repeat(auto-fill,minmax(17rem,1fr));
+  gap:1.5rem;
+  display:grid;
+}
+.abyss .sites li {
+  border:1px solid var(--lapis-line);
+  background:#252b4566;
+  padding:1.1rem 1.2rem 1.25rem;
+  font-size:.9rem;
+  line-height:1.8;
+}
+.abyss .sites h3 {
+  font-size:var(--step-1);
+}
+.abyss .pager {
+  border-top:1px solid var(--lapis-line);
+  grid-template-columns:1fr auto 1fr;
+  gap:1rem;
+  align-items:center;
+  margin-top:4rem;
+  padding-top:1.5rem;
+  display:grid;
+}
+.abyss .pager a {
+  text-decoration:none;
+  font-weight:900;
+  font-size:var(--step-1);
+}
+.abyss .pager a span {
+  display:block;
+  font-weight:400;
+  font-size:.8rem;
+  letter-spacing:.2em;
+  color:var(--vellum-dim);
+}
+.abyss .pager a:last-child {
+  text-align:right;
+}
+.abyss .pager .mid {
+  font-weight:400;
+  font-size:.9rem;
+  letter-spacing:.2em;
+  color:var(--vellum-dim);
+}
+.abyss .lord-hero {
+  grid-template-columns:minmax(0,24rem) minmax(0,1fr);
+  align-items:start;
+  gap:clamp(2rem,5vw,5rem);
+  padding-top:1.5rem;
+  display:grid;
+}
+.abyss .lord-portrait {
+  position:sticky;
+  top:6.5rem;
+}
+.abyss .epithet {
+  color:var(--gilt);
+  letter-spacing:.35em;
+}
+.abyss .lord-text h1 {
+  font-size:var(--step-5);
+  letter-spacing:.06em;
+  line-height:1.1;
+}
+.abyss .titles {
+  color:var(--verdigris);
+  margin-top:.8rem;
+}
+.abyss .summary {
+  font-size:var(--step-1);
+  line-height:1.8;
+  max-width:30em;
+  margin-top:1rem;
+  color:#f3e6bd;
+}
+.abyss .layer-body .summary {
+  margin:0 0 1.6rem;
+}
+.abyss .facts {
+  grid-template-columns:repeat(auto-fit,minmax(13rem,1fr));
+  gap:1rem 2rem;
+  border-block:1px solid var(--lapis-line);
+  margin:2rem 0 2.5rem;
+  padding:1.25rem 0;
+  display:grid;
+}
+.abyss .facts .symbol {
+  grid-column:1/-1;
+}
+.abyss .facts .symbol dd {
+  display:flex;
+  align-items:center;
+  gap:1rem;
+  margin-top:.3rem;
+}
+.abyss .lord-data {
+  padding-top:3.5rem;
+}
+.abyss .two {
+  grid-template-columns:repeat(auto-fit,minmax(20rem,1fr));
+  gap:0 3.5rem;
+  display:grid;
+}
+.abyss .col p {
+  text-align:justify;
+  line-height:1.95;
+}
+.abyss .rel {
+  display:grid;
+  gap:.9rem;
+}
+.abyss .rel dd {
+  line-height:1.8;
+}
+.abyss .nocard p:last-child {
+  color:var(--vellum-dim);
+}
+.abyss .art-head {
+  padding:1.5rem 0 1rem;
+}
+.abyss .art-head h1 {
+  font-size:var(--step-4);
+  letter-spacing:.2em;
+}
+@media (width<=900px) {
+  .abyss .hero, .abyss .split, .abyss .layer-body, .abyss .lord-hero {
+    grid-template-columns:minmax(0,1fr);
+  }
+  .abyss .lord-portrait {
+    position:static;
+    max-width:22rem;
+    margin-inline:auto;
+    width:100%;
+  }
+  .abyss .events li, .abyss .events li.has-img {
+    grid-template-columns:minmax(0,1fr);
+    gap:.75rem;
+  }
+  .abyss .events .plate {
+    max-width:30rem;
+  }
+  .abyss .politics li {
+    grid-template-columns:2.2rem minmax(0,1fr);
+  }
+  .abyss .why {
+    grid-column:2;
+  }
+}
+@media (width<=640px) {
+  .abyss .stop {
+    grid-template-columns:minmax(0,1fr);
+  }
+  .abyss .stop .plate {
+    display:none;
+  }
+  .abyss .descent li {
+    grid-template-columns:3.6rem minmax(0,1fr);
+  }
+  .abyss .numeral {
+    min-width:2.8rem;
+    height:2.8rem;
+    font-size:1rem;
+  }
+  .abyss .descent .rail:after {
+    top:3.1rem;
+  }
+  .abyss .abilities {
+    grid-template-columns:repeat(3,1fr);
+  }
+  .abyss .abilities li:nth-child(4) {
+    border-left:0;
+  }
+  .abyss .abilities li:nth-child(n+4) {
+    border-top:1px solid var(--lapis-line);
+  }
+  .abyss .layer-head {
+    flex-direction:column;
+    align-items:flex-start;
+    gap:.5rem;
+  }
+  .abyss .pager {
+    grid-template-columns:1fr 1fr;
+  }
+  .abyss .pager .mid {
+    display:none;
+  }
+}
+
+/* 真图上传到 R2 之后盖在示意画上；加载失败的图会被移除，露出示意画和「待绘」标记 */
+.abyss .plate img {
+  position: absolute;
+  inset: var(--pad);
+  width: calc(100% - 2 * var(--pad));
+  height: calc(100% - 2 * var(--pad));
+  max-width: none;
+  object-fit: cover;
+}
+.abyss .plate.emblem img {
+  border-radius: 50%;
+}
+.abyss .plate:has(img) figcaption {
+  display: none;
+}
+.abyss svg .f {
+  fill: var(--f);
+  stroke: none;
+}
+.abyss .gallery .arch {
+  width: 100%;
+  transition: transform 0.3s;
+}
+.abyss .gallery a:hover .arch {
+  transform: translateY(-4px);
+}
+.abyss .prose p {
+  margin: 0 0 1.1em;
+}

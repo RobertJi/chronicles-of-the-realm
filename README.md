@@ -19,6 +19,7 @@ src/
   content/
     characters/      人物卡，一个 .md 文件一个人物
     chronicles/      编年史，一个 .md 文件一章故事
+    abyss/           无底深渊专题：hub.yaml 是专题首页，layers/ 一层一个文件，lords/ 一位领主一个文件
   content.config.ts  人物卡与编年史的字段定义
   components/        尖拱画框、数据卡、人物变迁时间线
   pages/             页面路由
@@ -26,10 +27,21 @@ src/
 art/
   tasks.json         美术任务清单，每张图一条
   README.md          美术协作说明：画风、人物外形、上传规则
+  ABYSS.md           无底深渊专题的美术说明
 assets.config.mjs    图片网址前缀（R2）
 ```
 
 图片不放在仓库里，统一托管在 Cloudflare R2。内容文件里只写图片的 R2 路径，例如 `portrait: aurelia/portrait.webp`；Markdown 正文里的插图写完整网址，例如 `![说明](https://chronicles-assets.robertji.com/aurelia/lore/realm.webp)`。
+
+## 无底深渊专题
+
+页面在 `/abyss/`。内容都在 `src/content/abyss/`：
+
+- 加一层：在 `layers/` 新建一个 `.md`，照着现有文件写。`rulers` 填领主文件里的 `slug`。
+- 加一位领主：在 `lords/` 新建一个 `.md`。有数据卡就写 `stat`，没有就写 `stat: null`。
+- 专题首页的综述、历史、血战、势力、其他层面，改 `hub.yaml`。
+
+图位在真图上传到 R2 之前显示一幅占位示意画，画法在 `src/lib/abyss-art.ts`。新加的层面要在那里的 `LAYER_MOTIF` 里挑一种标志物，新加的领主要在 `GLYPH` 里画一个邪徽线稿，不加也能显示，只是占位画比较素。
 
 ## 新增一个人物
 

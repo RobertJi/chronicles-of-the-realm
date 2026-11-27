@@ -911,6 +911,1060 @@
         "aurelia/portrait.webp"
       ],
       "source": "chatcut:d133aae0d5"
+    },
+    {
+      "key": "abyss/hero.webp",
+      "status": "todo",
+      "kind": "cover",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "专题首页主图",
+      "brief": "万渊平原全景：红日低悬，荒原上一个个巨坑，坑沿蹲着钢铁要塞，远处有翼恶魔成群，一条紫色的河流进坑里",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures: a vast wind-scoured barren plain under a huge low oxblood-red sun. The plain is pocked with enormous perfectly round pits that glow faintly from within, receding to the horizon. On the rim of the nearest pit crouches a strange asymmetric iron fortress. A bruise-purple river winds across the plain and pours over the edge of one pit. Tiny silhouettes of winged demons wheel in front of the sun. Palette: ink black, deep lapis, oxblood red sun, ember orange rim light, a thread of violet for the river, pale gold highlights. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "全专题的画风基准图。先画这张，定稿后其余各图把它也加进参考图。"
+    },
+    {
+      "key": "abyss/history/obyrith-age.webp",
+      "status": "todo",
+      "kind": "history",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "首页「历史」· 奥比里斯的年代",
+      "brief": "太初的万渊平原：巨坑边的钢铁要塞，要塞顶上一个由眼睛、甲壳、触须错位拼成的古老恶魔的剪影",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A primordial barren plain with a colossal round pit. On its rim stands an alien iron fortress of impossible angles. On the highest tower perches the silhouette of an ancient demon whose body is assembled wrongly: too many eyes, a carapace, tentacles where limbs should be. Seen only as a dark shape against a pale sickly dawn; small chained servitor demons toil below. Palette: ink black silhouettes, pale sickly green-gold dawn, deep lapis ground. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "abyss/history/queen-of-chaos.webp",
+      "status": "todo",
+      "kind": "history",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "首页「历史」· 混沌之后与狼蛛密斯卡",
+      "brief": "王座厅：帷幕后只露出一只巨手的混沌之后，把一顶冠冕递给单膝跪地的密斯卡（四臂、人身、狼首、蜘蛛下身）",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A dark throne hall. The Queen of Chaos is hidden behind heavy curtains; only one enormous clawed hand emerges, holding out a jagged crown. Kneeling before it is Miska the Wolf-Spider: a demon with a wolf's head, a muscular humanoid torso with four arms, and the lower body of a giant spider. Rows of demon soldiers recede into shadow. Palette: deep lapis and black, brass and pale gold for the crown, oxblood curtains. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "abyss/history/pesh.webp",
+      "status": "todo",
+      "kind": "history",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "首页「历史」· 派斯之战",
+      "brief": "火山阴影下的战场：几位身披白蓝长袍的风公爵高举一根发光的权杖，密斯卡被拖进身后裂开的虚空，权杖正碎成七段",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A battlefield at the foot of a great smoking volcano. Tall, serene air-elemental nobles in white and pale blue robes (the Wind Dukes) raise a glowing black rod together. Before them the wolf-headed, four-armed spider demon Miska is being dragged backward into a jagged tear of howling darkness. The rod is cracking into seven shining segments. Palette: white and pale blue for the dukes, ember orange volcano glow, ink black rift, gold shards. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "abyss/history/upheaval.webp",
+      "status": "todo",
+      "kind": "history",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "首页「历史」· 大剧变",
+      "brief": "金甲的迦勒天使骑士从天而降；地面上塔那厘正在攻打自己主人的钢铁要塞，其他恶魔成群跳进巨坑逃命",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Sky filled with radiant knightly celestials in shining gold armor descending on beams of light, swords raised. Below, on a pitted barren plain, hordes of horned demons are storming an alien iron fortress from the inside out while other demons leap into a huge round pit to flee. Palette: pale gold and white sky, deep lapis ground, oxblood and ember demons in silhouette. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "abyss/blood-war.webp",
+      "status": "todo",
+      "kind": "history",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "首页「血战」",
+      "brief": "冥河两岸对峙：左岸是队列整齐、举着旗帜的魔鬼军团，右岸是潮水般涌来的恶魔，河上漂着烧灵魂的黑船",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A wide dark river divides the picture diagonally. On the left bank, disciplined ranks of devils with spears, shields and tall banners, perfectly ordered. On the right bank, a chaotic tide of demons of every shape surging forward. A black ship with a smoking funnel drifts on the bruise-purple river between them. Seen from high above, armies as patterned masses. Palette: ink black, violet river, cold steel blue for the devils, oxblood and ember for the demons. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "abyss/races/tanarri.webp",
+      "status": "todo",
+      "kind": "race",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "首页「居民」· 塔那厘",
+      "brief": "一只巴洛炎魔的半身：弯角、蝠翼展开、一手火鞭一手闪电剑，身后是火",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Bust portrait of a balor demon: towering muscular humanoid, curved horns, vast bat wings spread, wreathed in flat stylized flames, holding a whip of fire in one hand and a jagged lightning-shaped sword in the other. Plain dark background with one large ember-orange circle behind the head. Palette: oxblood red skin, ember orange flames, ink black wings, pale gold eyes. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "abyss/races/obyrith.webp",
+      "status": "todo",
+      "kind": "race",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "首页「居民」· 奥比里斯",
+      "brief": "一个故意画错的古老恶魔剪影：眼睛、甲壳、触须长在不该长的位置，只给轮廓和几只发光的眼",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. An ancient demon shown almost entirely as a silhouette, its anatomy deliberately wrong: a cluster of eyes where a chest should be, a carapace, limbs ending in tendrils, no clear head. Only a few pale glowing eyes are lit. It looms over a tiny human figure seen from behind. Unsettling but clean and graphic, not detailed. Palette: ink black silhouette, verdigris green glow, deep lapis background. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "abyss/races/loumara.webp",
+      "status": "todo",
+      "kind": "race",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "首页「居民」· 洛玛拉",
+      "brief": "一团半透明的人形雾气，正从床边俯身钻进一个熟睡者的胸口",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A sleeping man in a simple bed. Leaning over him, a translucent humanoid shape made of pale mist, with a long grinning face, is pouring itself like smoke into his chest. Moonlight through a small window. Quiet, eerie, clean. Palette: deep lapis night, pale violet-white mist, one small gold moon. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "abyss/layers/pazunia.webp",
+      "status": "todo",
+      "kind": "layer",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "层面页「帕祖尼亚」封面；首页层面图志缩略图（第 1 层帕祖尼亚）",
+      "brief": "近景一座坑沿上的钢铁要塞，坑里透出异色的光；天上盘旋着有翼恶魔，最大的一个是鹰首四翼的人形剪影",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A strange iron fortress crouching on the rim of a gigantic round pit in a barren red plain; light of a different color wells up from the pit. A huge low red sun. Winged demons circle overhead; highest of all, the small silhouette of a four-winged, eagle-headed humanoid watches. Palette: oxblood, ember orange, ink black iron, a cold teal glow inside the pit. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "abyss/layers/grand-abyss.webp",
+      "status": "todo",
+      "kind": "layer",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "层面页「大深渊」封面；首页层面图志缩略图（第 4 层大深渊）",
+      "brief": "从竖井内部往下看：两侧崖壁上一个个发光的圆形门洞，断桥横跨，深处是纯黑",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. View straight down an immense vertical chasm with no bottom. Both cliff walls are studded with round glowing pools that are portals, each a different pale color. Broken stone bridges and ruined towers jut from the walls at different heights. A few tiny winged shapes spiral down into blackness. Palette: deep lapis and ink black, verdigris and pale gold portal lights. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "abyss/layers/twelvetrees.webp",
+      "status": "todo",
+      "kind": "layer",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "层面页「十二树」封面；首页层面图志缩略图（第 12 层十二树）",
+      "brief": "荒原上十二棵惨白的枯树围成一圈，中间一座黑色玄武岩高台；树下跪满了小小的恶魔剪影，天上悬着一艘骨架未完的黑船",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. Twelve tall pale dead trees standing in a perfect ring on a desolate plain, their trunks weeping a faint glowing slime. In the center a low black basalt dais. Rows of small kneeling demon silhouettes surround the ring. High above hangs the skeletal hull of an unfinished black flying ship under a storm cloud. Palette: bone white trees, ink black dais, deep lapis sky, a little sickly green. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "abyss/layers/iron-wastes.webp",
+      "status": "todo",
+      "kind": "layer",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "层面页「钢铁冰原」封面；首页层面图志缩略图（第 23 层钢铁冰原）",
+      "brief": "暴风雪里的冰川，一道结霜的巨石拱门立在冰架上，门里透出另一片天空；拱门下站着一个拖着大槌的畸形巨人剪影",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A glacier under a blizzard. On a broad ice shelf stands a colossal frost-rimed stone arch; through it a different, brighter sky is visible. Beneath the arch stands the silhouette of a hunched, bandy-legged giant dragging a great maul. Frost giant bodies are suggested as low mounds in the snow. Palette: steel blue, ice white, ink black silhouette, a warm gold sky inside the arch. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "abyss/layers/azzagrat.webp",
+      "status": "todo",
+      "kind": "layer",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "层面页「阿兹格拉特」封面；首页层面图志缩略图（第 45–47 层阿兹格拉特）",
+      "brief": "银白的宫殿：许多细高的象牙塔，映在一条发白的盐河里；前景一座烧着绿火的石炉拱门，天上一轮苍白的蓝太阳",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. An elegant city at night dominated by a palace of many slender ivory towers, mirrored in a glittering white river of salt crystals. In the foreground a large stone oven-shaped archway burns with green flame. A pale, weak blue sun hangs in a black sky. Beautiful and wrong. Palette: ivory white, ink black sky, verdigris green fire, pale blue sun, touches of gold. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "abyss/layers/demonweb.webp",
+      "status": "todo",
+      "kind": "layer",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "层面页「蜘蛛魔网」封面；首页层面图志缩略图（第 66 层蜘蛛魔网）",
+      "brief": "虚空里一张巨大的蛛网，丝上开着几扇发光的门；网中央一座蜘蛛形的钢铁要塞",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. An immense spider web hanging in a starless violet void, its strands as wide as roads. Along the strands hang several glowing doorways, each showing a different tiny landscape. At the center of the web sits a fortress shaped like an iron spider. Palette: deep violet and ink black, silver web, oxblood accents, small gold door lights. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "abyss/layers/wells-of-darkness.webp",
+      "status": "todo",
+      "kind": "layer",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "层面页「黑暗之井」封面；首页层面图志缩略图（第 73 层黑暗之井）",
+      "brief": "钢蓝色太阳下的岩石平原，一条白色大理石小径串起一口口墨黑的圆池；一个高大的无面看守沿路走来",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A rocky plain under a dim steel-blue sun, broken by jagged crags. A narrow white marble path winds between perfectly round pools of ink-black liquid, linking them one after another. A tall, thin, faceless guardian figure walks the path. Very still, very empty. Palette: ink black pools, steel blue light, white path, deep lapis rocks. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "abyss/layers/gaping-maw.webp",
+      "status": "todo",
+      "kind": "layer",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "层面页「裂张之喉」封面；首页层面图志缩略图（第 88 层裂张之喉）",
+      "brief": "浊海里立着两座蛇形高塔，塔顶各一颗带獠牙的巨颅；近岸是黑压压的丛林，天空风暴",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. Two colossal serpentine towers rise from a murky sea, each crowned with a giant fanged skull, like a pair of lighthouses. In the foreground a dense primeval jungle shoreline. Storm clouds spiral overhead. Something with tentacles moves under the water. Palette: deep jungle green, verdigris sea, ink black towers, ember light in the skulls' eyes. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "abyss/layers/shadowsea.webp",
+      "status": "todo",
+      "kind": "layer",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "层面页「阴影海」封面；首页层面图志缩略图（第 89 层阴影海）",
+      "brief": "全黑的深海，从上方垂下两座塔的塔基；下方黑暗里隐约一个巨大的带触须的轮廓和两点微光",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. Underwater in a lightless ocean. From the top of the frame descend the roots of two great towers. Far below, barely visible, an enormous shape with many tentacles and two faint glowing eyes waits. A few pale deep-sea fish give scale. Palette: ink black, deep sea blue, two tiny pale gold eyes, faint teal. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "abyss/layers/thanatos.webp",
+      "status": "todo",
+      "kind": "layer",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "层面页「桑纳托斯」封面；首页层面图志缩略图（第 113 层桑纳托斯）",
+      "brief": "冻住的海面上刻出的一座城，护城河是冻结的冥河；云缝里一轮巨大的月亮，冰原上是密密的亡灵小点",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A city carved down into the surface of a frozen sea, ringed by a moat of frozen violet river ice. A vast pale moon shows through a gap in gray cloud. Across the ice plain beyond, countless tiny undead figures wander. On the far hills, a palace of bone. Palette: moon white, gray-violet cloud, ice blue, ink black, bone ivory. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "abyss/layers/hollows-heart.webp",
+      "status": "todo",
+      "kind": "layer",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "层面页「虚伪之心」封面；首页层面图志缩略图（第 176 层虚伪之心）",
+      "brief": "无星的黑天之下，一片白色细粉的平原亮如正午；远处一排刚拔起的尖山，中间一座螺旋塔楼的城",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A plain of fine white dust under a completely starless black sky, yet the ground is lit as bright as noon with no visible sun. On the horizon a row of freshly raised, tooth-like mountains; among them a fortress city of twisting spiral towers and warped domes. Palette: chalk white ground, pure black sky, muted violet towers, a little gold. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "abyss/layers/shedaklah.webp",
+      "status": "todo",
+      "kind": "layer",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "层面页「辛达克拉」封面；首页层面图志缩略图（第 222 层辛达克拉）",
+      "brief": "树一样高的蘑菇林，中间一座由巨型伞菌搭成的宫殿；前景地面裂开一个冒泡的绿色软泥坑",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A forest of tree-sized mushrooms and boulder-shaped fungi under a brown-green sky. In the middle distance a palace built from colossal pale-yellow toadstools. In the foreground the ground opens into a bubbling pit of green slime. Dirty rain falls in clean diagonal lines. Palette: mustard yellow, moss green, rot brown, ink black, small violet spots. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "abyss/layers/woeful-escarand.webp",
+      "status": "todo",
+      "kind": "layer",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "层面页「悲惨之地」封面；首页层面图志缩略图（第 400 层悲惨之地）",
+      "brief": "一座大得没有边的法庭：高台上坐着一排肥硕的猪首有翼法官剪影，台下是一条望不到头的黄色幼虫队伍",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. An impossibly large courtroom. On a high dais sits a row of bloated, boar-headed, small-winged demon judges, seen as dark shapes. Before them an endless queue of pale yellow larvae with tiny human faces winds away into darkness. Palette: ink black, tarnished gold, sickly yellow larvae, oxblood drapery. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "abyss/layers/white-kingdom.webp",
+      "status": "todo",
+      "kind": "layer",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "层面页「白色王国」封面；首页层面图志缩略图（第 421 层白色王国）",
+      "brief": "白骨色的城，一位戴冠的瘦长食尸鬼国王坐在长桌尽头，长桌空着",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A city of bone-white stone under a dark sky. In a long hall, a gaunt, elegant ghoul king wearing a crown sits at the head of an enormous empty banquet table set with silver. Courtly, cold, unsettling. Palette: bone white, ink black, pale gold crown, a single oxblood goblet. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "abyss/layers/yeenoghus-realm.webp",
+      "status": "todo",
+      "kind": "layer",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "层面页「耶诺古之域」封面；首页层面图志缩略图（第 422 层耶诺古之域）",
+      "brief": "血色红日低悬的草原，一座城市大小的要塞架在巨大的石辊上，前面是成千上万拉纤的小人",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. An endless dun savanna under a low blood-red sun. A fortress the size of a city rests on enormous stone rollers; thousands of tiny figures haul it forward with ropes. Packs of hyenas run alongside. Dust rises in flat stylized plumes. Palette: dun yellow grass, blood red sun, ink black fortress, ember dust. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "abyss/layers/androlynne.webp",
+      "status": "todo",
+      "kind": "layer",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "层面页「安卓林纳」封面；首页层面图志缩略图（第 471 层安卓林纳）",
+      "brief": "鲜亮的田园：花田、小河、起伏的丘陵，天上是巨大的淡紫色云，云边变成一张尖叫的脸；河岸上一头麒麟护着几个小小的身影",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A surreal, beautiful pastoral: rolling hills, flower fields, a small river. The sky is filled with enormous lavender clouds whose edges resolve into a screaming face. On the near bank a noble ki-rin (a golden horned celestial beast) stands guard over a few small childlike figures. On the far bank, dark shapes gather. Palette: lavender, fresh green, flower pinks and yellows, a dark far bank, gold for the ki-rin. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "abyss/layers/torremor.webp",
+      "status": "todo",
+      "kind": "layer",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "层面页「托瑞摩」封面；首页层面图志缩略图（第 503 层托瑞摩）",
+      "brief": "没有地面的天空里，梁、杆、绳索纵横交错成一座无边的鸟舍，上面停满了有翼的小黑影",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. An endless sky with no ground. Across it stretches a boundless lattice of beams, poles, perches and ropes, like an aviary without walls. Hundreds of small winged demon silhouettes roost along them. One larger four-winged, eagle-headed figure perches at the highest point. Palette: dusty ochre sky, ink black lattice, pale gold light. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "abyss/layers/shendilavri.webp",
+      "status": "todo",
+      "kind": "layer",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "层面页「莎戴拉」封面；首页层面图志缩略图（第 570 层莎戴拉）",
+      "brief": "永恒日落下的海湾，白色大理石的宫殿和空中花园；画面底部一道暗门露出通往地下的台阶",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A paradise bay under an endless sunset: a white marble palace with hanging gardens above a rose-red sea. Everything is lovely. At the very bottom of the picture, half hidden by flowers, an iron door stands ajar on a stairway going down into darkness. Palette: rose red, sunset orange, marble white, garden green, one patch of ink black. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "abyss/layers/endless-maze.webp",
+      "status": "todo",
+      "kind": "layer",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "层面页「无尽迷宫」封面；首页层面图志缩略图（第 600 层无尽迷宫）",
+      "brief": "俯视一座没有边的石砌迷宫，主道上点着一排火把；中心一座宫殿，一条廊道里有个小小的牛头人影",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. Seen from above: a stone labyrinth extending to every edge of the picture. Lines of torches burn along the main corridors. At the center, a palace of ivory marble. In one corridor, a small horned minotaur silhouette with a glaive casts a long shadow. Palette: stone gray-brown, ink black corridors, torch gold, ivory center. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "abyss/layers/zionyn.webp",
+      "status": "todo",
+      "kind": "layer",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "层面页「赛欧宁」封面；首页层面图志缩略图（第 663 层赛欧宁）",
+      "brief": "只有影子的世界：许多东西的影子投在地上，却看不到投影的东西；其中一个影子是三条尾巴的巨蝎",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A world made only of shadows. Long shadows of towers, trees and creatures lie across a pale ground, but the things casting them are not there. The largest shadow is of a huge scorpion-like monster with three tails. Palette: pale gray-violet ground, ink black shadows, a little dull purple. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "abyss/lords/baphomet.webp",
+      "status": "todo",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "领主页「巴菲门特」主立绘；首页领主图鉴",
+      "brief": "超大型牛头人，弯角、蹄足，双手持一把长柄刀；背景是迷宫的石墙和火把",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Baphomet: a towering minotaur demon with a bull's head, great curved horns and cloven hooves, holding a long heavy glaive in both hands. Behind him, the stone walls of a labyrinth lit by torches. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: black-brown fur, bronze and gold glaive, stone gray, torch orange. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "abyss/emblems/baphomet.webp",
+      "status": "todo",
+      "kind": "emblem",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "领主页「巴菲门特」邪徽；数据卡抬头",
+      "brief": "一座圆形迷宫，线条是暗红色；深蓝底，背后淡金圆",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A single emblem centered on a plain deep lapis-blue background (#1b2a5a, not black) with a large pale gold circle behind it. Symmetrical, iconic, drawn like an enamel badge, lots of empty space. The emblem: a circular labyrinth drawn in dark red lines. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "邪徽 15 张要成套：同样的深蓝底、同样大小的淡金圆、同样的线条粗细。"
+    },
+    {
+      "key": "abyss/lords/dagon.webp",
+      "status": "todo",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "领主页「大衮」主立绘；首页领主图鉴",
+      "brief": "深海巨物：深海鱼般的头，细而透明的牙，身下无数带吸盘的触手，最长的两条末端是五指爪；只在黑水里露出上半身",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Portrait of Dagon rising from black water: a colossal aquatic demon with the head of a deep-sea fish, thin translucent teeth, a glistening body and a mass of suckered tentacles below; the two longest tentacles end in five-clawed hands. Tiny bubbles and one small ship for scale. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: ink black, deep sea blue, pale teal highlights, two gold eyes. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "abyss/emblems/dagon.webp",
+      "status": "todo",
+      "kind": "emblem",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "领主页「大衮」邪徽；数据卡抬头",
+      "brief": "六根螺旋排列的触须围着一张满是尖牙的圆嘴；深蓝底，背后淡金圆",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A single emblem centered on a plain deep lapis-blue background (#1b2a5a, not black) with a large pale gold circle behind it. Symmetrical, iconic, drawn like an enamel badge, lots of empty space. The emblem: a round fanged mouth surrounded by six tentacles arranged in a spiral. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "邪徽 15 张要成套：同样的深蓝底、同样大小的淡金圆、同样的线条粗细。"
+    },
+    {
+      "key": "abyss/lords/demogorgon.webp",
+      "status": "todo",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "领主页「狄摩高根」主立绘；首页领主图鉴",
+      "brief": "十八尺高的蜥蜴般身躯，两颗狒狒头（左头神情狡黠，右头龇牙发狂），两条手臂是触须，尾巴分叉；背景是海上的双塔",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Demogorgon: an eighteen-foot reptilian demon with two mandrill-baboon heads on long necks (the left head sly and calm, the right head snarling and wild), two long tentacles in place of arms, clawed lizard legs and a forked tail. Behind him, two serpentine towers rise from a dark sea. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: deep jungle green and teal scales, blue-and-red mandrill faces, ink black, pale gold eyes. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "abyss/emblems/demogorgon.webp",
+      "status": "todo",
+      "kind": "emblem",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "领主页「狄摩高根」邪徽；数据卡抬头",
+      "brief": "一条分叉的尾巴，盘成一个对称的 Y 形；深蓝底，背后淡金圆",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A single emblem centered on a plain deep lapis-blue background (#1b2a5a, not black) with a large pale gold circle behind it. Symmetrical, iconic, drawn like an enamel badge, lots of empty space. The emblem: a forked reptilian tail curled into a symmetrical Y shape. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "邪徽 15 张要成套：同样的深蓝底、同样大小的淡金圆、同样的线条粗细。"
+    },
+    {
+      "key": "abyss/lords/fraz-urbluu.webp",
+      "status": "todo",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "领主页「弗拉兹厄鲁」主立绘；首页领主图鉴",
+      "brief": "超大型的石像鬼：蝠翼、长耳、乱牙、粗长的尾巴；空着的手虚握着，像在握一根不存在的法杖",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Fraz-Urb'luu: a huge gargoyle-like demon with bat wings, long pointed ears, a wide mouth of crooked fangs and a thick muscular tail. One hand is half closed as if gripping a staff that is not there. Behind him, a white dust plain under a black sky. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: slate blue-gray skin, chalk white ground, black sky, a hint of violet. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "abyss/emblems/fraz-urbluu.webp",
+      "status": "todo",
+      "kind": "emblem",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "领主页「弗拉兹厄鲁」邪徽；数据卡抬头",
+      "brief": "一根精金法杖，顶端五只兽掌握着一颗长角的头骨；深蓝底，背后淡金圆",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A single emblem centered on a plain deep lapis-blue background (#1b2a5a, not black) with a large pale gold circle behind it. Symmetrical, iconic, drawn like an enamel badge, lots of empty space. The emblem: an ornate staff whose top is five bestial hands gripping a horned skull. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "邪徽 15 张要成套：同样的深蓝底、同样大小的淡金圆、同样的线条粗细。"
+    },
+    {
+      "key": "abyss/lords/grazzt.webp",
+      "status": "todo",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "领主页「格拉兹特」主立绘；首页领主图鉴",
+      "brief": "九尺高的俊美男子，乌木色皮肤，尖耳，发间六只小角，每手六指，穿华丽的秘银全身甲，手持波纹刃重剑；背景是象牙塔",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Graz'zt: a nine-foot, strikingly handsome male demon with ebony-black skin, pointed ears, six small horns showing through sleek hair, and six fingers on each hand. He wears ornate mithral plate armor and a dark cloak, and rests a wavy-bladed greatsword point-down. A faint, knowing smile. Slender ivory towers behind. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: ebony black skin, silver armor, verdigris green eyes and sword glow, ivory towers. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "abyss/emblems/grazzt.webp",
+      "status": "todo",
+      "kind": "emblem",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "领主页「格拉兹特」邪徽；数据卡抬头",
+      "brief": "一只黑色的六指手掌，掌心向外；深蓝底，背后淡金圆",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A single emblem centered on a plain deep lapis-blue background (#1b2a5a, not black) with a large pale gold circle behind it. Symmetrical, iconic, drawn like an enamel badge, lots of empty space. The emblem: a black open hand with six fingers, palm outward. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "邪徽 15 张要成套：同样的深蓝底、同样大小的淡金圆、同样的线条粗细。"
+    },
+    {
+      "key": "abyss/lords/juiblex.webp",
+      "status": "todo",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "领主页「朱庇莱克斯」主立绘；首页领主图鉴",
+      "brief": "一摊九尺高的软泥，颜色在病绿、乳黄、腐褐之间，表面睁着许多只位置不定的红眼",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Portrait of Juiblex: a nine-foot heap of living ooze rising like a wave, flowing bands of sickly green, cream yellow and rot brown, with many red eyes opening at random across its surface. Dripping cavern walls behind. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: sickly green, cream yellow, brown, small red eyes, ink black cavern. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "abyss/emblems/juiblex.webp",
+      "status": "todo",
+      "kind": "emblem",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "领主页「朱庇莱克斯」邪徽；数据卡抬头",
+      "brief": "一条滴着黏液的伪足；深蓝底，背后淡金圆",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A single emblem centered on a plain deep lapis-blue background (#1b2a5a, not black) with a large pale gold circle behind it. Symmetrical, iconic, drawn like an enamel badge, lots of empty space. The emblem: a single curling pseudopod dripping three drops of slime. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "邪徽 15 张要成套：同样的深蓝底、同样大小的淡金圆、同样的线条粗细。"
+    },
+    {
+      "key": "abyss/lords/kostchtchie.webp",
+      "status": "todo",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "领主页「科斯彻奇」主立绘；首页领主图鉴",
+      "brief": "畸形巨人：罗圈短腿、过长的手臂、光头、黄皮，披兽皮甲，拖着一柄结冰的大槌；背景是暴风雪",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Kostchtchie: a deformed giant demon with short bandy legs, overlong arms, a bald head and yellowish skin, wearing hide armor and dragging an enormous frost-covered iron maul. A furious scowl. Blizzard and glacier behind. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: yellow-ochre skin, steel blue ice, ice white, ink black. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "abyss/emblems/kostchtchie.webp",
+      "status": "todo",
+      "kind": "emblem",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "领主页「科斯彻奇」邪徽；数据卡抬头",
+      "brief": "一柄铁锤，冻在一块带红色的冰里；深蓝底，背后淡金圆",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A single emblem centered on a plain deep lapis-blue background (#1b2a5a, not black) with a large pale gold circle behind it. Symmetrical, iconic, drawn like an enamel badge, lots of empty space. The emblem: an iron hammer frozen inside a block of ice tinged with red. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "邪徽 15 张要成套：同样的深蓝底、同样大小的淡金圆、同样的线条粗细。"
+    },
+    {
+      "key": "abyss/lords/lolth.webp",
+      "status": "todo",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "领主页「罗丝」主立绘；首页领主图鉴",
+      "brief": "美貌的卓尔女子，黑肤白发，穿蛛丝纹长袍，背后伸出八条蜘蛛腿的剪影；背景是虚空里的巨网",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Lolth in her drow form: a beautiful dark elf woman with obsidian skin and long white hair, wearing a flowing gown patterned like spider silk. Behind her shoulders spread the silhouettes of eight great spider legs. A vast web in a violet void behind her. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: obsidian black skin, white hair, deep violet, silver web, oxblood accents. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "abyss/emblems/lolth.webp",
+      "status": "todo",
+      "kind": "emblem",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "领主页「罗丝」邪徽；数据卡抬头",
+      "brief": "一只黑色的蜘蛛，背上一点红；深蓝底，背后淡金圆",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A single emblem centered on a plain deep lapis-blue background (#1b2a5a, not black) with a large pale gold circle behind it. Symmetrical, iconic, drawn like an enamel badge, lots of empty space. The emblem: a black spider seen from above with a single red mark on its back. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "邪徽 15 张要成套：同样的深蓝底、同样大小的淡金圆、同样的线条粗细。"
+    },
+    {
+      "key": "abyss/lords/malcanthet.webp",
+      "status": "todo",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "领主页「美坎修特」主立绘；首页领主图鉴",
+      "brief": "高挑的女王，弯角、蝠翼、带刺的尾巴，穿高领长袍，手执长鞭，神情从容；背景是日落的海湾",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Malcanthet, queen of the succubi: a tall, regal woman with curved horns, large bat wings and a long tail ending in a barb. She wears an elegant high-collared gown that covers her fully, and holds a coiled adamantine whip. Calm, amused expression. A sunset bay and marble terraces behind. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: rose red and sunset orange sky, wine-dark gown, pale gold jewelry, ink black wings. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "abyss/emblems/malcanthet.webp",
+      "status": "todo",
+      "kind": "emblem",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "领主页「美坎修特」邪徽；数据卡抬头",
+      "brief": "一根铁刺竖着穿过一双红唇，刺尖悬着一滴红；深蓝底，背后淡金圆",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A single emblem centered on a plain deep lapis-blue background (#1b2a5a, not black) with a large pale gold circle behind it. Symmetrical, iconic, drawn like an enamel badge, lots of empty space. The emblem: a pair of red lips pierced vertically by an iron spike with one red drop at its tip. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "邪徽 15 张要成套：同样的深蓝底、同样大小的淡金圆、同样的线条粗细。"
+    },
+    {
+      "key": "abyss/lords/obox-ob.webp",
+      "status": "todo",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "领主页「奥博克斯-奥博」主立绘；首页领主图鉴",
+      "brief": "蝎身乱腿的巨虫：脸的位置是三条毒尾，尾的位置长出粗颈顶着一张错位的脸，三对红眼，腹部探出螺旋红舌",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Portrait of Obox-ob: a huge vermin demon with a scorpion-like body and too many spider legs. Where the face should be, three thick stinger tails writhe; where the tail should be, a thick neck holds a face with a misplaced mouth and three pairs of red eyes. A long spiral red tongue extends from its belly. Shown mostly in silhouette with selective detail. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: ink black carapace, dull purple, three pairs of red eyes, sickly yellow venom drops. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "abyss/emblems/obox-ob.webp",
+      "status": "todo",
+      "kind": "emblem",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "领主页「奥博克斯-奥博」邪徽；数据卡抬头",
+      "brief": "一只蝎子倒挂着，尾巴穿过一颗头骨的眼眶；深蓝底，背后淡金圆",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A single emblem centered on a plain deep lapis-blue background (#1b2a5a, not black) with a large pale gold circle behind it. Symmetrical, iconic, drawn like an enamel badge, lots of empty space. The emblem: a scorpion hanging by its tail, the tail threaded through the eye socket of a human skull. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "邪徽 15 张要成套：同样的深蓝底、同样大小的淡金圆、同样的线条粗细。"
+    },
+    {
+      "key": "abyss/lords/orcus.webp",
+      "status": "todo",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "领主页「奥库斯」主立绘；首页领主图鉴",
+      "brief": "十五尺高的肥硕恶魔，公羊头、蝠翼、带倒钩的尾巴、蹄足，手持顶着骷髅的黑权杖；背景是月亮和冻原",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Orcus: a fifteen-foot bloated, powerfully built demon with a ram's head and curling horns, bat wings, goat legs with cloven hooves and a barbed tail. He holds a black rod topped with a human skull. Behind him a huge pale moon over a frozen plain. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: ash gray and oxblood, bone ivory horns, ink black rod, moon white. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "abyss/emblems/orcus.webp",
+      "status": "todo",
+      "kind": "emblem",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "领主页「奥库斯」邪徽；数据卡抬头",
+      "brief": "一柄黑色硬头锤，锤头是一颗头骨；深蓝底，背后淡金圆",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A single emblem centered on a plain deep lapis-blue background (#1b2a5a, not black) with a large pale gold circle behind it. Symmetrical, iconic, drawn like an enamel badge, lots of empty space. The emblem: a black mace whose head is a human skull, upright. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "邪徽 15 张要成套：同样的深蓝底、同样大小的淡金圆、同样的线条粗细。"
+    },
+    {
+      "key": "abyss/lords/pale-night.webp",
+      "status": "todo",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "领主页「苍夜」主立绘；首页领主图鉴",
+      "brief": "一个女人的轮廓罩在飘动的白色寿衣下，没有脸，悬在骨白色的城堡前；寿衣的一角正要掀开",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Portrait of Pale Night: the outline of a slender woman entirely covered by a billowing white burial shroud that moves without wind; no face visible. She floats before a castle of bone. One corner of the shroud is lifting, showing only blackness beneath. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: shroud white, pale lavender shadows, bone ivory, deep lapis night. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "abyss/emblems/pale-night.webp",
+      "status": "todo",
+      "kind": "emblem",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "领主页「苍夜」邪徽；数据卡抬头",
+      "brief": "星空里飘着的一张白幕；深蓝底，背后淡金圆",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A single emblem centered on a plain deep lapis-blue background (#1b2a5a, not black) with a large pale gold circle behind it. Symmetrical, iconic, drawn like an enamel badge, lots of empty space. The emblem: a white veil drifting among small stars. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "邪徽 15 张要成套：同样的深蓝底、同样大小的淡金圆、同样的线条粗细。"
+    },
+    {
+      "key": "abyss/lords/pazuzu.webp",
+      "status": "todo",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "领主页「帕祖祖」主立绘；首页领主图鉴",
+      "brief": "英俊的鹰首人身，两对泛油光的羽翼，鸟爪足，手持巨剑，正伸出另一只手像是要拉人一把；背景是红日",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Pazuzu: a tall, well-built male figure with a handsome head that blends man and eagle, a hooked beak full of sharp teeth, two pairs of glossy feathered wings and taloned bird feet. He holds a greatsword loosely and extends his free hand in a helpful, inviting gesture. A huge red sun behind. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: oxblood red sun, bronze-gold feathers with an oily sheen, ink black, ember orange. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "abyss/emblems/pazuzu.webp",
+      "status": "todo",
+      "kind": "emblem",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "领主页「帕祖祖」邪徽；数据卡抬头",
+      "brief": "一只扭曲的鸟爪；深蓝底，背后淡金圆",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A single emblem centered on a plain deep lapis-blue background (#1b2a5a, not black) with a large pale gold circle behind it. Symmetrical, iconic, drawn like an enamel badge, lots of empty space. The emblem: a twisted bird's talon with three hooked claws. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "邪徽 15 张要成套：同样的深蓝底、同样大小的淡金圆、同样的线条粗细。"
+    },
+    {
+      "key": "abyss/lords/yeenoghu.webp",
+      "status": "todo",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "领主页「耶诺古」主立绘；首页领主图鉴",
+      "brief": "十二尺高的瘦削豺狼人，鬣狗头、琥珀色眼睛、脏黄的毛，穿鳞甲，手持三头连枷；背景是草原和红日",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Yeenoghu: a twelve-foot gaunt gnoll-like demon with a hyena's head, amber eyes and patchy yellow fur, wearing scale armor and holding a flail with three spiked heads on chains. Dun savanna and a low red sun behind. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: dun yellow fur, rust-brown armor, blood red sun, ink black flail. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "abyss/emblems/yeenoghu.webp",
+      "status": "todo",
+      "kind": "emblem",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "领主页「耶诺古」邪徽；数据卡抬头",
+      "brief": "一柄三个锤头的连枷；深蓝底，背后淡金圆",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A single emblem centered on a plain deep lapis-blue background (#1b2a5a, not black) with a large pale gold circle behind it. Symmetrical, iconic, drawn like an enamel badge, lots of empty space. The emblem: a flail with three spiked heads on three chains. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "邪徽 15 张要成套：同样的深蓝底、同样大小的淡金圆、同样的线条粗细。"
+    },
+    {
+      "key": "abyss/lords/zuggtmoy.webp",
+      "status": "todo",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "领主页「祖格莫伊」主立绘；首页领主图鉴",
+      "brief": "像没做完的人体雕塑：躯干是层叠的菌盖和菌丝，眉骨伸出四只纤维质的角，长爪，下半身是一捆鞭状伪足；背景是蘑菇林",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Zuggtmoy: a figure like an unfinished statue of a woman made of layered mushroom caps and curling fungal threads, four fibrous horns rising from her brow, long claws, and a lower body of thick whip-like pseudopods. Her surface is patterned with swirls of gray, blue, violet and black. A forest of giant mushrooms behind. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: mushroom cream and mustard, gray-blue and violet swirls, moss green, ink black. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "abyss/emblems/zuggtmoy.webp",
+      "status": "todo",
+      "kind": "emblem",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "领主页「祖格莫伊」邪徽；数据卡抬头",
+      "brief": "一颗完好的人类头骨，里面长出一朵大蘑菇；深蓝底，背后淡金圆",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A single emblem centered on a plain deep lapis-blue background (#1b2a5a, not black) with a large pale gold circle behind it. Symmetrical, iconic, drawn like an enamel badge, lots of empty space. The emblem: a perfect human skull with a large mushroom growing out of the top. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "邪徽 15 张要成套：同样的深蓝底、同样大小的淡金圆、同样的线条粗细。"
     }
   ]
 }

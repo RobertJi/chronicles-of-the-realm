@@ -1,0 +1,124 @@
+---
+/** 恶魔领主的数据卡：3.5 版数值的精简版，版式与人物卡的数据卡一致 */
+import type { CollectionEntry } from 'astro:content';
+
+interface Props {
+  name: string;
+  cr: number;
+  stat: NonNullable<CollectionEntry<'abyssLords'>['data']['stat']>;
+}
+const { name, cr, stat: st } = Astro.props;
+
+const AB = [
+  ['力量', 'Str'],
+  ['敏捷', 'Dex'],
+  ['体质', 'Con'],
+  ['智力', 'Int'],
+  ['感知', 'Wis'],
+  ['魅力', 'Cha'],
+];
+const mod = (a: number | null) => (a === null ? '—' : `${Math.floor((a - 10) / 2) >= 0 ? '+' : '−'}${Math.abs(Math.floor((a - 10) / 2))}`);
+---
+
+<section class="sheet" aria-label={`${name}数据卡`}>
+  <div class="sheet-head">
+    <h2>数据卡</h2>
+    <p class="latin">Challenge Rating {cr}</p>
+  </div>
+  <p class="classline">混乱邪恶 · {st.type}</p>
+
+  <ul class="abilities">
+    {
+      st.abilities.map((a, i) => (
+        <li>
+          <span class="ab-zh">{AB[i][0]}</span>
+          <span class="ab-en">{AB[i][1]}</span>
+          <span class="ab-score">{a ?? '—'}</span>
+          <span class="ab-mod">{mod(a)}</span>
+        </li>
+      ))
+    }
+  </ul>
+
+  <dl class="combat">
+    <div><dt>生命</dt><dd><span class="latin">{st.hp}</span>（<span class="latin">{st.hd}</span> HD）</dd></div>
+    <div><dt>先攻</dt><dd><span class="latin">{st.init}</span></dd></div>
+    <div><dt>速度</dt><dd>{st.speed}</dd></div>
+    <div><dt>基本攻击 / 擒抱</dt><dd><span class="latin">{st.bab}</span> / <span class="latin">{st.grapple}</span></dd></div>
+    <div><dt>占据 / 触及</dt><dd>{st.space}</dd></div>
+    <div class="wide">
+      <dt>防御等级</dt>
+      <dd>
+        <span class="latin">{st.ac}</span>，接触 <span class="latin">{st.touch}</span>，措手不及 <span class="latin">{st.flat}</span>
+        <small>（{st.acNote}）</small>
+      </dd>
+    </div>
+    <div class="wide">
+      <dt>豁免</dt>
+      <dd>强韧 <span class="latin">{st.fort}</span>　反射 <span class="latin">{st.ref}</span>　意志 <span class="latin">{st.will}</span></dd>
+    </div>
+    <div class="wide"><dt>感官</dt><dd>{st.senses}</dd></div>
+  </dl>
+
+  <div class="table-wrap">
+    <table class="attacks">
+      <caption>全力攻击</caption>
+      <thead>
+        <tr><th scope="col">攻击</th><th scope="col">加值</th><th scope="col">伤害</th></tr>
+      </thead>
+      <tbody>
+        {
+          st.attacks.map(([n, b, d]) => (
+            <tr>
+              <th scope="row">{n}</th>
+              <td class="latin">{b}</td>
+              <td>{d}</td>
+            </tr>
+          ))
+        }
+      </tbody>
+    </table>
+  </div>
+
+  <div class="lists">
+    <div>
+      <h3>防御</h3>
+      <ul class="tags">{st.defenses.map((x) => <li>{x}</li>)}</ul>
+    </div>
+    <div>
+      <h3>类法术能力（施法者等级 20）</h3>
+      <ul class="spells">
+        {
+          st.sla.map(([f, t]) => (
+            <li>
+              <span>{f}</span>
+              {t}
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+    <div>
+      <h3>特殊能力</h3>
+      <dl class="specials">
+        {
+          st.specials.map(([n, t]) => (
+            <div>
+              <dt>{n}</dt>
+              <dd>{t}</dd>
+            </div>
+          ))
+        }
+      </dl>
+    </div>
+    {
+      st.gear && (
+        <div>
+          <h3>装备</h3>
+          <p>{st.gear}</p>
+        </div>
+      )
+    }
+  </div>
+  {st.note && <p class="notes">{st.note}</p>}
+</section>

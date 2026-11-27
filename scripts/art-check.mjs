@@ -8,18 +8,18 @@ import { ASSETS_BASE } from '../assets.config.mjs';
 const root = new URL('..', import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1');
 const remote = process.argv.includes('--remote');
 
-/** 递归列出 src/content 下的 Markdown 文件 */
+/** 递归列出 src/content 下的 Markdown 与 YAML 文件 */
 function walk(dir) {
   return readdirSync(dir).flatMap((name) => {
     const p = join(dir, name);
-    return statSync(p).isDirectory() ? walk(p) : /\.(md|mdx)$/.test(name) ? [p] : [];
+    return statSync(p).isDirectory() ? walk(p) : /\.(md|mdx|ya?ml)$/.test(name) ? [p] : [];
   });
 }
 
 const escaped = ASSETS_BASE.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-// 字段里的 key（portrait / image / cover），以及正文里以 ASSETS_BASE 开头的完整网址
+// 字段里的 key（portrait / image / cover / emblem），以及正文里以 ASSETS_BASE 开头的完整网址
 const KEY = new RegExp(
-  String.raw`(?:^\s*(?:-\s+)?(?:portrait|image|cover):\s*|\]\(${escaped}/)([\w./-]+\.(?:webp|jpg|jpeg|png|avif))`,
+  String.raw`(?:^\s*(?:-\s+)?(?:portrait|image|cover|emblem):\s*|\]\(${escaped}/)([\w./-]+\.(?:webp|jpg|jpeg|png|avif))`,
   'gm',
 );
 const used = new Map(); // key -> 引用它的文件
