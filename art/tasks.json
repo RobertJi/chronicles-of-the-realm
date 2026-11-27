@@ -914,7 +914,7 @@
     },
     {
       "key": "abyss/hero.webp",
-      "status": "todo",
+      "status": "done",
       "kind": "cover",
       "size": [
         1600,
@@ -928,11 +928,12 @@
         "aurelia/portrait.webp"
       ],
       "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures: a vast wind-scoured barren plain under a huge low oxblood-red sun. The plain is pocked with enormous perfectly round pits that glow faintly from within, receding to the horizon. On the rim of the nearest pit crouches a strange asymmetric iron fortress. A bruise-purple river winds across the plain and pours over the edge of one pit. Tiny silhouettes of winged demons wheel in front of the sun. Palette: ink black, deep lapis, oxblood red sun, ember orange rim light, a thread of violet for the river, pale gold highlights. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
-      "notes": "全专题的画风基准图。先画这张，定稿后其余各图把它也加进参考图。"
+      "notes": "全专题的画风基准图。先画这张，定稿后其余各图把它也加进参考图。",
+      "source": "imagegen:exec-ddacc75e-ac2d-442b-8435-67b1c2df3463"
     },
     {
       "key": "abyss/history/obyrith-age.webp",
-      "status": "todo",
+      "status": "done",
       "kind": "history",
       "size": [
         1200,
@@ -945,11 +946,12 @@
       "reference": [
         "aurelia/portrait.webp"
       ],
-      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A primordial barren plain with a colossal round pit. On its rim stands an alien iron fortress of impossible angles. On the highest tower perches the silhouette of an ancient demon whose body is assembled wrongly: too many eyes, a carapace, tentacles where limbs should be. Seen only as a dark shape against a pale sickly dawn; small chained servitor demons toil below. Palette: ink black silhouettes, pale sickly green-gold dawn, deep lapis ground. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A primordial barren plain with a colossal round pit. On its rim stands an alien iron fortress of impossible angles. On the highest tower perches the silhouette of an ancient demon whose body is assembled wrongly: too many eyes, a carapace, tentacles where limbs should be. Seen only as a dark shape against a pale sickly dawn; small chained servitor demons toil below. Palette: ink black silhouettes, pale sickly green-gold dawn, deep lapis ground. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "source": "imagegen:exec-3cf72ba3-ada9-45e2-bdb5-2597cc5dd9e9"
     },
     {
       "key": "abyss/history/queen-of-chaos.webp",
-      "status": "todo",
+      "status": "done",
       "kind": "history",
       "size": [
         1200,
@@ -962,11 +964,12 @@
       "reference": [
         "aurelia/portrait.webp"
       ],
-      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A dark throne hall. The Queen of Chaos is hidden behind heavy curtains; only one enormous clawed hand emerges, holding out a jagged crown. Kneeling before it is Miska the Wolf-Spider: a demon with a wolf's head, a muscular humanoid torso with four arms, and the lower body of a giant spider. Rows of demon soldiers recede into shadow. Palette: deep lapis and black, brass and pale gold for the crown, oxblood curtains. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A dark throne hall. The Queen of Chaos is hidden behind heavy curtains; only one enormous clawed hand emerges, holding out a jagged crown. Kneeling before it is Miska the Wolf-Spider: a demon with a wolf's head, a muscular humanoid torso with four arms, and the lower body of a giant spider. Rows of demon soldiers recede into shadow. Palette: deep lapis and black, brass and pale gold for the crown, oxblood curtains. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "source": "imagegen:exec-2e72970c-c348-40f6-8b5a-ef3b55e7b310"
     },
     {
       "key": "abyss/history/pesh.webp",
-      "status": "todo",
+      "status": "done",
       "kind": "history",
       "size": [
         1200,
@@ -979,11 +982,12 @@
       "reference": [
         "aurelia/portrait.webp"
       ],
-      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A battlefield at the foot of a great smoking volcano. Tall, serene air-elemental nobles in white and pale blue robes (the Wind Dukes) raise a glowing black rod together. Before them the wolf-headed, four-armed spider demon Miska is being dragged backward into a jagged tear of howling darkness. The rod is cracking into seven shining segments. Palette: white and pale blue for the dukes, ember orange volcano glow, ink black rift, gold shards. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A battlefield at the foot of a great smoking volcano. Tall, serene air-elemental nobles in white and pale blue robes (the Wind Dukes) raise a glowing black rod together. Before them the wolf-headed, four-armed spider demon Miska is being dragged backward into a jagged tear of howling darkness. The rod is cracking into seven shining segments. Palette: white and pale blue for the dukes, ember orange volcano glow, ink black rift, gold shards. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "source": "imagegen:exec-f7749c8a-6481-4e37-b2fa-34a58ccfcd66"
     },
     {
       "key": "abyss/history/upheaval.webp",
-      "status": "todo",
+      "status": "done",
       "kind": "history",
       "size": [
         1200,
@@ -996,11 +1000,12 @@
       "reference": [
         "aurelia/portrait.webp"
       ],
-      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Sky filled with radiant knightly celestials in shining gold armor descending on beams of light, swords raised. Below, on a pitted barren plain, hordes of horned demons are storming an alien iron fortress from the inside out while other demons leap into a huge round pit to flee. Palette: pale gold and white sky, deep lapis ground, oxblood and ember demons in silhouette. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Sky filled with radiant knightly celestials in shining gold armor descending on beams of light, swords raised. Below, on a pitted barren plain, hordes of horned demons are storming an alien iron fortress from the inside out while other demons leap into a huge round pit to flee. Palette: pale gold and white sky, deep lapis ground, oxblood and ember demons in silhouette. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "source": "imagegen:exec-5e2340aa-1e2f-489e-81e7-b15b769df96f"
     },
     {
       "key": "abyss/blood-war.webp",
-      "status": "todo",
+      "status": "done",
       "kind": "history",
       "size": [
         1600,
@@ -1013,11 +1018,12 @@
       "reference": [
         "aurelia/portrait.webp"
       ],
-      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A wide dark river divides the picture diagonally. On the left bank, disciplined ranks of devils with spears, shields and tall banners, perfectly ordered. On the right bank, a chaotic tide of demons of every shape surging forward. A black ship with a smoking funnel drifts on the bruise-purple river between them. Seen from high above, armies as patterned masses. Palette: ink black, violet river, cold steel blue for the devils, oxblood and ember for the demons. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A wide dark river divides the picture diagonally. On the left bank, disciplined ranks of devils with spears, shields and tall banners, perfectly ordered. On the right bank, a chaotic tide of demons of every shape surging forward. A black ship with a smoking funnel drifts on the bruise-purple river between them. Seen from high above, armies as patterned masses. Palette: ink black, violet river, cold steel blue for the devils, oxblood and ember for the demons. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "source": "imagegen:exec-719289aa-a9fe-4687-afb7-09d1f14c3c38"
     },
     {
       "key": "abyss/races/tanarri.webp",
-      "status": "todo",
+      "status": "done",
       "kind": "race",
       "size": [
         800,
@@ -1030,11 +1036,12 @@
       "reference": [
         "aurelia/portrait.webp"
       ],
-      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Bust portrait of a balor demon: towering muscular humanoid, curved horns, vast bat wings spread, wreathed in flat stylized flames, holding a whip of fire in one hand and a jagged lightning-shaped sword in the other. Plain dark background with one large ember-orange circle behind the head. Palette: oxblood red skin, ember orange flames, ink black wings, pale gold eyes. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Bust portrait of a balor demon: towering muscular humanoid, curved horns, vast bat wings spread, wreathed in flat stylized flames, holding a whip of fire in one hand and a jagged lightning-shaped sword in the other. Plain dark background with one large ember-orange circle behind the head. Palette: oxblood red skin, ember orange flames, ink black wings, pale gold eyes. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "source": "imagegen:exec-71ec1b6b-a2dc-4c27-a061-2fc53b10e575"
     },
     {
       "key": "abyss/races/obyrith.webp",
-      "status": "todo",
+      "status": "done",
       "kind": "race",
       "size": [
         800,
@@ -1047,11 +1054,12 @@
       "reference": [
         "aurelia/portrait.webp"
       ],
-      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. An ancient demon shown almost entirely as a silhouette, its anatomy deliberately wrong: a cluster of eyes where a chest should be, a carapace, limbs ending in tendrils, no clear head. Only a few pale glowing eyes are lit. It looms over a tiny human figure seen from behind. Unsettling but clean and graphic, not detailed. Palette: ink black silhouette, verdigris green glow, deep lapis background. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. An ancient demon shown almost entirely as a silhouette, its anatomy deliberately wrong: a cluster of eyes where a chest should be, a carapace, limbs ending in tendrils, no clear head. Only a few pale glowing eyes are lit. It looms over a tiny human figure seen from behind. Unsettling but clean and graphic, not detailed. Palette: ink black silhouette, verdigris green glow, deep lapis background. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "source": "imagegen:exec-4c3fb97a-c63c-4adc-a1bc-c5d0cd76ab08"
     },
     {
       "key": "abyss/races/loumara.webp",
-      "status": "todo",
+      "status": "done",
       "kind": "race",
       "size": [
         800,
@@ -1064,11 +1072,12 @@
       "reference": [
         "aurelia/portrait.webp"
       ],
-      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A sleeping man in a simple bed. Leaning over him, a translucent humanoid shape made of pale mist, with a long grinning face, is pouring itself like smoke into his chest. Moonlight through a small window. Quiet, eerie, clean. Palette: deep lapis night, pale violet-white mist, one small gold moon. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A sleeping man in a simple bed. Leaning over him, a translucent humanoid shape made of pale mist, with a long grinning face, is pouring itself like smoke into his chest. Moonlight through a small window. Quiet, eerie, clean. Palette: deep lapis night, pale violet-white mist, one small gold moon. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "source": "imagegen:exec-1c849ce4-31fb-44c7-ac6f-fb3533b9a95a"
     },
     {
       "key": "abyss/layers/pazunia.webp",
-      "status": "todo",
+      "status": "done",
       "kind": "layer",
       "size": [
         1600,
@@ -1082,11 +1091,12 @@
         "aurelia/portrait.webp",
         "abyss/hero.webp"
       ],
-      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A strange iron fortress crouching on the rim of a gigantic round pit in a barren red plain; light of a different color wells up from the pit. A huge low red sun. Winged demons circle overhead; highest of all, the small silhouette of a four-winged, eagle-headed humanoid watches. Palette: oxblood, ember orange, ink black iron, a cold teal glow inside the pit. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A strange iron fortress crouching on the rim of a gigantic round pit in a barren red plain; light of a different color wells up from the pit. A huge low red sun. Winged demons circle overhead; highest of all, the small silhouette of a four-winged, eagle-headed humanoid watches. Palette: oxblood, ember orange, ink black iron, a cold teal glow inside the pit. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "source": "imagegen:exec-5d5bf921-8ac6-45ca-bab7-dd64952ed510"
     },
     {
       "key": "abyss/layers/grand-abyss.webp",
-      "status": "todo",
+      "status": "done",
       "kind": "layer",
       "size": [
         1600,
@@ -1100,11 +1110,12 @@
         "aurelia/portrait.webp",
         "abyss/hero.webp"
       ],
-      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. View straight down an immense vertical chasm with no bottom. Both cliff walls are studded with round glowing pools that are portals, each a different pale color. Broken stone bridges and ruined towers jut from the walls at different heights. A few tiny winged shapes spiral down into blackness. Palette: deep lapis and ink black, verdigris and pale gold portal lights. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. View straight down an immense vertical chasm with no bottom. Both cliff walls are studded with round glowing pools that are portals, each a different pale color. Broken stone bridges and ruined towers jut from the walls at different heights. A few tiny winged shapes spiral down into blackness. Palette: deep lapis and ink black, verdigris and pale gold portal lights. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "source": "imagegen:exec-4f15a1d1-965a-45ba-9b0b-ee51dfd60f26"
     },
     {
       "key": "abyss/layers/twelvetrees.webp",
-      "status": "todo",
+      "status": "done",
       "kind": "layer",
       "size": [
         1600,
@@ -1118,11 +1129,12 @@
         "aurelia/portrait.webp",
         "abyss/hero.webp"
       ],
-      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. Twelve tall pale dead trees standing in a perfect ring on a desolate plain, their trunks weeping a faint glowing slime. In the center a low black basalt dais. Rows of small kneeling demon silhouettes surround the ring. High above hangs the skeletal hull of an unfinished black flying ship under a storm cloud. Palette: bone white trees, ink black dais, deep lapis sky, a little sickly green. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. Twelve tall pale dead trees standing in a perfect ring on a desolate plain, their trunks weeping a faint glowing slime. In the center a low black basalt dais. Rows of small kneeling demon silhouettes surround the ring. High above hangs the skeletal hull of an unfinished black flying ship under a storm cloud. Palette: bone white trees, ink black dais, deep lapis sky, a little sickly green. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "source": "imagegen:exec-2623eedf-a94b-4954-a000-d43c6af8b000"
     },
     {
       "key": "abyss/layers/iron-wastes.webp",
-      "status": "todo",
+      "status": "done",
       "kind": "layer",
       "size": [
         1600,
@@ -1136,11 +1148,12 @@
         "aurelia/portrait.webp",
         "abyss/hero.webp"
       ],
-      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A glacier under a blizzard. On a broad ice shelf stands a colossal frost-rimed stone arch; through it a different, brighter sky is visible. Beneath the arch stands the silhouette of a hunched, bandy-legged giant dragging a great maul. Frost giant bodies are suggested as low mounds in the snow. Palette: steel blue, ice white, ink black silhouette, a warm gold sky inside the arch. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A glacier under a blizzard. On a broad ice shelf stands a colossal frost-rimed stone arch; through it a different, brighter sky is visible. Beneath the arch stands the silhouette of a hunched, bandy-legged giant dragging a great maul. Frost giant bodies are suggested as low mounds in the snow. Palette: steel blue, ice white, ink black silhouette, a warm gold sky inside the arch. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "source": "imagegen:exec-37518ae3-4182-435f-bfe1-cb0d23690992"
     },
     {
       "key": "abyss/layers/azzagrat.webp",
-      "status": "todo",
+      "status": "done",
       "kind": "layer",
       "size": [
         1600,
@@ -1154,11 +1167,12 @@
         "aurelia/portrait.webp",
         "abyss/hero.webp"
       ],
-      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. An elegant city at night dominated by a palace of many slender ivory towers, mirrored in a glittering white river of salt crystals. In the foreground a large stone oven-shaped archway burns with green flame. A pale, weak blue sun hangs in a black sky. Beautiful and wrong. Palette: ivory white, ink black sky, verdigris green fire, pale blue sun, touches of gold. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. An elegant city at night dominated by a palace of many slender ivory towers, mirrored in a glittering white river of salt crystals. In the foreground a large stone oven-shaped archway burns with green flame. A pale, weak blue sun hangs in a black sky. Beautiful and wrong. Palette: ivory white, ink black sky, verdigris green fire, pale blue sun, touches of gold. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "source": "imagegen:exec-69dfd5dd-dadb-4e0d-8eac-52359292bcdb"
     },
     {
       "key": "abyss/layers/demonweb.webp",
-      "status": "todo",
+      "status": "done",
       "kind": "layer",
       "size": [
         1600,
@@ -1172,11 +1186,12 @@
         "aurelia/portrait.webp",
         "abyss/hero.webp"
       ],
-      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. An immense spider web hanging in a starless violet void, its strands as wide as roads. Along the strands hang several glowing doorways, each showing a different tiny landscape. At the center of the web sits a fortress shaped like an iron spider. Palette: deep violet and ink black, silver web, oxblood accents, small gold door lights. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. An immense spider web hanging in a starless violet void, its strands as wide as roads. Along the strands hang several glowing doorways, each showing a different tiny landscape. At the center of the web sits a fortress shaped like an iron spider. Palette: deep violet and ink black, silver web, oxblood accents, small gold door lights. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "source": "imagegen:exec-1109e69a-b978-4e72-a5eb-2881a2f1719a"
     },
     {
       "key": "abyss/layers/wells-of-darkness.webp",
-      "status": "todo",
+      "status": "done",
       "kind": "layer",
       "size": [
         1600,
@@ -1190,11 +1205,12 @@
         "aurelia/portrait.webp",
         "abyss/hero.webp"
       ],
-      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A rocky plain under a dim steel-blue sun, broken by jagged crags. A narrow white marble path winds between perfectly round pools of ink-black liquid, linking them one after another. A tall, thin, faceless guardian figure walks the path. Very still, very empty. Palette: ink black pools, steel blue light, white path, deep lapis rocks. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A rocky plain under a dim steel-blue sun, broken by jagged crags. A narrow white marble path winds between perfectly round pools of ink-black liquid, linking them one after another. A tall, thin, faceless guardian figure walks the path. Very still, very empty. Palette: ink black pools, steel blue light, white path, deep lapis rocks. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "source": "imagegen:exec-08701e26-3922-4b01-b204-0e9ffbbb4868"
     },
     {
       "key": "abyss/layers/gaping-maw.webp",
-      "status": "todo",
+      "status": "done",
       "kind": "layer",
       "size": [
         1600,
@@ -1208,11 +1224,12 @@
         "aurelia/portrait.webp",
         "abyss/hero.webp"
       ],
-      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. Two colossal serpentine towers rise from a murky sea, each crowned with a giant fanged skull, like a pair of lighthouses. In the foreground a dense primeval jungle shoreline. Storm clouds spiral overhead. Something with tentacles moves under the water. Palette: deep jungle green, verdigris sea, ink black towers, ember light in the skulls' eyes. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. Two colossal serpentine towers rise from a murky sea, each crowned with a giant fanged skull, like a pair of lighthouses. In the foreground a dense primeval jungle shoreline. Storm clouds spiral overhead. Something with tentacles moves under the water. Palette: deep jungle green, verdigris sea, ink black towers, ember light in the skulls' eyes. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "source": "imagegen:exec-27dc26e7-fbdd-44ce-b1b1-9fbcba948eb2"
     },
     {
       "key": "abyss/layers/shadowsea.webp",
-      "status": "todo",
+      "status": "done",
       "kind": "layer",
       "size": [
         1600,
@@ -1226,11 +1243,12 @@
         "aurelia/portrait.webp",
         "abyss/hero.webp"
       ],
-      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. Underwater in a lightless ocean. From the top of the frame descend the roots of two great towers. Far below, barely visible, an enormous shape with many tentacles and two faint glowing eyes waits. A few pale deep-sea fish give scale. Palette: ink black, deep sea blue, two tiny pale gold eyes, faint teal. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. Underwater in a lightless ocean. From the top of the frame descend the roots of two great towers. Far below, barely visible, an enormous shape with many tentacles and two faint glowing eyes waits. A few pale deep-sea fish give scale. Palette: ink black, deep sea blue, two tiny pale gold eyes, faint teal. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "source": "imagegen:exec-a645d17e-b5c5-47d6-8366-47aa9cc27ab3"
     },
     {
       "key": "abyss/layers/thanatos.webp",
-      "status": "todo",
+      "status": "done",
       "kind": "layer",
       "size": [
         1600,
@@ -1244,11 +1262,12 @@
         "aurelia/portrait.webp",
         "abyss/hero.webp"
       ],
-      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A city carved down into the surface of a frozen sea, ringed by a moat of frozen violet river ice. A vast pale moon shows through a gap in gray cloud. Across the ice plain beyond, countless tiny undead figures wander. On the far hills, a palace of bone. Palette: moon white, gray-violet cloud, ice blue, ink black, bone ivory. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A city carved down into the surface of a frozen sea, ringed by a moat of frozen violet river ice. A vast pale moon shows through a gap in gray cloud. Across the ice plain beyond, countless tiny undead figures wander. On the far hills, a palace of bone. Palette: moon white, gray-violet cloud, ice blue, ink black, bone ivory. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "source": "imagegen:exec-b3240a35-a264-4af2-9a85-3ad2bc8df811"
     },
     {
       "key": "abyss/layers/hollows-heart.webp",
-      "status": "todo",
+      "status": "done",
       "kind": "layer",
       "size": [
         1600,
@@ -1262,11 +1281,12 @@
         "aurelia/portrait.webp",
         "abyss/hero.webp"
       ],
-      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A plain of fine white dust under a completely starless black sky, yet the ground is lit as bright as noon with no visible sun. On the horizon a row of freshly raised, tooth-like mountains; among them a fortress city of twisting spiral towers and warped domes. Palette: chalk white ground, pure black sky, muted violet towers, a little gold. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A plain of fine white dust under a completely starless black sky, yet the ground is lit as bright as noon with no visible sun. On the horizon a row of freshly raised, tooth-like mountains; among them a fortress city of twisting spiral towers and warped domes. Palette: chalk white ground, pure black sky, muted violet towers, a little gold. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "source": "imagegen:exec-67ed34d2-3fa5-40ab-aa35-38c37c256547"
     },
     {
       "key": "abyss/layers/shedaklah.webp",
-      "status": "todo",
+      "status": "done",
       "kind": "layer",
       "size": [
         1600,
@@ -1280,11 +1300,12 @@
         "aurelia/portrait.webp",
         "abyss/hero.webp"
       ],
-      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A forest of tree-sized mushrooms and boulder-shaped fungi under a brown-green sky. In the middle distance a palace built from colossal pale-yellow toadstools. In the foreground the ground opens into a bubbling pit of green slime. Dirty rain falls in clean diagonal lines. Palette: mustard yellow, moss green, rot brown, ink black, small violet spots. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A forest of tree-sized mushrooms and boulder-shaped fungi under a brown-green sky. In the middle distance a palace built from colossal pale-yellow toadstools. In the foreground the ground opens into a bubbling pit of green slime. Dirty rain falls in clean diagonal lines. Palette: mustard yellow, moss green, rot brown, ink black, small violet spots. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "source": "imagegen:exec-f028e3bc-c302-4b64-b4c7-c2638e8a0dd1"
     },
     {
       "key": "abyss/layers/woeful-escarand.webp",
-      "status": "todo",
+      "status": "done",
       "kind": "layer",
       "size": [
         1600,
@@ -1298,11 +1319,12 @@
         "aurelia/portrait.webp",
         "abyss/hero.webp"
       ],
-      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. An impossibly large courtroom. On a high dais sits a row of bloated, boar-headed, small-winged demon judges, seen as dark shapes. Before them an endless queue of pale yellow larvae with tiny human faces winds away into darkness. Palette: ink black, tarnished gold, sickly yellow larvae, oxblood drapery. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. An impossibly large courtroom. On a high dais sits a row of bloated, boar-headed, small-winged demon judges, seen as dark shapes. Before them an endless queue of pale yellow larvae with tiny human faces winds away into darkness. Palette: ink black, tarnished gold, sickly yellow larvae, oxblood drapery. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "source": "imagegen:exec-f2080613-d6bd-48bb-9c67-ee3a60992d4c"
     },
     {
       "key": "abyss/layers/white-kingdom.webp",
-      "status": "todo",
+      "status": "done",
       "kind": "layer",
       "size": [
         1600,
@@ -1316,11 +1338,12 @@
         "aurelia/portrait.webp",
         "abyss/hero.webp"
       ],
-      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A city of bone-white stone under a dark sky. In a long hall, a gaunt, elegant ghoul king wearing a crown sits at the head of an enormous empty banquet table set with silver. Courtly, cold, unsettling. Palette: bone white, ink black, pale gold crown, a single oxblood goblet. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A city of bone-white stone under a dark sky. In a long hall, a gaunt, elegant ghoul king wearing a crown sits at the head of an enormous empty banquet table set with silver. Courtly, cold, unsettling. Palette: bone white, ink black, pale gold crown, a single oxblood goblet. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "source": "imagegen:exec-c276ccc3-5e3f-4e61-bf20-d6604ed5c284"
     },
     {
       "key": "abyss/layers/yeenoghus-realm.webp",
-      "status": "todo",
+      "status": "done",
       "kind": "layer",
       "size": [
         1600,
@@ -1334,11 +1357,12 @@
         "aurelia/portrait.webp",
         "abyss/hero.webp"
       ],
-      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. An endless dun savanna under a low blood-red sun. A fortress the size of a city rests on enormous stone rollers; thousands of tiny figures haul it forward with ropes. Packs of hyenas run alongside. Dust rises in flat stylized plumes. Palette: dun yellow grass, blood red sun, ink black fortress, ember dust. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. An endless dun savanna under a low blood-red sun. A fortress the size of a city rests on enormous stone rollers; thousands of tiny figures haul it forward with ropes. Packs of hyenas run alongside. Dust rises in flat stylized plumes. Palette: dun yellow grass, blood red sun, ink black fortress, ember dust. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "source": "imagegen:exec-8f12b4ea-d1cc-4016-a223-c8f07139ee37"
     },
     {
       "key": "abyss/layers/androlynne.webp",
-      "status": "todo",
+      "status": "done",
       "kind": "layer",
       "size": [
         1600,
@@ -1352,11 +1376,12 @@
         "aurelia/portrait.webp",
         "abyss/hero.webp"
       ],
-      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A surreal, beautiful pastoral: rolling hills, flower fields, a small river. The sky is filled with enormous lavender clouds whose edges resolve into a screaming face. On the near bank a noble ki-rin (a golden horned celestial beast) stands guard over a few small childlike figures. On the far bank, dark shapes gather. Palette: lavender, fresh green, flower pinks and yellows, a dark far bank, gold for the ki-rin. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A surreal, beautiful pastoral: rolling hills, flower fields, a small river. The sky is filled with enormous lavender clouds whose edges resolve into a screaming face. On the near bank a noble ki-rin (a golden horned celestial beast) stands guard over a few small childlike figures. On the far bank, dark shapes gather. Palette: lavender, fresh green, flower pinks and yellows, a dark far bank, gold for the ki-rin. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "source": "imagegen:exec-17fad804-7e93-40d9-86fd-00c4807016a2"
     },
     {
       "key": "abyss/layers/torremor.webp",
-      "status": "todo",
+      "status": "done",
       "kind": "layer",
       "size": [
         1600,
@@ -1370,11 +1395,12 @@
         "aurelia/portrait.webp",
         "abyss/hero.webp"
       ],
-      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. An endless sky with no ground. Across it stretches a boundless lattice of beams, poles, perches and ropes, like an aviary without walls. Hundreds of small winged demon silhouettes roost along them. One larger four-winged, eagle-headed figure perches at the highest point. Palette: dusty ochre sky, ink black lattice, pale gold light. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. An endless sky with no ground. Across it stretches a boundless lattice of beams, poles, perches and ropes, like an aviary without walls. Hundreds of small winged demon silhouettes roost along them. One larger four-winged, eagle-headed figure perches at the highest point. Palette: dusty ochre sky, ink black lattice, pale gold light. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "source": "imagegen:exec-bc848f96-399e-4610-82b0-3848f4aecb21"
     },
     {
       "key": "abyss/layers/shendilavri.webp",
-      "status": "todo",
+      "status": "done",
       "kind": "layer",
       "size": [
         1600,
@@ -1388,11 +1414,12 @@
         "aurelia/portrait.webp",
         "abyss/hero.webp"
       ],
-      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A paradise bay under an endless sunset: a white marble palace with hanging gardens above a rose-red sea. Everything is lovely. At the very bottom of the picture, half hidden by flowers, an iron door stands ajar on a stairway going down into darkness. Palette: rose red, sunset orange, marble white, garden green, one patch of ink black. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A paradise bay under an endless sunset: a white marble palace with hanging gardens above a rose-red sea. Everything is lovely. At the very bottom of the picture, half hidden by flowers, an iron door stands ajar on a stairway going down into darkness. Palette: rose red, sunset orange, marble white, garden green, one patch of ink black. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "source": "imagegen:exec-3ddc63e9-93c6-49c6-a433-8e3d4b182322"
     },
     {
       "key": "abyss/layers/endless-maze.webp",
-      "status": "todo",
+      "status": "done",
       "kind": "layer",
       "size": [
         1600,
@@ -1406,11 +1433,12 @@
         "aurelia/portrait.webp",
         "abyss/hero.webp"
       ],
-      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. Seen from above: a stone labyrinth extending to every edge of the picture. Lines of torches burn along the main corridors. At the center, a palace of ivory marble. In one corridor, a small horned minotaur silhouette with a glaive casts a long shadow. Palette: stone gray-brown, ink black corridors, torch gold, ivory center. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. Seen from above: a stone labyrinth extending to every edge of the picture. Lines of torches burn along the main corridors. At the center, a palace of ivory marble. In one corridor, a small horned minotaur silhouette with a glaive casts a long shadow. Palette: stone gray-brown, ink black corridors, torch gold, ivory center. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "source": "imagegen:exec-a1e0d5ea-e3b7-4a6f-8a4c-1c27305bf27a"
     },
     {
       "key": "abyss/layers/zionyn.webp",
-      "status": "todo",
+      "status": "done",
       "kind": "layer",
       "size": [
         1600,
@@ -1424,11 +1452,12 @@
         "aurelia/portrait.webp",
         "abyss/hero.webp"
       ],
-      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A world made only of shadows. Long shadows of towers, trees and creatures lie across a pale ground, but the things casting them are not there. The largest shadow is of a huge scorpion-like monster with three tails. Palette: pale gray-violet ground, ink black shadows, a little dull purple. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A world made only of shadows. Long shadows of towers, trees and creatures lie across a pale ground, but the things casting them are not there. The largest shadow is of a huge scorpion-like monster with three tails. Palette: pale gray-violet ground, ink black shadows, a little dull purple. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "source": "imagegen:exec-c6cb0431-bb22-4cc1-a77d-d7e7b4ec66ac"
     },
     {
       "key": "abyss/lords/baphomet.webp",
-      "status": "todo",
+      "status": "done",
       "kind": "portrait",
       "size": [
         1080,
@@ -1442,11 +1471,12 @@
         "aurelia/portrait.webp",
         "abyss/hero.webp"
       ],
-      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Baphomet: a towering minotaur demon with a bull's head, great curved horns and cloven hooves, holding a long heavy glaive in both hands. Behind him, the stone walls of a labyrinth lit by torches. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: black-brown fur, bronze and gold glaive, stone gray, torch orange. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Baphomet: a towering minotaur demon with a bull's head, great curved horns and cloven hooves, holding a long heavy glaive in both hands. Behind him, the stone walls of a labyrinth lit by torches. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: black-brown fur, bronze and gold glaive, stone gray, torch orange. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "source": "imagegen:exec-e603f3b9-e66d-47ab-b19c-394d5da3b837"
     },
     {
       "key": "abyss/emblems/baphomet.webp",
-      "status": "todo",
+      "status": "done",
       "kind": "emblem",
       "size": [
         800,
@@ -1460,11 +1490,12 @@
         "aurelia/portrait.webp"
       ],
       "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A single emblem centered on a plain deep lapis-blue background (#1b2a5a, not black) with a large pale gold circle behind it. Symmetrical, iconic, drawn like an enamel badge, lots of empty space. The emblem: a circular labyrinth drawn in dark red lines. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
-      "notes": "邪徽 15 张要成套：同样的深蓝底、同样大小的淡金圆、同样的线条粗细。"
+      "notes": "邪徽 15 张要成套：同样的深蓝底、同样大小的淡金圆、同样的线条粗细。",
+      "source": "imagegen:exec-b88bb4bb-878d-4d6c-94b1-acea7a3323ab"
     },
     {
       "key": "abyss/lords/dagon.webp",
-      "status": "todo",
+      "status": "done",
       "kind": "portrait",
       "size": [
         1080,
@@ -1478,11 +1509,12 @@
         "aurelia/portrait.webp",
         "abyss/hero.webp"
       ],
-      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Portrait of Dagon rising from black water: a colossal aquatic demon with the head of a deep-sea fish, thin translucent teeth, a glistening body and a mass of suckered tentacles below; the two longest tentacles end in five-clawed hands. Tiny bubbles and one small ship for scale. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: ink black, deep sea blue, pale teal highlights, two gold eyes. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Portrait of Dagon rising from black water: a colossal aquatic demon with the head of a deep-sea fish, thin translucent teeth, a glistening body and a mass of suckered tentacles below; the two longest tentacles end in five-clawed hands. Tiny bubbles and one small ship for scale. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: ink black, deep sea blue, pale teal highlights, two gold eyes. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "source": "imagegen:exec-19dea7ed-3317-4733-ac60-0573973f268e"
     },
     {
       "key": "abyss/emblems/dagon.webp",
-      "status": "todo",
+      "status": "done",
       "kind": "emblem",
       "size": [
         800,
@@ -1496,11 +1528,12 @@
         "aurelia/portrait.webp"
       ],
       "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A single emblem centered on a plain deep lapis-blue background (#1b2a5a, not black) with a large pale gold circle behind it. Symmetrical, iconic, drawn like an enamel badge, lots of empty space. The emblem: a round fanged mouth surrounded by six tentacles arranged in a spiral. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
-      "notes": "邪徽 15 张要成套：同样的深蓝底、同样大小的淡金圆、同样的线条粗细。"
+      "notes": "邪徽 15 张要成套：同样的深蓝底、同样大小的淡金圆、同样的线条粗细。",
+      "source": "imagegen:exec-877c5290-607a-40c3-b9bf-906d785ca1ec"
     },
     {
       "key": "abyss/lords/demogorgon.webp",
-      "status": "todo",
+      "status": "done",
       "kind": "portrait",
       "size": [
         1080,
@@ -1514,11 +1547,12 @@
         "aurelia/portrait.webp",
         "abyss/hero.webp"
       ],
-      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Demogorgon: an eighteen-foot reptilian demon with two mandrill-baboon heads on long necks (the left head sly and calm, the right head snarling and wild), two long tentacles in place of arms, clawed lizard legs and a forked tail. Behind him, two serpentine towers rise from a dark sea. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: deep jungle green and teal scales, blue-and-red mandrill faces, ink black, pale gold eyes. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Demogorgon: an eighteen-foot reptilian demon with two mandrill-baboon heads on long necks (the left head sly and calm, the right head snarling and wild), two long tentacles in place of arms, clawed lizard legs and a forked tail. Behind him, two serpentine towers rise from a dark sea. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: deep jungle green and teal scales, blue-and-red mandrill faces, ink black, pale gold eyes. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "source": "imagegen:exec-3b8476f9-8f56-47aa-8fd4-011470db8c38"
     },
     {
       "key": "abyss/emblems/demogorgon.webp",
-      "status": "todo",
+      "status": "done",
       "kind": "emblem",
       "size": [
         800,
@@ -1532,11 +1566,12 @@
         "aurelia/portrait.webp"
       ],
       "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A single emblem centered on a plain deep lapis-blue background (#1b2a5a, not black) with a large pale gold circle behind it. Symmetrical, iconic, drawn like an enamel badge, lots of empty space. The emblem: a forked reptilian tail curled into a symmetrical Y shape. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
-      "notes": "邪徽 15 张要成套：同样的深蓝底、同样大小的淡金圆、同样的线条粗细。"
+      "notes": "邪徽 15 张要成套：同样的深蓝底、同样大小的淡金圆、同样的线条粗细。",
+      "source": "imagegen:exec-7cfc6a04-e579-4d04-8cd4-5ed0493cc011"
     },
     {
       "key": "abyss/lords/fraz-urbluu.webp",
-      "status": "todo",
+      "status": "done",
       "kind": "portrait",
       "size": [
         1080,
@@ -1550,11 +1585,12 @@
         "aurelia/portrait.webp",
         "abyss/hero.webp"
       ],
-      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Fraz-Urb'luu: a huge gargoyle-like demon with bat wings, long pointed ears, a wide mouth of crooked fangs and a thick muscular tail. One hand is half closed as if gripping a staff that is not there. Behind him, a white dust plain under a black sky. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: slate blue-gray skin, chalk white ground, black sky, a hint of violet. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Fraz-Urb'luu: a huge gargoyle-like demon with bat wings, long pointed ears, a wide mouth of crooked fangs and a thick muscular tail. One hand is half closed as if gripping a staff that is not there. Behind him, a white dust plain under a black sky. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: slate blue-gray skin, chalk white ground, black sky, a hint of violet. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "source": "imagegen:exec-442737c8-96ad-4596-b292-ab5b46d4fb93"
     },
     {
       "key": "abyss/emblems/fraz-urbluu.webp",
-      "status": "todo",
+      "status": "done",
       "kind": "emblem",
       "size": [
         800,
@@ -1568,11 +1604,12 @@
         "aurelia/portrait.webp"
       ],
       "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A single emblem centered on a plain deep lapis-blue background (#1b2a5a, not black) with a large pale gold circle behind it. Symmetrical, iconic, drawn like an enamel badge, lots of empty space. The emblem: an ornate staff whose top is five bestial hands gripping a horned skull. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
-      "notes": "邪徽 15 张要成套：同样的深蓝底、同样大小的淡金圆、同样的线条粗细。"
+      "notes": "邪徽 15 张要成套：同样的深蓝底、同样大小的淡金圆、同样的线条粗细。",
+      "source": "imagegen:exec-ccd151d1-6d25-4e5a-b9ac-b0eb6ba3c958"
     },
     {
       "key": "abyss/lords/grazzt.webp",
-      "status": "todo",
+      "status": "done",
       "kind": "portrait",
       "size": [
         1080,
@@ -1586,11 +1623,12 @@
         "aurelia/portrait.webp",
         "abyss/hero.webp"
       ],
-      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Graz'zt: a nine-foot, strikingly handsome male demon with ebony-black skin, pointed ears, six small horns showing through sleek hair, and six fingers on each hand. He wears ornate mithral plate armor and a dark cloak, and rests a wavy-bladed greatsword point-down. A faint, knowing smile. Slender ivory towers behind. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: ebony black skin, silver armor, verdigris green eyes and sword glow, ivory towers. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Graz'zt: a nine-foot, strikingly handsome male demon with ebony-black skin, pointed ears, six small horns showing through sleek hair, and six fingers on each hand. He wears ornate mithral plate armor and a dark cloak, and rests a wavy-bladed greatsword point-down. A faint, knowing smile. Slender ivory towers behind. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: ebony black skin, silver armor, verdigris green eyes and sword glow, ivory towers. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "source": "imagegen:exec-8e28d748-90cb-4535-8651-fd9774f59b5a"
     },
     {
       "key": "abyss/emblems/grazzt.webp",
-      "status": "todo",
+      "status": "done",
       "kind": "emblem",
       "size": [
         800,
@@ -1604,11 +1642,12 @@
         "aurelia/portrait.webp"
       ],
       "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A single emblem centered on a plain deep lapis-blue background (#1b2a5a, not black) with a large pale gold circle behind it. Symmetrical, iconic, drawn like an enamel badge, lots of empty space. The emblem: a black open hand with six fingers, palm outward. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
-      "notes": "邪徽 15 张要成套：同样的深蓝底、同样大小的淡金圆、同样的线条粗细。"
+      "notes": "邪徽 15 张要成套：同样的深蓝底、同样大小的淡金圆、同样的线条粗细。",
+      "source": "imagegen:exec-f1766915-5fb0-4f01-95e8-37f7aff2edfc"
     },
     {
       "key": "abyss/lords/juiblex.webp",
-      "status": "todo",
+      "status": "done",
       "kind": "portrait",
       "size": [
         1080,
@@ -1622,11 +1661,12 @@
         "aurelia/portrait.webp",
         "abyss/hero.webp"
       ],
-      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Portrait of Juiblex: a nine-foot heap of living ooze rising like a wave, flowing bands of sickly green, cream yellow and rot brown, with many red eyes opening at random across its surface. Dripping cavern walls behind. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: sickly green, cream yellow, brown, small red eyes, ink black cavern. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Portrait of Juiblex: a nine-foot heap of living ooze rising like a wave, flowing bands of sickly green, cream yellow and rot brown, with many red eyes opening at random across its surface. Dripping cavern walls behind. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: sickly green, cream yellow, brown, small red eyes, ink black cavern. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "source": "imagegen:exec-e03a7101-ece0-4439-99d1-f4ddbb157f36"
     },
     {
       "key": "abyss/emblems/juiblex.webp",
-      "status": "todo",
+      "status": "done",
       "kind": "emblem",
       "size": [
         800,
@@ -1640,11 +1680,12 @@
         "aurelia/portrait.webp"
       ],
       "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A single emblem centered on a plain deep lapis-blue background (#1b2a5a, not black) with a large pale gold circle behind it. Symmetrical, iconic, drawn like an enamel badge, lots of empty space. The emblem: a single curling pseudopod dripping three drops of slime. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
-      "notes": "邪徽 15 张要成套：同样的深蓝底、同样大小的淡金圆、同样的线条粗细。"
+      "notes": "邪徽 15 张要成套：同样的深蓝底、同样大小的淡金圆、同样的线条粗细。",
+      "source": "imagegen:exec-eaa55871-ccc1-4020-9267-c43b311c3910"
     },
     {
       "key": "abyss/lords/kostchtchie.webp",
-      "status": "todo",
+      "status": "done",
       "kind": "portrait",
       "size": [
         1080,
@@ -1658,11 +1699,12 @@
         "aurelia/portrait.webp",
         "abyss/hero.webp"
       ],
-      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Kostchtchie: a deformed giant demon with short bandy legs, overlong arms, a bald head and yellowish skin, wearing hide armor and dragging an enormous frost-covered iron maul. A furious scowl. Blizzard and glacier behind. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: yellow-ochre skin, steel blue ice, ice white, ink black. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Kostchtchie: a deformed giant demon with short bandy legs, overlong arms, a bald head and yellowish skin, wearing hide armor and dragging an enormous frost-covered iron maul. A furious scowl. Blizzard and glacier behind. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: yellow-ochre skin, steel blue ice, ice white, ink black. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "source": "imagegen:exec-c45bd1ce-46af-4dba-8f85-493648d248e1"
     },
     {
       "key": "abyss/emblems/kostchtchie.webp",
-      "status": "todo",
+      "status": "done",
       "kind": "emblem",
       "size": [
         800,
@@ -1676,11 +1718,12 @@
         "aurelia/portrait.webp"
       ],
       "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A single emblem centered on a plain deep lapis-blue background (#1b2a5a, not black) with a large pale gold circle behind it. Symmetrical, iconic, drawn like an enamel badge, lots of empty space. The emblem: an iron hammer frozen inside a block of ice tinged with red. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
-      "notes": "邪徽 15 张要成套：同样的深蓝底、同样大小的淡金圆、同样的线条粗细。"
+      "notes": "邪徽 15 张要成套：同样的深蓝底、同样大小的淡金圆、同样的线条粗细。",
+      "source": "imagegen:exec-e69644d8-35c9-4e79-872c-ff961c7213c0"
     },
     {
       "key": "abyss/lords/lolth.webp",
-      "status": "todo",
+      "status": "done",
       "kind": "portrait",
       "size": [
         1080,
@@ -1694,11 +1737,12 @@
         "aurelia/portrait.webp",
         "abyss/hero.webp"
       ],
-      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Lolth in her drow form: a beautiful dark elf woman with obsidian skin and long white hair, wearing a flowing gown patterned like spider silk. Behind her shoulders spread the silhouettes of eight great spider legs. A vast web in a violet void behind her. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: obsidian black skin, white hair, deep violet, silver web, oxblood accents. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Lolth in her drow form: a beautiful dark elf woman with obsidian skin and long white hair, wearing a flowing gown patterned like spider silk. Behind her shoulders spread the silhouettes of eight great spider legs. A vast web in a violet void behind her. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: obsidian black skin, white hair, deep violet, silver web, oxblood accents. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "source": "imagegen:exec-bf2b7a7e-6b81-4c3e-9197-f97e940e12af"
     },
     {
       "key": "abyss/emblems/lolth.webp",
-      "status": "todo",
+      "status": "done",
       "kind": "emblem",
       "size": [
         800,
@@ -1712,11 +1756,12 @@
         "aurelia/portrait.webp"
       ],
       "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A single emblem centered on a plain deep lapis-blue background (#1b2a5a, not black) with a large pale gold circle behind it. Symmetrical, iconic, drawn like an enamel badge, lots of empty space. The emblem: a black spider seen from above with a single red mark on its back. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
-      "notes": "邪徽 15 张要成套：同样的深蓝底、同样大小的淡金圆、同样的线条粗细。"
+      "notes": "邪徽 15 张要成套：同样的深蓝底、同样大小的淡金圆、同样的线条粗细。",
+      "source": "imagegen:exec-54f62525-ab3d-4f1a-9ab6-cc6c32751713"
     },
     {
       "key": "abyss/lords/malcanthet.webp",
-      "status": "todo",
+      "status": "done",
       "kind": "portrait",
       "size": [
         1080,
@@ -1730,11 +1775,12 @@
         "aurelia/portrait.webp",
         "abyss/hero.webp"
       ],
-      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Malcanthet, queen of the succubi: a tall, regal woman with curved horns, large bat wings and a long tail ending in a barb. She wears an elegant high-collared gown that covers her fully, and holds a coiled adamantine whip. Calm, amused expression. A sunset bay and marble terraces behind. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: rose red and sunset orange sky, wine-dark gown, pale gold jewelry, ink black wings. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Malcanthet, queen of the succubi: a tall, regal woman with curved horns, large bat wings and a long tail ending in a barb. She wears an elegant high-collared gown that covers her fully, and holds a coiled adamantine whip. Calm, amused expression. A sunset bay and marble terraces behind. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: rose red and sunset orange sky, wine-dark gown, pale gold jewelry, ink black wings. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "source": "imagegen:exec-9d62c399-9e08-41d9-9c06-a04c70c69107"
     },
     {
       "key": "abyss/emblems/malcanthet.webp",
-      "status": "todo",
+      "status": "done",
       "kind": "emblem",
       "size": [
         800,
@@ -1748,11 +1794,12 @@
         "aurelia/portrait.webp"
       ],
       "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A single emblem centered on a plain deep lapis-blue background (#1b2a5a, not black) with a large pale gold circle behind it. Symmetrical, iconic, drawn like an enamel badge, lots of empty space. The emblem: a pair of red lips pierced vertically by an iron spike with one red drop at its tip. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
-      "notes": "邪徽 15 张要成套：同样的深蓝底、同样大小的淡金圆、同样的线条粗细。"
+      "notes": "邪徽 15 张要成套：同样的深蓝底、同样大小的淡金圆、同样的线条粗细。",
+      "source": "imagegen:exec-d7582dd4-3c35-4bae-b00e-3df796ccb2d8"
     },
     {
       "key": "abyss/lords/obox-ob.webp",
-      "status": "todo",
+      "status": "done",
       "kind": "portrait",
       "size": [
         1080,
@@ -1766,11 +1813,12 @@
         "aurelia/portrait.webp",
         "abyss/hero.webp"
       ],
-      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Portrait of Obox-ob: a huge vermin demon with a scorpion-like body and too many spider legs. Where the face should be, three thick stinger tails writhe; where the tail should be, a thick neck holds a face with a misplaced mouth and three pairs of red eyes. A long spiral red tongue extends from its belly. Shown mostly in silhouette with selective detail. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: ink black carapace, dull purple, three pairs of red eyes, sickly yellow venom drops. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Portrait of Obox-ob: a huge vermin demon with a scorpion-like body and too many spider legs. Where the face should be, three thick stinger tails writhe; where the tail should be, a thick neck holds a face with a misplaced mouth and three pairs of red eyes. A long spiral red tongue extends from its belly. Shown mostly in silhouette with selective detail. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: ink black carapace, dull purple, three pairs of red eyes, sickly yellow venom drops. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "source": "imagegen:exec-f21f6a8c-fd9a-482f-a1e2-85ff2e46fff3"
     },
     {
       "key": "abyss/emblems/obox-ob.webp",
-      "status": "todo",
+      "status": "done",
       "kind": "emblem",
       "size": [
         800,
@@ -1784,11 +1832,12 @@
         "aurelia/portrait.webp"
       ],
       "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A single emblem centered on a plain deep lapis-blue background (#1b2a5a, not black) with a large pale gold circle behind it. Symmetrical, iconic, drawn like an enamel badge, lots of empty space. The emblem: a scorpion hanging by its tail, the tail threaded through the eye socket of a human skull. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
-      "notes": "邪徽 15 张要成套：同样的深蓝底、同样大小的淡金圆、同样的线条粗细。"
+      "notes": "邪徽 15 张要成套：同样的深蓝底、同样大小的淡金圆、同样的线条粗细。",
+      "source": "imagegen:exec-58e1076b-4d8d-452f-8456-8b3cbb3cb157"
     },
     {
       "key": "abyss/lords/orcus.webp",
-      "status": "todo",
+      "status": "done",
       "kind": "portrait",
       "size": [
         1080,
@@ -1802,11 +1851,12 @@
         "aurelia/portrait.webp",
         "abyss/hero.webp"
       ],
-      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Orcus: a fifteen-foot bloated, powerfully built demon with a ram's head and curling horns, bat wings, goat legs with cloven hooves and a barbed tail. He holds a black rod topped with a human skull. Behind him a huge pale moon over a frozen plain. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: ash gray and oxblood, bone ivory horns, ink black rod, moon white. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Orcus: a fifteen-foot bloated, powerfully built demon with a ram's head and curling horns, bat wings, goat legs with cloven hooves and a barbed tail. He holds a black rod topped with a human skull. Behind him a huge pale moon over a frozen plain. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: ash gray and oxblood, bone ivory horns, ink black rod, moon white. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "source": "imagegen:exec-2fdc2d97-25e1-42fd-9766-a06a9da8fcaa"
     },
     {
       "key": "abyss/emblems/orcus.webp",
-      "status": "todo",
+      "status": "done",
       "kind": "emblem",
       "size": [
         800,
@@ -1820,11 +1870,12 @@
         "aurelia/portrait.webp"
       ],
       "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A single emblem centered on a plain deep lapis-blue background (#1b2a5a, not black) with a large pale gold circle behind it. Symmetrical, iconic, drawn like an enamel badge, lots of empty space. The emblem: a black mace whose head is a human skull, upright. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
-      "notes": "邪徽 15 张要成套：同样的深蓝底、同样大小的淡金圆、同样的线条粗细。"
+      "notes": "邪徽 15 张要成套：同样的深蓝底、同样大小的淡金圆、同样的线条粗细。",
+      "source": "imagegen:exec-7bc92656-4c20-4108-98d2-52fbf3e4c2ff"
     },
     {
       "key": "abyss/lords/pale-night.webp",
-      "status": "todo",
+      "status": "done",
       "kind": "portrait",
       "size": [
         1080,
@@ -1838,11 +1889,12 @@
         "aurelia/portrait.webp",
         "abyss/hero.webp"
       ],
-      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Portrait of Pale Night: the outline of a slender woman entirely covered by a billowing white burial shroud that moves without wind; no face visible. She floats before a castle of bone. One corner of the shroud is lifting, showing only blackness beneath. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: shroud white, pale lavender shadows, bone ivory, deep lapis night. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Portrait of Pale Night: the outline of a slender woman entirely covered by a billowing white burial shroud that moves without wind; no face visible. She floats before a castle of bone. One corner of the shroud is lifting, showing only blackness beneath. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: shroud white, pale lavender shadows, bone ivory, deep lapis night. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "source": "imagegen:exec-e86bf44e-fd64-4c5a-bd1a-2739a00e1541"
     },
     {
       "key": "abyss/emblems/pale-night.webp",
-      "status": "todo",
+      "status": "done",
       "kind": "emblem",
       "size": [
         800,
@@ -1856,11 +1908,12 @@
         "aurelia/portrait.webp"
       ],
       "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A single emblem centered on a plain deep lapis-blue background (#1b2a5a, not black) with a large pale gold circle behind it. Symmetrical, iconic, drawn like an enamel badge, lots of empty space. The emblem: a white veil drifting among small stars. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
-      "notes": "邪徽 15 张要成套：同样的深蓝底、同样大小的淡金圆、同样的线条粗细。"
+      "notes": "邪徽 15 张要成套：同样的深蓝底、同样大小的淡金圆、同样的线条粗细。",
+      "source": "imagegen:exec-0db6e97d-0c28-4bcb-9f8b-d25b2e7b753b"
     },
     {
       "key": "abyss/lords/pazuzu.webp",
-      "status": "todo",
+      "status": "done",
       "kind": "portrait",
       "size": [
         1080,
@@ -1874,11 +1927,12 @@
         "aurelia/portrait.webp",
         "abyss/hero.webp"
       ],
-      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Pazuzu: a tall, well-built male figure with a handsome head that blends man and eagle, a hooked beak full of sharp teeth, two pairs of glossy feathered wings and taloned bird feet. He holds a greatsword loosely and extends his free hand in a helpful, inviting gesture. A huge red sun behind. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: oxblood red sun, bronze-gold feathers with an oily sheen, ink black, ember orange. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Pazuzu: a tall, well-built male figure with a handsome head that blends man and eagle, a hooked beak full of sharp teeth, two pairs of glossy feathered wings and taloned bird feet. He holds a greatsword loosely and extends his free hand in a helpful, inviting gesture. A huge red sun behind. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: oxblood red sun, bronze-gold feathers with an oily sheen, ink black, ember orange. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "source": "imagegen:exec-d518b948-2131-421d-9a42-3aad0c29c842"
     },
     {
       "key": "abyss/emblems/pazuzu.webp",
-      "status": "todo",
+      "status": "done",
       "kind": "emblem",
       "size": [
         800,
@@ -1892,11 +1946,12 @@
         "aurelia/portrait.webp"
       ],
       "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A single emblem centered on a plain deep lapis-blue background (#1b2a5a, not black) with a large pale gold circle behind it. Symmetrical, iconic, drawn like an enamel badge, lots of empty space. The emblem: a twisted bird's talon with three hooked claws. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
-      "notes": "邪徽 15 张要成套：同样的深蓝底、同样大小的淡金圆、同样的线条粗细。"
+      "notes": "邪徽 15 张要成套：同样的深蓝底、同样大小的淡金圆、同样的线条粗细。",
+      "source": "imagegen:exec-37508d83-4dbc-4180-8a4c-41428befae9e"
     },
     {
       "key": "abyss/lords/yeenoghu.webp",
-      "status": "todo",
+      "status": "done",
       "kind": "portrait",
       "size": [
         1080,
@@ -1910,11 +1965,12 @@
         "aurelia/portrait.webp",
         "abyss/hero.webp"
       ],
-      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Yeenoghu: a twelve-foot gaunt gnoll-like demon with a hyena's head, amber eyes and patchy yellow fur, wearing scale armor and holding a flail with three spiked heads on chains. Dun savanna and a low red sun behind. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: dun yellow fur, rust-brown armor, blood red sun, ink black flail. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Yeenoghu: a twelve-foot gaunt gnoll-like demon with a hyena's head, amber eyes and patchy yellow fur, wearing scale armor and holding a flail with three spiked heads on chains. Dun savanna and a low red sun behind. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: dun yellow fur, rust-brown armor, blood red sun, ink black flail. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "source": "imagegen:exec-81a9bbe5-595f-46c5-a3db-7abd9369ce68"
     },
     {
       "key": "abyss/emblems/yeenoghu.webp",
-      "status": "todo",
+      "status": "done",
       "kind": "emblem",
       "size": [
         800,
@@ -1928,11 +1984,12 @@
         "aurelia/portrait.webp"
       ],
       "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A single emblem centered on a plain deep lapis-blue background (#1b2a5a, not black) with a large pale gold circle behind it. Symmetrical, iconic, drawn like an enamel badge, lots of empty space. The emblem: a flail with three spiked heads on three chains. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
-      "notes": "邪徽 15 张要成套：同样的深蓝底、同样大小的淡金圆、同样的线条粗细。"
+      "notes": "邪徽 15 张要成套：同样的深蓝底、同样大小的淡金圆、同样的线条粗细。",
+      "source": "imagegen:exec-29fd87bd-231e-4972-a6ea-ee7666abab2e"
     },
     {
       "key": "abyss/lords/zuggtmoy.webp",
-      "status": "todo",
+      "status": "done",
       "kind": "portrait",
       "size": [
         1080,
@@ -1946,11 +2003,12 @@
         "aurelia/portrait.webp",
         "abyss/hero.webp"
       ],
-      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Zuggtmoy: a figure like an unfinished statue of a woman made of layered mushroom caps and curling fungal threads, four fibrous horns rising from her brow, long claws, and a lower body of thick whip-like pseudopods. Her surface is patterned with swirls of gray, blue, violet and black. A forest of giant mushrooms behind. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: mushroom cream and mustard, gray-blue and violet swirls, moss green, ink black. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Zuggtmoy: a figure like an unfinished statue of a woman made of layered mushroom caps and curling fungal threads, four fibrous horns rising from her brow, long claws, and a lower body of thick whip-like pseudopods. Her surface is patterned with swirls of gray, blue, violet and black. A forest of giant mushrooms behind. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: mushroom cream and mustard, gray-blue and violet swirls, moss green, ink black. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "source": "imagegen:exec-a73d4a6f-13bf-443d-8649-75d67396a5ec"
     },
     {
       "key": "abyss/emblems/zuggtmoy.webp",
-      "status": "todo",
+      "status": "done",
       "kind": "emblem",
       "size": [
         800,
@@ -1964,7 +2022,8 @@
         "aurelia/portrait.webp"
       ],
       "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A single emblem centered on a plain deep lapis-blue background (#1b2a5a, not black) with a large pale gold circle behind it. Symmetrical, iconic, drawn like an enamel badge, lots of empty space. The emblem: a perfect human skull with a large mushroom growing out of the top. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
-      "notes": "邪徽 15 张要成套：同样的深蓝底、同样大小的淡金圆、同样的线条粗细。"
+      "notes": "邪徽 15 张要成套：同样的深蓝底、同样大小的淡金圆、同样的线条粗细。",
+      "source": "imagegen:exec-fd6efbbe-6d69-4ed8-9ee3-e447b2e9d9a4"
     }
   ]
 }
