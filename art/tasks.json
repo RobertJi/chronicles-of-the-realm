@@ -107,7 +107,7 @@
     },
     {
       "key": "aurelia/lore/holy-symbol.webp",
-      "status": "redo",
+      "status": "done",
       "kind": "lore",
       "size": [
         800,
@@ -121,12 +121,12 @@
         "aurelia/portrait.webp"
       ],
       "prompt": "Match the reference's art style: clean Art Nouveau illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture. A single holy symbol emblem centered on a plain deep lapis-blue background (#1b2a5a, not black) with a large pale gold circle behind it: a tilted silver crescent moon shaped like a longbow, its string drawn with an emerald-green arrow; the arrow's fletching is three small angelic feathers in white and gold; a small eight-pointed silver star floats just ahead of the arrowhead. Delicate leaf filigree along the crescent. Symmetrical, iconic, lots of empty space. No text, no letters, no border frame, no watermark.",
-      "source": "chatcut:bf30426784",
+      "source": "imagegen:exec-64d93f22-080a-4093-ba53-e740194214a3",
       "notes": "现有图底色偏黑，应为深蓝底加淡金圆。先上传现有图，再重画替换。"
     },
     {
       "key": "aurelia/lore/sentinels.webp",
-      "status": "redo",
+      "status": "done",
       "kind": "lore",
       "size": [
         1600,
@@ -140,7 +140,7 @@
         "aurelia/portrait.webp"
       ],
       "prompt": "Match the reference's art style only (do not copy the woman): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, palette of deep forest green, dusk blue, muted gold and ivory. Wide scene: six elven and half-elven rangers, a mix of men and women with varied hair colors (black, silver, brown, blond), all wearing dark green hoods pulled up, small silver star-and-arrow brooches, standing in a row on curving tree branches at dusk and drawing longbows in unison toward the right. A grey-bearded half-elf leader at the front; a large white-and-gold celestial eagle perches beside him. Big pale-gold moon behind, clean stars. No copper-haired woman. No gore, no text, no border frame, no watermark.",
-      "source": "chatcut:60013366e3",
+      "source": "imagegen:exec-0aa9d0a7-596e-4b65-b8fd-7a61c0354811",
       "notes": "现有图里队员都长得像艾瑞莉娅本人（铜红长发）。重画时队员要男女混合、发色各异，且都戴兜帽；她本人不出现。"
     },
     {
@@ -230,7 +230,7 @@
     },
     {
       "key": "aurelia/items/leaf-mithral-armor.webp",
-      "status": "redo",
+      "status": "done",
       "kind": "item",
       "size": [
         800,
@@ -244,7 +244,7 @@
         "aurelia/portrait.webp"
       ],
       "prompt": "Match the reference's art style exactly: clean Art Nouveau illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, palette of deep lapis, silver, sage green, muted gold. Object illustration, no people: the leaf-patterned silver elven armor from the reference displayed on an invisible stand, front view: overlapping silver leaf-shaped plates over a sage-green fitted tunic, plus a matching pair of slim silver bracers with leaf engravings placed in front of it. Plain deep lapis-blue background (#1b2a5a, not black) with a large pale gold circle behind. Elegant, clean, lots of empty space. No text, no border frame, no watermark.",
-      "source": "chatcut:6b90d9e6f1",
+      "source": "imagegen:exec-d1c5e37a-bfa0-4a63-b9fc-3ab36e497202",
       "notes": "现有图底色偏黑，应为深蓝底加淡金圆。"
     },
     {
@@ -844,7 +844,7 @@
     },
     {
       "key": "aurelia/events/5-3.webp",
-      "status": "redo",
+      "status": "done",
       "kind": "event",
       "size": [
         1200,
@@ -858,7 +858,7 @@
         "aurelia/portrait.webp"
       ],
       "prompt": "Match the reference's art style only (do not copy the woman): clean Art Nouveau illustration, smooth outlines, flat colors with subtle gradients, minimal texture, palette of night blue, white blossom, silver, warm gold. Scene: night in a forest valley. A giant silver tree with a long glowing split down its trunk is covered for the first time in full white blossoms, petals drifting with tiny star sparkles. A simple pale wooden bow hangs from its lowest branch. A clearly elderly wood elf woman with copper-brown hair mostly turned white, a lined gentle face, in a nightgown and woollen shawl, has just stepped out of her treehouse door, one hand over her mouth in wonder. Tender, miraculous. No text, no border frame, no watermark.",
-      "source": "chatcut:0a6735236e",
+      "source": "imagegen:exec-35a6194c-aecb-4e44-8923-d125a64b9b6f",
       "notes": "现有图里的母亲看起来和艾瑞莉娅一样年轻。母亲菲妮亚此时已年迈：铜棕发间大片白发、面容有皱纹。"
     },
     {
