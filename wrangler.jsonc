@@ -7,5 +7,7 @@
     "directory": "./dist",
     // 找不到页面时返回 dist/404.html
     "not_found_handling": "404-page"
-  }
+  },
+  // 自定义域名：部署时自动创建 DNS 记录和证书
+  "routes": [{ "pattern": "chronicles.robertji.com", "custom_domain": true }]
 }

@@ -74,7 +74,7 @@ characters: [aurelia]     # 关联人物，填人物文件名
 
 之后每次 `git push` 都会自动更新网站，也可以在 GitHub 的 Actions 页面手动运行。
 
-首次发布后，网址是 `https://chronicles-of-the-realm.<你的子域>.workers.dev`。`workers.dev` 在国内通常打不开，建议在 Cloudflare 后台给这个 Worker 绑定自己的域名，再把 `astro.config.mjs` 里的 `site` 改成这个域名。
+网站地址是 `https://chronicles.robertji.com`，在 `wrangler.jsonc` 的 `routes` 里配置，部署时 Cloudflare 会自动创建 DNS 记录和 HTTPS 证书。要换域名，同时改 `wrangler.jsonc` 和 `astro.config.mjs` 里的 `site`。
 
 ## 字体
 
