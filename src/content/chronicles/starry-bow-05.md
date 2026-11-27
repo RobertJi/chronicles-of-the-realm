@@ -5,7 +5,8 @@ chapter: 第五章
 summary: 她在阿梵多的世界之树上醒来，成为席尔德林最年轻的准神，然后回到了出生的山谷。
 period: 1372 DR 隆冬至今 · 阿梵多 · 坠星谷
 order: 5
-cover: ../../assets/aurelia/canopy.jpg
+cover: aurelia/lore/realm.webp
+coverShape: wide
 coverCaption: 星陨梢头：阿梵多山脊上的太初白银巨树。
 characters: [aurelia]
 ---

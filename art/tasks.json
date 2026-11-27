@@ -1,0 +1,916 @@
+{
+  "$comment": "国度编年史 · 美术任务清单。网站只按 key 引用图片；图片放在 Cloudflare R2，不进 git 仓库。规则见 art/README.md。",
+  "assetsBase": "https://chronicles-assets.robertji.com",
+  "bucket": "chronicles-assets",
+  "style": "A · 新艺术海报（Art Nouveau）",
+  "styleReference": "aurelia/portrait.webp",
+  "tasks": [
+    {
+      "key": "aurelia/portrait.webp",
+      "status": "done",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "人物卡主立绘；首页与人物列表；第 V 阶段",
+      "brief": "升神后的艾瑞莉娅：铜红侧辫夹星光银丝、翠绿眼、叶纹银甲、星空内衬深蓝斗篷、白色新月长弓，背后金色圆月与枝条",
+      "source": "chatcut:dfcf34a8e2",
+      "notes": "全部美术的画风与人物外形基准图"
+    },
+    {
+      "key": "aurelia/phase-1.webp",
+      "status": "done",
+      "kind": "phase",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "人物卡 · 阶段 I「林梢之女」；编年史第一章封面",
+      "brief": "刚成年的她：单条朴素铜辫、亚麻衣，在裂星古树下为银枝弓上弦，金色晨光",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "source": "chatcut:d1adbbb467"
+    },
+    {
+      "key": "aurelia/phase-2.webp",
+      "status": "done",
+      "kind": "phase",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "人物卡 · 阶段 II「灰烬之弦」；编年史第二章封面",
+      "brief": "束发、绿斗篷、皮甲、紫杉弓，身后哨站燃烧，暗处有紫色眼睛",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "source": "chatcut:9c5a0433ed"
+    },
+    {
+      "key": "aurelia/phase-3.webp",
+      "status": "done",
+      "kind": "phase",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "人物卡 · 阶段 III「星辉箭术」；编年史第三章封面",
+      "brief": "辫中两缕银丝、绿银鳞甲、白色新月弓，箭带蓝色符文星光，身后白发月精灵导师",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "source": "chatcut:5d86124dfe"
+    },
+    {
+      "key": "aurelia/phase-4.webp",
+      "status": "done",
+      "kind": "phase",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "人物卡 · 阶段 IV「暮风之战」；编年史第四章封面",
+      "brief": "满头星光银丝，向天空裂隙射出燃烧之箭，身后金色光翼",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "source": "chatcut:134067e190"
+    },
+    {
+      "key": "aurelia/lore/realm.webp",
+      "status": "done",
+      "kind": "lore",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "人物卡正文「神域」；编年史第五章封面",
+      "brief": "星陨梢头：山脊上的白银世界之树，树冠托着十二座月光石露台，七道金色极光",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "source": "chatcut:2a5ec905f4"
+    },
+    {
+      "key": "aurelia/lore/holy-symbol.webp",
+      "status": "redo",
+      "kind": "lore",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "人物卡正文「圣徽」",
+      "brief": "圣徽：倾斜的银色新月长弓，翠绿箭矢，白金天使羽，箭前八芒银星",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style: clean Art Nouveau illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture. A single holy symbol emblem centered on a plain deep lapis-blue background (#1b2a5a, not black) with a large pale gold circle behind it: a tilted silver crescent moon shaped like a longbow, its string drawn with an emerald-green arrow; the arrow's fletching is three small angelic feathers in white and gold; a small eight-pointed silver star floats just ahead of the arrowhead. Delicate leaf filigree along the crescent. Symmetrical, iconic, lots of empty space. No text, no letters, no border frame, no watermark.",
+      "source": "chatcut:bf30426784",
+      "notes": "现有图底色偏黑，应为深蓝底加淡金圆。先上传现有图，再重画替换。"
+    },
+    {
+      "key": "aurelia/lore/sentinels.webp",
+      "status": "redo",
+      "kind": "lore",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "人物卡正文「星羽哨卫」",
+      "brief": "星羽哨卫：黄昏林间枝头的一排兜帽游侠同时引弓，队长身旁停着天界巨鹰",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, palette of deep forest green, dusk blue, muted gold and ivory. Wide scene: six elven and half-elven rangers, a mix of men and women with varied hair colors (black, silver, brown, blond), all wearing dark green hoods pulled up, small silver star-and-arrow brooches, standing in a row on curving tree branches at dusk and drawing longbows in unison toward the right. A grey-bearded half-elf leader at the front; a large white-and-gold celestial eagle perches beside him. Big pale-gold moon behind, clean stars. No copper-haired woman. No gore, no text, no border frame, no watermark.",
+      "source": "chatcut:60013366e3",
+      "notes": "现有图里队员都长得像艾瑞莉娅本人（铜红长发）。重画时队员要男女混合、发色各异，且都戴兜帽；她本人不出现。"
+    },
+    {
+      "key": "aurelia/items/silver-branch-bow.webp",
+      "status": "done",
+      "kind": "item",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "人物卡 · 阶段 I 装备图鉴「银枝长弓」",
+      "brief": "天然弯曲的银白树枝削成的长弓，弓梢留着两片银叶；深蓝底，背后淡金圆",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "source": "chatcut:7682bf834d"
+    },
+    {
+      "key": "aurelia/items/feather-earring.webp",
+      "status": "done",
+      "kind": "item",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "人物卡 · 阶段 I 装备图鉴「银羽耳饰」",
+      "brief": "一枚银羽形耳饰；深蓝底，背后淡金圆",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "source": "chatcut:6f00657b72"
+    },
+    {
+      "key": "aurelia/items/yew-composite-bow.webp",
+      "status": "done",
+      "kind": "item",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "人物卡 · 阶段 II 装备图鉴「+1 紫杉复合长弓」",
+      "brief": "深红棕紫杉复合弓，弓臂一道淡蓝符文，旁边三支灰羽箭；深蓝底，背后淡金圆",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "source": "chatcut:858f1b01c2"
+    },
+    {
+      "key": "aurelia/items/mithral-chain-shirt.webp",
+      "status": "done",
+      "kind": "item",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "人物卡 · 阶段 II 装备图鉴「+1 秘银链衫」",
+      "brief": "秘银链衫，叶形银扣；深蓝底，背后淡金圆",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "source": "chatcut:ce58268fef"
+    },
+    {
+      "key": "aurelia/items/full-moon-bow-1.webp",
+      "status": "done",
+      "kind": "item",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "人物卡 · 阶段 III 装备图鉴「满弦之月 · 初锻」",
+      "brief": "白秘银与黑星陨铁叠锻的新月形长弓，素净无光；深蓝底，背后淡金圆",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "source": "chatcut:5dbc56894e"
+    },
+    {
+      "key": "aurelia/items/leaf-mithral-armor.webp",
+      "status": "redo",
+      "kind": "item",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "人物卡 · 阶段 III 装备图鉴「叶纹秘银甲」",
+      "brief": "叶纹银甲与一对叶纹护腕；深蓝底，背后淡金圆",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style exactly: clean Art Nouveau illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, palette of deep lapis, silver, sage green, muted gold. Object illustration, no people: the leaf-patterned silver elven armor from the reference displayed on an invisible stand, front view: overlapping silver leaf-shaped plates over a sage-green fitted tunic, plus a matching pair of slim silver bracers with leaf engravings placed in front of it. Plain deep lapis-blue background (#1b2a5a, not black) with a large pale gold circle behind. Elegant, clean, lots of empty space. No text, no border frame, no watermark.",
+      "source": "chatcut:6b90d9e6f1",
+      "notes": "现有图底色偏黑，应为深蓝底加淡金圆。"
+    },
+    {
+      "key": "aurelia/items/pale-blue-bowstring.webp",
+      "status": "done",
+      "kind": "item",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "人物卡 · 阶段 III 装备图鉴「伊萨尼尔的淡蓝弓弦」",
+      "brief": "盘起的淡蓝发光弓弦放在灰布上；深蓝底，背后淡金圆",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "source": "chatcut:836b0326f1"
+    },
+    {
+      "key": "aurelia/items/full-moon-bow-2.webp",
+      "status": "done",
+      "kind": "item",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "人物卡 · 阶段 IV 装备图鉴「满弦之月 · 重铸」",
+      "brief": "加厚的新月弓，弓臂嵌金色圣文，背后金色光翼；深蓝底，背后淡金圆",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "source": "chatcut:7f63a794b4"
+    },
+    {
+      "key": "aurelia/items/duskbough-amulet.webp",
+      "status": "done",
+      "kind": "item",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "人物卡 · 阶段 IV 装备图鉴「暮枝护符」",
+      "brief": "银枝护符，一端石榴石一端蓝晶；深蓝底，背后淡金圆",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "source": "chatcut:a179eb140c"
+    },
+    {
+      "key": "aurelia/items/full-moon-bow-3.webp",
+      "status": "done",
+      "kind": "item",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "人物卡 · 阶段 V 装备图鉴「满弦之月 · 星穹」",
+      "brief": "半透明如月光的新月弓，暗纹里有星光，中央悬八芒星；深蓝底，背后淡金圆",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "source": "chatcut:7bac26cb25"
+    },
+    {
+      "key": "aurelia/items/silver-feather-quiver.webp",
+      "status": "done",
+      "kind": "item",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "人物卡 · 阶段 V 装备图鉴「银羽箭袋」",
+      "brief": "深蓝皮箭袋，白金羽箭，羽毛飘起化为星点；深蓝底，背后淡金圆",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "source": "chatcut:12a09fb149"
+    },
+    {
+      "key": "aurelia/items/starry-cloak.webp",
+      "status": "done",
+      "kind": "item",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "人物卡 · 阶段 V 装备图鉴「星空抗力斗篷 +5」",
+      "brief": "展开的深蓝斗篷，内衬是夜空；深蓝底，背后淡金圆",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "source": "chatcut:09a3d7f10f"
+    },
+    {
+      "key": "aurelia/events/1-1.webp",
+      "status": "done",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "人物卡 · 阶段 I 年表「1102 DR 流星雨之夜」",
+      "brief": "她出生那夜，坠星谷上空落了一整夜的流星雨。谷里的老人说，三千年前劈开古树的那颗星，就是在这样的夜里落下来的。弓匠菲妮亚给……",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "source": "chatcut:3b9c16fdae"
+    },
+    {
+      "key": "aurelia/events/1-2.webp",
+      "status": "done",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "人物卡 · 阶段 I 年表「1120—1160 DR 弓匠的屋檐」",
+      "brief": "她在母亲的作坊里长大，先学会分辨弓料，后学会拉弓。紫杉要在背阴的崖壁上晾三年，银枝弓料，一个弓匠一辈子可能只遇见一次。兄……",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "source": "chatcut:1276600876"
+    },
+    {
+      "key": "aurelia/events/1-3.webp",
+      "status": "done",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "人物卡 · 阶段 I 年表「1171 DR 冬 冰河上的兽人」",
+      "brief": "尼瑟山脉的兽人部落顺着封冻的冰河南下，烧了谷口两座猎人小屋。她和别的孩子被送进裂星古树的树洞里，从缝隙里看着弓手们站在树……",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "source": "chatcut:52c56f10fe"
+    },
+    {
+      "key": "aurelia/events/1-4.webp",
+      "status": "done",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "人物卡 · 阶段 I 年表「1180—1210 DR 林梢上的夜」",
+      "brief": "她开始一个人在古树的树冠上过夜，听风从崖壁上撞回来，再折向谷心。她能分辨春风和秋风撞墙的声音，知道哪一阵会把落叶带向哪里……",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "source": "chatcut:0d795de0a1"
+    },
+    {
+      "key": "aurelia/events/1-5.webp",
+      "status": "done",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "人物卡 · 阶段 I 年表「1212 DR 春 第七片叶子」",
+      "brief": "成年礼上，她让六片叶子从眼前落过，等到第七片落下、风正好从崖壁折回时才松弦。箭朝叶子左边两尺的空处飞去，风把叶子推进了箭……",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "source": "chatcut:caf3bbd33c"
+    },
+    {
+      "key": "aurelia/events/1-6.webp",
+      "status": "done",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "人物卡 · 阶段 I 年表「1213 DR 离开山谷」",
+      "brief": "她用那根银枝削了整个春天的弓，上弦那天对弓说了一句「我会回来」。夏天，她背着银枝弓，跟凯林北上去了银栖哨站。菲妮亚送到谷……",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "source": "chatcut:a62c17a4b7"
+    },
+    {
+      "key": "aurelia/events/2-1.webp",
+      "status": "done",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "人物卡 · 阶段 II 年表「1213—1240 DR 银栖哨站」",
+      "brief": "哨站建在三株巨橡上，平台之间靠藤桥相连，往北几十里就是通往幽暗地域的一道旧裂口。她跟着凯林巡逻了二十八年，学会了从苔藓倒……",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "source": "chatcut:ca1c01d846"
+    },
+    {
+      "key": "aurelia/events/2-2.webp",
+      "status": "done",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "人物卡 · 阶段 II 年表「1241 DR 秋 灰烬之夜」",
+      "brief": "那晚没有月亮。维林萨家族的女祭司伊尔丝瑞带队夜袭，先在上风口放了睡眠毒，那是给哨站里的人类信使和半精灵孩子准备的。藤桥一……",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "source": "chatcut:23af6deca4"
+    },
+    {
+      "key": "aurelia/events/2-3.webp",
+      "status": "done",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "人物卡 · 阶段 II 年表「1242—1243 DR 盾墙与夜战」",
+      "brief": "她没有回坠星谷，留在了重建的哨站，跟一位叫赫伦的月精灵老兵学盾墙和夜战。赫伦年轻时在常青之城守过城墙，教她怎么在黑暗里靠……",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "source": "chatcut:ed94a94b5c"
+    },
+    {
+      "key": "aurelia/events/2-4.webp",
+      "status": "done",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "人物卡 · 阶段 II 年表「1250—1259 DR 七日潜伏」",
+      "brief": "她学会了在幽暗地域的出口一动不动地蹲七天七夜，等卓尔巡逻队换岗。她能从卓尔靴底沾的苔藓分辨他们来自哪个家族：维林萨家族的……",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "source": "chatcut:c8fc150899"
+    },
+    {
+      "key": "aurelia/events/2-5.webp",
+      "status": "done",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "人物卡 · 阶段 II 年表「1260—1294 DR 刻痕木杆」",
+      "brief": "她每射杀十个卓尔，就在一根木杆上刻一道，刻满一根换一根。哨站的人说她变了，不再说话，也不再笑。托伦长成了少年，总跟在她身……",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "source": "chatcut:4c66daa5c2"
+    },
+    {
+      "key": "aurelia/events/2-6.webp",
+      "status": "done",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "人物卡 · 阶段 II 年表「1295 DR 冬 冰峡」",
+      "brief": "结冰的峡谷里，伊尔丝瑞背对着她，带着残部撤回裂口，距离不到两百步。这个距离，她闭着眼也能射中，可她的手在抖。箭偏了一寸……",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "source": "chatcut:76e7a01af6"
+    },
+    {
+      "key": "aurelia/events/3-1.webp",
+      "status": "done",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "人物卡 · 阶段 III 年表「1296 DR 春 五十五年后回家」",
+      "brief": "去常青之城之前，她第一次回到坠星谷。母亲的头发白了一缕，什么也没问，转身进屋烧了一壶水。那夜菲妮亚带她到古树下，用一把旧……",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "source": "chatcut:ba68581efe"
+    },
+    {
+      "key": "aurelia/events/3-2.webp",
+      "status": "done",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "人物卡 · 阶段 III 年表「1296—1308 DR 十二年的一点光」",
+      "brief": "伊萨尼尔第一天没让她碰弓，而是递给她一本法术书。魔射手的箭里流着奥术，奥术要先从她身上流出去。她的智力只有 11，学了整……",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "source": "chatcut:1f8f509f51"
+    },
+    {
+      "key": "aurelia/events/3-3.webp",
+      "status": "done",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "人物卡 · 阶段 III 年表「1318 DR 夏 第一支星辉之箭」",
+      "brief": "一个夏夜，她站在塔顶露台上，没有想伊尔丝瑞，也没有想凯林，只想着三里外钟楼顶上的风向标。箭离弦时，有什么东西从胸口顺着手……",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "source": "chatcut:2f4b433d84"
+    },
+    {
+      "key": "aurelia/events/3-4.webp",
+      "status": "done",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "人物卡 · 阶段 III 年表「1318—1329 DR 一百零八层」",
+      "brief": "常青之城最好的三位锻造师用了十一年，才把那颗星星锻开。星陨铁不肯和普通金属熔在一起，只能和秘银交替叠锻，一共一百零八层……",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "source": "chatcut:32bec405b5"
+    },
+    {
+      "key": "aurelia/events/3-5.webp",
+      "status": "done",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "人物卡 · 阶段 III 年表「1344 DR 撤离开始」",
+      "brief": "费伦各地的精灵开始陆续撤往永恒聚会，史称大撤离。常青之城里，她认识的人有一半上了船。有人劝她一起走，她只回答：森林里还有……",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "source": "chatcut:8f3d447160"
+    },
+    {
+      "key": "aurelia/events/3-6.webp",
+      "status": "done",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "人物卡 · 阶段 III 年表「1358 DR 诸神之乱」",
+      "brief": "众神被逐出神域，化身行走在大地上，魔法到处失控。她灌了油腻术的一支箭在半空炸成了一场蛙雨。这件事伊萨尼尔笑了她三十年，她……",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "source": "chatcut:665b70c62e"
+    },
+    {
+      "key": "aurelia/events/3-7.webp",
+      "status": "done",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "人物卡 · 阶段 III 年表「1368 DR 春 老师远行」",
+      "brief": "伊萨尼尔决定启程前往永恒聚会。临行前，他把自己那张淡蓝长弓的弓弦拆下来交给她，说：当你不再需要瞄准的时候，就回家吧。她当……",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "source": "chatcut:b50610c849"
+    },
+    {
+      "key": "aurelia/events/4-1.webp",
+      "status": "done",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "人物卡 · 阶段 IV 年表「1369 DR 地狱之门陷落」",
+      "brief": "竖琴手同盟攻陷了至高森林边缘的地狱之门要塞，困在里面几百年的塔那厘恶魔却没死干净，几十只逃进了森林，藏进古代精灵王国艾尔……",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "source": "chatcut:d8f0e4aaeb"
+    },
+    {
+      "key": "aurelia/events/4-2.webp",
+      "status": "done",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "人物卡 · 阶段 IV 年表「1369 DR 冬 托伦」",
+      "brief": "她重新召集北缘的旧部。当年被凯林推上藤桥的那个半精灵孩子，如今满头白发，已经是游侠队长。他看见她手里那张新月形状的长弓……",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "source": "chatcut:18a7787dcc"
+    },
+    {
+      "key": "aurelia/events/4-3.webp",
+      "status": "done",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "人物卡 · 阶段 IV 年表「1370 DR 箭头形的尸体」",
+      "brief": "恶魔把猎人和樵夫挂在树上，排成箭头的形状，指向南方的精灵聚落。她带着托伦的小队沿箭头反方向追了四十天，在艾尔兰一座塌了一……",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "source": "chatcut:d6b0861c50"
+    },
+    {
+      "key": "aurelia/events/4-4.webp",
+      "status": "done",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "人物卡 · 阶段 IV 年表「1371 DR 母亲的护符」",
+      "brief": "菲妮亚托人从坠星谷送来一根银枝，是裂星古树落下的最后一根。常青之城的匠人把它雕成护符上的枝条，一头挂着石榴石，一头挂着蓝……",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "source": "chatcut:b3a68069b0"
+    },
+    {
+      "key": "aurelia/events/4-5.webp",
+      "status": "done",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "人物卡 · 阶段 IV 年表「1372 DR 春 罗丝沉默」",
+      "brief": "幽暗地域里的卓尔祭司突然失去了神术，没有人知道原因，各个家族开始互相残杀。维林萨家族没有加入内战。已经成为主母的伊尔丝瑞……",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "source": "chatcut:1bdae60d21"
+    },
+    {
+      "key": "aurelia/events/4-6.webp",
+      "status": "done",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "人物卡 · 阶段 IV 年表「1372 DR 夏 猎犬执政官」",
+      "brief": "七重天堂的使者来了。猎犬执政官卡斯托长着獒犬一样的头颅，追踪逃出地狱之门的恶魔已经追了三个位面。他说天堂之主们注意到了她……",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "source": "chatcut:bb56fc029a"
+    },
+    {
+      "key": "aurelia/events/4-7.webp",
+      "status": "done",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "人物卡 · 阶段 IV 年表「1372 DR 秋 两封求援信」",
+      "brief": "同一个月里，她收到两封信。一封来自常青之城：城外出现了一群来自地底的异怪，城市被围。一封来自托伦：维林萨家族在地狱之门废……",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "source": "chatcut:1f710027b2"
+    },
+    {
+      "key": "aurelia/events/4-8.webp",
+      "status": "done",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "人物卡 · 阶段 IV 年表「1372 DR 盛冬节 最后一箭」",
+      "brief": "伊尔丝瑞用整个家族的血画成召唤法阵，裂隙从废墟中心一直撕进云层。精灵防线一个时辰退了三里。她爬上东面最高的岩石，先对准了……",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "source": "chatcut:c681c51950"
+    },
+    {
+      "key": "aurelia/events/5-1.webp",
+      "status": "done",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "人物卡 · 阶段 V 年表「1372 DR 盛冬节之后 银枝上醒来」",
+      "brief": "她醒在一根宽得像路的银白树枝上，头顶是永远停在黄昏的天空。箭术之神索罗诺尔把她射出的那支箭递还给她，箭杆上的星陨铁已经烧……",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "source": "chatcut:ca1ad0263e"
+    },
+    {
+      "key": "aurelia/events/5-2.webp",
+      "status": "done",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "人物卡 · 阶段 V 年表「1373 DR 星陨梢头」",
+      "brief": "她醒来的那株世界之树成了她的神域。她在树梢上建起十二座月光石露台，把这里的黄昏叫作暮风时刻。战死的精灵游侠一个个来到这里……",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "source": "chatcut:ebbd05090d"
+    },
+    {
+      "key": "aurelia/events/5-3.webp",
+      "status": "redo",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "人物卡 · 阶段 V 年表「1373 DR 新年第一夜 托梦」",
+      "brief": "准神不能随意走进凡间，但可以托梦。坠星谷的老弓匠菲妮亚梦见女儿站在裂星古树下，把那张银枝弓挂上了古树最低的枝杈。菲妮亚醒……",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman): clean Art Nouveau illustration, smooth outlines, flat colors with subtle gradients, minimal texture, palette of night blue, white blossom, silver, warm gold. Scene: night in a forest valley. A giant silver tree with a long glowing split down its trunk is covered for the first time in full white blossoms, petals drifting with tiny star sparkles. A simple pale wooden bow hangs from its lowest branch. A clearly elderly wood elf woman with copper-brown hair mostly turned white, a lined gentle face, in a nightgown and woollen shawl, has just stepped out of her treehouse door, one hand over her mouth in wonder. Tender, miraculous. No text, no border frame, no watermark.",
+      "source": "chatcut:0a6735236e",
+      "notes": "现有图里的母亲看起来和艾瑞莉娅一样年轻。母亲菲妮亚此时已年迈：铜棕发间大片白发、面容有皱纹。"
+    },
+    {
+      "key": "aurelia/events/5-4.webp",
+      "status": "done",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "人物卡 · 阶段 V 年表「1373 DR 春 星羽哨卫」",
+      "brief": "第一批游侠来到坠星谷：托伦带着北缘哨站的十一个老兵，还有几十个从各地赶来的精灵与半精灵射手。没有人召集他们，他们都说做了……",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "source": "chatcut:aade78b53d"
+    },
+    {
+      "key": "aurelia/events/5-5.webp",
+      "status": "done",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "人物卡 · 阶段 V 年表「1373—1374 DR 幽灵三箭」",
+      "brief": "罗丝沉默之后，幽暗地域的出口与深渊裂隙动荡不止。星羽哨卫在至高森林与迷雾森林的边境，一次次无声地全歼了趁乱爬上地表的卓尔……",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "source": "chatcut:253ef50dc7"
+    },
+    {
+      "key": "aurelia/events/5-6.webp",
+      "status": "done",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "人物卡 · 阶段 V 年表「至今 暮风」",
+      "brief": "人类边民和竖琴手同盟至今不知道这位新晋准神的名字。他们只是互相转告一句话：林间刮起带着星光碎屑的暮风时，踏进森林的恶魔……",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "source": "chatcut:d133aae0d5"
+    }
+  ]
+}

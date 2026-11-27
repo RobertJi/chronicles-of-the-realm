@@ -3,7 +3,7 @@ name: 艾瑞莉娅
 nameEn: Aurelia, Lady of the Starry Bow
 epithet: 星穹之矢
 summary: 坠星谷出生的森林精灵游侠，从边境斥候一路走到魔射手的巅峰，在 1372 DR 隆冬以一支箭封住深渊裂隙，被席尔德林接纳为准神。
-portrait: ../../assets/aurelia/ascended.jpg
+portrait: aurelia/portrait.webp
 portraitPrompt: >-
   Clean Art Nouveau poster illustration: smooth confident outlines, flat colors with subtle soft gradients, minimal texture,
   limited palette of deep lapis, muted gold, copper, sage green and ivory. Aurelia, a wood elf woman archer: copper-auburn
@@ -121,39 +121,39 @@ phases:
   - title: 林梢之女
     period: 1102—1212 DR · 坠星谷
     level: 游侠 1
-    portrait: ../../assets/aurelia/phase1.jpg
+    portrait: aurelia/phase-1.webp
     text: 生在至高森林深处的坠星谷，暮枝氏族弓匠菲妮亚的女儿。谷心那株被流星劈开的银皮古树，是她的摇篮，也是她的第一张弓。一百一十岁成年礼那天，她用古树落下的银枝亲手削弓，射落了三百步外的一片叶子。
     events:
       - when: '1102 DR'
         title: 流星雨之夜
         text: >-
           她出生那夜，坠星谷上空落了一整夜的流星雨。谷里的老人说，三千年前劈开古树的那颗星，就是在这样的夜里落下来的。弓匠菲妮亚给女儿取名艾瑞莉娅，在暮枝氏族的方言里，意思是「黎明前的那一点金」。
-        image: ../../assets/aurelia/events/e1-1.jpg
+        image: aurelia/events/1-1.webp
       - when: '1120—1160 DR'
         title: 弓匠的屋檐
         text: >-
           她在母亲的作坊里长大，先学会分辨弓料，后学会拉弓。紫杉要在背阴的崖壁上晾三年，银枝弓料，一个弓匠一辈子可能只遇见一次。兄长凯林比她大六十岁，在北缘的银栖哨站当巡林客，每次回谷都会带回一根她没见过的羽毛。她把这些羽毛按颜色插满了窗框。
-        image: ../../assets/aurelia/events/e1-2.jpg
+        image: aurelia/events/1-2.webp
       - when: '1171 DR 冬'
         title: 冰河上的兽人
         text: >-
           尼瑟山脉的兽人部落顺着封冻的冰河南下，烧了谷口两座猎人小屋。她和别的孩子被送进裂星古树的树洞里，从缝隙里看着弓手们站在树梢上放箭，箭比雪落得还密。天亮后兽人退了，谷里少了四个人。多年后她第一个宿敌选了兽人，就是因为那个早晨。
-        image: ../../assets/aurelia/events/e1-3.jpg
+        image: aurelia/events/1-3.webp
       - when: '1180—1210 DR'
         title: 林梢上的夜
         text: >-
           她开始一个人在古树的树冠上过夜，听风从崖壁上撞回来，再折向谷心。她能分辨春风和秋风撞墙的声音，知道哪一阵会把落叶带向哪里。后来人人都说她天生会算风，她自己知道，那是几千个夜晚换来的。
-        image: ../../assets/aurelia/events/e1-4.jpg
+        image: aurelia/events/1-4.webp
       - when: '1212 DR 春'
         title: 第七片叶子
         text: >-
           成年礼上，她让六片叶子从眼前落过，等到第七片落下、风正好从崖壁折回时才松弦。箭朝叶子左边两尺的空处飞去，风把叶子推进了箭路，箭尖穿过叶心，钉在三百步外的橡树上。当夜，裂星古树落下一根银枝，砸穿了她的屋顶。
-        image: ../../assets/aurelia/events/e1-5.jpg
+        image: aurelia/events/1-5.webp
       - when: '1213 DR'
         title: 离开山谷
         text: >-
           她用那根银枝削了整个春天的弓，上弦那天对弓说了一句「我会回来」。夏天，她背着银枝弓，跟凯林北上去了银栖哨站。菲妮亚送到谷口，只说了一句：古树只给要远行的人落枝。
-        image: ../../assets/aurelia/events/e1-6.jpg
+        image: aurelia/events/1-6.webp
     stats:
       classes: [{ name: 游侠, level: 1 }]
       abilities: { str: 14, dex: 18, con: 10, int: 11, wis: 14, cha: 12 }
@@ -189,7 +189,7 @@ phases:
     items:
       - name: 银枝长弓
         kind: 主武器
-        image: ../../assets/aurelia/items/silver-branch-bow.jpg
+        image: aurelia/items/silver-branch-bow.webp
         properties:
           - 长弓：伤害 1d8，暴击 ×3，射程增量 100 尺
           - 非魔法，也不是精制武器
@@ -197,7 +197,7 @@ phases:
         text: 裂星古树在她成年礼那夜落下的银枝，她顺着木纹削了整整一个春天。弓臂一头还留着两片不肯凋落的银叶。规则上它只是一张普通长弓，却射中了三百步外的叶子。
       - name: 银羽耳饰
         kind: 饰品
-        image: ../../assets/aurelia/items/feather-earring.jpg
+        image: aurelia/items/feather-earring.webp
         properties:
           - 非魔法
           - 暮枝氏族成年礼的传统信物
@@ -230,39 +230,39 @@ phases:
   - title: 灰烬之弦
     period: 1241—1295 DR · 至高森林北缘
     level: 游侠 6 / 战士 2
-    portrait: ../../assets/aurelia/phase2.jpg
+    portrait: aurelia/phase-2.webp
     text: 卓尔维林萨家族从幽暗地域的裂口涌出，一夜之间烧毁了北缘哨站。兄长凯林死在她面前。此后五十年，她成了边境巡林客里最沉默的一个，把每一支箭都记在维林萨家族的账上。
     events:
       - when: '1213—1240 DR'
         title: 银栖哨站
         text: >-
           哨站建在三株巨橡上，平台之间靠藤桥相连，往北几十里就是通往幽暗地域的一道旧裂口。她跟着凯林巡逻了二十八年，学会了从苔藓倒伏的方向判断有没有人经过，从鸟群起飞的次序判断来的是鹿还是人。1226 DR，她在崖顶救下一只折了翼的灰背游隼，养好伤后它不肯走，她给它起名银翎。
-        image: ../../assets/aurelia/events/e2-1.jpg
+        image: aurelia/events/2-1.webp
       - when: '1241 DR 秋'
         title: 灰烬之夜
         text: >-
           那晚没有月亮。维林萨家族的女祭司伊尔丝瑞带队夜袭，先在上风口放了睡眠毒，那是给哨站里的人类信使和半精灵孩子准备的。藤桥一根根被割断，紫色的妖火把每一个精灵都标成了靶子。凯林守在藤桥断口，把最后一个孩子推上南面的藤桥，自己倒在了平台边缘。那个孩子叫托伦。她的银枝弓在第八箭时断了弦。
-        image: ../../assets/aurelia/events/e2-2.jpg
+        image: aurelia/events/2-2.webp
       - when: '1242—1243 DR'
         title: 盾墙与夜战
         text: >-
           她没有回坠星谷，留在了重建的哨站，跟一位叫赫伦的月精灵老兵学盾墙和夜战。赫伦年轻时在常青之城守过城墙，教她怎么在黑暗里靠呼吸声数敌人，怎么在被包围时背靠树干射箭。这两年，就是她数据卡上的两级战士。
-        image: ../../assets/aurelia/events/e2-3.jpg
+        image: aurelia/events/2-3.webp
       - when: '1250—1259 DR'
         title: 七日潜伏
         text: >-
           她学会了在幽暗地域的出口一动不动地蹲七天七夜，等卓尔巡逻队换岗。她能从卓尔靴底沾的苔藓分辨他们来自哪个家族：维林萨家族的靴底，总带着一种只长在地下河边的紫色地衣。这十年里，维林萨家族的巡逻队有三支再也没有回到地底。
-        image: ../../assets/aurelia/events/e2-4.jpg
+        image: aurelia/events/2-4.webp
       - when: '1260—1294 DR'
         title: 刻痕木杆
         text: >-
           她每射杀十个卓尔，就在一根木杆上刻一道，刻满一根换一根。哨站的人说她变了，不再说话，也不再笑。托伦长成了少年，总跟在她身后学射箭。她教他，却从来不叫他的名字。到 1294 DR，她的屋角立着七根刻满的木杆。
-        image: ../../assets/aurelia/events/e2-5.jpg
+        image: aurelia/events/2-5.webp
       - when: '1295 DR 冬'
         title: 冰峡
         text: >-
           结冰的峡谷里，伊尔丝瑞背对着她，带着残部撤回裂口，距离不到两百步。这个距离，她闭着眼也能射中，可她的手在抖。箭偏了一寸，钉进冰壁。伊尔丝瑞回头笑了笑，消失在黑暗里。身后岩石上，一个白发的月精灵老人说：你瞄的是她，不是那一点。他叫伊萨尼尔。
-        image: ../../assets/aurelia/events/e2-6.jpg
+        image: aurelia/events/2-6.webp
     stats:
       classes: [{ name: 游侠, level: 6 }, { name: 战士, level: 2 }]
       abilities: { str: 14, dex: 22, con: 10, int: 11, wis: 14, cha: 12 }
@@ -314,7 +314,7 @@ phases:
     items:
       - name: +1 紫杉复合长弓
         kind: 主武器
-        image: ../../assets/aurelia/items/yew-composite-bow.jpg
+        image: aurelia/items/yew-composite-bow.webp
         properties:
           - 攻击与伤害 +1
           - 力量评级 +2：力量调整值最多 +2 计入伤害
@@ -323,7 +323,7 @@ phases:
         text: 灰烬之夜后，北缘哨站的军需官从库房里翻出这张弓。紫杉弓臂贴着角片与筋腱，弓身刻着一道淡蓝的符文。她用它射完了刻痕木杆上的每一道刻痕。
       - name: +1 秘银链衫
         kind: 护甲
-        image: ../../assets/aurelia/items/mithral-chain-shirt.jpg
+        image: aurelia/items/mithral-chain-shirt.webp
         properties:
           - 护甲加值 +5（链衫 +4，强化 +1）
           - 敏捷上限 +6，防具检定减值 0，奥术失败率 10%
@@ -381,44 +381,44 @@ phases:
   - title: 星辉箭术
     period: 1296—1368 DR · 常青之城
     level: 游侠 8 / 法师 1 / 战士 2 / 魔射手 5
-    portrait: ../../assets/aurelia/phase3.jpg
+    portrait: aurelia/phase-3.webp
     text: 她带着坠星谷古树根下挖出的星陨铁，来到常青之城，拜月精灵老射手伊萨尼尔·银弦为师。学会让奥术沿着箭杆流动，也学会了放下仇恨去瞄准。那块星陨铁被锻成了长弓「满弦之月」。
     events:
       - when: '1296 DR 春'
         title: 五十五年后回家
         text: >-
           去常青之城之前，她第一次回到坠星谷。母亲的头发白了一缕，什么也没问，转身进屋烧了一壶水。那夜菲妮亚带她到古树下，用一把旧铲子从树根下挖出一块拳头大的黑石头，比同样大小的铁重三倍，摸上去是温的。那是三千年前落下的那颗星星。
-        image: ../../assets/aurelia/events/e3-1.jpg
+        image: aurelia/events/3-1.webp
       - when: '1296—1308 DR'
         title: 十二年的一点光
         text: >-
           伊萨尼尔第一天没让她碰弓，而是递给她一本法术书。魔射手的箭里流着奥术，奥术要先从她身上流出去。她的智力只有 11，学了整整十二年，才让指尖亮起一点光。她在战场上五十年没慌过，这十二年里却摔坏了三块写字板。
-        image: ../../assets/aurelia/events/e3-2.jpg
+        image: aurelia/events/3-2.webp
       - when: '1318 DR 夏'
         title: 第一支星辉之箭
         text: >-
           一个夏夜，她站在塔顶露台上，没有想伊尔丝瑞，也没有想凯林，只想着三里外钟楼顶上的风向标。箭离弦时，有什么东西从胸口顺着手臂流进了箭杆，在箭尖亮成一点淡蓝的光，拖着星光正中风向标的轴心。伊萨尼尔站起来说：明天，把你母亲给你的那块石头拿来。
-        image: ../../assets/aurelia/events/e3-3.jpg
+        image: aurelia/events/3-3.webp
       - when: '1318—1329 DR'
         title: 一百零八层
         text: >-
           常青之城最好的三位锻造师用了十一年，才把那颗星星锻开。星陨铁不肯和普通金属熔在一起，只能和秘银交替叠锻，一共一百零八层。成弓那夜，弓臂自己弯成了一轮新月，白色的秘银和黑色的星陨铁缠在一起，像夜空和月光。她给它取名满弦之月。
-        image: ../../assets/aurelia/events/e3-4.jpg
+        image: aurelia/events/3-4.webp
       - when: '1344 DR'
         title: 撤离开始
         text: >-
           费伦各地的精灵开始陆续撤往永恒聚会，史称大撤离。常青之城里，她认识的人有一半上了船。有人劝她一起走，她只回答：森林里还有人要守。那一年，她和银翎一起，守在了灰斗篷丘陵的北坡。
-        image: ../../assets/aurelia/events/e3-5.jpg
+        image: aurelia/events/3-5.webp
       - when: '1358 DR'
         title: 诸神之乱
         text: >-
           众神被逐出神域，化身行走在大地上，魔法到处失控。她灌了油腻术的一支箭在半空炸成了一场蛙雨。这件事伊萨尼尔笑了她三十年，她却从中明白：奥术只是箭的一部分，真正靠得住的，是手、眼睛和风。
-        image: ../../assets/aurelia/events/e3-6.jpg
+        image: aurelia/events/3-6.webp
       - when: '1368 DR 春'
         title: 老师远行
         text: >-
           伊萨尼尔决定启程前往永恒聚会。临行前，他把自己那张淡蓝长弓的弓弦拆下来交给她，说：当你不再需要瞄准的时候，就回家吧。她当时没有听懂。一年后，北方传来地狱之门的消息。
-        image: ../../assets/aurelia/events/e3-7.jpg
+        image: aurelia/events/3-7.webp
     stats:
       classes: [{ name: 游侠, level: 8 }, { name: 法师, level: 1 }, { name: 战士, level: 2 }, { name: 魔射手, level: 5 }]
       abilities: { str: 14, dex: 26, con: 10, int: 11, wis: 16, cha: 12 }
@@ -485,7 +485,7 @@ phases:
       - name: 满弦之月 · 初锻
         nameEn: The Full-Drawn Moon
         kind: 主武器
-        image: ../../assets/aurelia/items/full-moon-bow-1.jpg
+        image: aurelia/items/full-moon-bow-1.webp
         properties:
           - +3 远程复合长弓，力量评级 +2
           - 攻击与伤害 +3，射程增量 110 尺
@@ -494,7 +494,7 @@ phases:
         text: 坠星谷古树根下埋了三千年的那颗星星，常青之城三位锻造师用了十一年才把它锻开。星陨铁不肯和普通金属熔在一起，只能和秘银交替叠锻一百零八层。成弓那夜，弓臂自己弯成了一轮新月。
       - name: 叶纹秘银甲
         kind: 护甲
-        image: ../../assets/aurelia/items/leaf-mithral-armor.jpg
+        image: aurelia/items/leaf-mithral-armor.webp
         properties:
           - 真正提供防护的是一对护甲护腕 +4：力场护甲加值 +4
           - 护腕不受敏捷上限、防具检定减值与奥术失败率影响
@@ -503,7 +503,7 @@ phases:
         text: 她的敏捷调整值涨到 +8 时，秘银链衫的上限拦住了两点。伊萨尼尔让城里的匠人打了一对刻着叶纹的护腕，又给她配了一身同样叶纹的轻甲片，好让她看上去仍是一名游侠，而不是一个法师。
       - name: 伊萨尼尔的淡蓝弓弦
         kind: 奇物（自设）
-        image: ../../assets/aurelia/items/pale-blue-bowstring.jpg
+        image: aurelia/items/pale-blue-bowstring.webp
         properties:
           - 没有数值加成
           - 装上任意一张弓后，弓弦在黑暗中发出如魔法灯般的淡蓝微光，可随心意熄灭
@@ -563,49 +563,49 @@ phases:
   - title: 暮风之战
     period: 1369—1372 DR · 地狱之门废墟
     level: 游侠 10 / 法师 1 / 战士 2 / 魔射手 10
-    portrait: ../../assets/aurelia/phase4.jpg
+    portrait: aurelia/phase-4.webp
     text: 地狱之门要塞陷落后，塔那厘恶魔散入森林；罗丝沉默降临，卓尔与恶魔结盟。七重天堂派出的猎犬执政官与她并肩作战。1372 DR 隆冬，裂隙在废墟上空撕开，她把最后一支箭射进了裂隙中心。
     events:
       - when: '1369 DR'
         title: 地狱之门陷落
         text: >-
           竖琴手同盟攻陷了至高森林边缘的地狱之门要塞，困在里面几百年的塔那厘恶魔却没死干净，几十只逃进了森林，藏进古代精灵王国艾尔兰的废墟。她把满弦之月带回城里加厚弓臂，然后离开常青之城，北上回到了她七十多年没有踏足的北缘。
-        image: ../../assets/aurelia/events/e4-1.jpg
+        image: aurelia/events/4-1.webp
       - when: '1369 DR 冬'
         title: 托伦
         text: >-
           她重新召集北缘的旧部。当年被凯林推上藤桥的那个半精灵孩子，如今满头白发，已经是游侠队长。他看见她手里那张新月形状的长弓，愣了很久，然后单膝跪下：哨站欠你一个兄长，这条命一直留着还你。这一次，她叫了他的名字。
-        image: ../../assets/aurelia/events/e4-2.jpg
+        image: aurelia/events/4-2.webp
       - when: '1370 DR'
         title: 箭头形的尸体
         text: >-
           恶魔把猎人和樵夫挂在树上，排成箭头的形状，指向南方的精灵聚落。她带着托伦的小队沿箭头反方向追了四十天，在艾尔兰一座塌了一半的旧神殿里，用三箭射落了一只弗洛魔。那是她第一次猎杀恶魔，也是她第一次感到，自己对卓尔的恨在变淡。
-        image: ../../assets/aurelia/events/e4-3.jpg
+        image: aurelia/events/4-3.webp
       - when: '1371 DR'
         title: 母亲的护符
         text: >-
           菲妮亚托人从坠星谷送来一根银枝，是裂星古树落下的最后一根。常青之城的匠人把它雕成护符上的枝条，一头挂着石榴石，一头挂着蓝晶，取名暮枝护符。信里只有一句话：别总是熬夜。
-        image: ../../assets/aurelia/events/e4-4.jpg
+        image: aurelia/events/4-4.webp
       - when: '1372 DR'
         title: 罗丝沉默
         text: >-
           幽暗地域里的卓尔祭司突然失去了神术，没有人知道原因，各个家族开始互相残杀。维林萨家族没有加入内战。已经成为主母的伊尔丝瑞带着全族爬出裂口，向森林里的恶魔献上盟约：恶魔给她们力量，她们给恶魔一条通往地表的路。
-        image: ../../assets/aurelia/events/e4-5.jpg
+        image: aurelia/events/4-5.webp
       - when: '1372 DR 夏'
         title: 猎犬执政官
         text: >-
           七重天堂的使者来了。猎犬执政官卡斯托长着獒犬一样的头颅，追踪逃出地狱之门的恶魔已经追了三个位面。他说天堂之主们注意到了她，满弦之月的弓臂上随即浮现出一排金色的圣文。那年冬天，两人并肩作战四十七次，她的头发里开始出现一缕缕星光般的银白。
-        image: ../../assets/aurelia/events/e4-6.jpg
+        image: aurelia/events/4-6.webp
       - when: '1372 DR'
         title: 两封求援信
         text: >-
           同一个月里，她收到两封信。一封来自常青之城：城外出现了一群来自地底的异怪，城市被围。一封来自托伦：维林萨家族在地狱之门废墟下画法阵。她在灯下坐了一夜，天亮时把第一封信折好收进箭袋，往北走了。
-        image: ../../assets/aurelia/events/e4-7.jpg
+        image: aurelia/events/4-7.webp
       - when: '1372 DR 盛冬节'
         title: 最后一箭
         text: >-
           伊尔丝瑞用整个家族的血画成召唤法阵，裂隙从废墟中心一直撕进云层。精灵防线一个时辰退了三里。她爬上东面最高的岩石，先对准了伊尔丝瑞，然后想起了伊萨尼尔的话，慢慢抬高弓，对准裂隙最深处那颗倒着跳动的心。她把自己装进了那支箭。裂隙合拢，岩石上只留下满弦之月和一层银色的尘埃。
-        image: ../../assets/aurelia/events/e4-8.jpg
+        image: aurelia/events/4-8.webp
     stats:
       classes: [{ name: 游侠, level: 10 }, { name: 法师, level: 1 }, { name: 战士, level: 2 }, { name: 魔射手, level: 10 }]
       abilities: { str: 18, dex: 30, con: 14, int: 11, wis: 19, cha: 12 }
@@ -680,7 +680,7 @@ phases:
       - name: 满弦之月 · 重铸
         nameEn: The Full-Drawn Moon, Reforged
         kind: 主武器
-        image: ../../assets/aurelia/items/full-moon-bow-2.jpg
+        image: aurelia/items/full-moon-bow-2.webp
         properties:
           - +4 远程 圣善 复合长弓，力量评级 +4
           - 对邪恶生物每箭另加 2d6 善良伤害，射出的箭视为善良阵营武器
@@ -690,7 +690,7 @@ phases:
         text: 地狱之门陷落后，她把满弦之月带回常青之城加厚弓臂，力量评级从 +2 提到 +4。猎犬执政官卡斯托来到至高森林那天，弓臂上浮现出一排金色的圣文，这是七重天堂的赐福。
       - name: 暮枝护符
         kind: 饰品
-        image: ../../assets/aurelia/items/duskbough-amulet.jpg
+        image: aurelia/items/duskbough-amulet.webp
         properties:
           - 体质与感知各获得 +4 增强加值
           - 同一部位合铸两种效果，较便宜的一项按规则加价五成
@@ -753,39 +753,39 @@ phases:
   - title: 星穹之矢
     period: 1372 DR 隆冬至今 · 阿梵多
     level: 游侠 12 / 法师 1 / 战士 2 / 魔射手 10 · 神格 0
-    portrait: ../../assets/aurelia/ascended.jpg
+    portrait: aurelia/portrait.webp
     text: 她的肉身化作星尘，随箭一同封住了裂隙。柯瑞隆与索罗诺尔在阿梵多迎接她，七重天堂为她赐福。她在世界之树的梢头醒来，成为席尔德林最年轻的准神，并回到出生的山谷，建立了星羽哨卫。
     events:
       - when: '1372 DR 盛冬节之后'
         title: 银枝上醒来
         text: >-
           她醒在一根宽得像路的银白树枝上，头顶是永远停在黄昏的天空。箭术之神索罗诺尔把她射出的那支箭递还给她，箭杆上的星陨铁已经烧成了纯白。那天黄昏，柯瑞隆·拉瑞斯安亲自到来，把手放在她额头上，叫了她一个新的名字：星穹之矢。
-        image: ../../assets/aurelia/events/e5-1.jpg
+        image: aurelia/events/5-1.webp
       - when: '1373 DR'
         title: 星陨梢头
         text: >-
           她醒来的那株世界之树成了她的神域。她在树梢上建起十二座月光石露台，把这里的黄昏叫作暮风时刻。战死的精灵游侠一个个来到这里，化作银羽树精和星光猎隼。第一个来的是凯林，他站在第一座露台的栏杆边，抱着胳膊，嘴角压着笑：别看叶子，看叶子要落的地方。第二个来的是银翎，那只灰背游隼在盛冬节那夜不知所踪，再出现时，已经是一只天界巨鹰。
-        image: ../../assets/aurelia/events/e5-2.jpg
+        image: aurelia/events/5-2.webp
       - when: '1373 DR 新年第一夜'
         title: 托梦
         text: >-
           准神不能随意走进凡间，但可以托梦。坠星谷的老弓匠菲妮亚梦见女儿站在裂星古树下，把那张银枝弓挂上了古树最低的枝杈。菲妮亚醒来走出屋子，裂星古树开花了，这是三千年来的第一次。
-        image: ../../assets/aurelia/events/e5-3.jpg
+        image: aurelia/events/5-3.webp
       - when: '1373 DR 春'
         title: 星羽哨卫
         text: >-
           第一批游侠来到坠星谷：托伦带着北缘哨站的十一个老兵，还有几十个从各地赶来的精灵与半精灵射手。没有人召集他们，他们都说做了同一个梦。他们在开花的古树下立誓，组成了一支不超过三百人的教团，分成十二支以星辰命名的小队。
-        image: ../../assets/aurelia/events/e5-4.jpg
+        image: aurelia/events/5-4.webp
       - when: '1373—1374 DR'
         title: 幽灵三箭
         text: >-
           罗丝沉默之后，幽暗地域的出口与深渊裂隙动荡不止。星羽哨卫在至高森林与迷雾森林的边境，一次次无声地全歼了趁乱爬上地表的卓尔暗杀团和塔那厘先遣队：先星瞳索敌，再破法齐射，最后暮风隐退，只留下被银羽神矢钉死的指挥官。
-        image: ../../assets/aurelia/events/e5-5.jpg
+        image: aurelia/events/5-5.webp
       - when: '至今'
         title: 暮风
         text: >-
           人类边民和竖琴手同盟至今不知道这位新晋准神的名字。他们只是互相转告一句话：林间刮起带着星光碎屑的暮风时，踏进森林的恶魔，会在听见弓弦声之前就心脏中箭倒地。
-        image: ../../assets/aurelia/events/e5-6.jpg
+        image: aurelia/events/5-6.webp
     stats:
       classes: *classes
       abilities: *abilities
@@ -807,7 +807,7 @@ phases:
       - name: 满弦之月 · 星穹
         nameEn: The Full-Drawn Moon, Ascendant
         kind: 主武器
-        image: ../../assets/aurelia/items/full-moon-bow-3.jpg
+        image: aurelia/items/full-moon-bow-3.webp
         properties:
           - +5 远程 圣善 复合长弓，力量评级 +4
           - 对邪恶生物每箭另加 2d6 善良伤害
@@ -816,7 +816,7 @@ phases:
         text: 盛冬节那一箭之后，人们在岩石上找到了它，弓弦还在颤动。它随她一同升入阿梵多，星陨铁的暗纹里从此能看见细小的星光。弓弦仍是伊萨尼尔的那一根。
       - name: 银羽箭袋
         kind: 奇物（自设）
-        image: ../../assets/aurelia/items/silver-feather-quiver.jpg
+        image: aurelia/items/silver-feather-quiver.webp
         properties:
           - 永远取不空：每次伸手都能抽出一支普通箭，箭羽是白金色的天使羽
           - 射出的箭在 1 轮后化为星尘，不留痕迹
@@ -824,7 +824,7 @@ phases:
         text: 星羽哨卫的伏击之所以不留证据，就是因为这个箭袋的赐福。哨卫的百夫长们各有一个仿制的小箭袋，每天只能取出十二支。
       - name: 星空抗力斗篷 +5
         kind: 披风
-        image: ../../assets/aurelia/items/starry-cloak.jpg
+        image: aurelia/items/starry-cloak.webp
         properties:
           - 所有豁免 +5 抗力加值
           - 自设：每天一次，让内衬的星空在身周 20 尺内显现 1 分钟，范围内的邪恶生物无法隐形
@@ -883,7 +883,7 @@ tags: [被遗忘的国度, 席尔德林, 魔射手, 准神]
 
 ## 神域：星陨梢头 · 暮风高塔
 
-![星陨梢头：阿梵多山脊上的太初白银巨树，树冠托着十二座月光石露台](../../assets/aurelia/canopy.jpg)
+![星陨梢头：阿梵多山脊上的太初白银巨树，树冠托着十二座月光石露台](https://chronicles-assets.robertji.com/aurelia/lore/realm.webp)
 
 星陨梢头位于奔放之野第一层阿梵多，精灵的圣域。东邻索罗诺尔的翠绿林海，北望柯瑞隆的星光殿堂。
 
@@ -918,7 +918,7 @@ tags: [被遗忘的国度, 席尔德林, 魔射手, 准神]
 
 ## 圣徽
 
-![艾瑞莉娅的圣徽：倾斜的新月长弓，搭着一支翠绿箭矢，箭前悬一颗八芒银星](../../assets/aurelia/symbol.jpg)
+![艾瑞莉娅的圣徽：倾斜的新月长弓，搭着一支翠绿箭矢，箭前悬一颗八芒银星](https://chronicles-assets.robertji.com/aurelia/lore/holy-symbol.webp)
 
 圣徽用秘银与星陨铁锻成，融合了森林精灵的翠绿箭矢、柯瑞隆的新月与七重天堂的天使光羽。主体是一轮倾斜的新月长弓，弦上搭着一支翠绿箭矢，尾羽是三片白金交织的天使羽。箭尖正前方悬着一颗八芒银星。
 
@@ -926,7 +926,7 @@ tags: [被遗忘的国度, 席尔德林, 魔射手, 准神]
 
 ## 星羽哨卫
 
-![星羽哨卫在黄昏的密林高枝上同时引弓，一只天界巨鹰停在队长身旁](../../assets/aurelia/sentinels.jpg)
+![星羽哨卫在黄昏的密林高枝上同时引弓，一只天界巨鹰停在队长身旁](https://chronicles-assets.robertji.com/aurelia/lore/sentinels.webp)
 
 艾瑞莉娅刚刚晋升，不在繁华城市修建神殿。她把力量集中在费伦最危险的地方：空间裂隙边缘、深渊污染区和幽暗地域通往地表的出口。守在这些地方的，是一支精锐而隐秘的游侠结社，名为星羽哨卫。
 

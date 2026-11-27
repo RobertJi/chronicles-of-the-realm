@@ -1,5 +1,5 @@
 ---
-import { Image } from 'astro:assets';
+import { asset } from '../../lib/assets';
 import { getEntries, render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import PromptNote from '../../components/PromptNote.astro';
@@ -41,13 +41,13 @@ const people = await getEntries(data.characters);
 
     {
       data.cover && (
-        <figure class:list={['cover', { wide: data.cover.width > data.cover.height }]}>
-          <Image
-            src={data.cover}
+        <figure class:list={['cover', { wide: data.coverShape === 'wide' }]}>
+          <img
+            src={asset(data.cover)}
             alt={data.coverCaption ?? data.title}
-            widths={[480, 720, 960]}
-            sizes="(max-width: 720px) 92vw, 832px"
-            loading="eager"
+            width={data.coverShape === 'wide' ? 1600 : 1080}
+            height={data.coverShape === 'wide' ? 900 : 1440}
+            decoding="async"
           />
           {data.coverCaption && <figcaption>{data.coverCaption}</figcaption>}
           <PromptNote prompt={data.coverPrompt} label="插图提示词" />

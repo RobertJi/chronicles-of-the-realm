@@ -30,7 +30,6 @@ const related = (await getChronicles()).filter((c) => c.data.characters.some((r)
           initial={data.nameEn?.[0] ?? data.name[0]}
           loading="eager"
           reveal
-          sizes="(max-width: 860px) 80vw, 420px"
         />
         <PromptNote prompt={data.portraitPrompt} />
       </div>

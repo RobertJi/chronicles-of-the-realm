@@ -19,22 +19,27 @@ src/
   content/
     characters/      人物卡，一个 .md 文件一个人物
     chronicles/      编年史，一个 .md 文件一章故事
-  assets/            立绘与插图，按人物分文件夹
   content.config.ts  人物卡与编年史的字段定义
   components/        尖拱画框、数据卡、人物变迁时间线
   pages/             页面路由
   site.ts            站名、简介、页脚文字
+art/
+  tasks.json         美术任务清单，每张图一条
+  README.md          美术协作说明：画风、人物外形、上传规则
+assets.config.mjs    图片网址前缀（R2）
 ```
+
+图片不放在仓库里，统一托管在 Cloudflare R2。内容文件里只写图片的 R2 路径，例如 `portrait: aurelia/portrait.webp`；Markdown 正文里的插图写完整网址，例如 `![说明](https://chronicles-assets.robertji.com/aurelia/lore/realm.webp)`。
 
 ## 新增一个人物
 
-1. 把立绘放进 `src/assets/<人物名>/`。
-2. 新建 `src/content/characters/<人物名>.md`，可以复制 `aurelia.md` 改。
+1. 在 `art/tasks.json` 里为这个人物的每张图加一条任务，交给美术 agent 生成并上传到 R2。
+2. 新建 `src/content/characters/<人物名>.md`，可以复制 `aurelia.md` 改，图片字段填任务里的 key。
 3. 文件名就是网址：`aurelia.md` 对应 `/characters/aurelia/`。
 
 字段说明见 `src/content.config.ts`。常用的几个：
 
-- `portrait`：立绘，写相对路径，如 `../../assets/aurelia/ascended.jpg`。不填就显示首字纹章。
+- `portrait`：立绘的 R2 路径，如 `aurelia/portrait.webp`。不填就显示首字纹章。
 - `portraitPrompt`：画像提示词，页面上可展开复制，方便重新生图。
 - `classes`：职业与等级，总等级会自动算。
 - `abilities`：六项属性，调整值自动算。
@@ -56,7 +61,8 @@ chapter: 第一章
 summary: 一句话简介
 period: 1212 DR · 坠星谷   # 世界内时间
 order: 1                  # 越小越靠前，决定上一章 / 下一章
-cover: ../../assets/aurelia/phase1.jpg
+cover: aurelia/phase-1.webp      # R2 路径
+coverShape: portrait          # 竖图 portrait 或横图 wide
 coverCaption: 插图说明
 characters: [aurelia]     # 关联人物，填人物文件名
 ---
@@ -79,3 +85,10 @@ characters: [aurelia]     # 关联人物，填人物文件名
 ## 字体
 
 字体随站点一起打包（思源宋体与 IM Fell English），不依赖 Google Fonts，在国内也能正常加载。
+
+## 检查图片
+
+```bash
+npm run art:check          # 对比页面引用的图片和任务清单
+npm run art:check:remote   # 另外检查每张图在 R2 上能否访问
+```

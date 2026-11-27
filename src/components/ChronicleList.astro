@@ -1,5 +1,5 @@
 ---
-import { Image } from 'astro:assets';
+import { asset } from '../lib/assets';
 import type { CollectionEntry } from 'astro:content';
 
 interface Props {
@@ -14,7 +14,7 @@ const { items } = Astro.props;
       <li>
         <a href={`/chronicles/${c.id}/`}>
           {c.data.cover ? (
-            <Image src={c.data.cover} alt="" widths={[240, 400]} sizes="160px" class="thumb" />
+            <img src={asset(c.data.cover)} alt="" loading="lazy" decoding="async" class="thumb" />
           ) : (
             <span class="thumb thumb-empty" aria-hidden="true" />
           )}

@@ -5,7 +5,7 @@ chapter: 第三章
 summary: 常青之城的老射手没有教她瞄得更准，只教她别再带着仇恨瞄准。一块星陨铁被锻成了长弓「满弦之月」。
 period: 1296—1368 DR · 常青之城
 order: 3
-cover: ../../assets/aurelia/phase3.jpg
+cover: aurelia/phase-3.webp
 coverCaption: 常青之城的高台上，第一支灌注奥术的箭离弦而去。
 characters: [aurelia]
 ---

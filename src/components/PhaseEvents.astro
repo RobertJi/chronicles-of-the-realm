@@ -1,6 +1,6 @@
 ---
 /** 阶段年表：按时间列出这一阶段发生的事，每件事可配一张插图 */
-import { Image } from 'astro:assets';
+import { asset } from '../lib/assets';
 import type { CollectionEntry } from 'astro:content';
 
 type Event = CollectionEntry<'characters'>['data']['phases'][number]['events'][number];
@@ -21,7 +21,7 @@ const { events, uid } = Astro.props;
           <p class="when">{e.when}</p>
           {e.image && (
             <figure>
-              <Image src={e.image} alt={e.title} widths={[360, 540, 720]} sizes="(max-width: 900px) 88vw, 320px" />
+              <img src={asset(e.image)} alt={e.title} width="1200" height="800" loading="lazy" decoding="async" />
             </figure>
           )}
           <div class="body">

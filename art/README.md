@@ -1,0 +1,57 @@
+# 美术协作说明
+
+网站的图片放在 Cloudflare R2，不进 git 仓库。页面只引用图片的 key，网址由 `assets.config.mjs` 里的 `ASSETS_BASE` 拼出：`ASSETS_BASE/key`。
+
+## 任务清单
+
+`art/tasks.json` 是唯一的任务来源，每张图一条：
+
+- `key`：R2 对象路径，也是页面引用的路径，例如 `aurelia/events/2-2.webp`。
+- `status`：`todo` 待画，`redo` 已有图但要重画，`done` 已完成。
+- `size`、`aspect`、`format`：交付尺寸、比例、格式。
+- `usedBy`：图片用在网站哪里。
+- `brief`：画面要点。`prompt`：生成提示词，只有 `todo` 和 `redo` 才有。
+- `reference`：参考图的 key。`source`：生成来源，例如 `chatcut:23af6deca4`。
+- `notes`：重画原因或特别要求。
+
+## 交付流程
+
+1. 读 `tasks.json`，挑出 `todo` 和 `redo` 的任务。
+2. 按 `prompt` 生成，用 `reference` 里的图做人物与画风参考。
+3. 导出为 WebP，质量 82，尺寸与 `size` 一致。
+4. 上传到 R2 桶 `chronicles-assets`，对象 key 与任务的 `key` 完全一致。同名覆盖即可。
+5. 把任务的 `status` 改成 `done`，`source` 改成新的生成来源，提交 `tasks.json`。
+6. 运行 `npm run art:check:remote`，确认没有缺图。
+
+不要把图片提交进仓库。仓库的 `.gitignore` 已经忽略常见图片格式和 `art-output/` 文件夹。
+
+## 画风
+
+统一用 A 风格：新艺术海报（Art Nouveau）。提示词开头写：
+
+> Match the reference's art style: clean Art Nouveau illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, limited palette of deep lapis, muted gold, copper, sage green and ivory, simple decorative background with clean empty space.
+
+结尾写：`No text, no border frame, no watermark.`
+
+装备图用深蓝底（#1b2a5a）加一个淡金色大圆，不要纯黑底。参考图是 `aurelia/portrait.webp`。
+
+## 人物外形
+
+- 艾瑞莉娅：森林精灵女性，铜红色长辫，翠绿眼，暖褐肤色，银羽耳饰。头发里的银丝随阶段增多：阶段 I、II 没有，阶段 III 两缕，阶段 IV 很多，阶段 V 满是星光。
+- 菲妮亚（母亲）：铜棕发，阶段 III 起有一缕白发，阶段 V 已年迈，大片白发。
+- 凯林（兄长）：男性森林精灵，短铜褐发，绿斗篷。阶段 V 是半透明的灵体。
+- 托伦：半精灵。1241 DR 是小男孩，1260 年代是少年，1369 DR 起满头白发的游侠队长。
+- 伊萨尼尔：年迈的月精灵，白色长发，灰袍，淡蓝长弓。
+- 赫伦：月精灵老兵，灰发，脸上有疤，圆盾。
+- 伊尔丝瑞：卓尔女祭司，深色皮肤，银色长发，黑袍，蛇首鞭。
+- 卡斯托：猎犬执政官，獒犬头，古铜色铠甲，巨剑。
+
+模型容易把配角也画成铜红头发。配角提示词里写明发色，并加上 `do not copy the woman`。
+
+## 现有图片
+
+已完成的图放在仓库根目录的 `art-output/` 里，文件路径与 key 一致，这个文件夹不进 git。首次部署前，把整个文件夹按相对路径上传到 R2，例如：
+
+```bash
+npx wrangler r2 object put chronicles-assets/aurelia/portrait.webp --file art-output/aurelia/portrait.webp --remote
+```

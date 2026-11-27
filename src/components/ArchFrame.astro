@@ -3,15 +3,12 @@
  * 尖拱画框：哥特式窗棂的轮廓 + 金箔描边。
  * 没有立绘时显示首字纹章作为占位。
  */
-import { Image } from 'astro:assets';
-import type { ImageMetadata } from 'astro';
+import { asset } from '../lib/assets';
 
 interface Props {
-  image?: ImageMetadata;
+  image?: string; // R2 路径
   alt: string;
   initial?: string;
-  widths?: number[];
-  sizes?: string;
   loading?: 'eager' | 'lazy';
   reveal?: boolean; // 页面载入时描金动画
 }
@@ -19,8 +16,6 @@ const {
   image,
   alt,
   initial = '?',
-  widths = [360, 540, 720, 960],
-  sizes = '(max-width: 720px) 90vw, 420px',
   loading = 'lazy',
   reveal = false,
 } = Astro.props;
@@ -30,7 +25,7 @@ const {
   <div class="arch-window">
     {
       image ? (
-        <Image src={image} alt={alt} widths={widths} sizes={sizes} loading={loading} class="arch-img" />
+        <img src={asset(image)} alt={alt} width="1080" height="1440" loading={loading} decoding="async" class="arch-img" />
       ) : (
         <div class="arch-empty" role="img" aria-label={`${alt}（尚无立绘）`}>
           <span>{initial}</span>

@@ -5,7 +5,7 @@ chapter: 第二章
 summary: 卓尔维林萨家族烧毁了北缘哨站。此后五十年，艾瑞莉娅只为一件事拉弓。
 period: 1241—1295 DR · 至高森林北缘
 order: 2
-cover: ../../assets/aurelia/phase2.jpg
+cover: aurelia/phase-2.webp
 coverCaption: 银栖哨站燃尽之后，林间还亮着一双双紫色的眼睛。
 characters: [aurelia]
 ---

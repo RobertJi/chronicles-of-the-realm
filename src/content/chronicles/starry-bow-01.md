@@ -5,7 +5,7 @@ chapter: 第一章
 summary: 坠星谷的成年礼上，弓匠的女儿没有急着放箭。她在等风。
 period: 1212 DR · 至高森林 · 坠星谷
 order: 1
-cover: ../../assets/aurelia/phase1.jpg
+cover: aurelia/phase-1.webp
 coverCaption: 成年礼的清晨，艾瑞莉娅在裂星古树下为第一张弓上弦。
 characters: [aurelia]
 ---

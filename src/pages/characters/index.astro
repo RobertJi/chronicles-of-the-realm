@@ -26,7 +26,6 @@ const characters = await getCharacters();
                   image={c.data.portrait}
                   alt={`${c.data.name}立绘`}
                   initial={c.data.nameEn?.[0] ?? c.data.name[0]}
-                  sizes="(max-width: 640px) 80vw, 300px"
                 />
                 <span class="epithet">{c.data.epithet}</span>
                 <span class="name">{c.data.name}</span>

@@ -8,3 +8,13 @@ dist/
 
 # Claude 传文件时留下的副本
 Claude outputs/
+
+# 图片放在 Cloudflare R2，不进仓库（见 art/README.md）
+art-output/
+src/assets/
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.gif
+*.avif

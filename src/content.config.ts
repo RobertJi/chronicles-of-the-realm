@@ -37,13 +37,13 @@ const statFields = {
 /** 人物卡：一个 Markdown 文件 = 一个人物，正文写人物故事 */
 const characters = defineCollection({
   loader: glob({ pattern: '**/*.{md,mdx}', base: './src/content/characters' }),
-  schema: ({ image }) =>
+  schema: () =>
     z.object({
       name: z.string(),
       nameEn: z.string().optional(),
       epithet: z.string().optional(), // 称号，如「灰烬之手」
       summary: z.string(), // 一句话介绍，用于列表与分享
-      portrait: image().optional(), // 立绘，放在同目录下用相对路径引用
+      portrait: z.string().optional(), // 立绘的 R2 路径，如 aurelia/portrait.webp
       portraitPrompt: z.string().optional(), // 画像提示词，供 AI 绘图使用
       draft: z.boolean().default(false),
       order: z.number().default(100),
@@ -82,7 +82,7 @@ const characters = defineCollection({
             period: z.string(), // 世界内时间，如「卓尔战争后第三年」
             level: z.string().optional(), // 如「法师 3」
             text: z.string(),
-            portrait: image().optional(),
+            portrait: z.string().optional(), // R2 路径
             /** 这一阶段结束时的数据卡；页面会自动和上一阶段对比 */
             stats: z.object({ classes: classes.optional(), ...statFields }).optional(),
             /** 年表：这一阶段按时间顺序发生的事 */
@@ -92,7 +92,7 @@ const characters = defineCollection({
                   when: z.string(), // 如「1241 DR 秋」
                   title: z.string(),
                   text: z.string(),
-                  image: image().optional(),
+                  image: z.string().optional(), // R2 路径
                 }),
               )
               .default([]),
@@ -103,7 +103,7 @@ const characters = defineCollection({
                   name: z.string(),
                   nameEn: z.string().optional(),
                   kind: z.string(), // 主武器 / 护甲 / 饰品 / 奇物……
-                  image: image().optional(),
+                  image: z.string().optional(), // R2 路径
                   properties: z.array(z.string()).default([]), // 规则数据，一条一行
                   price: z.string().optional(), // 市价
                   text: z.string(), // 来历与故事
@@ -130,7 +130,7 @@ const characters = defineCollection({
 /** 编年史：故事 / 冒险记录，可关联多个人物 */
 const chronicles = defineCollection({
   loader: glob({ pattern: '**/*.{md,mdx}', base: './src/content/chronicles' }),
-  schema: ({ image }) =>
+  schema: () =>
     z.object({
       title: z.string(),
       series: z.string().optional(), // 所属传记，如「星穹之矢传」
@@ -139,7 +139,8 @@ const chronicles = defineCollection({
       period: z.string(), // 世界内时间
       coverCaption: z.string().optional(),
       order: z.number(), // 在编年史中的先后，越小越早
-      cover: image().optional(),
+      cover: z.string().optional(), // R2 路径
+      coverShape: z.enum(['portrait', 'wide']).default('portrait'), // 竖图或横图
       coverPrompt: z.string().optional(),
       characters: z.array(reference('characters')).default([]),
       draft: z.boolean().default(false),

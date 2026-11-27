@@ -1,5 +1,5 @@
 ---
-import { Image } from 'astro:assets';
+import { asset } from '../lib/assets';
 import type { CollectionEntry } from 'astro:content';
 import StatBlock from './StatBlock.astro';
 import ItemCards from './ItemCards.astro';
@@ -41,11 +41,13 @@ const prevStats = phases.map((_, i) => {
             <div class:list={['phase-head', { 'no-img': !p.portrait }]}>
               {p.portrait && (
                 <figure class="phase-img">
-                  <Image
-                    src={p.portrait}
+                  <img
+                    src={asset(p.portrait)}
                     alt={`${name}·${p.title}`}
-                    widths={[320, 480, 640]}
-                    sizes="(max-width: 720px) 88vw, 300px"
+                    width="1080"
+                    height="1440"
+                    loading="lazy"
+                    decoding="async"
                   />
                 </figure>
               )}

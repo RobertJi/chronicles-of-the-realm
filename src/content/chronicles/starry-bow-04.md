@@ -5,7 +5,7 @@ chapter: 第四章
 summary: 地狱之门陷落，罗丝沉默，卓尔与恶魔联手。1372 DR 隆冬，深渊的裂隙在废墟上空打开，她射出了最后一支箭。
 period: 1369—1372 DR · 至高森林 · 地狱之门废墟
 order: 4
-cover: ../../assets/aurelia/phase4.jpg
+cover: aurelia/phase-4.webp
 coverCaption: 盛冬节之夜，一支燃烧的箭射进了深渊裂隙的中心。
 characters: [aurelia]
 ---

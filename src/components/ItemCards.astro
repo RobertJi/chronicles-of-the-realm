@@ -1,6 +1,6 @@
 ---
 /** 装备图鉴：每件装备一张卡，图、规则数据、市价、来历 */
-import { Image } from 'astro:assets';
+import { asset } from '../lib/assets';
 import type { CollectionEntry } from 'astro:content';
 
 type Item = CollectionEntry<'characters'>['data']['phases'][number]['items'][number];
@@ -20,7 +20,7 @@ const { items, uid } = Astro.props;
         <li class="card">
           {it.image && (
             <figure>
-              <Image src={it.image} alt={it.name} widths={[320, 480, 640]} sizes="(max-width: 720px) 88vw, 320px" />
+              <img src={asset(it.image)} alt={it.name} width="800" height="800" loading="lazy" decoding="async" />
             </figure>
           )}
           <div class="body">
