@@ -214,6 +214,9 @@ const positiveLayers = layersOf('positive');
 const astralLayers = layersOf('astral');
 const etherealLayers = layersOf('ethereal');
 const shadowLayers = layersOf('shadow');
+const outlandsLayers = layersOf('outlands');
+const limboLayers = layersOf('limbo');
+const mechanusLayers = layersOf('mechanus');
 
 /** 恶魔的数据卡（精简版）的各项数值 */
 const demonStat = z.object({
@@ -302,6 +305,9 @@ const positiveLords = lordsOf('positive');
 const astralLords = lordsOf('astral');
 const etherealLords = lordsOf('ethereal');
 const shadowLords = lordsOf('shadow');
+const outlandsLords = lordsOf('outlands');
+const limboLords = lordsOf('limbo');
+const mechanusLords = lordsOf('mechanus');
 
 /* ───────── 生物库 ───────── */
 
@@ -399,5 +405,8 @@ const positive = hubOf('positive');
 const astral = hubOf('astral');
 const ethereal = hubOf('ethereal');
 const shadow = hubOf('shadow');
+const outlands = hubOf('outlands');
+const limbo = hubOf('limbo');
+const mechanus = hubOf('mechanus');
 
-export const collections = { characters, chronicles, gazetteer, abyss, abyssLayers, abyssLords, baator, baatorLayers, baatorLords, celestia, celestiaLayers, celestiaLords, elysium, elysiumLayers, elysiumLords, arborea, arboreaLayers, arboreaLords, ysgard, ysgardLayers, ysgardLords, arcadia, arcadiaLayers, arcadiaLords, bytopia, bytopiaLayers, bytopiaLords, beastlands, beastlandsLayers, beastlandsLords, air, airLayers, airLords, earth, earthLayers, earthLords, fire, fireLayers, fireLords, water, waterLayers, waterLords, negative, negativeLayers, negativeLords, positive, positiveLayers, positiveLords, astral, astralLayers, astralLords, ethereal, etherealLayers, etherealLords, shadow, shadowLayers, shadowLords, creatures };
+export const collections = { characters, chronicles, gazetteer, abyss, abyssLayers, abyssLords, baator, baatorLayers, baatorLords, celestia, celestiaLayers, celestiaLords, elysium, elysiumLayers, elysiumLords, arborea, arboreaLayers, arboreaLords, ysgard, ysgardLayers, ysgardLords, arcadia, arcadiaLayers, arcadiaLords, bytopia, bytopiaLayers, bytopiaLords, beastlands, beastlandsLayers, beastlandsLords, air, airLayers, airLords, earth, earthLayers, earthLords, fire, fireLayers, fireLords, water, waterLayers, waterLords, negative, negativeLayers, negativeLords, positive, positiveLayers, positiveLords, astral, astralLayers, astralLords, ethereal, etherealLayers, etherealLords, shadow, shadowLayers, shadowLords, outlands, outlandsLayers, outlandsLords, limbo, limboLayers, limboLords, mechanus, mechanusLayers, mechanusLords, creatures };

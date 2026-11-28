@@ -7061,6 +7061,219 @@
         "aurelia/portrait.webp"
       ],
       "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Several ownerless humanoid shadows on a wall reaching toward a small lamp. Plain background with one large pale circle. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "outlands/hero.webp",
+      "status": "todo",
+      "kind": "cover",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "外域首页主图；地理志目录封面",
+      "brief": "一望无际的草原、浅河和远山，正中一根穿进云里的巨大石柱，柱顶上方悬着一座小小的环形城",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. An endless plain of prairie, shallow rivers and far mountains with a colossal cylindrical spire rising from its center through the clouds; a tiny ring-shaped city floats above the top. Palette: leather brown, sage green, pale sky. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark.",
+      "notes": "外域这一卷的画风基准图，先画这张。和 abyss/hero.webp 同一套画法，要点是那根在哪里都看得见的尖塔。"
+    },
+    {
+      "key": "outlands/spire.webp",
+      "status": "todo",
+      "kind": "history",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "外域首页「尖塔和印记城」",
+      "brief": "仰望一根穿进云里的石柱，柱顶上方悬着一座朝里弯的环形城",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. Looking up the immense spire to where a torus-shaped city hangs above its tip, buildings lining the inside of the ring. Palette: stone grey, brown, hazy gold. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "outlands/races/petitioners.webp",
+      "status": "todo",
+      "kind": "race",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "外域首页「居民」· 请愿者",
+      "brief": "雾里的草坡上一位赶羊的牧人",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A contented shepherd with a few sheep on a misty hillside. Plain background with one large pale circle. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "outlands/races/misplaced.webp",
+      "status": "todo",
+      "kind": "race",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "外域首页「居民」· 走错了的",
+      "brief": "一位北地装束的战士茫然站在路口",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A lost warrior in northern mail standing puzzled at a crossroads signpost. Plain background with one large pale circle. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "limbo/hero.webp",
+      "status": "todo",
+      "kind": "cover",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "混沌海首页主图；地理志目录封面",
+      "brief": "火球、水浪、土块和气穴搅成一锅的虚空，里面漂着一小片草地、半座毁了的城堡和一座石头修道院",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A roiling soup of fireballs, waves, chunks of earth and pockets of air with no ground or sky; adrift in it a patch of meadow, half a ruined castle and a stone monastery. Palette: magenta, teal, ember orange, earth brown, clashing on purpose. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark.",
+      "notes": "混沌海这一卷的画风基准图，先画这张。和 abyss/hero.webp 同一套画法，颜色要互相打架。"
+    },
+    {
+      "key": "limbo/control.webp",
+      "status": "todo",
+      "kind": "history",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "混沌海首页「管住混沌」",
+      "brief": "一个人盘腿悬在翻滚的元素里，身边一小圈平静的草地",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A lone figure sitting cross-legged in the chaos, a small circle of calm grass and air around them, fire and water raging outside the circle. Palette: magenta, teal, calm green center. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "limbo/races/slaadi.webp",
+      "status": "todo",
+      "kind": "race",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "混沌海首页「居民」· 史拉蟾",
+      "brief": "蛙形的大块头泡在火里咧着嘴",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A hulking toad-like slaad lolling happily in a bath of fire. Plain background with one large pale circle. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "limbo/races/githzerai.webp",
+      "status": "todo",
+      "kind": "race",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "混沌海首页「居民」· 吉斯泽莱人",
+      "brief": "消瘦的武僧在漂着的石台上打坐",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A gaunt githzerai monk meditating on a floating slab of stone. Plain background with one large pale circle. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "mechanus/hero.webp",
+      "status": "todo",
+      "kind": "cover",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "机械境首页主图；地理志目录封面",
+      "brief": "白光照着的虚空里，巨大的石头和金属齿轮互相咬合，有的成直角，一面齿轮上铺着对称的城和园子",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A void lit by even white light, filled with gargantuan interlocking cogs of stone and metal, some meshing at right angles; one cog face carries a perfectly symmetrical town and hedge mazes. Palette: steel grey, brass, cool white. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark.",
+      "notes": "机械境这一卷的画风基准图，先画这张。和 abyss/hero.webp 同一套画法，要点是齿轮和对称。"
+    },
+    {
+      "key": "mechanus/cogs.webp",
+      "status": "todo",
+      "kind": "history",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "机械境首页「齿轮」",
+      "brief": "两面巨大的齿轮咬在一起，大的那面上有田地和城，小的那面转得飞快",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. Two huge cogs meshing: the larger one, a thousand miles wide, carries fields and a town; the small island-sized one spins fast beside it. Palette: steel, brass, pale green portal glow. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "mechanus/races/inevitables.webp",
+      "status": "todo",
+      "kind": "race",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "机械境首页「居民」· 回收者",
+      "brief": "像披甲巨人的金属构装体，胸口有转着的齿轮",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. An inevitable: a towering armored golem-like construct of bronze and steel with turning gears in its chest. Plain background with one large pale circle. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "mechanus/races/modrons.webp",
+      "status": "todo",
+      "kind": "race",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "机械境首页「居民」· 魔冢",
+      "brief": "几个几何形状、细腿、一只大眼的小东西排成一列",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A file of small geometric modrons — cubes and spheres on thin legs, each with one large eye. Plain background with one large pale circle. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
     }
   ]
 }

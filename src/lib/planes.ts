@@ -3,7 +3,7 @@
  * 各卷共用同一套页面（首页、层面页、领主页），内容各自放在 src/content/<id>/ 下。
  */
 export interface Plane {
-  id: 'abyss' | 'baator' | 'celestia' | 'elysium' | 'arborea' | 'ysgard' | 'arcadia' | 'bytopia' | 'beastlands' | 'air' | 'earth' | 'fire' | 'water' | 'negative' | 'positive' | 'astral' | 'ethereal' | 'shadow';
+  id: 'abyss' | 'baator' | 'celestia' | 'elysium' | 'arborea' | 'ysgard' | 'arcadia' | 'bytopia' | 'beastlands' | 'air' | 'earth' | 'fire' | 'water' | 'negative' | 'positive' | 'astral' | 'ethereal' | 'shadow' | 'outlands' | 'limbo' | 'mechanus';
   /** 路径前缀，如 /abyss */
   base: string;
   name: string;
@@ -99,6 +99,18 @@ export const PLANES: Record<Plane['id'], Plane> = {
   },
   shadow: {
     id: 'shadow', kind: '过渡位面', base: '/shadow', name: '阴影位面', theme: 'shadow', heroPalette: ['#16161a', '#9a9aa8'], heroMotif: 'clouds',
+    lordWord: '领主', symbolWord: '徽记', toPrev: '往上', toNext: '往下', noCr: '—', noCard: '手头的资料没有数值。',
+  },
+  outlands: {
+    id: 'outlands', base: '/outlands', name: '外域', theme: 'outlands', heroPalette: ['#33302a', '#c9b98a'], heroMotif: 'clouds',
+    lordWord: '领主', symbolWord: '徽记', toPrev: '往上', toNext: '往下', noCr: '—', noCard: '手头的资料没有数值。',
+  },
+  limbo: {
+    id: 'limbo', base: '/limbo', name: '混沌海', theme: 'limbo', heroPalette: ['#2a1c34', '#d07ac0'], heroMotif: 'clouds',
+    lordWord: '领主', symbolWord: '徽记', toPrev: '往上', toNext: '往下', noCr: '—', noCard: '手头的资料没有数值。',
+  },
+  mechanus: {
+    id: 'mechanus', base: '/mechanus', name: '机械境', theme: 'mechanus', heroPalette: ['#22282e', '#c8d2dc'], heroMotif: 'clouds',
     lordWord: '领主', symbolWord: '徽记', toPrev: '往上', toNext: '往下', noCr: '—', noCard: '手头的资料没有数值。',
   },
 };

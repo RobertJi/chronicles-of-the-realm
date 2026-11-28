@@ -1475,3 +1475,18 @@ body:has(.abyss) {
 .abyss.shadow {
   --ember:#9a9aa8;
 }
+
+/* 外域：外层位面 */
+.abyss.outlands {
+  --ember:#c9b98a;
+}
+
+/* 混沌海：外层位面 */
+.abyss.limbo {
+  --ember:#d07ac0;
+}
+
+/* 机械境：外层位面 */
+.abyss.mechanus {
+  --ember:#c8d2dc;
+}

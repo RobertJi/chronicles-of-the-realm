@@ -1,0 +1,19 @@
+---
+import LordPage from '../../../components/plane/LordPage.astro';
+import { getPlane } from '../../../lib/content';
+
+export async function getStaticPaths() {
+  const { layers, lords } = await getPlane('outlands');
+  return lords.map((entry, i) => ({
+    params: { slug: entry.id },
+    props: {
+      entry,
+      prev: lords[(i - 1 + lords.length) % lords.length],
+      next: lords[(i + 1) % lords.length],
+      realms: entry.data.layers.map((s) => layers.find((l) => l.id === s)!).filter(Boolean),
+    },
+  }));
+}
+---
+
+<LordPage plane="outlands" {...Astro.props} />
