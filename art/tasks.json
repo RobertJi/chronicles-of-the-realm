@@ -5238,6 +5238,44 @@
         "aurelia/portrait.webp"
       ],
       "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A merry band of satyr-like revelers, half man and half beast, in a forest glade, raising cups and offering bread, beckoning the viewer. Plain background with a large silver circle. Palette: wine red, forest green, gold. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "abyss/layers/fortress-of-indifference.webp",
+      "status": "todo",
+      "kind": "layer",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "层面页「冷漠要塞」封面；首页层面图志缩略图（第 348 层冷漠要塞）",
+      "brief": "乱石和尖峰的荒原，深红的云，中间一座两百尺高的黑铁格子塔",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A blasted plain of tumbled rocks, jagged pinnacles and sinister gorges under scudding crimson clouds; in the middle a single tall tower built of black iron latticework. Bleak and windswept. Palette: black iron, crimson, ash grey. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark.",
+      "notes": "和深渊别的层面图同一套画法。铁格里的人形不要画出来。"
+    },
+    {
+      "key": "abyss/layers/noisome-vale.webp",
+      "status": "todo",
+      "kind": "layer",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "层面页「恶臭谷」封面；首页层面图志缩略图（第 489 层恶臭谷）",
+      "brief": "黄绿色酸雾笼罩的火山荒地，一道峡谷里淌着一条苍白的、像河一样的东西，峡谷边一座庄园，只有河两岸空气是清的",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A scarred volcanic wasteland under a yellow-green acidic haze with smoking vents; a ravine winds through it carrying a pale, glistening river (not water), a dark manor built along its edge; the air is clear only in a narrow band along the ravine. Palette: sulfur yellow, sickly green, pale bone. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark.",
+      "notes": "和深渊别的层面图同一套画法。河里的虫不要画清楚，远看是一条苍白的河。"
     }
   ]
 }
