@@ -7,6 +7,7 @@ import '@fontsource/im-fell-english/400-italic.css';
 import '@fontsource/im-fell-english-sc/400.css';
 import '../styles/global.css';
 import { SITE } from '../site';
+import { getGazetteer } from '../lib/content';
 
 interface Props {
   title?: string;
@@ -15,12 +16,15 @@ interface Props {
 const { title, description = SITE.description } = Astro.props;
 const fullTitle = title ? `${title}｜${SITE.title}` : `${SITE.title} · ${SITE.titleEn}`;
 const path = Astro.url.pathname;
-const nav = [
+// 地理志下面的各个专题（无底深渊等）有自己的路径，打开它们时导航里亮的是「地理志」
+const regions = (await getGazetteer()).flatMap((r) => (r.data.href ? [r.data.href] : []));
+const nav: { href: string; label: string; also?: string[] }[] = [
   { href: '/characters/', label: '人物' },
   { href: '/chronicles/', label: '编年史' },
-  { href: '/abyss/', label: '深渊' },
+  { href: '/gazetteer/', label: '地理志', also: regions },
   { href: '/bestiary/', label: '生物' },
 ];
+const current = (item: (typeof nav)[number]) => [item.href, ...(item.also ?? [])].some((p) => path.startsWith(p));
 ---
 
 <!doctype html>
@@ -53,7 +57,7 @@ const nav = [
             {
               nav.map((item) => (
                 <li>
-                  <a href={item.href} aria-current={path.startsWith(item.href) ? 'page' : undefined}>
+                  <a href={item.href} aria-current={current(item) ? 'page' : undefined}>
                     {item.label}
                   </a>
                 </li>

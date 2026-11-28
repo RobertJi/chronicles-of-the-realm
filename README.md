@@ -34,6 +34,13 @@ assets.config.mjs    图片网址前缀（R2）
 
 图片不放在仓库里，统一托管在 Cloudflare R2。内容文件里只写图片的 R2 路径，例如 `portrait: aurelia/portrait.webp`；Markdown 正文里的插图写完整网址，例如 `![说明](https://chronicles-assets.robertji.com/aurelia/lore/realm.webp)`。
 
+## 地理志
+
+页面在 `/gazetteer/`，主导航里的「地理志」。位面和地区的专题都从这里进，无底深渊是第一卷。目录在 `src/content/gazetteer/`，一个专题一个文件：
+
+- 专题页面做好了就填 `href`（如 `/abyss/`），目录里显示成一张带封面的大卡，打开这个专题时导航里亮的是「地理志」。
+- 没填 `href` 的显示在「待写」里，不能点。不想预告就删掉那个文件。
+
 ## 无底深渊专题
 
 页面在 `/abyss/`。内容都在 `src/content/abyss/`：

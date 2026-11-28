@@ -1,0 +1,79 @@
+---
+/**
+ * 地理志：各个位面、地区的专题都从这里进。
+ * 一个专题在 src/content/gazetteer/ 里有一个文件；写了 href 的是已经成卷的，没写的显示为「待写」。
+ */
+import Base from '../../layouts/Base.astro';
+import Plate from '../../components/abyss/Plate.astro';
+import { scene, type Motif } from '../../lib/abyss-art';
+import { getGazetteer } from '../../lib/content';
+import '../../styles/abyss.css';
+
+const regions = await getGazetteer();
+const ready = regions.filter((r) => r.data.href);
+const planned = regions.filter((r) => !r.data.href);
+const lede = '位面和地方。一处一卷，写它的样子、它的历史、住在那里的东西。';
+---
+
+<Base title="地理志" description={lede}>
+  <div class="abyss gazetteer">
+    <header class="wrap gaz-head">
+      <p class="gaz-kicker latin">Gazetteer</p>
+      <h1>地理志</h1>
+      <p class="lede">{lede}</p>
+    </header>
+
+    <section class="wrap gaz-list" aria-label="已成卷">
+      {
+        ready.map(({ data: d, rendered }) => (
+          <article class="gaz-card">
+            <a class="gaz-cover" href={d.href} tabindex="-1" aria-hidden="true">
+              <Plate
+                image={d.cover}
+                art={scene(d.slug, d.palette, d.motif as Motif, 800, 520)}
+                alt=""
+                shape="hero-img"
+                width={1600}
+                height={900}
+                caption={false}
+                loading="eager"
+              />
+            </a>
+            <div class="gaz-text">
+              <p class="gaz-kind">{[d.kind, d.alignment].filter(Boolean).join(' · ')}</p>
+              <h2>
+                <a href={d.href}>{d.name}</a>
+              </h2>
+              <p class="hero-en latin">{d.en}</p>
+              <p class="gaz-tagline">{d.tagline}</p>
+              {rendered?.html && <div class="gaz-body" set:html={rendered.html} />}
+              {d.traits.length > 0 && <ul class="tags">{d.traits.map((t) => <li>{t}</li>)}</ul>}
+              <p class="gaz-go">
+                <a href={d.href}>翻开这一卷</a>
+              </p>
+            </div>
+          </article>
+        ))
+      }
+    </section>
+
+    {
+      planned.length > 0 && (
+        <section class="wrap gaz-planned">
+          <h2 class="block-title">待写</h2>
+          <ul>
+            {planned.map(({ data: d }) => (
+              <li>
+                <Plate art={scene(d.slug, d.palette, d.motif as Motif, 800, 450)} shape="thumb" width={800} height={450} caption={false} />
+                <p class="gaz-kind">{[d.kind, d.alignment].filter(Boolean).join(' · ')}</p>
+                <h3>{d.name}</h3>
+                <p class="g-en latin">{d.en}</p>
+                <p class="gaz-tagline">{d.tagline}</p>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )
+    }
+  </div>
+</Base>

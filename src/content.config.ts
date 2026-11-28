@@ -147,6 +147,31 @@ const chronicles = defineCollection({
     }),
 });
 
+/* ───────── 地理志 ───────── */
+
+/**
+ * 地理志的目录：一个文件 = 一个位面或地区的专题，正文写一两句导语。
+ * 专题页面做好之后填 href；没填 href 的在目录里显示为「待写」。
+ */
+const gazetteer = defineCollection({
+  loader: glob({ pattern: '*.md', base: './src/content/gazetteer' }),
+  schema: z.object({
+    slug: z.string(),
+    order: z.number(),
+    name: z.string(),
+    en: z.string(),
+    kind: z.string(), // 外层位面 / 内层位面 / 主物质界的地区……
+    alignment: z.string().optional(),
+    tagline: z.string(),
+    traits: z.array(z.string()).default([]),
+    cover: z.string().optional(), // R2 路径；待写的专题不填
+    coverAlt: z.string().optional(),
+    palette: z.tuple([z.string(), z.string()]),
+    motif: z.string().default('pits'), // 占位示意画的图样，见 src/lib/abyss-art.ts 的 Motif
+    href: z.string().optional(), // 专题首页的路径，如 /abyss/
+  }),
+});
+
 /* ───────── 无底深渊专题 ───────── */
 
 const pair = z.tuple([z.string(), z.string()]);
@@ -294,4 +319,4 @@ const abyss = defineCollection({
   }),
 });
 
-export const collections = { characters, chronicles, abyss, abyssLayers, abyssLords, creatures };
+export const collections = { characters, chronicles, gazetteer, abyss, abyssLayers, abyssLords, creatures };

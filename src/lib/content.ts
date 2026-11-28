@@ -12,6 +12,12 @@ export async function getChronicles() {
   return list.sort((a, b) => a.data.order - b.data.order);
 }
 
+/* ───────── 地理志 ───────── */
+
+export async function getGazetteer() {
+  return (await getCollection('gazetteer')).sort((a, b) => a.data.order - b.data.order);
+}
+
 /* ───────── 无底深渊专题 ───────── */
 
 export async function getAbyssHub() {
