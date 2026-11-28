@@ -37,6 +37,7 @@ art/
   ARBOREA.md         阿伯里亚专题的美术说明
   YSGARD.md / ARCADIA.md / BYTOPIA.md / BEASTLANDS.md   这四卷的美术说明
   AIR.md / EARTH.md / FIRE.md / WATER.md / NEGATIVE.md / POSITIVE.md   内层位面六卷的美术说明
+  ASTRAL.md / ETHEREAL.md / SHADOW.md   过渡位面三卷的美术说明
 assets.config.mjs    图片网址前缀（R2）
 ```
 

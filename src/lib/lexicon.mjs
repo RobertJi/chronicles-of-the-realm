@@ -43,7 +43,7 @@ export function loadLexicon() {
     const d = readFront(f);
     entries.push({ kind: 'creature', slug: d.get('slug'), name: d.get('name'), aliases: d.list('aliases'), href: `/bestiary/${d.get('slug')}/`, file: f });
   }
-  for (const plane of ['abyss', 'baator', 'celestia', 'elysium', 'arborea', 'ysgard', 'arcadia', 'bytopia', 'beastlands', 'air', 'earth', 'fire', 'water', 'negative', 'positive'])
+  for (const plane of ['abyss', 'baator', 'celestia', 'elysium', 'arborea', 'ysgard', 'arcadia', 'bytopia', 'beastlands', 'air', 'earth', 'fire', 'water', 'negative', 'positive', 'astral', 'ethereal', 'shadow'])
   for (const f of files(`${plane}/lords`)) {
     const d = readFront(f);
     entries.push({ kind: 'lord', slug: d.get('slug'), name: d.get('name'), aliases: d.list('aliases'), href: `/${plane}/lords/${d.get('slug')}/`, file: f });
@@ -122,7 +122,7 @@ export function findMentions(href) {
       if (words.some((w) => hay.includes(w))) out.push(target);
     }
   };
-  [['abyss', '深渊', '领主'], ['baator', '九狱', '领主'], ['celestia', '天堂山', '圣贤'], ['elysium', '极乐境', '圣贤'], ['arborea', '阿伯里亚', '圣贤'], ['ysgard', '约瑟园', '领主'], ['arcadia', '世外桃源', '领主'], ['bytopia', '双生天堂', '领主'], ['beastlands', '兽野', '领主'], ['air', '气元素位面', '领主'], ['earth', '土元素位面', '领主'], ['fire', '火元素位面', '领主'], ['water', '水元素位面', '领主'], ['negative', '负能量位面', '领主'], ['positive', '正能量位面', '领主']].forEach(([plane, zh, lordWord], i) => {
+  [['abyss', '深渊', '领主'], ['baator', '九狱', '领主'], ['celestia', '天堂山', '圣贤'], ['elysium', '极乐境', '圣贤'], ['arborea', '阿伯里亚', '圣贤'], ['ysgard', '约瑟园', '领主'], ['arcadia', '世外桃源', '领主'], ['bytopia', '双生天堂', '领主'], ['beastlands', '兽野', '领主'], ['air', '气元素位面', '领主'], ['earth', '土元素位面', '领主'], ['fire', '火元素位面', '领主'], ['water', '水元素位面', '领主'], ['negative', '负能量位面', '领主'], ['positive', '正能量位面', '领主'], ['astral', '星界', '领主'], ['ethereal', '以太位面', '领主'], ['shadow', '阴影位面', '领主']].forEach(([plane, zh, lordWord], i) => {
     scan(`${plane}/layers`, (d) => ({ kind: '层面', href: `/${plane}/layers/${d.get('slug')}/`, label: `${zh}第 ${d.get('number')} 层 · ${d.get('name')}`, order: i * 1000 + Number(d.get('order')) }));
     scan(`${plane}/lords`, (d) => ({ kind: lordWord, href: `/${plane}/lords/${d.get('slug')}/`, label: d.get('name'), order: 5000 + i * 100 + Number(d.get('order')) }));
   });

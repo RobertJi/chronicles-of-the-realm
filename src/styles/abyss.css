@@ -1460,3 +1460,18 @@ body:has(.abyss) {
 .abyss.positive {
   --ember:#fff0b0;
 }
+
+/* 星界：过渡位面 */
+.abyss.astral {
+  --ember:#c8ccdc;
+}
+
+/* 以太位面：过渡位面 */
+.abyss.ethereal {
+  --ember:#a8d0c8;
+}
+
+/* 阴影位面：过渡位面 */
+.abyss.shadow {
+  --ember:#9a9aa8;
+}

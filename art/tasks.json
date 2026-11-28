@@ -6848,6 +6848,219 @@
         "abyss/hero.webp"
       ],
       "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A xeg-yi: a cold dark translucent globe trailing tentacles, two eye-like spots. Full figure, plain background with one large pale circle. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "astral/hero.webp",
+      "status": "todo",
+      "kind": "cover",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "星界首页主图；地理志目录封面",
+      "brief": "清澈的银色虚空，上下都是天，管状的云盘向远处，几个彩色的圆盘漂在半空，远处一具巨大的人形石体",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. An endless sphere of clear silvery sky above and below, long tube-shaped clouds coiling into the distance, irregular disks of color floating in midair, and far off a moss-covered humanoid shape miles long. Palette: silver, pearl grey, small jewel-colored accents. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark.",
+      "notes": "星界这一卷的画风基准图，先画这张。和 abyss/hero.webp 同一套画法，要点是银色，没有地面。"
+    },
+    {
+      "key": "astral/tunarath.webp",
+      "status": "todo",
+      "kind": "history",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "星界首页「图’纳拉特」",
+      "brief": "一具石化的神的巨大身体漂在银色的虚空里，身上密密地建着塔楼，额头上凿出一座宫殿",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A city of spires built on the petrified body of a dead god adrift in the silver void, a huge palace carved from its forehead, small ships sailing around it. Palette: silver, stone grey, dark red banners. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "astral/races/githyanki.webp",
+      "status": "todo",
+      "kind": "race",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "星界首页「居民」· 吉斯洋基人",
+      "brief": "消瘦的黄皮肤战士，华丽的甲，一柄银剑",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A gaunt, yellow-skinned githyanki warrior in ornate baroque armor holding a silver sword. Plain background with one large pale circle. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "astral/races/travelers.webp",
+      "status": "todo",
+      "kind": "race",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "星界首页「居民」· 星界体",
+      "brief": "半透明的银色人影，身后拖着银线",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A translucent silvery figure of a traveler trailing a thin silver cord that fades into haze. Plain background with one large pale circle. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "ethereal/hero.webp",
+      "status": "todo",
+      "kind": "cover",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "以太位面首页主图；地理志目录封面",
+      "brief": "翻滚的薄雾和带颜色的浓雾，雾里隐约透出一条街道模糊的轮廓，颜色洇开，边缘发毛",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. Swirling mists and colored fogs through which the blurred outline of an ordinary street shows as if seen through frosted glass, colors bleeding into each other. Palette: mist grey, pale teal, faded rose. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark.",
+      "notes": "以太位面这一卷的画风基准图，先画这张。和 abyss/hero.webp 同一套画法，要点是模糊：一切像隔着毛玻璃。"
+    },
+    {
+      "key": "ethereal/veil.webp",
+      "status": "todo",
+      "kind": "history",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "以太位面首页「隔着毛玻璃」",
+      "brief": "雾里一个人影伸手穿过一扇门，门那边屋里的人浑然不觉",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A misty figure reaching a hand straight through a closed door; beyond it, blurred, people sit in a room unaware. Palette: mist grey, pale teal, dim amber. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "ethereal/races/ghosts.webp",
+      "status": "todo",
+      "kind": "race",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "以太位面首页「居民」· 鬼魂",
+      "brief": "几个不同年代装束的半透明人影",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Several translucent ghosts in clothes of different eras, drifting in fog. Plain background with one large pale circle. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "ethereal/races/hunters.webp",
+      "status": "todo",
+      "kind": "race",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "以太位面首页「居民」· 相位蜘蛛",
+      "brief": "一只半身从雾里探出来的大蜘蛛",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A phase spider half-emerging from mist, the rest of its body not yet solid. Plain background with one large pale circle. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "shadow/hero.webp",
+      "status": "todo",
+      "kind": "cover",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "阴影位面首页主图；地理志目录封面",
+      "brief": "只有黑白灰的一片城镇和田野，和真实的世界相像又不全像，远处一块比影子还黑的地方",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A landscape of town and fields rendered only in black, white and grey, almost but not quite like the real world, with one patch far off that is darker than shadow itself. Palette: black, white, grey only. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark.",
+      "notes": "阴影位面这一卷的画风基准图，先画这张。和 abyss/hero.webp 同一套画法，整套图只用黑白灰。"
+    },
+    {
+      "key": "shadow/swallowed.webp",
+      "status": "todo",
+      "kind": "history",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "阴影位面首页「被吞掉的城」",
+      "brief": "黑白两色的一座城堡，塔楼歪扭，窗里没有灯",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A castle swallowed by shadow: towers subtly warped and leaning, no lights in any window, the terrain around it not matching. Palette: black, white, grey only. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "shadow/races/kin.webp",
+      "status": "todo",
+      "kind": "race",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "阴影位面首页「居民」· 影獒",
+      "brief": "黑白两色、身形拉长的獒犬，眼睛是两点白",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A shadow mastiff: a large black hound with elongated limbs and two white points for eyes. Plain background with one large pale circle. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "shadow/races/shadows.webp",
+      "status": "todo",
+      "kind": "race",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "阴影位面首页「居民」· 阴影",
+      "brief": "墙上几个没有主人的人影朝一盏灯伸手",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Several ownerless humanoid shadows on a wall reaching toward a small lamp. Plain background with one large pale circle. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
     }
   ]
 }
