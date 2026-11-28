@@ -1430,3 +1430,33 @@ body:has(.abyss) {
 .abyss.beastlands {
   --ember:#6fc08a;
 }
+
+/* 气元素位面：内层位面 */
+.abyss.air {
+  --ember:#a8d8f0;
+}
+
+/* 土元素位面：内层位面 */
+.abyss.earth {
+  --ember:#b9a070;
+}
+
+/* 火元素位面：内层位面 */
+.abyss.fire {
+  --ember:#ff7a3a;
+}
+
+/* 水元素位面：内层位面 */
+.abyss.water {
+  --ember:#3aa0d9;
+}
+
+/* 负能量位面：内层位面 */
+.abyss.negative {
+  --ember:#8a7ab0;
+}
+
+/* 正能量位面：内层位面 */
+.abyss.positive {
+  --ember:#fff0b0;
+}

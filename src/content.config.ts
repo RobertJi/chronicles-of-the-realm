@@ -205,6 +205,12 @@ const ysgardLayers = layersOf('ysgard');
 const arcadiaLayers = layersOf('arcadia');
 const bytopiaLayers = layersOf('bytopia');
 const beastlandsLayers = layersOf('beastlands');
+const airLayers = layersOf('air');
+const earthLayers = layersOf('earth');
+const fireLayers = layersOf('fire');
+const waterLayers = layersOf('water');
+const negativeLayers = layersOf('negative');
+const positiveLayers = layersOf('positive');
 
 /** 恶魔的数据卡（精简版）的各项数值 */
 const demonStat = z.object({
@@ -284,6 +290,12 @@ const ysgardLords = lordsOf('ysgard');
 const arcadiaLords = lordsOf('arcadia');
 const bytopiaLords = lordsOf('bytopia');
 const beastlandsLords = lordsOf('beastlands');
+const airLords = lordsOf('air');
+const earthLords = lordsOf('earth');
+const fireLords = lordsOf('fire');
+const waterLords = lordsOf('water');
+const negativeLords = lordsOf('negative');
+const positiveLords = lordsOf('positive');
 
 /* ───────── 生物库 ───────── */
 
@@ -372,5 +384,11 @@ const ysgard = hubOf('ysgard');
 const arcadia = hubOf('arcadia');
 const bytopia = hubOf('bytopia');
 const beastlands = hubOf('beastlands');
+const air = hubOf('air');
+const earth = hubOf('earth');
+const fire = hubOf('fire');
+const water = hubOf('water');
+const negative = hubOf('negative');
+const positive = hubOf('positive');
 
-export const collections = { characters, chronicles, gazetteer, abyss, abyssLayers, abyssLords, baator, baatorLayers, baatorLords, celestia, celestiaLayers, celestiaLords, elysium, elysiumLayers, elysiumLords, arborea, arboreaLayers, arboreaLords, ysgard, ysgardLayers, ysgardLords, arcadia, arcadiaLayers, arcadiaLords, bytopia, bytopiaLayers, bytopiaLords, beastlands, beastlandsLayers, beastlandsLords, creatures };
+export const collections = { characters, chronicles, gazetteer, abyss, abyssLayers, abyssLords, baator, baatorLayers, baatorLords, celestia, celestiaLayers, celestiaLords, elysium, elysiumLayers, elysiumLords, arborea, arboreaLayers, arboreaLords, ysgard, ysgardLayers, ysgardLords, arcadia, arcadiaLayers, arcadiaLords, bytopia, bytopiaLayers, bytopiaLords, beastlands, beastlandsLayers, beastlandsLords, air, airLayers, airLords, earth, earthLayers, earthLords, fire, fireLayers, fireLords, water, waterLayers, waterLords, negative, negativeLayers, negativeLords, positive, positiveLayers, positiveLords, creatures };

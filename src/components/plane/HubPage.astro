@@ -55,7 +55,7 @@ const KIND: Record<string, string> = { 敌: 'foe', 盟: 'ally', 谋: 'ally', 情
 <Base title={P.name} description={hub.lede}>
   <div class:list={['abyss', P.theme]}>
     <div class="wrap">
-      <p class="crumb"><a href="/gazetteer/">地理志</a><span>/</span>外层位面</p>
+      <p class="crumb"><a href="/gazetteer/">地理志</a><span>/</span>{P.kind ?? '外层位面'}</p>
     </div>
     <section class="wrap hero">
       <div class="hero-text">
@@ -64,7 +64,7 @@ const KIND: Record<string, string> = { 敌: 'foe', 盟: 'ally', 谋: 'ally', 情
         <p class="hero-en latin">{hub.sub}</p>
         <p class="lede">{hub.lede}</p>
         <ul class="counts">
-          <li><b class="latin">{layers.length}</b>层面</li>
+          {layers.length > 0 && <li><b class="latin">{layers.length}</b>层面</li>}
           {lords.length > 0 && <li><b class="latin">{lords.length}</b>{P.lordWord}</li>}
           {cards > 0 && <li><b class="latin">{cards}</b>数据卡</li>}
         </ul>
@@ -79,7 +79,7 @@ const KIND: Record<string, string> = { 敌: 'foe', 盟: 'ally', 谋: 'ally', 情
         <a href="#bloodwar">{T.bloodwar}</a>
         <a href="#denizens">{T.denizens}</a>
         <a href="#hazards">{T.hazards}</a>
-        <a href="#layers">层面图志</a>
+        {layers.length > 0 && <a href="#layers">层面图志</a>}
         {lords.length > 0 && <a href="#lords">{P.lordWord}图鉴</a>}
         {hub.politics.length > 0 && <a href="#politics">势力</a>}
         {hub.minor && <a href="#minor">{T.minor}</a>}
@@ -208,6 +208,7 @@ const KIND: Record<string, string> = { 敌: 'foe', 盟: 'ally', 谋: 'ally', 情
       </ul>
     </section>
 
+    {layers.length > 0 && (
     <section class="wrap block" id="layers">
       <div class="gilt-rule" aria-hidden="true"><span></span></div>
       <h2 class="block-title">层面图志</h2>
@@ -237,6 +238,7 @@ const KIND: Record<string, string> = { 敌: 'foe', 盟: 'ally', 谋: 'ally', 情
         </li>
       </ol>
     </section>
+    )}
 
 {lords.length > 0 && (
     <section class="wrap block" id="lords">

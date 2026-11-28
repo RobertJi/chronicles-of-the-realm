@@ -1,0 +1,19 @@
+---
+import LayerPage from '../../../components/plane/LayerPage.astro';
+import { getPlane } from '../../../lib/content';
+
+export async function getStaticPaths() {
+  const { layers, lords } = await getPlane('earth');
+  return layers.map((entry, i) => ({
+    params: { slug: entry.id },
+    props: {
+      entry,
+      prev: layers[i - 1],
+      next: layers[i + 1],
+      rulers: entry.data.rulers.map((s) => lords.find((l) => l.id === s)!).filter(Boolean),
+    },
+  }));
+}
+---
+
+<LayerPage plane="earth" {...Astro.props} />

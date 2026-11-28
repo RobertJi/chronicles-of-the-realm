@@ -3,7 +3,7 @@
  * 各卷共用同一套页面（首页、层面页、领主页），内容各自放在 src/content/<id>/ 下。
  */
 export interface Plane {
-  id: 'abyss' | 'baator' | 'celestia' | 'elysium' | 'arborea' | 'ysgard' | 'arcadia' | 'bytopia' | 'beastlands';
+  id: 'abyss' | 'baator' | 'celestia' | 'elysium' | 'arborea' | 'ysgard' | 'arcadia' | 'bytopia' | 'beastlands' | 'air' | 'earth' | 'fire' | 'water' | 'negative' | 'positive';
   /** 路径前缀，如 /abyss */
   base: string;
   name: string;
@@ -23,6 +23,8 @@ export interface Plane {
   noCr: string;
   /** 没有数据卡时的说明 */
   noCard: string;
+  /** 面包屑里的类别，不写则为「外层位面」 */
+  kind?: string;
 }
 
 export const PLANES: Record<Plane['id'], Plane> = {
@@ -62,5 +64,29 @@ export const PLANES: Record<Plane['id'], Plane> = {
   beastlands: {
     id: 'beastlands', base: '/beastlands', name: '兽野', theme: 'beastlands', heroPalette: ['#1f3a24', '#6fc08a'], heroMotif: 'clouds',
     lordWord: '神祇', symbolWord: '圣徽', toPrev: '往亮处', toNext: '往暗处', noCr: '没有挑战等级', noCard: '手头的资料没有这位神的数值。',
+  },
+  air: {
+    id: 'air', kind: '内层位面', base: '/air', name: '气元素位面', theme: 'air', heroPalette: ['#24405a', '#a8d8f0'], heroMotif: 'clouds',
+    lordWord: '领主', symbolWord: '徽记', toPrev: '往上', toNext: '往下', noCr: '—', noCard: '手头的资料没有数值。',
+  },
+  earth: {
+    id: 'earth', kind: '内层位面', base: '/earth', name: '土元素位面', theme: 'earth', heroPalette: ['#2e2820', '#b9a070'], heroMotif: 'clouds',
+    lordWord: '领主', symbolWord: '徽记', toPrev: '往上', toNext: '往下', noCr: '—', noCard: '手头的资料没有数值。',
+  },
+  fire: {
+    id: 'fire', kind: '内层位面', base: '/fire', name: '火元素位面', theme: 'fire', heroPalette: ['#3a1410', '#ff7a3a'], heroMotif: 'clouds',
+    lordWord: '领主', symbolWord: '徽记', toPrev: '往上', toNext: '往下', noCr: '—', noCard: '手头的资料没有数值。',
+  },
+  water: {
+    id: 'water', kind: '内层位面', base: '/water', name: '水元素位面', theme: 'water', heroPalette: ['#102a44', '#3aa0d9'], heroMotif: 'clouds',
+    lordWord: '领主', symbolWord: '徽记', toPrev: '往上', toNext: '往下', noCr: '—', noCard: '手头的资料没有数值。',
+  },
+  negative: {
+    id: 'negative', kind: '内层位面', base: '/negative', name: '负能量位面', theme: 'negative', heroPalette: ['#0c0c14', '#8a7ab0'], heroMotif: 'clouds',
+    lordWord: '领主', symbolWord: '徽记', toPrev: '往上', toNext: '往下', noCr: '—', noCard: '手头的资料没有数值。',
+  },
+  positive: {
+    id: 'positive', kind: '内层位面', base: '/positive', name: '正能量位面', theme: 'positive', heroPalette: ['#3a3420', '#fff0b0'], heroMotif: 'clouds',
+    lordWord: '领主', symbolWord: '徽记', toPrev: '往上', toNext: '往下', noCr: '—', noCard: '手头的资料没有数值。',
   },
 };

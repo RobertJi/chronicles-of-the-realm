@@ -6152,6 +6152,432 @@
         "abyss/hero.webp"
       ],
       "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A wolf-headed humanoid with grey fur and backward-bending legs, poised and regal, in light leather armor. Full figure, plain background with one large pale circle. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "air/hero.webp",
+      "status": "todo",
+      "kind": "cover",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "气元素位面首页主图；地理志目录封面",
+      "brief": "没有地面的天空，上下都是云，一块浮着的岩石上立着带花园和喷泉的宫殿，远处有彩虹",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. An endless sky with clouds above and below and no ground at all; a floating shard of rock carries a domed palace with gardens and fountains; a rainbow far away; pearly light from no source. Palette: sky blue, pearl white, pale gold. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark.",
+      "notes": "气元素位面这一卷的画风基准图，先画这张。和 abyss/hero.webp 同一套画法，要点是画面里没有地面。"
+    },
+    {
+      "key": "air/castle.webp",
+      "status": "todo",
+      "kind": "history",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "气元素位面首页「飞着的城堡」",
+      "brief": "一块浮在云海里的岩石上立着一座尖塔，几个露台朝着不同的方向",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A lone tower built on a floating rock among cloud banks, its balconies and stairs facing several different directions as if each room had its own down. Palette: sky blue, slate, pearl. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "air/races/djinn.webp",
+      "status": "todo",
+      "kind": "race",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "气元素位面首页「居民」· 气巨灵",
+      "brief": "一位裹头巾的气巨灵，下半身是一阵旋风",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A turbaned djinni whose lower body is a whirlwind, arms crossed, smiling. Plain background with one large pale circle. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "air/races/elementals.webp",
+      "status": "todo",
+      "kind": "race",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "气元素位面首页「居民」· 气元素",
+      "brief": "一团有两点亮光当眼睛的旋风",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. An air elemental: a whirling column of wind and cloud with two glowing points for eyes. Plain background with one large pale circle. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "earth/hero.webp",
+      "status": "todo",
+      "kind": "cover",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "土元素位面首页主图；地理志目录封面",
+      "brief": "实心岩层的剖面，一条隧道穿过带金属矿脉和发光水晶的岩石，通向一座大洞",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A cross-section of solid rock and soil with veins of gold and seams of glowing crystal, one tunnel winding through it into a vast cavern. Palette: umber, ochre, gem glints of teal and violet. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark.",
+      "notes": "土元素位面这一卷的画风基准图，先画这张。和 abyss/hero.webp 同一套画法，要点是没有天，画面四周都是岩石。"
+    },
+    {
+      "key": "earth/delve.webp",
+      "status": "todo",
+      "kind": "history",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "土元素位面首页「大凄凉坑」",
+      "brief": "一连串大得望不到顶的洞穴，石桥和坑道层层叠叠，远处有火把的光和成队的苦工",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A continent-wide chain of immense unstable caverns with tiers of stone bridges and mine galleries, torchlight and lines of laborers far below. Palette: umber, ochre, torch orange. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "earth/races/elementals.webp",
+      "status": "todo",
+      "kind": "race",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "土元素位面首页「居民」· 土元素",
+      "brief": "从岩壁里走出来的石头人形，眼睛是两颗发光的宝石",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. An earth elemental stepping out of a rock wall, a rough humanoid of stone with two glowing gems for eyes. Plain background with one large pale circle. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "earth/races/dao.webp",
+      "status": "todo",
+      "kind": "race",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "土元素位面首页「居民」· 土巨灵",
+      "brief": "粗壮的土巨灵，身上挂着宝石，站在坑道口",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A burly dao genie hung with gems and gold, standing at a mine entrance. Plain background with one large pale circle. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "fire/hero.webp",
+      "status": "todo",
+      "kind": "cover",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "火元素位面首页主图；地理志目录封面",
+      "brief": "火的海洋和淌着熔岩的山，天上是火风暴，远处一个巨大的黄铜半球托着一座尖塔林立的城",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A sea of liquid flame and mountains oozing lava under a sky of firestorms; far off, a vast brass hemisphere cradles a city of minarets, floating above cracked obsidian. Palette: ember orange, brass gold, black. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark.",
+      "notes": "火元素位面这一卷的画风基准图，先画这张。和 abyss/hero.webp 同一套画法，要点是黄铜的金色和火的橙色。"
+    },
+    {
+      "key": "fire/city-of-brass.webp",
+      "status": "todo",
+      "kind": "history",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "火元素位面首页「黄铜城」",
+      "brief": "黄铜半球里的城：宣礼塔一样的尖塔，火的运河，正中一座燃烧的宫殿，烧着的玄武岩台阶通上城门",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. Inside a brass bowl forty miles wide: towering minarets of brass and marble, canals of fire, a burning palace at the center, stairs of burning basalt rising to guarded gates. Palette: brass, flame orange, deep red. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "fire/races/efreet.webp",
+      "status": "todo",
+      "kind": "race",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "火元素位面首页「居民」· 火巨灵",
+      "brief": "肤色如烧红黄铜、头上冒火的火巨灵，披着华丽的袍子",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. An efreeti with skin like red-hot brass and flames for hair, in rich robes, arms folded. Plain background with one large pale circle. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "fire/races/elementals.webp",
+      "status": "todo",
+      "kind": "race",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "火元素位面首页「居民」· 火元素",
+      "brief": "一团有人形轮廓的火",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A fire elemental: a roughly humanoid pillar of living flame. Plain background with one large pale circle. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "water/hero.webp",
+      "status": "todo",
+      "kind": "cover",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "水元素位面首页主图；地理志目录封面",
+      "brief": "没有水面也没有海底的蓝绿色水，远处漂着海藻和珊瑚结成的球，一个巨大的玻璃球里有城",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. Endless blue-green water with no surface and no floor, lit by a diffuse glow; drifting spheres of seaweed and coral like small planets; far off a huge glass sphere holding a city. Palette: deep blue, sea green, pearl. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark.",
+      "notes": "水元素位面这一卷的画风基准图，先画这张。和 abyss/hero.webp 同一套画法，要点是画面里没有水面，也没有海底。"
+    },
+    {
+      "key": "water/city-of-glass.webp",
+      "status": "todo",
+      "kind": "history",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "水元素位面首页「玻璃城」",
+      "brief": "一个巨大的玻璃球悬在水里，下半球是水上半球是空气，房子跨着水和气的界线",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A vast sphere of glass suspended in the sea, its lower half full of water and its upper half air, buildings straddling the waterline inside. Palette: blue, glass white, coral. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "water/races/marids.webp",
+      "status": "todo",
+      "kind": "race",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "水元素位面首页「居民」· 水巨灵",
+      "brief": "披着珍珠和珊瑚、头发像水草散开的水巨灵",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A proud marid genie adorned with pearls and coral, hair flowing like seaweed, floating in water. Plain background with one large pale circle. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "water/races/elementals.webp",
+      "status": "todo",
+      "kind": "race",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "水元素位面首页「居民」· 水元素",
+      "brief": "一道卷成人形上半身的浪",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A water elemental: a wave rising into a rough humanoid torso with two bright eyes. Plain background with one large pale circle. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "negative/hero.webp",
+      "status": "todo",
+      "kind": "cover",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "负能量位面首页主图；地理志目录封面",
+      "brief": "彻底的黑，只有极远处几点模糊的微光，一个空心金属球的轮廓，几块纯黑的石头",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. Near-total darkness with only a few faint, indistinct glimmers far away; the dim outline of a great hollow metal sphere and a few chunks of utterly black stone; all color drained to grey. Palette: black, charcoal, faint violet. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark.",
+      "notes": "负能量位面这一卷的画风基准图，先画这张。和 abyss/hero.webp 同一套画法，整套图要暗，颜色几乎抽干。"
+    },
+    {
+      "key": "negative/death-heart.webp",
+      "status": "todo",
+      "kind": "history",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "负能量位面首页「死心城」",
+      "brief": "一个一里宽的空心金属球，裂口里看得见空荡荡的尖塔和广场，没有一盏灯",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A hollow metal sphere a mile across adrift in the dark, a spired city visible through a breach in its shell, plazas empty, no lights. Palette: charcoal, cold violet, rust. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "negative/races/undead.webp",
+      "status": "todo",
+      "kind": "race",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "负能量位面首页「居民」· 不死生物",
+      "brief": "几个半透明的灰影朝一点微光围过去",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Several translucent grey wraiths closing in on a small point of light. Plain background with one large pale circle. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "negative/races/xegyi.webp",
+      "status": "todo",
+      "kind": "race",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "负能量位面首页「居民」· 泽格伊",
+      "brief": "一团发着暗光的球，周身垂着能量的触须",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A xeg-yi: a floating sphere of dark energy trailing tendrils of black lightning. Plain background with one large pale circle. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "positive/hero.webp",
+      "status": "todo",
+      "kind": "cover",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "正能量位面首页主图；地理志目录封面",
+      "brief": "一片刺眼的白光，远处几团更亮的爆发，一块岩石后面躲着一座浮着的堡垒，只有白和生硬的影子",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A blinding white void where everything is bleached to white and stark shadow; brighter bursts flare in the distance; a floating citadel shelters behind a great shield of rock. Palette: white, pale gold, hard grey shadow. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark.",
+      "notes": "正能量位面这一卷的画风基准图，先画这张。和 abyss/hero.webp 同一套画法，整套图要亮，几乎只有白和影子。"
+    },
+    {
+      "key": "positive/hospice.webp",
+      "status": "todo",
+      "kind": "history",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "正能量位面首页「济养院」",
+      "brief": "白光里一座浮着的堡垒，一大块岩石立在它前面当盾，门口站着魔像",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A floating citadel sheltered behind a great outcrop of rock raised as a shield against the glare, golems standing at its gate. Palette: white, pale gold, stone grey. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "positive/races/ravids.webp",
+      "status": "todo",
+      "kind": "race",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "正能量位面首页「居民」· 拉维德",
+      "brief": "一条发着白光的长蛇形生灵，身侧伸出一只爪",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A ravid: a long, glowing white serpentine creature with a single claw near its head, floating. Plain background with one large pale circle. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "positive/races/xagya.webp",
+      "status": "todo",
+      "kind": "race",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "正能量位面首页「居民」· 泽格亚",
+      "brief": "一团发着亮光的球，周身垂着能量的触须",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A xag-ya: a floating sphere of radiant energy trailing tendrils of white lightning. Plain background with one large pale circle. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
     }
   ]
 }
