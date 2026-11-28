@@ -1490,3 +1490,28 @@ body:has(.abyss) {
 .abyss.mechanus {
   --ember:#c8d2dc;
 }
+
+/* 喧癫空隧：外层位面 */
+.abyss.pandemonium {
+  --ember:#8fa3b8;
+}
+
+/* 卡瑟利：外层位面 */
+.abyss.carceri {
+  --ember:#c8553a;
+}
+
+/* 哈迪斯：外层位面 */
+.abyss.hades {
+  --ember:#a9abae;
+}
+
+/* 焦热地狱：外层位面 */
+.abyss.gehenna {
+  --ember:#e0602a;
+}
+
+/* 阿刻戎：外层位面 */
+.abyss.acheron {
+  --ember:#b87a4a;
+}

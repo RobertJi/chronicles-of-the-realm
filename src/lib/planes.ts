@@ -3,7 +3,7 @@
  * 各卷共用同一套页面（首页、层面页、领主页），内容各自放在 src/content/<id>/ 下。
  */
 export interface Plane {
-  id: 'abyss' | 'baator' | 'celestia' | 'elysium' | 'arborea' | 'ysgard' | 'arcadia' | 'bytopia' | 'beastlands' | 'air' | 'earth' | 'fire' | 'water' | 'negative' | 'positive' | 'astral' | 'ethereal' | 'shadow' | 'outlands' | 'limbo' | 'mechanus';
+  id: 'abyss' | 'baator' | 'celestia' | 'elysium' | 'arborea' | 'ysgard' | 'arcadia' | 'bytopia' | 'beastlands' | 'air' | 'earth' | 'fire' | 'water' | 'negative' | 'positive' | 'astral' | 'ethereal' | 'shadow' | 'outlands' | 'limbo' | 'mechanus' | 'pandemonium' | 'carceri' | 'hades' | 'gehenna' | 'acheron';
   /** 路径前缀，如 /abyss */
   base: string;
   name: string;
@@ -111,6 +111,26 @@ export const PLANES: Record<Plane['id'], Plane> = {
   },
   mechanus: {
     id: 'mechanus', base: '/mechanus', name: '机械境', theme: 'mechanus', heroPalette: ['#22282e', '#c8d2dc'], heroMotif: 'clouds',
+    lordWord: '领主', symbolWord: '徽记', toPrev: '往上', toNext: '往下', noCr: '—', noCard: '手头的资料没有数值。',
+  },
+  pandemonium: {
+    id: 'pandemonium', base: '/pandemonium', name: '喧癫空隧', theme: 'pandemonium', heroPalette: ['#1a1d24', '#8fa3b8'], heroMotif: 'clouds',
+    lordWord: '领主', symbolWord: '徽记', toPrev: '往上', toNext: '往下', noCr: '—', noCard: '手头的资料没有数值。',
+  },
+  carceri: {
+    id: 'carceri', base: '/carceri', name: '卡瑟利', theme: 'carceri', heroPalette: ['#2b1414', '#c8553a'], heroMotif: 'clouds',
+    lordWord: '领主', symbolWord: '徽记', toPrev: '往上', toNext: '往下', noCr: '—', noCard: '手头的资料没有数值。',
+  },
+  hades: {
+    id: 'hades', base: '/hades', name: '哈迪斯', theme: 'hades', heroPalette: ['#232427', '#a9abae'], heroMotif: 'clouds',
+    lordWord: '领主', symbolWord: '徽记', toPrev: '往上', toNext: '往下', noCr: '—', noCard: '手头的资料没有数值。',
+  },
+  gehenna: {
+    id: 'gehenna', base: '/gehenna', name: '焦热地狱', theme: 'gehenna', heroPalette: ['#2a1510', '#e0602a'], heroMotif: 'clouds',
+    lordWord: '领主', symbolWord: '徽记', toPrev: '往上', toNext: '往下', noCr: '—', noCard: '手头的资料没有数值。',
+  },
+  acheron: {
+    id: 'acheron', base: '/acheron', name: '阿刻戎', theme: 'acheron', heroPalette: ['#2a201a', '#b87a4a'], heroMotif: 'clouds',
     lordWord: '领主', symbolWord: '徽记', toPrev: '往上', toNext: '往下', noCr: '—', noCard: '手头的资料没有数值。',
   },
 };

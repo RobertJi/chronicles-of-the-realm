@@ -7274,6 +7274,756 @@
         "aurelia/portrait.webp"
       ],
       "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A file of small geometric modrons — cubes and spheres on thin legs, each with one large eye. Plain background with one large pale circle. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "pandemonium/hero.webp",
+      "status": "todo",
+      "kind": "cover",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "喧癫空隧首页主图；地理志目录封面",
+      "brief": "漆黑的岩体里隧道四通八达，一条冰冷的水流悬在隧道正中流，远处一点长明灯的光，风卷着沙",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A lightless honeycomb of wind-carved tunnels in solid rock; a stream of icy water flows suspended down the middle of a tunnel in midair; one distant lamp; grit streaking in the wind. Palette: near-black, steel blue, one cold point of light. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark.",
+      "notes": "喧癫空隧这一卷的画风基准图，先画这张。和 abyss/hero.webp 同一套画法，要点是黑和风，光只有一点。"
+    },
+    {
+      "key": "pandemonium/windstorm.webp",
+      "status": "todo",
+      "kind": "history",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "喧癫空隧首页「风暴」",
+      "brief": "隧道里的风卷着石块横着飞，几个人贴着洞壁趴着",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A windstorm in a tunnel: boulders and stones flying sideways, a few travelers flattened against the tunnel wall. Palette: black, steel blue, dust grey. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "pandemonium/races/banished.webp",
+      "status": "todo",
+      "kind": "race",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "喧癫空隧首页「居民」· 被放逐者",
+      "brief": "衣衫破烂的人类、矮人和卓尔挤在一盏长明灯下",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A ragged huddle of humans, dwarves and drow under a single ever-burning globe. Plain background with one large pale circle. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "pandemonium/races/petitioners.webp",
+      "status": "todo",
+      "kind": "race",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "喧癫空隧首页「居民」· 请愿者",
+      "brief": "瘦得见骨的人站在风里，眼神是散的",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A gaunt, bony figure standing in the gale, eyes unfocused, clothes barely stirring. Plain background with one large pale circle. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "pandemonium/layers/pandesmos.webp",
+      "status": "todo",
+      "kind": "layer",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "层面页「潘德斯莫斯」封面；喧癫空隧首页层面图志缩略图（第 1 层）",
+      "brief": "大得看不见顶的岩洞，一座城堡盖满了每一面洞壁",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A cavern too vast to see across, a sprawling citadel built over every wall, floor and ceiling alike. Palette: black, slate, lamp yellow. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "pandemonium/layers/cocytus.webp",
+      "status": "todo",
+      "kind": "layer",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "层面页「科赛特斯」封面；喧癫空隧首页层面图志缩略图（第 2 层）",
+      "brief": "手凿的窄隧道尽头，一根乱石堆成的石刺，顶上的平台泛着蓝光",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A narrow hand-chiseled tunnel opening on a jagged crag of tumbled masonry, its small top platform glowing faint blue. Palette: black, blue glow. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "pandemonium/layers/phlegethon.webp",
+      "status": "todo",
+      "kind": "layer",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "层面页「弗列革同」封面；喧癫空隧首页层面图志缩略图（第 3 层）",
+      "brief": "满是石笋和钟乳石的窄洞，岩石发黑，一盏灯只照得亮一小圈",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A twisting cave of wind-worn stalagmites and stalactites, the rock drinking the light so a lantern lights only a small circle. Palette: black, dull amber. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "pandemonium/layers/agathion.webp",
+      "status": "todo",
+      "kind": "layer",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "层面页「阿加西翁」封面；喧癫空隧首页层面图志缩略图（第 4 层）",
+      "brief": "实心石头里一个封死的球形空腔，正中摆着一只封着的箱子，一道门刚打开",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A sealed spherical bubble inside solid stone holding a single bound chest, a portal just opening in its wall. Palette: black, grey, thin white portal light. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "carceri/hero.webp",
+      "status": "todo",
+      "kind": "cover",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "卡瑟利首页主图；地理志目录封面",
+      "brief": "暗红的光从地面往上渗，一串小行星似的圆球排成一行伸向远处，近处的球上是沼泽和高山",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A string of small planet-like orbs stretching in a line into the distance through open air, each lit from its own ground upward by a sullen red glow so shadows fall upward; the nearest orb shows bogs and jagged mountains. Palette: dark red, rust, black. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark.",
+      "notes": "卡瑟利这一卷的画风基准图，先画这张。和 abyss/hero.webp 同一套画法，要点是光从地下往上照，影子朝上。"
+    },
+    {
+      "key": "carceri/prison.webp",
+      "status": "todo",
+      "kind": "history",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "卡瑟利首页「谁关在哪一层」",
+      "brief": "一个人站在沙洲上朝一条没人的白船招手，脚边是黑色的雪",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A petitioner on a tiny sandbar in a shallow sea under black snow, waving at a ghost-white caravel with no crew. Palette: black, cold blue, bone white. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "carceri/races/petitioners.webp",
+      "status": "todo",
+      "kind": "race",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "卡瑟利首页「居民」· 请愿者",
+      "brief": "笑得很诚恳的人伸着手，另一只手藏在背后",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A petitioner with an earnest smile offering one open hand, the other hidden behind the back. Plain background with one large pale circle. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "carceri/races/prisoners.webp",
+      "status": "todo",
+      "kind": "race",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "卡瑟利首页「居民」· 囚徒",
+      "brief": "几个不同种族的人围着地图，各自盯着别人",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A mixed band of exiles around a map on a rock, each watching the others sidelong. Plain background with one large pale circle. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "carceri/layers/orthrys.webp",
+      "status": "todo",
+      "kind": "layer",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "层面页「污沼狱层」封面；卡瑟利首页层面图志缩略图（第 1 层）",
+      "brief": "发红的沼泽和水道，远处两座高峰在两个球之间相接，峰顶一座白色大理石宫殿",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. Red-lit bogs and wide channels; in the distance two absurdly high peaks from two different orbs meet in mid-void, a white marble palace at the junction. Palette: red, marsh green-black, white. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "carceri/layers/cathrys.webp",
+      "status": "todo",
+      "kind": "layer",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "层面页「酸林狱层」封面；卡瑟利首页层面图志缩略图（第 2 层）",
+      "brief": "冒着酸雾的丛林，一棵大树顶上搭着一座碎木编的小屋，绳桥通出去",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A fetid jungle steaming with acid mist, a scrap-wood hut woven atop a great trunk, rope catwalks with missing sections. Palette: sickly green, scarlet, brown. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "carceri/layers/minethys.webp",
+      "status": "todo",
+      "kind": "layer",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "层面页「流沙狱层」封面；卡瑟利首页层面图志缩略图（第 3 层）",
+      "brief": "沙暴里露出半截塌了的塔和一条被沙淹掉的大街",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A sandstorm parting to show a drowned avenue and broken towers half-buried in dunes. Palette: ochre, bone, red haze. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "carceri/layers/colothys.webp",
+      "status": "todo",
+      "kind": "layer",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "层面页「绝壁狱层」封面；卡瑟利首页层面图志缩略图（第 4 层）",
+      "brief": "几里深的峡谷之间一道晃悠的吊桥，崖面上开满了花的粗藤",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A rickety bridge across a miles-deep canyon between savage peaks, a cliff face smothered in thick flowering vines. Palette: dusky rose, slate, black. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "carceri/layers/porphatys.webp",
+      "status": "todo",
+      "kind": "layer",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "层面页「酸海狱层」封面；卡瑟利首页层面图志缩略图（第 5 层）",
+      "brief": "黑雪落在又冷又浅的海上，一条鬼一样白的帆船从沙洲旁边过",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. Black snow falling on a cold shallow sea of sandbars, a ghost-white caravel gliding past. Palette: black, slate blue, white. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "carceri/layers/agathys.webp",
+      "status": "todo",
+      "kind": "layer",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "层面页「死冥狱层」封面；卡瑟利首页层面图志缩略图（第 6 层）",
+      "brief": "一个带红纹的黑冰球，冰里冻着半截人形，一座黑冰凿的城堡",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A single sphere of black ice streaked with red, figures half frozen into it, a black citadel carved from the ice. Palette: black, blood red, corpse green lantern light. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "hades/hero.webp",
+      "status": "todo",
+      "kind": "cover",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "哈迪斯首页主图；地理志目录封面",
+      "brief": "没有颜色的灰色平原，灰天灰地，远处一座脊椎骨似的高塔，近处一枚金色的大硬币在空中转",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A colorless gray plain under a gray sky with no sun, a tower like a free-standing spinal column on the horizon; the only color is one great spinning golden coin-portal in the middle distance. Palette: strictly grayscale plus one gold accent. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark.",
+      "notes": "哈迪斯这一卷的画风基准图，先画这张。和 abyss/hero.webp 同一套画法，除了硬币门，画面里不要有颜色。"
+    },
+    {
+      "key": "hades/bloodwar.webp",
+      "status": "todo",
+      "kind": "history",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "哈迪斯首页「血战」",
+      "brief": "灰色平原上两支看不到边的大军撞在一起",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. Two vast fiendish armies colliding on the gray plain, seen from far off as dark masses. Palette: grayscale. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "hades/races/larvae.webp",
+      "status": "todo",
+      "kind": "race",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "哈迪斯首页「居民」· 幼虫",
+      "brief": "一条顶着人脸的灰虫",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A larva: a man-sized grey worm with a human face. Plain background with one large pale circle. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "hades/races/hags.webp",
+      "status": "todo",
+      "kind": "race",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "哈迪斯首页「居民」· 夜鬼婆",
+      "brief": "驼背的老妇牵着一串拴着的灰虫",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A hunched night hag leading a string of tethered larvae. Plain background with one large pale circle. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "hades/races/petitioners.webp",
+      "status": "todo",
+      "kind": "race",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "哈迪斯首页「居民」· 请愿者",
+      "brief": "几个半透明的灰影围着一个提灯的旅人",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Translucent gray shades crowding a lantern-bearing traveler like moths. Plain background with one large pale circle. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "hades/layers/oinos.webp",
+      "status": "todo",
+      "kind": "layer",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "层面页「俄伊诺斯」封面；哈迪斯首页层面图志缩略图（第 1 层）",
+      "brief": "被仗打烂的灰地上，一座二十里高的脊椎骨似的塔",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A war-torn gray waste of stunted trees and wreckage beneath a twenty-mile tower shaped like a spine. Palette: grayscale. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "hades/layers/niflheim.webp",
+      "status": "todo",
+      "kind": "layer",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "层面页「尼瓦骸冥界」封面；哈迪斯首页层面图志缩略图（第 2 层）",
+      "brief": "灰雾里的松林，一座竖满尖刺的木墙小镇",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A palisaded pine-log town bristling with spikes, half lost in gray mist among sickly pines. Palette: grayscale, faint dark red seep on the wood. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "hades/layers/pluton.webp",
+      "status": "todo",
+      "kind": "layer",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "层面页「普鲁顿」封面；哈迪斯首页层面图志缩略图（第 3 层）",
+      "brief": "枯柳和黑杨之间，一道望不到头的灰色大理石墙，墙上一扇坑坑洼洼的青铜门",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. Dying willows and black poplars before an endless gray marble wall pierced by one dented bronze double gate. Palette: grayscale, dull bronze. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gehenna/hero.webp",
+      "status": "todo",
+      "kind": "cover",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "焦热地狱首页主图；地理志目录封面",
+      "brief": "漆黑的虚空里悬着一座看不见底也看不见顶的火山，岩浆顺着陡坡往下淌，坡上凿出的平台上有一座城",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A colossal volcanic mountainside with no visible base or peak hanging in a black void, lava running down slopes of at least 45 degrees, a carved ledge holding a small city, light rising from the ground so shadows stretch upward. Palette: black, lava orange, crimson haze. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark.",
+      "notes": "焦热地狱这一卷的画风基准图，先画这张。和 abyss/hero.webp 同一套画法，要点是没有平地，光从地下往上照。"
+    },
+    {
+      "key": "gehenna/crawling.webp",
+      "status": "todo",
+      "kind": "history",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "焦热地狱首页「爬行城」",
+      "brief": "一座黑曜石的大城底下伸出成千上万条腿，扒在近乎直立的崖面上",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A metropolis of obsidian and ash clinging to a near-vertical volcanic cliff on thousands of legs under its lower deck, siege towers on top. Palette: black, ember red, ash grey. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gehenna/races/yugoloths.webp",
+      "status": "todo",
+      "kind": "race",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "焦热地狱首页「居民」· 尤格罗斯魔",
+      "brief": "披长袍、没有五官的高瘦邪魔站在平台边上",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A tall robed fiend with a smooth featureless face standing at the lip of a ledge above lava. Plain background with one large pale circle. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gehenna/races/petitioners.webp",
+      "status": "todo",
+      "kind": "race",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "焦热地狱首页「居民」· 请愿者",
+      "brief": "手脚并用攀在陡坡上的人盯着上面另一个人的背包",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A grasping petitioner clinging to a steep slope, eyeing the pack of a climber above. Plain background with one large pale circle. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gehenna/layers/khalas.webp",
+      "status": "todo",
+      "kind": "layer",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "层面页「哈拉斯」封面；焦热地狱首页层面图志缩略图（第 1 层）",
+      "brief": "挂满瀑布、罩着蒸汽的陡坡，头顶的黑里一枚小小的带血的月亮",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A steep slope streaked with waterfalls that vanish into steam and fissures, a small blood-red moon (the next mount) burning in the black overhead. Palette: crimson, steam white, black. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gehenna/layers/chamada.webp",
+      "status": "todo",
+      "kind": "layer",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "层面页「查马达」封面；焦热地狱首页层面图志缩略图（第 2 层）",
+      "brief": "满坡淌着岩浆，灰像雪一样下，上空浮着一个满是尖塔的小月亮似的镇子",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. Slopes awash in bright magma under falling grey ash, a tiny moon-like town of spires floating above. Palette: glaring orange, ash grey. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gehenna/layers/mungoth.webp",
+      "status": "todo",
+      "kind": "layer",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "层面页「蒙戈斯」封面；焦热地狱首页层面图志缩略图（第 3 层）",
+      "brief": "结冰的陡坡上下着掺灰的雪，一道裂谷里一座玄武岩和巨骨搭的城堡",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. Icy slopes under ash-laden snow lit like moonlight by scattered vents, a rough castle of basalt and giant bones in a chasm. Palette: cold blue-grey, dull red vent glow. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gehenna/layers/krangath.webp",
+      "status": "todo",
+      "kind": "layer",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "层面页「克兰加斯」封面；焦热地狱首页层面图志缩略图（第 4 层）",
+      "brief": "一根发黑的死山柱，平台上一片黑曜石建筑，细缝窗里透着暗红的光",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A dead, dark pillar of a mountain with no fire; on one ledge a precise obsidian complex with dim red light in slit windows. Palette: black, faint dull red. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "acheron/hero.webp",
+      "status": "todo",
+      "kind": "cover",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "阿刻戎首页主图；地理志目录封面",
+      "brief": "灰蒙蒙的空里漂着大陆那么大的生锈铁方块，面上是堡垒和军队，远处两个方块正要相撞，成群的鸟",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. Continent-sized rusting iron cubes adrift in a dim grey void, fortresses and tiny armies on several faces at different orientations, two cubes about to collide in the distance, huge flocks of carrion birds. Palette: rust, iron grey, dull light. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark.",
+      "notes": "阿刻戎这一卷的画风基准图，先画这张。和 abyss/hero.webp 同一套画法，要点是方块的面各朝各的方向，每一面都是地。"
+    },
+    {
+      "key": "acheron/orcwar.webp",
+      "status": "todo",
+      "kind": "history",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "阿刻戎首页「兽人和地精的仗」",
+      "brief": "两个挨得很近的铁方块，一个上面横平竖直，一个上面弯弯曲曲，中间飞着一支登陆的队伍",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. Two iron cubes close together: one gridded with precise goblin fortifications, the other swirled with meandering orc trenches; an invasion force crossing the gap. Palette: rust, cold grey, torch orange. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "acheron/races/armies.webp",
+      "status": "todo",
+      "kind": "race",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "阿刻戎首页「居民」· 叛军",
+      "brief": "旗号各不相同的杂牌军走在铁地上",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A ragtag column of mixed creatures under mismatched banners marching across a rusted iron plain, no one at the head. Plain background with one large pale circle. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "acheron/races/commanders.webp",
+      "status": "todo",
+      "kind": "race",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "阿刻戎首页「居民」· 叛军头领",
+      "brief": "披着破军旗的头领举着剑",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A renegade commander draped in a torn banner, sword raised, soldiers straightening behind. Plain background with one large pale circle. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "acheron/layers/avalas.webp",
+      "status": "todo",
+      "kind": "layer",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "层面页「阿凡拉斯」封面；阿刻戎首页层面图志缩略图（第 1 层）",
+      "brief": "一个大方块的两个面上各有一支军队在打，棱上一条河从坑里涌出来",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. One great cube seen at an edge, battles raging on two faces at right angles, a dark river welling from a crater. Palette: rust, iron, grey light. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "acheron/layers/thuldanin.webp",
+      "status": "todo",
+      "kind": "layer",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "层面页「图尔达宁」封面；阿刻戎首页层面图志缩略图（第 2 层）",
+      "brief": "方块里的大空腔，堆着石化了的战船、攻城塔和古怪的机器",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A hollow inside a cube heaped with petrified warships, siege towers and strange engines, a few salvagers with lamps. Palette: stone grey, rust, lamp yellow. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "acheron/layers/tintibulus.webp",
+      "status": "todo",
+      "kind": "layer",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "层面页「廷提布鲁斯」封面；阿刻戎首页层面图志缩略图（第 3 层）",
+      "brief": "蒙着灰尘的四面体、八面体和十二面体在空里漂，两块正撞开",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. Dust-coated tetrahedra, octahedra and dodecahedra of grey volcanic stone drifting, one splitting cleanly along a fault as it collides. Palette: ash grey, white dust. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "acheron/layers/ocanthus.webp",
+      "status": "todo",
+      "kind": "layer",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "层面页「奥坎瑟斯」封面；阿刻戎首页层面图志缩略图（第 4 层）",
+      "brief": "全黑的空里，剃刀一样薄的黑冰片横着飞，远处一整面黑冰的墙",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. Lightless void slashed by razor-thin shards of black ice, a faint infinite wall of black ice beyond. Palette: black, deep blue edge glints. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
     }
   ]
 }

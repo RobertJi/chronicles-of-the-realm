@@ -39,6 +39,8 @@ art/
   AIR.md / EARTH.md / FIRE.md / WATER.md / NEGATIVE.md / POSITIVE.md   内层位面六卷的美术说明
   ASTRAL.md / ETHEREAL.md / SHADOW.md   过渡位面三卷的美术说明
   OUTLANDS.md / LIMBO.md / MECHANUS.md   外域、混沌海、机械境的美术说明
+  PANDEMONIUM.md / CARCERI.md   喧癫空隧、卡瑟利的美术说明
+  HADES.md / GEHENNA.md / ACHERON.md   哈迪斯、焦热地狱、阿刻戎的美术说明
 assets.config.mjs    图片网址前缀（R2）
 ```
 

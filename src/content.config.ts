@@ -217,6 +217,11 @@ const shadowLayers = layersOf('shadow');
 const outlandsLayers = layersOf('outlands');
 const limboLayers = layersOf('limbo');
 const mechanusLayers = layersOf('mechanus');
+const pandemoniumLayers = layersOf('pandemonium');
+const carceriLayers = layersOf('carceri');
+const hadesLayers = layersOf('hades');
+const gehennaLayers = layersOf('gehenna');
+const acheronLayers = layersOf('acheron');
 
 /** 恶魔的数据卡（精简版）的各项数值 */
 const demonStat = z.object({
@@ -308,6 +313,11 @@ const shadowLords = lordsOf('shadow');
 const outlandsLords = lordsOf('outlands');
 const limboLords = lordsOf('limbo');
 const mechanusLords = lordsOf('mechanus');
+const pandemoniumLords = lordsOf('pandemonium');
+const carceriLords = lordsOf('carceri');
+const hadesLords = lordsOf('hades');
+const gehennaLords = lordsOf('gehenna');
+const acheronLords = lordsOf('acheron');
 
 /* ───────── 生物库 ───────── */
 
@@ -408,5 +418,10 @@ const shadow = hubOf('shadow');
 const outlands = hubOf('outlands');
 const limbo = hubOf('limbo');
 const mechanus = hubOf('mechanus');
+const pandemonium = hubOf('pandemonium');
+const carceri = hubOf('carceri');
+const hades = hubOf('hades');
+const gehenna = hubOf('gehenna');
+const acheron = hubOf('acheron');
 
-export const collections = { characters, chronicles, gazetteer, abyss, abyssLayers, abyssLords, baator, baatorLayers, baatorLords, celestia, celestiaLayers, celestiaLords, elysium, elysiumLayers, elysiumLords, arborea, arboreaLayers, arboreaLords, ysgard, ysgardLayers, ysgardLords, arcadia, arcadiaLayers, arcadiaLords, bytopia, bytopiaLayers, bytopiaLords, beastlands, beastlandsLayers, beastlandsLords, air, airLayers, airLords, earth, earthLayers, earthLords, fire, fireLayers, fireLords, water, waterLayers, waterLords, negative, negativeLayers, negativeLords, positive, positiveLayers, positiveLords, astral, astralLayers, astralLords, ethereal, etherealLayers, etherealLords, shadow, shadowLayers, shadowLords, outlands, outlandsLayers, outlandsLords, limbo, limboLayers, limboLords, mechanus, mechanusLayers, mechanusLords, creatures };
+export const collections = { characters, chronicles, gazetteer, abyss, abyssLayers, abyssLords, baator, baatorLayers, baatorLords, celestia, celestiaLayers, celestiaLords, elysium, elysiumLayers, elysiumLords, arborea, arboreaLayers, arboreaLords, ysgard, ysgardLayers, ysgardLords, arcadia, arcadiaLayers, arcadiaLords, bytopia, bytopiaLayers, bytopiaLords, beastlands, beastlandsLayers, beastlandsLords, air, airLayers, airLords, earth, earthLayers, earthLords, fire, fireLayers, fireLords, water, waterLayers, waterLords, negative, negativeLayers, negativeLords, positive, positiveLayers, positiveLords, astral, astralLayers, astralLords, ethereal, etherealLayers, etherealLords, shadow, shadowLayers, shadowLords, outlands, outlandsLayers, outlandsLords, limbo, limboLayers, limboLords, mechanus, mechanusLayers, mechanusLords, pandemonium, pandemoniumLayers, pandemoniumLords, carceri, carceriLayers, carceriLords, hades, hadesLayers, hadesLords, gehenna, gehennaLayers, gehennaLords, acheron, acheronLayers, acheronLords, creatures };
