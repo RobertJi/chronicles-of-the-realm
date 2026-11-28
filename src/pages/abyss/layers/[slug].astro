@@ -1,15 +1,9 @@
 ---
-import { render } from 'astro:content';
-import Base from '../../../layouts/Base.astro';
-import Plate from '../../../components/abyss/Plate.astro';
-import { emblemArt, layerArt } from '../../../lib/abyss-art';
-import { getAbyssLayers, getAbyssLords } from '../../../lib/content';
-import { createLinker } from '../../../lib/lexicon.mjs';
-import '../../../styles/abyss.css';
+import LayerPage from '../../../components/plane/LayerPage.astro';
+import { getPlane } from '../../../lib/content';
 
 export async function getStaticPaths() {
-  const layers = await getAbyssLayers();
-  const lords = await getAbyssLords();
+  const { layers, lords } = await getPlane('abyss');
   return layers.map((entry, i) => ({
     params: { slug: entry.id },
     props: {
@@ -20,89 +14,6 @@ export async function getStaticPaths() {
     },
   }));
 }
-
-const { entry, prev, next, rulers } = Astro.props;
-const d = entry.data;
-const { Content } = await render(entry);
-// 正文里提到的生物和领主自动加链接，每个名字只链第一次
-const lk = createLinker();
-const body = entry.rendered?.html;
-// 支配者一栏：文字说明与领主名字相同时只显示领主卡
-const showRulerText = d.rulerText !== rulers.map((r) => r.data.name).join('、');
 ---
 
-<Base title={`${d.name} · 无底深渊第 ${d.number} 层`} description={d.tagline}>
-  <article class="abyss">
-    <div class="wrap">
-      <p class="crumb"><a href="/gazetteer/">地理志</a><span>/</span><a href="/abyss/">无底深渊</a><span>/</span><a href="/abyss/#layers">层面图志</a></p>
-    </div>
-
-    <header class="wrap layer-head">
-      <p class="depth"><span class="latin">{d.number}</span><small>层</small></p>
-      <div>
-        <h1>{d.name}</h1>
-        <p class="name-en latin">{d.en}</p>
-        <p class="alias">{d.alias}</p>
-      </div>
-    </header>
-
-    <div class="wrap">
-      <Plate image={d.cover} art={layerArt(d.slug, d.palette, 1600, 700)} alt={`${d.name}：${d.tagline}`} shape="wide" width={1600} height={900} loading="eager" />
-    </div>
-
-    <div class="wrap layer-body">
-      <div>
-        <p class="summary">{d.tagline}</p>
-        <div class="prose illuminated">{body ? <Fragment set:html={lk.html(body)} /> : <Content />}</div>
-      </div>
-      <aside>
-        <h2 class="sub">支配者</h2>
-        {showRulerText && <p class="rulertext">{d.rulerText}</p>}
-        {
-          rulers.map((r) => (
-            <a class="ruler" href={`/abyss/lords/${r.id}/`}>
-              <Plate image={r.data.emblem} art={emblemArt(r.data.slug)} alt="" shape="emblem" width={800} height={800} caption={false} />
-              <span>
-                <small>{r.data.epithet}</small>
-                {r.data.name}
-              </span>
-            </a>
-          ))
-        }
-        <h2 class="sub">层面特性</h2>
-        <ul class="traits">{d.traits.map((t) => <li>{t}</li>)}</ul>
-        {
-          d.hooks.length > 0 && (
-            <>
-              <h2 class="sub">冒险引子</h2>
-              <ul class="hooks">{d.hooks.map((h) => <li set:html={lk.text(h)} />)}</ul>
-            </>
-          )
-        }
-      </aside>
-    </div>
-
-    {
-      d.sites.length > 0 && (
-        <section class="wrap block">
-          <h2 class="sub">地点</h2>
-          <ul class="sites">
-            {d.sites.map((s) => (
-              <li>
-                <h3>{s.name}</h3>
-                {s.en && <p class="en latin">{s.en}</p>}
-                <p set:html={lk.text(s.text)} />
-              </li>
-            ))}
-          </ul>
-        </section>
-      )
-    }
-
-    <nav class="wrap pager" aria-label="层面翻页">
-      {prev ? <a href={`/abyss/layers/${prev.id}/`}><span>往上 · 第 {prev.data.number} 层</span>{prev.data.name}</a> : <span />}
-      <a href="/abyss/#layers" class="mid">全部层面</a>
-      {next ? <a href={`/abyss/layers/${next.id}/`}><span>往下 · 第 {next.data.number} 层</span>{next.data.name}</a> : <span />}
-    </nav>
-  </article>
-</Base>
+<LayerPage plane="abyss" {...Astro.props} />

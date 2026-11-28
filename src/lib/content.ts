@@ -18,19 +18,14 @@ export async function getGazetteer() {
   return (await getCollection('gazetteer')).sort((a, b) => a.data.order - b.data.order);
 }
 
-/* ───────── 无底深渊专题 ───────── */
+/* ───────── 位面专题 ───────── */
 
-export async function getAbyssHub() {
-  const [hub] = await getCollection('abyss');
-  return hub.data;
-}
-
-export async function getAbyssLayers() {
-  return (await getCollection('abyssLayers')).sort((a, b) => a.data.order - b.data.order);
-}
-
-export async function getAbyssLords() {
-  return (await getCollection('abyssLords')).sort((a, b) => a.data.order - b.data.order);
+/** 一卷位面专题的全部内容：首页、层面、领主 */
+export async function getPlane(id: 'abyss' | 'baator') {
+  const [hub] = await getCollection(id);
+  const layers = (await getCollection(`${id}Layers`)).sort((a, b) => a.data.order - b.data.order);
+  const lords = (await getCollection(`${id}Lords`)).sort((a, b) => a.data.order - b.data.order);
+  return { hub: hub.data, layers, lords };
 }
 
 /* ───────── 生物库 ───────── */

@@ -2582,6 +2582,976 @@
         "abyss/hero.webp"
       ],
       "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Yochlol: a seven-foot column of melting, wax-like yellow flesh with a single blood-red eye in its center and eight whip-like tentacles lashing around it; a vast spider web behind. Palette: wax yellow, deep violet, silver web, one red eye. Plain background with one large circle behind the creature, Art Nouveau poster composition. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "baator/hero.webp",
+      "status": "todo",
+      "kind": "cover",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "巴托九狱首页主图；地理志目录封面",
+      "brief": "阿弗纳斯全景：血红无星的天空，火球划出弧线，焦黑的碎石荒原，远处一圈套一圈的青铜堡垒，冥河从前景流过",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures: a scorched, rubble-strewn plain under a blood-red starless sky. Several fireballs arc across the sky leaving long tails. In the distance a colossal bronze fortress of many concentric walls bristling with war machines. A black oily river winds through the foreground. Tiny ordered ranks of devil soldiers with banners march toward the fortress. Palette: ink black, deep lapis shadows, ruby and oxblood sky, bronze fortress, pale gold highlights. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "巴托这一卷的画风基准图，先画这张。和 abyss/hero.webp 同一套画法，主色从余烬橙换成红宝石和青铜。"
+    },
+    {
+      "key": "baator/history/war.webp",
+      "status": "todo",
+      "kind": "history",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "巴托首页「历史」· 秩序与混沌之战",
+      "brief": "一队披甲持矛的有翼战士排成整齐的阵列，迎着铺天盖地、形状各异的恶魔",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Ranks of winged warriors in geometric shining armor with spears, perfectly ordered, facing an overwhelming chaotic tide of shapeless demons that fills the sky. The foremost winged warrior is tall, dark-haired and strikingly handsome. Palette: pale gold and white armor, lapis sky, oxblood and ink black demons. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "baator/history/pact.webp",
+      "status": "todo",
+      "kind": "history",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "巴托首页「历史」· 太初之契",
+      "brief": "一位黑肤英俊的有翼天使站在一圈高大的神祇剪影面前，展开一卷长得拖到地上的契约",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A tall, handsome dark-skinned winged angel whose feathers are beginning to darken stands before a semicircle of towering serene god silhouettes on thrones. He unrolls a contract scroll so long it pools on the floor. One god leans forward holding a quill. Palette: pale gold thrones, white marble, deep lapis, a single ruby seal on the scroll. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "baator/history/fall.webp",
+      "status": "todo",
+      "kind": "history",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "巴托首页「历史」· 坠落",
+      "brief": "一个带翼的身影从裂开的天空笔直坠下，下方的大地碎成一层叠一层的九块",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A winged figure plunges head-first from a bright tear in the sky, trailing dark feathers. Far below, the land has shattered into nine stacked plates receding downward like a funnel, each a different color. Palette: pale gold sky tear, ink black figure, ruby, ember, ice blue and sickly green for the layers. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "baator/history/reckoning.webp",
+      "status": "todo",
+      "kind": "history",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "巴托首页「历史」· 大清算",
+      "brief": "冰原上两支魔鬼大军对峙，阵前的深狱炼魔将领同时调转矛头，指向自己的主子",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. On a vast ice field two devil armies face each other under opposing banners. In front of each, huge winged pit fiend generals turn in unison and point their weapons back at their own commanders. High above, a small calm horned figure with a ruby rod watches from a cliff. Palette: ice blue, ink black armies, ruby banners, pale gold. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "baator/bloodwar.webp",
+      "status": "todo",
+      "kind": "history",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "巴托首页「血战」",
+      "brief": "青铜堡垒的城墙上，成排的魔鬼举着长柄刀和旗帜，迎着从红色天空扑下来的恶魔",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Seen from high above: the curved concentric bronze walls of a gigantic fortress. On the walls, disciplined rows of devils with glaives, shields and tall banners. From the red sky a chaotic swarm of winged demons descends on them. Fireballs streak overhead. Armies as patterned masses. Palette: bronze, ink black, ruby sky, cold steel blue for the devils, ember for the demons. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "baator/races/baatezu.webp",
+      "status": "todo",
+      "kind": "race",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "巴托首页「魔鬼」· 巴特兹",
+      "brief": "一只深狱炼魔的半身像：红鳞，巨大的蝠翼像斗篷一样半裹着身体，獠牙，身周绕着火",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Bust portrait of a pit fiend: a towering red-scaled devil with huge bat wings half-wrapped around itself like a cloak, long fangs, curling horns, wreathed in flat stylized flames. Plain dark background with one large ruby circle behind the head. Palette: ruby red scales, ink black wings, ember flames, pale gold eyes. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "baator/races/fallen.webp",
+      "status": "todo",
+      "kind": "race",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "巴托首页「魔鬼」· 堕落者",
+      "brief": "一位黑色羽翼的美丽女子的半身像，红眼，背后的圆像一轮被遮住的太阳",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Bust portrait of an erinyes: a beautiful stern woman with large black feathered wings and red eyes, a longbow on her shoulder. Plain dark background with one large pale gold circle behind the head, half eclipsed. Palette: ink black feathers, pale skin, ruby eyes, pale gold halo. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "baator/races/souls.webp",
+      "status": "todo",
+      "kind": "race",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "巴托首页「魔鬼」· 灵魂",
+      "brief": "一长列灰白的人影低着头排队，走向一口冒烟的圆形深坑",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A long winding queue of pale gray featureless human figures, heads bowed, walking toward a round smoking pit. A few small devils with whips stand along the line. Seen from above, lots of empty ground. Palette: ash gray figures, ink black pit, ruby glow from inside, deep lapis ground. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "baator/layers/avernus.webp",
+      "status": "todo",
+      "kind": "layer",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "层面页「阿弗纳斯」封面；巴托首页层面图志缩略图（第 1 层）",
+      "brief": "焦黑的碎石荒原，血红的天空，火球拖着尾巴落下，远处一座由头骨堆成的山",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A scorched plain of sharp black rubble under a blood-red starless sky. Fireballs fall leaving tails. In the middle distance a mountain-high pillar made of skulls of every size. Palette: ink black, ruby sky, ember fire, bone ivory pillar. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "baator/layers/dis.webp",
+      "status": "todo",
+      "kind": "layer",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "层面页「迪斯」封面；巴托首页层面图志缩略图（第 2 层）",
+      "brief": "灰绿色天空下一座望不到边的黑铁城，城墙冒着烟，正中一座被浓烟裹着的铁塔",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. An endless city of black iron under a gray-green sky, ringed by jagged peaks. The walls smoke and glow dull red at the seams. Narrow streets run to the horizon. At the center a tall dark iron tower wrapped in coils of black smoke. Palette: iron black, gray-green sky, dull ember glow, pale gold window slits. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "baator/layers/minauros.webp",
+      "status": "todo",
+      "kind": "layer",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "层面页「弥瑙洛斯」封面；巴托首页层面图志缩略图（第 3 层）",
+      "brief": "脏雨里的沼泽，一座黑石城半沉在泥里，远处一座城用铁链吊在半空",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A vast reeking swamp under heavy indigo clouds and slanting greasy rain. A city of black stone is half sunk into the mire, towers leaning. In the distance another city hangs suspended above the bog on enormous chains. Palette: bile green, indigo, ink black, a little tarnished gold. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "baator/layers/phlegethos.webp",
+      "status": "todo",
+      "kind": "layer",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "层面页「弗莱格索斯」封面；巴托首页层面图志缩略图（第 4 层）",
+      "brief": "火山和熔岩河，一座蛇一样盘起的水晶高塔立在一圈岩浆池上，塔身裹着蓝色的火",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A land of volcanoes and rivers of lava under a shimmering sky. A slender crystal tower coils upward like a serpent from a ring of lava pools, wreathed in blue flame. A city of obsidian sits in a distant crater. Palette: ember orange lava, obsidian black, cold blue flame, pale gold. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "baator/layers/stygia.webp",
+      "status": "todo",
+      "kind": "layer",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "层面页「斯泰吉亚」封面；巴托首页层面图志缩略图（第 5 层）",
+      "brief": "永远是黄昏的冰海，浮冰和冰山，一条黑色的河穿过海面，最大的冰山里隐约冻着一个人影",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A twilight sea of broken ice floes and towering icebergs casting long shadows. A black river winds across the sea without mixing with it. A city carved of ice rises from the largest floe. Inside one great iceberg in the harbor, the faint silhouette of a man frozen upright. Lightning in the far sky. Palette: deep teal, ice blue, ink black river, pale violet dusk. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "baator/layers/malbolge.webp",
+      "status": "todo",
+      "kind": "layer",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "层面页「玛尔博吉」封面；巴托首页层面图志缩略图（第 6 层）",
+      "brief": "红色蒸汽的天空下，十座象牙色的高塔像手指一样从地里伸出，远处是一列肋骨形的石拱",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. Under a sky of rolling red vapor, ten ivory towers rise from the ground like the fingers of two giant hands reaching upward. Behind them a row of immense curved stone arches like a ribcage. The ground is covered with a forest of thick coarse strands. Palette: bone ivory, rust red sky, dusky rose, ink black. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "baator/layers/maladomini.webp",
+      "status": "todo",
+      "kind": "layer",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "层面页「马拉多米尼」封面；巴托首页层面图志缩略图（第 7 层）",
+      "brief": "血黑色天空下的废墟：一座压一座的破城，露天矿坑，淤塞的河，一座新城正在歪斜下沉",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A wasteland of ruined cities built one on top of another under a blood-black sky. Open strip mines, silted rivers, dying forests smoldering. One newer city still stands but sags, its arches drooping and bridges tilting. Swarms of flies as tiny dots in the air. Palette: sickly olive, ochre, ink black, dull gold. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "baator/layers/cania.webp",
+      "status": "todo",
+      "kind": "layer",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "层面页「卡尼亚」封面；巴托首页层面图志缩略图（第 8 层）",
+      "brief": "暴风雪里的冰川和巨山，一座从半透明的冰里雕出来的城堡立在冰川顶上，里面透出暖光",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A frozen waste of colossal glaciers grinding against giant mountains in a howling blizzard. On top of one glacier stands a citadel carved from translucent ice, glowing warm from within. Frozen bodies half buried in the snow as tiny markers. Palette: white, ice blue, deep lapis, one warm amber glow. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "baator/layers/nessus.webp",
+      "status": "todo",
+      "kind": "layer",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "层面页「奈瑟斯」封面；巴托首页层面图志缩略图（第 9 层）",
+      "brief": "一片绝对平坦的荒原被深不见底的峡谷割开，两道峡谷相交的谷底是一座 X 形的巨大要塞",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A perfectly flat barren plain floating in a swirling deep-red void, slashed by canyons miles deep. Looking down into the junction of two canyons: a gigantic X-shaped fortress of rock and green steel along the canyon floors, with halls carved into the cliffs. A thin waterfall drops from far above into a shallow lake. Palette: oxblood void, ink black canyons, green steel, ruby lights. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "baator/lords/bel.webp",
+      "status": "todo",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "领主页「拜尔」主立绘；巴托首页领主图鉴",
+      "brief": "深红鳞片的巨大魔鬼，蝠翼，嘴角滴着绿色毒液，手握燃烧的巨剑，腰带上挂着一串头骨形的饰物；背景是青铜堡垒",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Bel: a huge devil covered in deep red scales with great bat wings, green venom dripping from his fangs, holding a flaming greatsword. A belt hung with twelve small pale masks. Behind him concentric bronze walls. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: ruby red, bronze, ember flame, ink black wings. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "baator/emblems/bel.webp",
+      "status": "todo",
+      "kind": "emblem",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "领主页「拜尔」徽记",
+      "brief": "一柄燃烧的巨剑；深蓝底，背后红宝石色的圆",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A single emblem centered on a plain deep lapis-blue background (#1b2a5a, not black) with a large ruby-red circle behind it. Symmetrical, iconic, drawn like an enamel badge, lots of empty space. The emblem: a flaming greatsword, upright. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "徽记 10 张要成套：同样的深蓝底、同样大小的红宝石色圆、同样的线条粗细。和深渊的 15 张邪徽只差圆的颜色。"
+    },
+    {
+      "key": "baator/lords/dispater.webp",
+      "status": "todo",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "领主页「迪斯帕特」主立绘；巴托首页领主图鉴",
+      "brief": "七尺高的黑发男子，帝王服饰，额上一对小角，红眼，手握长铁杖；背景是冒烟的铁塔",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Dispater: a tall, regal dark-haired man in imperial robes, two small horns on his brow and red eyes, holding a long iron rod. Calm and wary. Behind him a black iron tower wrapped in smoke. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: iron black, steel gray, deep lapis, ruby eyes, pale gold trim. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "baator/emblems/dispater.webp",
+      "status": "todo",
+      "kind": "emblem",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "领主页「迪斯帕特」徽记",
+      "brief": "一根铁杖立在一座铁塔前；深蓝底，背后红宝石色的圆",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A single emblem centered on a plain deep lapis-blue background (#1b2a5a, not black) with a large ruby-red circle behind it. Symmetrical, iconic, drawn like an enamel badge, lots of empty space. The emblem: an iron rod standing in front of a simple iron tower. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "徽记 10 张要成套：同样的深蓝底、同样大小的红宝石色圆、同样的线条粗细。和深渊的 15 张邪徽只差圆的颜色。"
+    },
+    {
+      "key": "baator/lords/mammon.webp",
+      "status": "todo",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "领主页「马曼」主立绘；巴托首页领主图鉴",
+      "brief": "下半身是带褐斑的巨蛇，上半身是长臂的人形，头大，嘴里满是利齿和两颗毒牙，眼睛苍白无瞳，手持短矛；周围是成堆的箱子和卷轴",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Mammon: a huge devil whose lower body is a brown-mottled serpent and whose upper body is humanoid with overlong arms, a large head with fangs and blank pale eyes, holding a short spear. Around him piles of chests, ledgers and scrolls in a rainy swamp. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: bile green, mud brown, tarnished gold, ink black. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "baator/emblems/mammon.webp",
+      "status": "todo",
+      "kind": "emblem",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "领主页「马曼」徽记",
+      "brief": "一条蛇盘在一堆金币上；深蓝底，背后红宝石色的圆",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A single emblem centered on a plain deep lapis-blue background (#1b2a5a, not black) with a large ruby-red circle behind it. Symmetrical, iconic, drawn like an enamel badge, lots of empty space. The emblem: a serpent coiled on a pile of coins. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "徽记 10 张要成套：同样的深蓝底、同样大小的红宝石色圆、同样的线条粗细。和深渊的 15 张邪徽只差圆的颜色。"
+    },
+    {
+      "key": "baator/lords/belial.webp",
+      "status": "todo",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "领主页「贝利亚」主立绘；巴托首页领主图鉴",
+      "brief": "高大黝黑、身体像雕像的男子，前额一对小角，红眼，脸相凶，衣着精致，手持三叉矛；背景是火山",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Belial: a tall, dark, statuesque handsome man with two small horns and red eyes but a fierce, cruel face, in fine robes, holding a three-pronged ranseur. Behind him volcanoes and lava. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: oxblood, ember orange, ink black, pale gold. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "baator/emblems/belial.webp",
+      "status": "todo",
+      "kind": "emblem",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "领主页「贝利亚」徽记",
+      "brief": "一柄缠着火的三叉矛；深蓝底，背后红宝石色的圆",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A single emblem centered on a plain deep lapis-blue background (#1b2a5a, not black) with a large ruby-red circle behind it. Symmetrical, iconic, drawn like an enamel badge, lots of empty space. The emblem: a three-pronged polearm wreathed in a ribbon of flame. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "徽记 10 张要成套：同样的深蓝底、同样大小的红宝石色圆、同样的线条粗细。和深渊的 15 张邪徽只差圆的颜色。"
+    },
+    {
+      "key": "baator/lords/fierna.webp",
+      "status": "todo",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "领主页「菲尔娜」主立绘；巴托首页领主图鉴",
+      "brief": "高大黝黑的美丽女子，前额一对小角，红眼，华服，掌心托着一团火；背景是裹着蓝火的水晶高塔",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Fierna: a tall, dark, beautiful woman with two small horns and red eyes in an elegant gown, a blade of flame springing from her open hand. Behind her a coiling crystal tower wreathed in blue fire. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: cold blue flame, ember orange, deep rose, ink black. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "baator/emblems/fierna.webp",
+      "status": "todo",
+      "kind": "emblem",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "领主页「菲尔娜」徽记",
+      "brief": "一团蓝色的火；深蓝底，背后红宝石色的圆",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A single emblem centered on a plain deep lapis-blue background (#1b2a5a, not black) with a large ruby-red circle behind it. Symmetrical, iconic, drawn like an enamel badge, lots of empty space. The emblem: a single blue flame. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "徽记 10 张要成套：同样的深蓝底、同样大小的红宝石色圆、同样的线条粗细。和深渊的 15 张邪徽只差圆的颜色。"
+    },
+    {
+      "key": "baator/lords/levistus.webp",
+      "status": "todo",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "领主页「莱维思图斯」主立绘；巴托首页领主图鉴",
+      "brief": "苍白皮肤、黑发、山羊胡的高个男子，墨黑的眼睛，华服被冰水浸透，手握细剑，整个人封在一块冰里",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Levistus: a tall pale man with black hair and a goatee, ink-black eyes, in soaked finery, holding a rapier, frozen upright inside a great block of translucent ice. Around the ice a twilight sea of floes. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: ice blue, deep teal, pale skin, ink black, pale violet. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "baator/emblems/levistus.webp",
+      "status": "todo",
+      "kind": "emblem",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "领主页「莱维思图斯」徽记",
+      "brief": "一柄细剑封在冰里；深蓝底，背后红宝石色的圆",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A single emblem centered on a plain deep lapis-blue background (#1b2a5a, not black) with a large ruby-red circle behind it. Symmetrical, iconic, drawn like an enamel badge, lots of empty space. The emblem: a rapier frozen inside a block of ice. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "徽记 10 张要成套：同样的深蓝底、同样大小的红宝石色圆、同样的线条粗细。和深渊的 15 张邪徽只差圆的颜色。"
+    },
+    {
+      "key": "baator/lords/glasya.webp",
+      "status": "todo",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "领主页「格莱西雅」主立绘；巴托首页领主图鉴",
+      "brief": "古铜色皮肤的美丽女子，蝠翼，分叉的尾巴，小角，珠宝丝绸，手里盘着一条长鞭；背景是象牙色的高塔",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Glasya: a beautiful copper-skinned woman with bat wings, a forked tail and small horns, dressed in silk and jewels, a long scourge coiled in her hand. Behind her ivory finger-like towers. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: copper, dusky rose, bone ivory, ink black, gold jewelry. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "baator/emblems/glasya.webp",
+      "status": "todo",
+      "kind": "emblem",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "领主页「格莱西雅」徽记",
+      "brief": "一条盘卷的行刑鞭；深蓝底，背后红宝石色的圆",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A single emblem centered on a plain deep lapis-blue background (#1b2a5a, not black) with a large ruby-red circle behind it. Symmetrical, iconic, drawn like an enamel badge, lots of empty space. The emblem: a scourge coiled into a spiral. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "徽记 10 张要成套：同样的深蓝底、同样大小的红宝石色圆、同样的线条粗细。和深渊的 15 张邪徽只差圆的颜色。"
+    },
+    {
+      "key": "baator/lords/baalzebul.webp",
+      "status": "todo",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "领主页「巴尔泽布」主立绘；巴托首页领主图鉴",
+      "brief": "一条巨大的蛞蝓，身体浮肿发光，两条畸形的小手臂，身上一张扭曲的人脸，周围一团飞虫；背景是下沉的废城",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Baalzebul: a gigantic slug with a bloated glistening body, two small malformed arms and a distorted human face, surrounded by a cloud of flies drawn as tiny dots. Behind him a sagging ruined city. Tragic rather than disgusting. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: sickly olive, ochre, ink black, dull gold. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "baator/emblems/baalzebul.webp",
+      "status": "todo",
+      "kind": "emblem",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "领主页「巴尔泽布」徽记",
+      "brief": "一只苍蝇；深蓝底，背后红宝石色的圆",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A single emblem centered on a plain deep lapis-blue background (#1b2a5a, not black) with a large ruby-red circle behind it. Symmetrical, iconic, drawn like an enamel badge, lots of empty space. The emblem: a fly seen from above, wings spread, drawn like a jeweled brooch. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "徽记 10 张要成套：同样的深蓝底、同样大小的红宝石色圆、同样的线条粗细。和深渊的 15 张邪徽只差圆的颜色。"
+    },
+    {
+      "key": "baator/lords/mephistopheles.webp",
+      "status": "todo",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "领主页「墨菲斯托费利斯」主立绘；巴托首页领主图鉴",
+      "brief": "深红皮肤，巨大的红色蝠翼，扭曲的角，白眼，黑色长发，周身黑色的火焰，手持三叉矛；背景是冰川上的城堡",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Mephistopheles: a tall devil with deep red skin, great leathery red wings, twisted horns, white eyes and long black hair, wreathed in black flames, holding a trident. Urbane and smiling. Behind him an ice citadel on a glacier. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: ruby red, ink black flame, ice blue, pale gold. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "baator/emblems/mephistopheles.webp",
+      "status": "todo",
+      "kind": "emblem",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "领主页「墨菲斯托费利斯」徽记",
+      "brief": "黑色火焰里的一柄三叉矛；深蓝底，背后红宝石色的圆",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A single emblem centered on a plain deep lapis-blue background (#1b2a5a, not black) with a large ruby-red circle behind it. Symmetrical, iconic, drawn like an enamel badge, lots of empty space. The emblem: a trident rising out of stylized black flames. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "徽记 10 张要成套：同样的深蓝底、同样大小的红宝石色圆、同样的线条粗细。和深渊的 15 张邪徽只差圆的颜色。"
+    },
+    {
+      "key": "baator/lords/asmodeus.webp",
+      "status": "todo",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "领主页「阿斯摩蒂尔斯」主立绘；巴托首页领主图鉴",
+      "brief": "十三尺高，皮肤和头发黑得发亮，英俊，红眼，额上一对小尖角，镶黑钻和红宝石的长袍，手握红宝石权杖；背景是深谷",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Asmodeus: a thirteen-foot devil with lustrous black skin and hair, handsome and terrible, glowing red eyes, two small sharp horns, wearing a robe set with black diamonds and rubies, holding a ruby-tipped rod. Utterly calm. Behind him the walls of a bottomless canyon. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: ink black, ruby red, deep oxblood, pale gold. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "baator/emblems/asmodeus.webp",
+      "status": "todo",
+      "kind": "emblem",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "领主页「阿斯摩蒂尔斯」徽记",
+      "brief": "一柄镶红宝石的权杖；深蓝底，背后红宝石色的圆",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A single emblem centered on a plain deep lapis-blue background (#1b2a5a, not black) with a large ruby-red circle behind it. Symmetrical, iconic, drawn like an enamel badge, lots of empty space. The emblem: a rod tipped with a large faceted ruby, upright. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "徽记 10 张要成套：同样的深蓝底、同样大小的红宝石色圆、同样的线条粗细。和深渊的 15 张邪徽只差圆的颜色。"
+    },
+    {
+      "key": "bestiary/lemure.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物库「劣魔」画像；生物库列表",
+      "brief": "一团融化的肉勉强撑出人形，有头和两条手臂，脸上是受苦的表情",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Lemure: a shapeless blob of molten flesh with a vaguely humanoid head and two reaching arms, a permanent expression of anguish. Palette: ash pink, gray, ink black. Plain background with one large circle behind the creature, Art Nouveau poster composition. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/nupperibo.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物库「臃肿魔」画像；生物库列表",
+      "brief": "臃肿松垮的人形，没有眼睛也没有耳朵，手里拖着一柄戟",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Nupperibo: a bloated, flabby humanoid with no eyes and no ears, dragging a halberd. Palette: sallow tan, gray, ink black. Plain background with one large circle behind the creature, Art Nouveau poster composition. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/imp.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物库「小魔鬼」画像；生物库列表",
+      "brief": "两尺高的红皮小魔鬼，蝠翼，带毒刺的尾巴，蹲在一本合着的书上，一脸狡猾",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Imp: a two-foot red-skinned imp with bat wings and a stinger tail, perched on a closed book, sly grin. Palette: ruby red, ink black, pale gold. Plain background with one large circle behind the creature, Art Nouveau poster composition. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/bearded-devil.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物库「巴霸魔」画像；生物库列表",
+      "brief": "尖耳、满身鳞片的人形魔鬼，长尾，下巴一丛蛇一样扭动的胡须，双手握锯齿长柄刀",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Bearded Devil: a scaled humanoid devil with pointed ears, a long tail and a beard of writhing snake-like tendrils, gripping a saw-toothed glaive. Palette: rust red, ink black, steel gray. Plain background with one large circle behind the creature, Art Nouveau poster composition. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/steel-devil.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物库「钢魔」画像；生物库列表",
+      "brief": "全身重甲的人形，盔甲上落着灰和蛛网，双手拄着一柄巨剑，站得像一尊雕像",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Steel Devil: a humanoid figure in full heavy plate armor dusted with cobwebs, both hands resting on a greatsword, standing like a statue; a second identical figure half visible behind it in formation. Palette: steel gray, cold blue, ink black, a little rust. Plain background with one large circle behind the creature, Art Nouveau poster composition. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/chain-devil.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物库「链魔」画像；生物库列表",
+      "brief": "从头到脚缠满铁链的人形，几条带钩的链子自己在空中舞动",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Chain Devil: a humanoid wrapped head to foot in iron chains, several hooked chains dancing in the air around it on their own. Palette: iron gray, ink black, dull bronze. Plain background with one large circle behind the creature, Art Nouveau poster composition. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/hellcat.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物库「地狱猫」画像；生物库列表",
+      "brief": "狮子大小的猫科野兽，只有一圈火焰勾出的轮廓，里面是透明的",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Hellcat: a lion-sized great cat drawn only as an outline of flame, its body transparent and empty inside. Palette: ember orange outline, deep lapis, ink black. Plain background with one large circle behind the creature, Art Nouveau poster composition. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/erinyes.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物库「欲魔」画像；生物库列表",
+      "brief": "黑色羽翼的美丽女子，红眼，一手长弓，腰间一卷绳索",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Erinyes: a beautiful stern woman with large black feathered wings and red eyes, holding a longbow, a coil of rope at her hip. Palette: ink black feathers, pale skin, ruby, pale gold. Plain background with one large circle behind the creature, Art Nouveau poster composition. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/bone-devil.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物库「骨魔」画像；生物库列表",
+      "brief": "九尺高的枯瘦魔鬼，干皮绷在骨架上，骷髅一样的头，蝎子一样的尾巴",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Bone Devil: a nine-foot gaunt devil, dry skin stretched over its skeleton, skull-like head, a scorpion tail arched over its back. Palette: bone ivory, ash gray, ink black. Plain background with one large circle behind the creature, Art Nouveau poster composition. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/barbed-devil.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物库「哈玛魔」画像；生物库列表",
+      "brief": "七尺高的魔鬼，从头到尾长满倒刺，眼睛警觉，站在一扇大门前",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Barbed Devil: a seven-foot devil covered from head to tail in sharp barbs, watchful eyes, standing guard before a great door. Palette: rust orange, ink black, pale gold. Plain background with one large circle behind the creature, Art Nouveau poster composition. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/pleasure-devil.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物库「愉悦魔」画像；生物库列表",
+      "brief": "极美的女子，一双深色的翼，微笑，手里一柄短剑藏在身后",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Pleasure Devil: a flawlessly beautiful winged woman with a gentle smile, one hand hiding a short sword behind her back. Palette: dusky rose, pale gold, ink black. Plain background with one large circle behind the creature, Art Nouveau poster composition. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/ice-devil.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物库「冰魔」画像；生物库列表",
+      "brief": "十二尺高、像直立螳螂的魔鬼，复眼，带刺的长尾，手握长矛，浑身冒着寒气",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Ice Devil: a twelve-foot insectile devil like an upright mantis, compound eyes, a long spiked tail, holding a spear, cold mist rolling off it. Palette: ice blue, white, deep lapis. Plain background with one large circle behind the creature, Art Nouveau poster composition. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/horned-devil.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物库「角魔」画像；生物库列表",
+      "brief": "九尺高的有翼魔鬼，鳞片，一对大角，带刺的尾巴，手里一条刺链，像活过来的滴水兽",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Horned Devil: a nine-foot winged devil like a living gargoyle, scaled, with great horns and a spiked tail, swinging a spiked chain. Palette: oxblood, ember, ink black. Plain background with one large circle behind the creature, Art Nouveau poster composition. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/pit-fiend.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物库「深狱炼魔」画像；生物库列表",
+      "brief": "十二尺高的红鳞魔鬼，巨大的蝠翼像斗篷一样裹着，獠牙滴着绿色毒液，身周绕着火",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Pit Fiend: a twelve-foot red-scaled devil, vast bat wings wrapped around itself like a cloak, fangs dripping green venom, wreathed in flat stylized flames. Palette: ruby red, ink black wings, ember flames, pale gold eyes. Plain background with one large circle behind the creature, Art Nouveau poster composition. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/spined-devil.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物库「针刺魔」画像；生物库列表",
+      "brief": "三尺高、长满尖刺的小魔鬼，蝠翼，像一只带刺的滴水兽，正在半空甩出一把刺",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Spined Devil: a three-foot devil like a small spiny gargoyle with bat wings, flinging a spray of spines in mid-air. Palette: rust red, ember, ink black. Plain background with one large circle behind the creature, Art Nouveau poster composition. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/abishai.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物库「阿比沙魔」画像；生物库列表",
+      "brief": "龙头人身的有翼魔鬼，鳞片，站成一排五只，分别是黑、蓝、绿、红、白五色",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Abishai: five slender winged devils with dragon-like heads and scales standing in a row, colored black, blue, green, red and white. Palette: the five dragon colors on deep lapis, pale gold. Plain background with one large circle behind the creature, Art Nouveau poster composition. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
     }
   ]
 }

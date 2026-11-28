@@ -172,16 +172,14 @@ const gazetteer = defineCollection({
   }),
 });
 
-/* ───────── 无底深渊专题 ───────── */
+/* ───────── 位面专题（无底深渊、巴托九狱） ───────── */
 
 const pair = z.tuple([z.string(), z.string()]);
 const triple = z.tuple([z.string(), z.string(), z.string()]);
 const palette = z.tuple([z.string(), z.string()]); // 占位示意画的两个主色
 
-/** 层面：一个 Markdown 文件 = 一层，正文写这一层的样子 */
-const abyssLayers = defineCollection({
-  loader: glob({ pattern: '*.md', base: './src/content/abyss/layers' }),
-  schema: z.object({
+/** 层面：一个 Markdown 文件 = 一层，正文写这一层的样子。各卷共用 */
+const layerSchema = z.object({
     slug: z.string(),
     order: z.number(), // 排序用的层号
     number: z.string(), // 显示用的层号，如「45–47」
@@ -196,8 +194,10 @@ const abyssLayers = defineCollection({
     palette,
     sites: z.array(z.object({ name: z.string(), en: z.string().default(''), text: z.string() })).default([]),
     hooks: z.array(z.string()).default([]),
-  }),
 });
+const layersOf = (plane: string) => defineCollection({ loader: glob({ pattern: '*.md', base: `./src/content/${plane}/layers` }), schema: layerSchema });
+const abyssLayers = layersOf('abyss');
+const baatorLayers = layersOf('baator');
 
 /** 恶魔的数据卡（精简版）的各项数值 */
 const demonStat = z.object({
@@ -239,10 +239,8 @@ const statCard = demonStat.extend({
   cr: z.number().optional(), // 这份数据的挑战等级；不写则用条目的 cr
 });
 
-/** 领主：一个 Markdown 文件 = 一位，正文写来历 */
-const abyssLords = defineCollection({
-  loader: glob({ pattern: '*.md', base: './src/content/abyss/lords' }),
-  schema: z.object({
+/** 领主：一个 Markdown 文件 = 一位，正文写来历。各卷共用 */
+const lordSchema = z.object({
     slug: z.string(),
     aliases: z.array(z.string()).default([]), // 其他译名，正文里出现时同样会链接到这一页
     order: z.number(),
@@ -256,15 +254,18 @@ const abyssLords = defineCollection({
     portrait: z.string(), // R2 路径
     emblem: z.string(), // R2 路径
     symbol: z.string(),
-    domains: z.string(),
+    domains: z.string().default(''), // 牧师领域；没有就不写
     palette,
     tagline: z.string(),
     cr: z.number().int().nullable(),
+    crNote: z.string().optional(), // 挑战等级的说明，如「化身」
     stats: z.array(statCard).default([]), // 没有数据卡时写 []
     tactics: z.string().default(''),
     relations: z.array(pair).default([]),
-  }),
 });
+const lordsOf = (plane: string) => defineCollection({ loader: glob({ pattern: '*.md', base: `./src/content/${plane}/lords` }), schema: lordSchema });
+const abyssLords = lordsOf('abyss');
+const baatorLords = lordsOf('baator');
 
 /* ───────── 生物库 ───────── */
 
@@ -292,10 +293,8 @@ const creatures = defineCollection({
   }),
 });
 
-/** 专题首页：综述、历史、血战等，都在 hub.yaml 一个文件里 */
-const abyss = defineCollection({
-  loader: glob({ pattern: 'hub.yaml', base: './src/content/abyss' }),
-  schema: z.object({
+/** 专题首页：综述、历史、血战等，都在 hub.yaml 一个文件里。各卷共用 */
+const hubSchema = z.object({
     title: z.string(),
     en: z.string(),
     sub: z.string(),
@@ -310,13 +309,32 @@ const abyss = defineCollection({
     denizens: z.array(z.object({ name: z.string(), en: z.string(), image: z.string(), alt: z.string(), body: z.string() })),
     others: z.array(pair),
     ladder: z.object({ intro: z.string(), rungs: z.array(z.tuple([z.number(), z.string()])) }),
-    hazards: z.array(z.object({ name: z.string(), en: z.string(), cr: z.number(), body: z.string() })),
+    hazards: z.array(z.object({ name: z.string(), en: z.string(), cr: z.number().optional(), body: z.string() })),
     politics: z.array(z.tuple([z.string(), z.string(), z.string(), z.string()])), // 关系、领主甲、领主乙、缘由
-    faerun: z.object({ title: z.string(), body: z.string(), link: z.string(), linkText: z.string() }),
-    minor: z.object({ intro: z.string(), rows: z.array(z.tuple([z.string(), z.string(), z.string(), z.string(), z.string()])) }),
+    faerun: z.object({ title: z.string(), body: z.string(), link: z.string().optional(), linkText: z.string().optional() }).optional(),
+    minor: z.object({ intro: z.string(), rows: z.array(z.tuple([z.string(), z.string(), z.string(), z.string(), z.string()])) }).optional(),
+    /** 页面上的小标题和提示语；不写就用无底深渊那一卷的说法，默认值在 src/components/plane/HubPage.astro */
+    labels: z
+      .object({
+        bloodwar: z.string(),
+        denizens: z.string(),
+        hazards: z.string(),
+        minor: z.string(),
+        minorHead: z.array(z.string()).length(4),
+        layersLede: z.string(),
+        lordsLede: z.string(),
+        descentMark: z.string(),
+        descentEnd: z.string(),
+        ladderTop: z.string(),
+        noCr: z.string(),
+      })
+      .partial()
+      .optional(),
     sources: z.array(z.string()),
     notes: z.array(z.string()),
-  }),
 });
+const hubOf = (plane: string) => defineCollection({ loader: glob({ pattern: 'hub.yaml', base: `./src/content/${plane}` }), schema: hubSchema });
+const abyss = hubOf('abyss');
+const baator = hubOf('baator');
 
-export const collections = { characters, chronicles, gazetteer, abyss, abyssLayers, abyssLords, creatures };
+export const collections = { characters, chronicles, gazetteer, abyss, abyssLayers, abyssLords, baator, baatorLayers, baatorLords, creatures };

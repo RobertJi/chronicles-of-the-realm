@@ -6,12 +6,14 @@ import '../../styles/abyss.css';
 
 const all = await getCreatures();
 // 分族展示，族内按挑战等级从低到高
-const ORDER = ['塔那厘', '奥比里斯', '洛玛拉', '其他恶魔', '构装'];
+const ORDER = ['塔那厘', '奥比里斯', '洛玛拉', '其他恶魔', '巴特兹', '其他魔鬼', '构装'];
 const NOTE: Record<string, string> = {
   塔那厘: '如今数量最多的恶魔，由混乱邪恶的凡人灵魂演变而来',
   奥比里斯: '最古老的恶魔，看一眼就会落下疯病',
   洛玛拉: '没有实体，靠附身行动',
   其他恶魔: '住在深渊，不属于以上三族',
+  巴特兹: '九狱的魔鬼，从劣魔一级一级升上来',
+  其他魔鬼: '住在九狱，不在晋升的阶梯上',
   构装: '造出来的东西',
 };
 const families = [...new Set([...ORDER, ...all.map((c) => c.data.family)])]
@@ -26,7 +28,7 @@ const families = [...new Set([...ORDER, ...all.map((c) => c.data.family)])]
       <h1>生物库</h1>
       <p class="hero-en latin">Bestiary</p>
       <p class="lede">
-        每种生物在这里有一个标准称谓。站内正文提到它们的时候，名字会连到对应的这一页。目前收录 {all.length} 种，都来自无底深渊；恶魔领主另见<a href="/abyss/#lords">领主图鉴</a>。
+        每种生物在这里有一个标准称谓。站内正文提到它们的时候，名字会连到对应的这一页。目前收录 {all.length} 种，来自无底深渊和巴托九狱。恶魔领主和九狱大公另见<a href="/abyss/#lords">深渊的领主图鉴</a>与<a href="/baator/#lords">九狱的领主图鉴</a>。
       </p>
     </header>
 

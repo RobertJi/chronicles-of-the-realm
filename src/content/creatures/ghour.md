@@ -2,7 +2,7 @@
 slug: ghour
 name: 牛魔
 en: Ghour
-aliases: [角魔]
+aliases: []
 family: 其他恶魔
 cr: 12
 role: 巴菲门特的造物

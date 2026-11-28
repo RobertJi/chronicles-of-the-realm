@@ -43,15 +43,17 @@ export function loadLexicon() {
     const d = readFront(f);
     entries.push({ kind: 'creature', slug: d.get('slug'), name: d.get('name'), aliases: d.list('aliases'), href: `/bestiary/${d.get('slug')}/`, file: f });
   }
-  for (const f of files('abyss/lords')) {
+  for (const plane of ['abyss', 'baator'])
+  for (const f of files(`${plane}/lords`)) {
     const d = readFront(f);
-    entries.push({ kind: 'lord', slug: d.get('slug'), name: d.get('name'), aliases: d.list('aliases'), href: `/abyss/lords/${d.get('slug')}/`, file: f });
+    entries.push({ kind: 'lord', slug: d.get('slug'), name: d.get('name'), aliases: d.list('aliases'), href: `/${plane}/lords/${d.get('slug')}/`, file: f });
   }
   const terms = new Map();
   for (const e of entries) for (const t of [e.name, ...e.aliases]) if (t) terms.set(t, e);
   // 长的名字优先，避免「巨牛魔」被当成「牛魔」
   const sorted = [...terms.keys()].sort((a, b) => b.length - a.length);
-  const re = sorted.length ? new RegExp(sorted.map((t) => t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|'), 'g') : null;
+  // 名字后面紧跟「法」「像」时不算：「寒冰魔法」里没有冰魔，「骨魔像」里没有骨魔。「判魂魔法官」是例外
+  const re = sorted.length ? new RegExp(`(?:${sorted.map((t) => t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|')})(?!法(?!官)|像)`, 'g') : null;
   return { entries, terms, re };
 }
 
@@ -120,13 +122,15 @@ export function findMentions(href) {
       if (words.some((w) => hay.includes(w))) out.push(target);
     }
   };
-  scan('abyss/layers', (d) => ({ kind: '层面', href: `/abyss/layers/${d.get('slug')}/`, label: `第 ${d.get('number')} 层 · ${d.get('name')}`, order: Number(d.get('order')) }));
-  scan('abyss/lords', (d) => ({ kind: '领主', href: `/abyss/lords/${d.get('slug')}/`, label: d.get('name'), order: 1000 + Number(d.get('order')) }));
-  scan('creatures', (d) => ({ kind: '生物', href: `/bestiary/${d.get('slug')}/`, label: d.get('name'), order: 2000 + (Number(d.get('cr')) || 0) }));
+  [['abyss', '深渊'], ['baator', '九狱']].forEach(([plane, zh], i) => {
+    scan(`${plane}/layers`, (d) => ({ kind: '层面', href: `/${plane}/layers/${d.get('slug')}/`, label: `${zh}第 ${d.get('number')} 层 · ${d.get('name')}`, order: i * 1000 + Number(d.get('order')) }));
+    scan(`${plane}/lords`, (d) => ({ kind: '领主', href: `/${plane}/lords/${d.get('slug')}/`, label: d.get('name'), order: 5000 + i * 100 + Number(d.get('order')) }));
+  });
+  scan('creatures', (d) => ({ kind: '生物', href: `/bestiary/${d.get('slug')}/`, label: d.get('name'), order: 6000 + (Number(d.get('cr')) || 0) }));
   for (const f of files('chronicles')) {
     const d = readFront(f);
     const id = f.split(/[\\/]/).pop().replace(/\.(md|mdx)$/, '');
-    if (words.some((w) => d.text.includes(w))) out.push({ kind: '编年史', href: `/chronicles/${id}/`, label: d.get('title'), order: 3000 + Number(d.get('order')) });
+    if (words.some((w) => d.text.includes(w))) out.push({ kind: '编年史', href: `/chronicles/${id}/`, label: d.get('title'), order: 7000 + Number(d.get('order')) });
   }
   return out.sort((a, b) => a.order - b.order);
 }

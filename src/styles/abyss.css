@@ -1355,3 +1355,8 @@ body:has(.abyss) {
     grid-template-columns:1fr;
   }
 }
+
+/* 巴托九狱：强调色从余烬的橙换成红宝石 */
+.abyss.baator {
+  --ember:#cf3f4f;
+}

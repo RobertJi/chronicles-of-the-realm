@@ -21,6 +21,7 @@ src/
     chronicles/      编年史，一个 .md 文件一章故事
     creatures/       生物库，一个 .md 文件一种生物
     abyss/           无底深渊专题：hub.yaml 是专题首页，layers/ 一层一个文件，lords/ 一位领主一个文件
+    baator/          巴托九狱专题：文件的摆法和 abyss/ 一样
   content.config.ts  人物卡与编年史的字段定义
   components/        尖拱画框、数据卡、人物变迁时间线
   pages/             页面路由
@@ -29,6 +30,7 @@ art/
   tasks.json         美术任务清单，每张图一条
   README.md          美术协作说明：画风、人物外形、上传规则
   ABYSS.md           无底深渊专题的美术说明
+  BAATOR.md          巴托九狱专题的美术说明
 assets.config.mjs    图片网址前缀（R2）
 ```
 
@@ -41,9 +43,15 @@ assets.config.mjs    图片网址前缀（R2）
 - 专题页面做好了就填 `href`（如 `/abyss/`），目录里显示成一张带封面的大卡，打开这个专题时导航里亮的是「地理志」。
 - 没填 `href` 的显示在「待写」里，不能点。不想预告就删掉那个文件。
 
-## 无底深渊专题
+## 位面专题：无底深渊、巴托九狱
 
-页面在 `/abyss/`。内容都在 `src/content/abyss/`：
+无底深渊在 `/abyss/`，巴托九狱在 `/baator/`。两卷共用同一套页面：首页、层面页、领主页都在 `src/components/plane/`，各卷在 `src/pages/<卷>/` 下只有几个很短的文件。各卷的名字、路径和强调色登记在 `src/lib/planes.ts`。
+
+首页上的小标题和提示语默认用深渊那一卷的说法，别的卷在自己 `hub.yaml` 的 `labels` 里改。`faerun` 和 `minor` 两段可以不写。
+
+再加一卷：在 `src/lib/planes.ts` 登记，在 `src/content.config.ts` 照 `baator` 加三个集合，在 `src/lib/lexicon.mjs` 的两处卷名列表里加上它，照 `src/pages/baator/` 建页面文件，最后在 `src/content/gazetteer/` 里填 `href`。
+
+内容的写法以深渊为例，都在 `src/content/abyss/`：
 
 - 加一层：在 `layers/` 新建一个 `.md`，照着现有文件写。`rulers` 填领主文件里的 `slug`。
 - 加一位领主：在 `lords/` 新建一个 `.md`。数据卡写在 `stats` 里，没有就写 `stats: []`。
@@ -56,7 +64,7 @@ assets.config.mjs    图片网址前缀（R2）
 页面在 `/bestiary/`。一种生物一个文件，放在 `src/content/creatures/`：
 
 - `name` 是全站的标准称谓，`aliases` 是其他译名。
-- 站内正文（深渊专题、编年史）提到标准名或别名时，页面会自动把它变成指向介绍页的链接，每页每个名字只链第一次。领主的名字同样处理。做这件事的是 `src/lib/lexicon.mjs`。
+- 站内正文（位面专题、编年史）提到标准名或别名时，页面会自动把它变成指向介绍页的链接，每页每个名字只链第一次。领主的名字同样处理。做这件事的是 `src/lib/lexicon.mjs`。
 - 加一种生物：复制一个现有文件改。数据卡写在 `stats` 里，没有可靠数据就写 `stats: []` 并用 `source` 注明它出自哪本书，页面会显示「暂无数据卡」。介绍里需要更多插图，写在 `gallery` 里。
 - 一种生物在几本书、几个版本里都有数据时，`stats` 里一份来源写一项，每项用 `source` 写书名、`edition` 写版本，挑战等级和条目不一样时加 `cr`。第一项是默认显示的，其余的在页面上点来源切换。领主的 `stats` 同样处理。
 - `npm run names:check` 列出正文里用了别名的地方，方便统一改成标准名；两个条目抢同一个名字时会报错。

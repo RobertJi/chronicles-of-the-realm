@@ -1,17 +1,9 @@
 ---
-import { render } from 'astro:content';
-import Base from '../../../layouts/Base.astro';
-import Plate from '../../../components/abyss/Plate.astro';
-import LordArch from '../../../components/abyss/LordArch.astro';
-import StatCards from '../../../components/abyss/StatCards.astro';
-import { emblemArt } from '../../../lib/abyss-art';
-import { getAbyssLayers, getAbyssLords } from '../../../lib/content';
-import { createLinker } from '../../../lib/lexicon.mjs';
-import '../../../styles/abyss.css';
+import LordPage from '../../../components/plane/LordPage.astro';
+import { getPlane } from '../../../lib/content';
 
 export async function getStaticPaths() {
-  const lords = await getAbyssLords();
-  const layers = await getAbyssLayers();
+  const { layers, lords } = await getPlane('abyss');
   return lords.map((entry, i) => ({
     params: { slug: entry.id },
     props: {
@@ -22,103 +14,6 @@ export async function getStaticPaths() {
     },
   }));
 }
-
-const { entry, prev, next, realms } = Astro.props;
-const d = entry.data;
-const { Content } = await render(entry);
-// 正文里提到的生物和其他领主自动加链接，每个名字只链第一次
-const href = `/abyss/lords/${entry.id}/`;
-const lk = createLinker({ self: href });
-const body = entry.rendered?.html;
 ---
 
-<Base title={`${d.name} · 无底深渊`} description={d.tagline}>
-  <article class="abyss">
-    <div class="wrap">
-      <p class="crumb"><a href="/gazetteer/">地理志</a><span>/</span><a href="/abyss/">无底深渊</a><span>/</span><a href="/abyss/#lords">领主图鉴</a></p>
-    </div>
-
-    <div class="wrap lord-hero">
-      <div class="lord-portrait">
-        <LordArch slug={d.slug} image={d.portrait} palette={d.palette} alt={`${d.name}立绘`} caption loading="eager" />
-      </div>
-      <div class="lord-text">
-        <p class="epithet">{d.epithet}</p>
-        <h1>{d.name}</h1>
-        <p class="name-en latin">{d.en}</p>
-        <p class="titles">{d.titles}</p>
-        <p class="summary">{d.tagline}</p>
-        <dl class="facts">
-          <div>
-            <dt>种族</dt>
-            <dd>{d.race} · {d.cr ? <>挑战等级 <span class="latin">{d.cr}</span></> : '神祇'}</dd>
-          </div>
-          <div>
-            <dt>国度</dt>
-            <dd>
-              {
-                realms.map((l, i) => (
-                  <>
-                    {i > 0 && '、'}
-                    <a href={`/abyss/layers/${l.id}/`}>第 {l.data.number} 层 · {l.data.name}</a>
-                  </>
-                ))
-              }
-            </dd>
-          </div>
-          <div><dt>牧师领域</dt><dd>{d.domains}</dd></div>
-          <div class="symbol">
-            <dt>邪徽</dt>
-            <dd>
-              <Plate image={d.emblem} art={emblemArt(d.slug)} alt={`${d.name}的邪徽`} shape="emblem" width={800} height={800} caption={false} />
-              <span>{d.symbol}</span>
-            </dd>
-          </div>
-        </dl>
-        <div class="prose">{body ? <Fragment set:html={lk.html(body)} /> : <Content />}</div>
-      </div>
-    </div>
-
-    <div class="wrap lord-data">
-      {
-        d.stats.length > 0 ? (
-          <StatCards name={d.name} cr={d.cr} stats={d.stats} link={lk.text} freshLink={() => createLinker({ self: href }).text} />
-        ) : (
-          <section class="sheet nocard">
-            <div class="sheet-head"><h2>数据卡</h2><p>无</p></div>
-            <p>她是神祇，不按恶魔领主的数值衡量。</p>
-          </section>
-        )
-      }
-      <div class="two">
-        {
-          d.tactics && (
-            <section class="col">
-              <h2 class="sub">战术</h2>
-              <p set:html={lk.text(d.tactics)} />
-            </section>
-          )
-        }
-        <section class="col">
-          <h2 class="sub">关系</h2>
-          <dl class="rel">
-            {
-              d.relations.map(([k, v]) => (
-                <div>
-                  <dt>{k}</dt>
-                  <dd set:html={lk.text(v)} />
-                </div>
-              ))
-            }
-          </dl>
-        </section>
-      </div>
-    </div>
-
-    <nav class="wrap pager" aria-label="领主翻页">
-      <a href={`/abyss/lords/${prev.id}/`}><span>上一位</span>{prev.data.name}</a>
-      <a href="/abyss/#lords" class="mid">全部领主</a>
-      <a href={`/abyss/lords/${next.id}/`}><span>下一位</span>{next.data.name}</a>
-    </nav>
-  </article>
-</Base>
+<LordPage plane="abyss" {...Astro.props} />

@@ -237,6 +237,8 @@ export function scene(seed: string, pal: Pal, kind: Motif, w = 800, h = 450): st
 
 /** 每一层用哪种标志物 */
 export const LAYER_MOTIF: Record<string, Motif> = {
+  // 巴托九狱
+  avernus: 'army', dis: 'towers', minauros: 'deep', phlegethos: 'pits', stygia: 'ice', malbolge: 'maze', maladomini: 'towers', cania: 'ice', nessus: 'shaft',
   pazunia: 'pits', 'grand-abyss': 'shaft', twelvetrees: 'trees', 'iron-wastes': 'ice', azzagrat: 'towers', demonweb: 'web',
   'wells-of-darkness': 'wells', 'gaping-maw': 'sea', shadowsea: 'deep', thanatos: 'moon', 'hollows-heart': 'dust',
   shedaklah: 'fungi', 'woeful-escarand': 'court', 'white-kingdom': 'table', 'yeenoghus-realm': 'savanna',
