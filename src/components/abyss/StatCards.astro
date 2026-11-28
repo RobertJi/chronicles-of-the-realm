@@ -1,0 +1,79 @@
+---
+/**
+ * 一种生物或一位领主的全部数据卡。
+ * 只有一个来源时就是一张卡；多个来源时排成一组，点来源切换。
+ * 没有脚本时各张卡依次排开，每张卡上都写着出处。
+ */
+import type { CollectionEntry } from 'astro:content';
+import DemonSheet from './DemonSheet.astro';
+
+interface Props {
+  name: string;
+  /** 条目的挑战等级；数据卡自己写了 cr 时以卡为准 */
+  cr: number | null;
+  stats: CollectionEntry<'abyssLords'>['data']['stats'];
+  /** 第一张卡用的链接函数 */
+  link?: (s: string) => string;
+  /** 其余的卡各要一个新的链接函数，这样每张卡单独看时名字都有链接 */
+  freshLink?: () => (s: string) => string;
+}
+const { name, cr, stats, link, freshLink } = Astro.props;
+const crOf = (s: (typeof stats)[number]) => s.cr ?? cr;
+const linkOf = (i: number) => (i === 0 || !freshLink ? link : freshLink());
+---
+
+{
+  stats.length === 1 ? (
+    <DemonSheet name={name} cr={crOf(stats[0])} stat={stats[0]} link={link} />
+  ) : (
+    <div class="cards" data-cards>
+      <div class="cards-tabs" role="tablist" aria-label={`${name}的数据来源`}>
+        <span class="cards-lede">{stats.length} 个来源</span>
+        {stats.map((s, i) => (
+          <button
+            type="button"
+            role="tab"
+            id={`src-tab-${i}`}
+            aria-controls={`src-card-${i}`}
+            aria-selected={i === 0 ? 'true' : 'false'}
+            tabindex={i === 0 ? 0 : -1}
+          >
+            {s.source}
+            <small>{[s.edition, crOf(s) != null && `CR ${crOf(s)}`].filter(Boolean).join(' · ')}</small>
+          </button>
+        ))}
+      </div>
+      {stats.map((s, i) => (
+        <div class="cards-panel" role="tabpanel" id={`src-card-${i}`} aria-labelledby={`src-tab-${i}`}>
+          <DemonSheet name={name} cr={crOf(s)} stat={s} link={linkOf(i)} />
+        </div>
+      ))}
+    </div>
+  )
+}
+
+<script>
+  document.querySelectorAll<HTMLElement>('[data-cards]').forEach((root) => {
+    const tabs = [...root.querySelectorAll<HTMLButtonElement>('[role="tab"]')];
+    const panels = [...root.querySelectorAll<HTMLElement>('[role="tabpanel"]')];
+    const show = (n: number, focus = false) => {
+      tabs.forEach((t, i) => {
+        t.setAttribute('aria-selected', String(i === n));
+        t.tabIndex = i === n ? 0 : -1;
+      });
+      panels.forEach((p, i) => (p.hidden = i !== n));
+      if (focus) tabs[n].focus();
+    };
+    tabs.forEach((t, i) => {
+      t.addEventListener('click', () => show(i));
+      t.addEventListener('keydown', (e) => {
+        const step = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+        if (!step) return;
+        e.preventDefault();
+        show((i + step + tabs.length) % tabs.length, true);
+      });
+    });
+    root.classList.add('is-tabbed');
+    show(0);
+  });
+</script>

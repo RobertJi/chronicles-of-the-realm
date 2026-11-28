@@ -3,7 +3,7 @@ import { render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import Plate from '../../components/abyss/Plate.astro';
 import LordArch from '../../components/abyss/LordArch.astro';
-import DemonSheet from '../../components/abyss/DemonSheet.astro';
+import StatCards from '../../components/abyss/StatCards.astro';
 import { scene } from '../../lib/abyss-art';
 import { getCreatures } from '../../lib/content';
 import { createLinker, findMentions } from '../../lib/lexicon.mjs';
@@ -24,6 +24,9 @@ const { Content } = await render(entry);
 const lk = createLinker({ self: href });
 const body = entry.rendered?.html;
 const mentions = findMentions(href);
+/** 出处：数据卡的来源去重；没有数据卡时用 source 字段 */
+const books = [...new Set(d.stats.map((s) => s.source))];
+const sourceText = books.length ? books.join('、') : (d.source ?? '—');
 ---
 
 <Base title={`${d.name} · 生物库`} description={d.tagline}>
@@ -53,7 +56,7 @@ const mentions = findMentions(href);
           </div>
           <div>
             <dt>出处</dt>
-            <dd>{d.source}</dd>
+            <dd>{sourceText}</dd>
           </div>
         </dl>
         <div class="prose">{body ? <Fragment set:html={lk.html(body)} /> : <Content />}</div>
@@ -62,12 +65,12 @@ const mentions = findMentions(href);
 
     <div class="wrap lord-data">
       {
-        d.stat && d.cr ? (
-          <DemonSheet name={d.name} cr={d.cr} stat={d.stat} link={lk.text} />
+        d.stats.length > 0 ? (
+          <StatCards name={d.name} cr={d.cr} stats={d.stats} link={lk.text} freshLink={() => createLinker({ self: href }).text} />
         ) : (
           <section class="sheet nocard">
             <div class="sheet-head"><h2>数据卡</h2><p>暂无</p></div>
-            <p>数据出自{d.source}，手头的资料没有收录。拿到原书后补在这个文件的 <code>stat</code> 字段里即可。</p>
+            <p>数据出自{sourceText}，手头的资料没有收录。拿到原书后补在这个文件的 <code>stats</code> 字段里即可。</p>
           </section>
         )
       }

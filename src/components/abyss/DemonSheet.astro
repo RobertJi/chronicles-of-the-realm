@@ -1,11 +1,11 @@
 ---
-/** 恶魔领主的数据卡：3.5 版数值的精简版，版式与人物卡的数据卡一致 */
+/** 一份恶魔数据卡：数值的精简版，版式与人物卡的数据卡一致。多个来源时由 StatCards 排成可切换的一组 */
 import type { CollectionEntry } from 'astro:content';
 
 interface Props {
   name: string;
-  cr: number;
-  stat: NonNullable<CollectionEntry<'abyssLords'>['data']['stat']>;
+  cr: number | null;
+  stat: CollectionEntry<'abyssLords'>['data']['stats'][number];
   /** 把文字里的生物名变成链接；不传则原样显示 */
   link?: (s: string) => string;
 }
@@ -23,12 +23,13 @@ const AB = [
 const mod = (a: number | null) => (a === null ? '—' : `${Math.floor((a - 10) / 2) >= 0 ? '+' : '−'}${Math.abs(Math.floor((a - 10) / 2))}`);
 ---
 
-<section class="sheet" aria-label={`${name}数据卡`}>
+<section class="sheet" aria-label={`${name}数据卡，${st.source}${st.edition ?? ''}`}>
   <div class="sheet-head">
     <h2>数据卡</h2>
-    <p class="latin">Challenge Rating {cr}</p>
+    <p class="latin">Challenge Rating {cr ?? '—'}</p>
   </div>
   <p class="classline">{st.alignment ?? '混乱邪恶'} · {st.type}</p>
+  <p class="sheet-src">数据出自{st.source}{st.edition && `（${st.edition}）`}</p>
 
   <ul class="abilities">
     {

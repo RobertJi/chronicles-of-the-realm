@@ -10,7 +10,7 @@ tagline: "大衮最满意的仆从。"
 portrait: bestiary/wastrilith.webp
 palette: ["#0f1a2b", "#3d6b8a"]
 source: "《邪魔宝典》（Fiend Folio）"
-stat: null
+stats: []
 ---
 一条巨鳗，上半截长出了手臂和一张满是利齿的嘴。它把周围的水当成自己的领地，也当成武器。
 

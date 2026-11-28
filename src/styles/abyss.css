@@ -1186,3 +1186,61 @@ body:has(.abyss) {
 .abyss .nocard p + p {
   margin-top: 0.5rem;
 }
+
+/* 数据卡的出处，和多个来源时的切换 */
+.abyss .sheet-src {
+  color:var(--vellum-dim);
+  letter-spacing:.08em;
+  margin:0 0 1rem;
+  font-size:.8rem;
+}
+.abyss .cards-tabs {
+  flex-wrap:wrap;
+  align-items:stretch;
+  gap:.5rem;
+  margin-bottom:.75rem;
+  display:none;
+}
+.abyss .cards.is-tabbed .cards-tabs {
+  display:flex;
+}
+.abyss .cards-lede {
+  color:var(--vellum-dim);
+  letter-spacing:.2em;
+  align-self:center;
+  margin-right:.5rem;
+  font-size:.8rem;
+}
+.abyss .cards-tabs button {
+  font:inherit;
+  color:var(--vellum-dim);
+  text-align:left;
+  cursor:pointer;
+  background:0 0;
+  border:1px solid var(--lapis-line);
+  gap:.1rem;
+  padding:.55rem 1rem;
+  display:grid;
+}
+.abyss .cards-tabs button small {
+  letter-spacing:.12em;
+  font-size:.72rem;
+}
+.abyss .cards-tabs button:hover {
+  border-color:var(--gilt-soft);
+}
+.abyss .cards-tabs button[aria-selected=true] {
+  color:var(--gilt);
+  border-color:var(--gilt);
+  background:#cfa94a14;
+}
+.abyss .cards-tabs button:focus-visible {
+  outline:2px solid var(--gilt);
+  outline-offset:2px;
+}
+.abyss .cards-panel + .cards-panel {
+  margin-top:1.5rem;
+}
+.abyss .cards.is-tabbed .cards-panel {
+  margin-top:0;
+}

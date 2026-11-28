@@ -174,7 +174,7 @@ const abyssLayers = defineCollection({
   }),
 });
 
-/** 恶魔领主的 3.5 版数据卡（精简版） */
+/** 恶魔的数据卡（精简版）的各项数值 */
 const demonStat = z.object({
   type: z.string(),
   alignment: z.string().optional(), // 不写则为「混乱邪恶」
@@ -204,6 +204,16 @@ const demonStat = z.object({
   note: z.string().optional(),
 });
 
+/**
+ * 一份数据卡 = 一个来源。同一种生物在不同的书、不同的版本里数值不一样，
+ * 所以数据卡是一个列表，第一份是页面默认显示的，其余的在页面上切换。
+ */
+const statCard = demonStat.extend({
+  source: z.string(), // 出自哪本书，如「《怪物图鉴》」
+  edition: z.string().optional(), // 版本，如「3.5 版」
+  cr: z.number().optional(), // 这份数据的挑战等级；不写则用条目的 cr
+});
+
 /** 领主：一个 Markdown 文件 = 一位，正文写来历 */
 const abyssLords = defineCollection({
   loader: glob({ pattern: '*.md', base: './src/content/abyss/lords' }),
@@ -225,7 +235,7 @@ const abyssLords = defineCollection({
     palette,
     tagline: z.string(),
     cr: z.number().int().nullable(),
-    stat: demonStat.nullable(),
+    stats: z.array(statCard).default([]), // 没有数据卡时写 []
     tactics: z.string().default(''),
     relations: z.array(pair).default([]),
   }),
@@ -250,8 +260,8 @@ const creatures = defineCollection({
     tagline: z.string(),
     portrait: z.string(), // R2 路径
     palette,
-    source: z.string(), // 数据出处
-    stat: demonStat.nullable(), // 没有可靠数据时写 null
+    source: z.string().optional(), // 没有数据卡时写它出自哪本书；有数据卡时出处写在卡里
+    stats: z.array(statCard).default([]), // 没有可靠数据时写 []
     /** 介绍里需要的更多插图 */
     gallery: z.array(z.object({ image: z.string(), caption: z.string() })).default([]),
   }),

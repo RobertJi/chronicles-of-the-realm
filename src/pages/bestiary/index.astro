@@ -47,7 +47,8 @@ const families = [...new Set([...ORDER, ...all.map((c) => c.data.family)])]
                   <span class="g-en latin">{d.en}</span>
                   <span class="g-meta">
                     <b class="latin">{d.cr ? `CR ${d.cr}` : 'CR —'}</b>
-                    {!d.stat && ' · 暂无数据卡'}
+                    {d.stats.length === 0 && ' · 暂无数据卡'}
+                    {d.stats.length > 1 && ` · ${d.stats.length} 份数据卡`}
                   </span>
                 </a>
               </li>

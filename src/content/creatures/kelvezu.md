@@ -10,7 +10,7 @@ tagline: "混在人群里，专找不该出现在这里的人。"
 portrait: bestiary/kelvezu.webp
 palette: ["#12141f", "#8d93b8"]
 source: "《怪物图鉴Ⅱ》"
-stat: null
+stats: []
 ---
 塔那厘里的职业杀手，隐形、潜行、下毒样样在行。
 

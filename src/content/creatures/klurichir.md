@@ -10,7 +10,7 @@ tagline: "肚子上还有一张嘴。"
 portrait: bestiary/klurichir.webp
 palette: ["#252b45", "#c9682e"]
 source: "《邪魔宝典》（Fiend Folio）"
-stat: null
+stats: []
 ---
 四条手臂，一对翅膀，腹部裂开一张满是利齿的大嘴。
 

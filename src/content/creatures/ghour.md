@@ -10,7 +10,7 @@ tagline: "和巨牛魔出自同一座塔。"
 portrait: bestiary/ghour.webp
 palette: ["#2e2a26", "#a9a28f"]
 source: "《费伦失落的帝国》"
-stat: null
+stats: []
 ---
 粗野，长角，力气大。它和巨牛魔一样，是巴菲门特在无尽迷宫的理学之塔里造出来的。
 

@@ -3,7 +3,7 @@ import { render } from 'astro:content';
 import Base from '../../../layouts/Base.astro';
 import Plate from '../../../components/abyss/Plate.astro';
 import LordArch from '../../../components/abyss/LordArch.astro';
-import DemonSheet from '../../../components/abyss/DemonSheet.astro';
+import StatCards from '../../../components/abyss/StatCards.astro';
 import { emblemArt } from '../../../lib/abyss-art';
 import { getAbyssLayers, getAbyssLords } from '../../../lib/content';
 import { createLinker } from '../../../lib/lexicon.mjs';
@@ -27,7 +27,8 @@ const { entry, prev, next, realms } = Astro.props;
 const d = entry.data;
 const { Content } = await render(entry);
 // 正文里提到的生物和其他领主自动加链接，每个名字只链第一次
-const lk = createLinker({ self: `/abyss/lords/${entry.id}/` });
+const href = `/abyss/lords/${entry.id}/`;
+const lk = createLinker({ self: href });
 const body = entry.rendered?.html;
 ---
 
@@ -80,8 +81,8 @@ const body = entry.rendered?.html;
 
     <div class="wrap lord-data">
       {
-        d.stat && d.cr ? (
-          <DemonSheet name={d.name} cr={d.cr} stat={d.stat} link={lk.text} />
+        d.stats.length > 0 ? (
+          <StatCards name={d.name} cr={d.cr} stats={d.stats} link={lk.text} freshLink={() => createLinker({ self: href }).text} />
         ) : (
           <section class="sheet nocard">
             <div class="sheet-head"><h2>数据卡</h2><p>无</p></div>

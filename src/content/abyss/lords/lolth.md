@@ -15,7 +15,7 @@ domains: "混乱、黑暗、毁灭、卓尔、邪恶、蜘蛛、诡术"
 palette: ["#2a1b3a", "#a44a6a"]
 tagline: "住在深渊里的一位真神。"
 cr: null
-stat: null
+stats: []
 tactics: ""
 relations:
   - ["仆从", "蜡融妖侍女。首席外交官、卓尔女祭司艾卡芙拉。传令官伽斯胡。她自己的众多后裔。"]

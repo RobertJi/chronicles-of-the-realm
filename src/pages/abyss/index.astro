@@ -16,7 +16,7 @@ const layerNo = (slug: string) => layers.find((l) => l.id === slug)?.data.number
 const paras = (s: string) => s.trim().split(/\n\s*\n/);
 // 正文里提到的生物和领主自动加链接。首页很长，每一节各用一个链接器，名字在每节里第一次出现时加链接
 const L = { overview: createLinker(), history: createLinker(), bloodwar: createLinker(), denizens: createLinker(), hazards: createLinker(), minor: createLinker() };
-const cards = lords.filter((l) => l.data.stat).length;
+const cards = lords.filter((l) => l.data.stats.length).length;
 const crs = lords.flatMap((l) => (l.data.cr ? [l.data.cr] : [])).sort((a, b) => a - b);
 
 // 历史与种族插图的占位配色

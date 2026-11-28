@@ -10,7 +10,7 @@ tagline: "它们定期向大衮进贡，求他别想起自己。"
 portrait: bestiary/myrmyxicus.webp
 palette: ["#0f1a2b", "#6fae9d"]
 source: "《邪魔宝典》（Fiend Folio）"
-stat: null
+stats: []
 ---
 深海里的庞然大物，水生塔那厘里最强的一种。
 
