@@ -37,6 +37,6 @@ export const PLANES: Record<Plane['id'], Plane> = {
   celestia: {
     id: 'celestia', base: '/celestia', name: '七重天堂山', theme: 'celestia', heroPalette: ['#26335a', '#a9c7e8'], heroMotif: 'clouds',
     lordWord: '圣贤', symbolWord: '圣徽', toPrev: '往下', toNext: '往上', noCr: '天界圣贤',
-    noCard: '七贤的数值在《崇善之书》（Book of Exalted Deeds，3.5 版）第七章，手头没有这本书。拿到后补在这个文件的 stats 里即可。',
+    noCard: '手头的资料没有这位圣贤的数值。',
   },
 };

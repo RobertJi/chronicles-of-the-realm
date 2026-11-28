@@ -3832,12 +3832,12 @@
       "aspect": "3:4",
       "format": "webp",
       "usedBy": "圣贤页「巴拉基勒」主立绘；天堂山首页圣贤图鉴",
-      "brief": "九尺高、无性别而男相的神使，银色皮肤，银羽双翼，深紫色的眼睛，缀着发光星辰的紫袍，手持一卷文书；背景是海边的大理石要塞",
+      "brief": "九尺高、看不出男女的神使，银色皮肤，深紫色眼睛，银羽双翼，缀着星点的紫袍，手持一柄带电的长剑，身边一支银号；背景是海边的白色大理石要塞",
       "reference": [
         "aurelia/portrait.webp",
         "abyss/hero.webp"
       ],
-      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Barachiel: a nine-foot regal androgynous archon with masculine features, silver skin, silver-feathered wings, dark purple eyes, wearing a long violet robe speckled with glowing stars, holding a scroll. Behind him a marble citadel on a silver shore. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: silver, violet, deep lapis, pale gold stars. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Barachiel: a nine-foot androgynous archon with silver skin and dark violet eyes, great silver-feathered wings, a flowing violet robe sprinkled with tiny star-like lights, holding a longsword crackling with lightning, a burnished silver trumpet at his side. Behind him a towering white marble citadel on a silver shore. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: silver, violet, deep lapis, pale gold stars. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
     },
     {
       "key": "celestia/emblems/barachiel.webp",
@@ -3868,12 +3868,12 @@
       "aspect": "3:4",
       "format": "webp",
       "usedBy": "圣贤页「多米勒」主立绘；天堂山首页圣贤图鉴",
-      "brief": "十二尺高、魁梧的有翼神使，双手拄一柄巨剑，神情严厉而平静；背景是金色的高塔",
+      "brief": "十二尺高、略带男相的神使，金色皮肤，黑发，亮得像太阳的金色眼睛，金羽双翼，赤着上身，手持燃火的巨剑；背景是湖心的金塔",
       "reference": [
         "aurelia/portrait.webp",
         "abyss/hero.webp"
       ],
-      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Domiel: a twelve-foot muscular winged archon resting both hands on a magnificent greatsword, stern and calm. Behind him a tall golden spire. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: gold, warm bronze skin, pearl white wings, deep lapis. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Domiel: a twelve-foot muscular androgynous archon with subtle masculine traits, golden skin, black hair, golden eyes burning like small suns, golden-feathered wings, bare-chested, wielding a massive flaming greatsword, stern yet wise. Behind him a golden spire rising from a lake. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: gold, black, ember flame, deep lapis. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
     },
     {
       "key": "celestia/emblems/domiel.webp",
@@ -3904,12 +3904,12 @@
       "aspect": "3:4",
       "format": "webp",
       "usedBy": "圣贤页「厄拉索尔」主立绘；天堂山首页圣贤图鉴",
-      "brief": "看不出男女的有翼神使，手持一根长杖，一头是火一头是霜，身边漂着打开的书；背景是水下的珍珠厅堂",
+      "brief": "八尺高、略带男相的神使，珍珠色皮肤，金发，白羽双翼，深蓝袍子上银线绣着符号、缀着珍珠，手持一头是火一头是霜的长杖；背景是贝壳筑成的海底书库",
       "reference": [
         "aurelia/portrait.webp",
         "abyss/hero.webp"
       ],
-      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Erathaol: an androgynous winged archon holding an ornate quarterstaff that burns at one end and is rimed with frost at the other, open books floating around. Behind, a pearl-lined underwater hall. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: pearl white, sea teal, ember and ice blue accents. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Erathaol: an eight-foot androgynous archon with subtle masculine traits, pearly skin, golden hair and white-feathered wings, wearing rich blue robes embroidered with silver arcane symbols and sewn with pearls, holding an ornate quarterstaff wreathed in flame at one end and coated in frost at the other, regal and wise. Behind him an undersea library built of colossal seashells with mother-of-pearl mosaics. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: pearl white, deep blue, gold hair, sea teal, ember and ice accents. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
     },
     {
       "key": "celestia/emblems/erathaol.webp",
@@ -3940,12 +3940,12 @@
       "aspect": "3:4",
       "format": "webp",
       "usedBy": "圣贤页「皮斯缇丝·索菲亚」主立绘；天堂山首页圣贤图鉴",
-      "brief": "一位衣着朴素的女性有翼神使，赤足，羽毛映着光，走在起雾的山路上",
+      "brief": "八尺高、略带女相的神使，亮绿色眼睛，银发，皮肤像打磨过的靛蓝水晶，半透明的银色羽翼，只披一件素布，赤足，走在起雾的山谷里，神情温和",
       "reference": [
         "aurelia/portrait.webp",
         "abyss/hero.webp"
       ],
-      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Pistis Sophia: a female winged archon in a plain monk's robe, barefoot, her feathers catching the light, walking a misty mountain path with one hand extended in help. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: crystal blue, white mist, soft silver, pale gold. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Pistis Sophia: an eight-foot androgynous archon with subtle feminine traits, bright green eyes, silver hair, skin like polished indigo crystal, wings of translucent silver feathers that catch the light, wearing only a simple plain cloth wrap, barefoot, walking through a fog-shrouded valley with a gentle, contented face. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: indigo crystal, silver, soft green, white mist. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
     },
     {
       "key": "celestia/emblems/pistis-sophia.webp",
@@ -3976,12 +3976,12 @@
       "aspect": "3:4",
       "format": "webp",
       "usedBy": "圣贤页「拉结尔」主立绘；天堂山首页圣贤图鉴",
-      "brief": "披甲的有翼神使骑在一匹天界战马上，手持长剑，身后是列队的圣武士",
+      "brief": "九尺高、筋骨强健的神使，白金色皮肤，头发是一蓬火，红宝石色眼睛，红金与白相间的羽翼，秘银胸甲，一手秘银盾一手长剑，骑着一匹独角的天界战马",
       "reference": [
         "aurelia/portrait.webp",
         "abyss/hero.webp"
       ],
-      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Raziel: an armored winged archon mounted on a noble celestial warhorse, sword raised, with ranks of paladins behind him. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: platinum white, steel, ember orange star, deep lapis. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Raziel: a nine-foot muscular archon with platinum-white skin, flames for hair and ruby-red eyes, wings of reddish-gold and white feathers, wearing an ornate mithral breastplate, a mithral shield in one hand and a great longsword in the other, mounted on a unicorn-like celestial charger. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: platinum white, mithral silver, flame orange, ruby. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
     },
     {
       "key": "celestia/emblems/raziel.webp",
@@ -4012,12 +4012,12 @@
       "aspect": "3:4",
       "format": "webp",
       "usedBy": "圣贤页「西尔提勒」主立绘；天堂山首页圣贤图鉴",
-      "brief": "九尺高、无性别而男相的有翼神使，手持一根裹着白色火焰的巨棒，站在一道门前",
+      "brief": "九尺高、略带男相的神使，乌木色皮肤，没有头发，星一样的银色眼睛，金属光泽的金羽双翼，周身一圈细碎的光，手持一根舔着白热火焰的巨棒，站在宝石砌成的台阶顶上一道门前",
       "reference": [
         "aurelia/portrait.webp",
         "abyss/hero.webp"
       ],
-      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Sealtiel: a nine-foot androgynous winged archon with masculine features, holding a greatclub wreathed in white holy flame, standing guard before a great gate at the top of a gem-built stair. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: garnet red, white flame, pale gold, deep lapis. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Sealtiel: a nine-foot divinely beautiful androgynous archon with subtle masculine traits, ebony skin, no hair, silvery eyes that flare like stars, great wings of metallic golden feathers, a glittering aura around him, holding a massive greatclub licked by white-hot flame, standing guard before a gate at the top of a gem-built stair. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: ebony, metallic gold, white flame, garnet red. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
     },
     {
       "key": "celestia/emblems/sealtiel.webp",
@@ -4048,12 +4048,12 @@
       "aspect": "3:4",
       "format": "webp",
       "usedBy": "圣贤页「扎夫基尔」主立绘；天堂山首页圣贤图鉴",
-      "brief": "没有人形：一团翻涌的金色光，光里隐约有一对翼的轮廓，前面摊开一本书",
+      "brief": "一团翻涌的金色光正在收拢成人形：十尺高，看不出男女，金色皮肤，白金色金属光泽的翼，暖光裹着，神情仁慈",
       "reference": [
         "aurelia/portrait.webp",
         "abyss/hero.webp"
       ],
-      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Zaphkiel: no clear body: a roiling vortex of golden light in which only the faint outline of wings can be guessed, an open book resting before it. Mostly light and empty space. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: pale gold, white, a rim of deep lapis. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Zaphkiel: a roiling maelstrom of golden energy coalescing into a ten-foot, stunningly beautiful androgynous figure with golden skin and metallic platinum-white wings, wrapped in warm light, with a soothing, kind expression. The lower half is still dissolving into light. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: pale gold, platinum white, a rim of deep lapis. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
     },
     {
       "key": "celestia/emblems/zaphkiel.webp",
@@ -4138,12 +4138,12 @@
       "aspect": "3:4",
       "format": "webp",
       "usedBy": "生物库「枭神使」画像；生物库列表",
-      "brief": "猫头鹰样子的天界生灵，展开双翼在夜空里滑翔",
+      "brief": "九尺多高的大猫头鹰，雪白和炭灰相间的羽毛，爪、喙和大眼睛泛着银光，展翼滑翔",
       "reference": [
         "aurelia/portrait.webp",
         "abyss/hero.webp"
       ],
-      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Owl Archon: a large owl-like celestial being gliding with wings spread, wise eyes. Palette: ash gray, bone white, pale gold eyes. Plain background with one large circle behind the creature, Art Nouveau poster composition. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Owl Archon: a nine-foot giant owl with snow-white and charcoal-gray feathers; its talons, beak and wide eyes have a silvery gleam; gliding with wings spread. Palette: snow white, charcoal gray, silver. Plain background with one large circle behind the creature, Art Nouveau poster composition. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
     },
     {
       "key": "bestiary/warden-archon.webp",
@@ -4156,12 +4156,12 @@
       "aspect": "3:4",
       "format": "webp",
       "usedBy": "生物库「守卫神使」画像；生物库列表",
-      "brief": "熊的样子，戴着金属的护腕和腰带，站在一道门前",
+      "brief": "食人魔一样高的熊首神使，一身白毛，黑欧泊一样的眼睛，漆黑的利爪，穿着刻有发光圣洁符号的全身甲，站在一道门前",
       "reference": [
         "aurelia/portrait.webp",
         "abyss/hero.webp"
       ],
-      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Warden Archon: a bear-like celestial guardian wearing metal bracers and a girdle, standing before a gate. Palette: warm brown, platinum, deep lapis. Plain background with one large circle behind the creature, Art Nouveau poster composition. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Warden Archon: a hulking ogre-sized celestial with white fur, a bear-like head and eyes like gleaming black opals, jet-black claws, clad in full plate armor engraved with faintly glowing holy symbols, standing before a gate. Palette: white fur, steel, pale gold glow, deep lapis. Plain background with one large circle behind the creature, Art Nouveau poster composition. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
     },
     {
       "key": "bestiary/sword-archon.webp",
@@ -4174,12 +4174,12 @@
       "aspect": "3:4",
       "format": "webp",
       "usedBy": "生物库「剑神使」画像；生物库列表",
-      "brief": "人形的天界战士，两条前臂化成剑刃，穿着胸甲",
+      "brief": "十尺高、相貌粗犷英俊的有翼人形，穿素净的花布衣裳，两条前臂化成燃着火的剑刃",
       "reference": [
         "aurelia/portrait.webp",
         "abyss/hero.webp"
       ],
-      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Sword Archon: a humanoid celestial warrior in a breastplate whose forearms have become long blades. Palette: steel, ember orange, pearl white. Plain background with one large circle behind the creature, Art Nouveau poster composition. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Sword Archon: a ten-foot ruggedly handsome human-like celestial with glorious feathered wings like a giant eagle's, dressed in simple patterned cloth, both forearms transformed into sharp fiery blades. Palette: warm tan, eagle brown and white wings, ember orange. Plain background with one large circle behind the creature, Art Nouveau poster composition. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
     },
     {
       "key": "bestiary/throne-archon.webp",
@@ -4192,12 +4192,12 @@
       "aspect": "3:4",
       "format": "webp",
       "usedBy": "生物库「座神使」画像；生物库列表",
-      "brief": "披全身甲的高大神使，端坐在一张简朴的石座上，神情庄重",
+      "brief": "十二尺高、没有翼的神使，极美而略冷的脸，眼睛发着蓝光，全身甲，双手拄一柄巨剑，像一位法官",
       "reference": [
         "aurelia/portrait.webp",
         "abyss/hero.webp"
       ],
-      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Throne Archon: a tall archon in full plate armor seated on a plain stone throne, grave and just. Palette: platinum, pale gold, deep lapis. Plain background with one large circle behind the creature, Art Nouveau poster composition. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Throne Archon: a twelve-foot wingless archon in full plate armor with an ideally beautiful, regal, slightly cold face and glowing blue eyes, both hands resting on a great sword, like a judge. Palette: platinum, pale gold, glowing blue eyes, deep lapis. Plain background with one large circle behind the creature, Art Nouveau poster composition. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
     },
     {
       "key": "bestiary/astral-deva.webp",
