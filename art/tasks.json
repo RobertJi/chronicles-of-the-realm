@@ -4443,12 +4443,12 @@
       "aspect": "16:9",
       "format": "webp",
       "usedBy": "层面页「贝利林」封面；极乐境首页层面图志缩略图（第 3 层）",
-      "brief": "望不到边的沼泽和红树林，罩着一层发光的雾，水道分岔",
+      "brief": "望不到边的沼泽和红树林，罩着发光的雾，远处石岬上一座大教堂似的灯塔，光穿过雾",
       "reference": [
         "aurelia/portrait.webp",
         "abyss/hero.webp"
       ],
-      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. An endless marsh of braided channels, sandbars and mangroves under a softly glowing mist; nothing else visible. Quiet and slightly eerie. Palette: grey green, pale teal glow, dark water. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. An endless marsh of braided channels, sandbars and mangroves under a softly glowing mist; far away, on a rocky spur, a cathedral-like lighthouse whose beam pierces the fog. Quiet and slightly eerie. Palette: grey green, pale teal glow, dark water. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
     },
     {
       "key": "elysium/layers/thalasia.webp",
@@ -4461,12 +4461,12 @@
       "aspect": "16:9",
       "format": "webp",
       "usedBy": "层面页「萨拉希亚」封面；极乐境首页层面图志缩略图（第 4 层）",
-      "brief": "没有边的海上散着白沙小岛，一块礁石上立着一座没有屋顶的神庙，太阳正在上面",
+      "brief": "没有边的海上散着岛，最大的岛上一座包金的城塞像灯塔一样发光，近处一块礁石上是没有屋顶的神庙",
       "reference": [
         "aurelia/portrait.webp",
         "abyss/hero.webp"
       ],
-      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. An endless calm sea dotted with white-sand islands and lagoons; on one small rock stands a roofless temple open to the sky, the sun directly above it. Palette: turquoise, white, gold. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. An endless calm sea dotted with islands; on the largest island a gold-plated citadel glows like a beacon; on a small rock nearer the viewer stands a roofless temple open to the sky. Palette: turquoise, white, gold. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
     },
     {
       "key": "elysium/lords/talisid.webp",
@@ -4928,12 +4928,12 @@
       "aspect": "16:9",
       "format": "webp",
       "usedBy": "层面页「阿梵多」封面；阿伯里亚首页层面图志缩略图（第 1 层）",
-      "brief": "一片杂乱茂密的森林，各种各样的树，一根带刺的巨藤像塔一样穿出树冠",
+      "brief": "参天的橡树和椴树，树下是开阔的林间空地和篝火，远处一座挂满彩旗的水晶和白石的塔，夜里大萤火虫聚成星座",
       "reference": [
         "aurelia/portrait.webp",
         "abyss/hero.webp"
       ],
-      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A wild tangled forest of countless kinds of trees and undergrowth; far off, one enormous thorny vine as thick as a tower pierces the canopy. Palette: deep forest green, violet shadow, gold light. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. Towering oaks and lindens with wide open glades beneath the canopy, a campfire with small figures, great fireflies forming constellations among the trunks; far off a crystal and white-marble tower with golden spires and colorful banners. Night, a white moon in a milky river of stars. Palette: deep forest green, violet night, gold. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
     },
     {
       "key": "arborea/layers/aquallor.webp",
@@ -4946,12 +4946,12 @@
       "aspect": "16:9",
       "format": "webp",
       "usedBy": "层面页「阿夸洛」封面；阿伯里亚首页层面图志缩略图（第 2 层）",
-      "brief": "一片没有岸的海，海面下透出一道门形的光",
+      "brief": "一片没有岛的海，海面上是风暴和大浪，深处透出一片发光的水晶蓝，隐约是珊瑚和大理石的宫殿",
       "reference": [
         "aurelia/portrait.webp",
         "abyss/hero.webp"
       ],
-      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. An endless sea with no shore under a starry sky; beneath the surface a door-shaped glow shines up through the water. Palette: deep blue, violet, silver. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. An endless stormy sea with no islands, great waves under dark squalls; far below the surface a patch of glowing crystal-blue water with the faint shape of a coral-and-marble palace. Palette: deep blue, storm grey, glowing aqua. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
     },
     {
       "key": "arborea/layers/mithardir.webp",
@@ -4964,12 +4964,12 @@
       "aspect": "16:9",
       "format": "webp",
       "usedBy": "层面页「密萨迪尔」封面；阿伯里亚首页层面图志缩略图（第 3 层）",
-      "brief": "白色的沙漠，沙丘一直到天边，远处沙上立着一道发光的门",
+      "brief": "没有尽头的白色细尘，几座尖塔的顶从尘里戳出来，远处一场雷暴赶着沙尘暴过来",
       "reference": [
         "aurelia/portrait.webp",
         "abyss/hero.webp"
       ],
-      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A desert of pure white sand, dunes to the horizon under a pale sky; far away a single glowing doorway stands on the sand. Mostly empty space. Palette: white, pale violet, soft gold. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. An endless desert of fine white chalky dust; the tips of a few ancient minarets break through the dust like fingers; far off a lightning storm drives a wall of dust. Mostly empty space. Palette: white, pale violet, storm grey. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
     },
     {
       "key": "arborea/lords/morwel.webp",
@@ -5186,6 +5186,58 @@
         "abyss/hero.webp"
       ],
       "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Ghaele: a noble elf-like knight in elegant armor with softly glowing eyes holding a greatsword. Plain background with one large circle behind the creature, Art Nouveau poster composition. Palette: silver, pearl, violet. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "elysium/history/former.webp",
+      "status": "todo",
+      "kind": "history",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "极乐境首页「历史」· 另外五个名字",
+      "brief": "五个半透明的身影并肩站着：狼形、熊形、有翼、马形、鹿角，像旧画里的人",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Five faint, half-transparent celestial figures standing side by side like an old faded mural: a wolf-like one, a bear-like one, a winged one, a horse-like one, an antlered one. Palette: faded gold, grey green, cream. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "elysium/races/petitioners.webp",
+      "status": "todo",
+      "kind": "race",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "极乐境首页「居民」· 请愿者",
+      "brief": "河边小镇上几位神情平静的男女，样子像各族的凡人，有人还挎着旧剑",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A few serene mortal-looking men and women of different races at a riverside village, one still wearing an old sword, calm and noble. Plain background with a large pale-gold circle. Palette: meadow green, gold, river blue. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "arborea/races/bacchae.webp",
+      "status": "todo",
+      "kind": "race",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "阿伯里亚首页「居民」· 酒神徒",
+      "brief": "林间空地上一群半人半羊的狂欢者举着酒杯和面包，朝画外招手",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A merry band of satyr-like revelers, half man and half beast, in a forest glade, raising cups and offering bread, beckoning the viewer. Plain background with a large silver circle. Palette: wine red, forest green, gold. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
     }
   ]
 }
