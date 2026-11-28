@@ -83,6 +83,7 @@ const KIND: Record<string, string> = { 敌: 'foe', 盟: 'ally', 谋: 'ally', 情
         <a href="#lords">{P.lordWord}图鉴</a>
         {hub.politics.length > 0 && <a href="#politics">势力</a>}
         {hub.minor && <a href="#minor">{T.minor}</a>}
+        {hub.extras.map((x) => <a href={`#${x.id}`}>{x.title}</a>)}
         <a href="#sources">来源</a>
       </div>
     </nav>
@@ -317,6 +318,30 @@ const KIND: Record<string, string> = { 敌: 'foe', 盟: 'ally', 谋: 'ally', 情
           </div>
         </section>
       ))(hub.minor)
+    }
+
+    {
+      hub.extras.map((x) => {
+        const lx = createLinker();
+        return (
+          <section class="wrap block" id={x.id}>
+            <div class="gilt-rule" aria-hidden="true"><span></span></div>
+            <h2 class="block-title">{x.title}</h2>
+            {x.lede && <p class="block-lede" set:html={lx.text(x.lede)} />}
+            <ul class="hazards extras">
+              {
+                x.items.map((it) => (
+                  <li>
+                    <h3>{it.name}</h3>
+                    {it.en && <p class="en latin">{it.en}</p>}
+                    {paras(it.body).map((p) => <p set:html={lx.text(p)} />)}
+                  </li>
+                ))
+              }
+            </ul>
+          </section>
+        );
+      })
     }
 
     <section class="wrap block" id="sources">

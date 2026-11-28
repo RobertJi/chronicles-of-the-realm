@@ -4252,6 +4252,24 @@
         "abyss/hero.webp"
       ],
       "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Solar: a nine-foot angel with golden skin and immense white wings, a greatsword in one hand and a longbow on the back. Palette: gold, pearl white, deep lapis. Plain background with one large circle behind the creature, Art Nouveau poster composition. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/crypt-warden.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物库「守墓者」画像；生物库列表",
+      "brief": "一具穿着上好胸甲的骷髅，持重型钢盾和长柄剑，站在圣徒墓前，眼窝里有温和的金光，庄重而不可怖",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Crypt Warden: a skeletal guardian in a fine polished breastplate, holding a heavy steel shield and a bastard sword, standing before a saint's tomb, a gentle golden light in its eye sockets, dignified and solemn rather than frightening. Palette: bone white, steel grey, pale gold, deep lapis. Plain background with one large circle behind the creature, Art Nouveau poster composition. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
     }
   ]
 }

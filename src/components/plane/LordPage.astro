@@ -101,6 +101,34 @@ const body = entry.rendered?.html;
           </dl>
         </section>
       </div>
+      {
+        d.following && (
+          <section class="following">
+            <h2 class="sub">凡间的追随者</h2>
+            <h3>
+              {d.following.name}
+              <span class="latin">{d.following.en}</span>
+            </h3>
+            <div class="following-body">
+              {d.following.body.trim().split(/\n\s*\n/).map((p) => <p set:html={lk.text(p)} />)}
+            </div>
+            <dl class="rel">
+              <div>
+                <dt>入门</dt>
+                <dd>{d.following.entry}</dd>
+              </div>
+              {
+                d.following.gifts.map(([k, v]) => (
+                  <div>
+                    <dt>{k}</dt>
+                    <dd set:html={lk.text(v)} />
+                  </div>
+                ))
+              }
+            </dl>
+          </section>
+        )
+      }
     </div>
 
     <nav class="wrap pager" aria-label={`${P.lordWord}翻页`}>

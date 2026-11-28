@@ -263,6 +263,10 @@ const lordSchema = z.object({
     stats: z.array(statCard).default([]), // 没有数据卡时写 []
     tactics: z.string().default(''),
     relations: z.array(pair).default([]),
+    /** 凡间的追随者：一个修会或教团。body 分段写，gifts 是「本事 — 说明」 */
+    following: z
+      .object({ name: z.string(), en: z.string(), body: z.string(), entry: z.string(), gifts: z.array(pair) })
+      .optional(),
 });
 const lordsOf = (plane: string) => defineCollection({ loader: glob({ pattern: '*.md', base: `./src/content/${plane}/lords` }), schema: lordSchema });
 const abyssLords = lordsOf('abyss');
@@ -332,6 +336,17 @@ const hubSchema = z.object({
       })
       .partial()
       .optional(),
+    /** 附加的小节，排在来源之前。id 用作锚点，各卷自己定题目 */
+    extras: z
+      .array(
+        z.object({
+          id: z.string(),
+          title: z.string(),
+          lede: z.string().optional(),
+          items: z.array(z.object({ name: z.string(), en: z.string().optional(), body: z.string() })),
+        }),
+      )
+      .default([]),
     sources: z.array(z.string()),
     notes: z.array(z.string()),
 });

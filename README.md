@@ -51,6 +51,8 @@ assets.config.mjs    图片网址前缀（R2）
 
 首页上的小标题和提示语默认用深渊那一卷的说法，别的卷在自己 `hub.yaml` 的 `labels` 里改。`faerun` 和 `minor` 两段可以不写，`politics` 留空时「势力」一节不显示。
 
+要在首页多加一节，写进 `hub.yaml` 的 `extras`：每节一个 `id`、一个题目和几张卡片。领主或圣贤在凡间有修会的，写进他那个文件的 `following`，页面上多出「凡间的追随者」一节。
+
 再加一卷：在 `src/lib/planes.ts` 登记，在 `src/content.config.ts` 照 `baator` 加三个集合，在 `src/lib/lexicon.mjs` 的两处卷名列表里加上它，照 `src/pages/baator/` 建页面文件，在 `src/lib/content.ts` 的 `getPlane` 和 `src/styles/abyss.css` 里加上它，最后在 `src/content/gazetteer/` 里填 `href`。
 
 内容的写法以深渊为例，都在 `src/content/abyss/`：
