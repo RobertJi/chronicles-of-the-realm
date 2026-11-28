@@ -35,6 +35,7 @@ art/
   CELESTIA.md        七重天堂山专题的美术说明
   ELYSIUM.md         极乐境专题的美术说明
   ARBOREA.md         阿伯里亚专题的美术说明
+  YSGARD.md / ARCADIA.md / BYTOPIA.md / BEASTLANDS.md   这四卷的美术说明
 assets.config.mjs    图片网址前缀（R2）
 ```
 

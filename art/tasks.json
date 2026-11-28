@@ -5276,6 +5276,470 @@
       ],
       "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A scarred volcanic wasteland under a yellow-green acidic haze with smoking vents; a ravine winds through it carrying a pale, glistening river (not water), a dark manor built along its edge; the air is clear only in a narrow band along the ravine. Palette: sulfur yellow, sickly green, pale bone. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark.",
       "notes": "和深渊别的层面图同一套画法。河里的虫不要画清楚，远看是一条苍白的河。"
+    },
+    {
+      "key": "ysgard/hero.webp",
+      "status": "todo",
+      "kind": "cover",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "约瑟园首页主图；地理志目录封面",
+      "brief": "一块大陆那么大的土地浮在没有边的天空里，底下透着红光，上面是冲天的山、深峡湾和一座巨大的木厅",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A continent-sized slab of earth floating like a river through an endless sky, a red glow from fire beneath it; on top, soaring mountains, deep fjords and one enormous timber mead hall. Palette: fjord teal, slate, ember red, pale gold. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark.",
+      "notes": "约瑟园这一卷的画风基准图，先画这张。和 abyss/hero.webp 同一套画法，主色换成峡湾的青和余烬的红。"
+    },
+    {
+      "key": "ysgard/battle.webp",
+      "status": "todo",
+      "kind": "history",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "约瑟园首页「永远的战场」",
+      "brief": "清晨的原野上，昨天战死的战士们从地上站起来，拾起兵器，远处是一座大木厅",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Dawn on a wide battlefield: fallen warriors of many eras rising from the ground and picking up their weapons, a great timber hall far behind. Seen at middle distance, no gore. Palette: teal dawn, pale gold, slate. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "ysgard/races/heroes.webp",
+      "status": "todo",
+      "kind": "race",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "约瑟园首页「居民」· 战死的英雄",
+      "brief": "几位不同年代装束的战士围着篝火大笑",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A few hearty warriors in armor of different eras laughing around a fire. Palette: teal, gold, firelight. Plain background with one large pale circle. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "ysgard/races/giants.webp",
+      "status": "todo",
+      "kind": "race",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "约瑟园首页「居民」· 火巨人",
+      "brief": "冒烟的黑色山岭上，两位火巨人守着一座瞭望塔",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Two fire giants with black skin and flame-red hair guarding a watchtower on a smoking volcanic ridge. Palette: black, ember orange, red. Plain background with one large pale circle. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "ysgard/layers/ysgard.webp",
+      "status": "todo",
+      "kind": "layer",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "层面页「约瑟园」封面；约瑟园首页层面图志缩略图（第 1 层）",
+      "brief": "浮在天上的大地，山坡通向冷海，原野上是巨大的木厅和冒烟的战场",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A floating land with hills running down to a cold sea, huge timber halls and smoking battlefields on the plain, the edge of the land dropping into open sky. Palette: teal, slate, pale gold. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "ysgard/layers/muspelheim.webp",
+      "status": "todo",
+      "kind": "layer",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "层面页「火之乡」封面；约瑟园首页层面图志缩略图（第 2 层）",
+      "brief": "浮在天上的土地在冒烟燃烧，远处一道火山岭，一座针一样细的黑塔",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. Ribbons of floating earth that smoke and burn, sharp black volcanic rock, a ridge of fiery mountains and one needle-thin dark tower among them. Palette: black, ember orange, deep red. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "ysgard/layers/nidavellir.webp",
+      "status": "todo",
+      "kind": "layer",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "层面页「尼达维勒」封面；约瑟园首页层面图志缩略图（第 3 层）",
+      "brief": "温暖的地下大洞，石英矿脉发着光，地下长着不要太阳的怪树，远处有炉火",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A vast warm cavern crossed by veins of clear quartz, glittering mica walls, a forest of strange sunless trees, the glow of forges in the distance. Palette: charcoal, amber, quartz white. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "arcadia/hero.webp",
+      "status": "todo",
+      "kind": "cover",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "世外桃源首页主图；地理志目录封面",
+      "brief": "整齐成行的果园、笔直的溪水和方正的田铺到天边，远处一座完美的圆锥形高山，另一座山顶上一颗半明半暗的巨珠",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. Perfectly ordered orchards in straight rows, ruler-straight streams and geometric fields to the horizon; far off a perfectly conical mountain, and on another peak a great orb half shining and half dark. Palette: copper, gold, silver-green, soft blue. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark.",
+      "notes": "世外桃源这一卷的画风基准图，先画这张。和 abyss/hero.webp 同一套画法，主色换成树皮的铜色和金。"
+    },
+    {
+      "key": "arcadia/patrol.webp",
+      "status": "todo",
+      "kind": "history",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "世外桃源首页「巡查」",
+      "brief": "一队装束整齐的民兵在果园间笔直的大路上拦住一位旅人",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A neat file of robust militia soldiers stopping a lone traveler on a perfectly straight road between orchards. Seen at middle distance. Palette: copper, cream, orchard green. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "arcadia/races/einheriar.webp",
+      "status": "todo",
+      "kind": "race",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "世外桃源首页「居民」· 英灵卫",
+      "brief": "三位健壮的民兵站成整齐的一排",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Three robust, stern militia soldiers standing in a perfectly even row. Palette: copper, cream, steel. Plain background with one large pale circle. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "arcadia/races/formians.webp",
+      "status": "todo",
+      "kind": "race",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "世外桃源首页「居民」· 蚁人",
+      "brief": "一位蚁形的居民在整齐的集市摊位后面",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. An ant-like centaur-shaped formian standing behind a tidy market stall. Palette: russet brown, copper, cream. Plain background with one large pale circle. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "arcadia/layers/abellio.webp",
+      "status": "todo",
+      "kind": "layer",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "层面页「阿贝里欧」封面；世外桃源首页层面图志缩略图（第 1 层）",
+      "brief": "平坦的田野和成行的铜色树皮的果树，一条笔直的溪，远处一座裹着云的完美圆锥形高山",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. Flat ordered fields and rows of copper-barked fruit trees, one ruler-straight stream, and far off a perfectly conical mountain wreathed in cloud. Palette: copper, gold, soft green. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "arcadia/layers/buxenus.webp",
+      "status": "todo",
+      "kind": "layer",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "层面页「巴森纳斯」封面；世外桃源首页层面图志缩略图（第 2 层）",
+      "brief": "草齐得像毯子的山谷里有圆形的湖，远处整齐的营地和列队的人",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A valley of perfectly even grass with circular lakes and natural orchards; in the distance tidy rows of camp buildings and drilling ranks. Palette: pale gold, copper, grey green. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bytopia/hero.webp",
+      "status": "todo",
+      "kind": "cover",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "双生天堂首页主图；地理志目录封面",
+      "brief": "脚下是整齐的农庄和水车，头顶一里外倒挂着另一片有山有林的荒野，上下两边的尖山在半空几乎碰到一起，中间一道发光的界线",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. Below, tidy farmland with waterwheels and small towns; a mile overhead, upside down, hangs another land of wild forest and mountains; sharp peaks from both sides almost touch in mid-air, a soft band of light between the two. Palette: soft gold, meadow green, slate. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark.",
+      "notes": "双生天堂这一卷的画风基准图，先画这张。和 abyss/hero.webp 同一套画法，主色换成淡金。头顶的那一层要画成倒挂的地，不是天空。"
+    },
+    {
+      "key": "bytopia/golden-hills.webp",
+      "status": "todo",
+      "kind": "history",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "双生天堂首页「金丘」",
+      "brief": "泛着淡金色的丘陵上立着几座石丘，每座顶上一座小塔，丘间是小村子和作坊",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Softly golden rolling hills with several rocky tors, a small tower on top of each, little villages and workshops between them. Palette: soft gold, cream, warm green. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bytopia/races/gnomes.webp",
+      "status": "todo",
+      "kind": "race",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "双生天堂首页「居民」· 侏儒样子的请愿者",
+      "brief": "三位侏儒在路边小作坊前说笑",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Three cheerful gnomes chatting in front of a small roadside workshop. Palette: soft gold, brown, green. Plain background with one large pale circle. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bytopia/races/celestials.webp",
+      "status": "todo",
+      "kind": "race",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "双生天堂首页「居民」· 天界的生灵",
+      "brief": "一只金色羽毛的鸟和一头金色皮毛的鹿",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A golden-plumed bird and a golden-furred deer standing together on a hillside. Palette: gold, cream, soft green. Plain background with one large pale circle. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bytopia/layers/dothion.webp",
+      "status": "todo",
+      "kind": "layer",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "层面页「杜希诺」封面；双生天堂首页层面图志缩略图（第 1 层）",
+      "brief": "庄园的麦田、水车、养蜂的小镇和铺石的路，头顶远远倒挂着另一片荒野的点点灯火",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. Manor fields of wheat, a waterwheel on a dammed stream, an unwalled little town with paved roads and beehives; far overhead, upside down, the dark shape of a wild land dotted with a few campfire lights. Palette: soft gold, green, slate. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bytopia/layers/shurrock.webp",
+      "status": "todo",
+      "kind": "layer",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "层面页「社洛克」封面；双生天堂首页层面图志缩略图（第 2 层）",
+      "brief": "崎岖的荒野，纠缠的树林，一座有墙的采石小镇，远处一座双峰的山，两峰之间一道索桥",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A rugged wild land of tangled forest and rough hills, a small walled quarry town, and far off a twin-peaked mountain with a frail rope bridge between its two summits. Palette: slate green, grey, pale gold. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "beastlands/hero.webp",
+      "status": "todo",
+      "kind": "cover",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "兽野首页主图；地理志目录封面",
+      "brief": "参天的红杉林里斜照着下午的光，一条大河从林间穿过，两岸的树枝在河上搭成拱，远处一头鹿在饮水",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A cathedral-like forest of colossal sequoias in warm afternoon light, a broad river running through it with branches arching together above the water, a deer drinking far away. Palette: forest green, amber light, river blue. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark.",
+      "notes": "兽野这一卷的画风基准图，先画这张。和 abyss/hero.webp 同一套画法，主色换成林子的绿和下午的金。"
+    },
+    {
+      "key": "beastlands/hunt.webp",
+      "status": "todo",
+      "kind": "history",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "兽野首页「猎人」",
+      "brief": "月光下的林子里，一位带弓的猎人回头，身后暗处亮着许多双眼睛",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A lone hunter with a bow in a moonlit forest glancing back; in the dark behind him many pairs of animal eyes are shining. Seen at middle distance. Palette: night blue, silver, deep green. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "beastlands/races/petitioners.webp",
+      "status": "todo",
+      "kind": "race",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "兽野首页「居民」· 请愿者",
+      "brief": "一位长着狐耳和短角、披着皮毛的人在大树脚下喂一头鹿",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A gentle person with fox ears, short horns and a pelt-like mane feeding a deer at the foot of a great tree. Palette: forest green, russet, cream. Plain background with one large pale circle. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "beastlands/races/beasts.webp",
+      "status": "todo",
+      "kind": "race",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "兽野首页「居民」· 天界的野兽",
+      "brief": "一头金色皮毛的大狼和一只鹿隔着溪水对视，像在交谈",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A great golden-furred wolf and a deer facing each other across a stream as if talking. Palette: gold, forest green, silver. Plain background with one large pale circle. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "beastlands/layers/krigala.webp",
+      "status": "todo",
+      "kind": "layer",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "层面页「克里伽拉」封面；兽野首页层面图志缩略图（第 1 层）",
+      "brief": "下午的阳光里，大河穿过青翠的森林，树枝在河上缠成桥，红杉下有独角兽",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. Warm afternoon sun over a strong river through lush forest, branches intertwined into a bridge above it, unicorns under towering redwoods. Palette: green, amber, river blue. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "beastlands/layers/brux.webp",
+      "status": "todo",
+      "kind": "layer",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "层面页「布鲁克斯」封面；兽野首页层面图志缩略图（第 2 层）",
+      "brief": "黄昏的林子，红色的太阳贴着地平线，长长的红影子，林间翻着雾，对面天边一轮低低的银月",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A forest at dusk: a red sun on the horizon throwing long ruddy shadows, mist rolling between the trees, a low silver moon on the opposite horizon. Palette: ember red, dusk violet, mist grey. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "beastlands/layers/karasuthra.webp",
+      "status": "todo",
+      "kind": "layer",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "层面页「卡拉苏斯拉」封面；兽野首页层面图志缩略图（第 3 层）",
+      "brief": "夜里的密林，几道银色的月光穿过树冠落到林地上，暗处有眼睛",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A dense forest at night with a few silver shafts of moonlight reaching the forest floor, faint eyes in the dark, a silver moon and drifting stars in a gap of sky. Palette: night blue, silver, black green. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
     }
   ]
 }

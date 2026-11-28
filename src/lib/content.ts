@@ -21,7 +21,7 @@ export async function getGazetteer() {
 /* ───────── 位面专题 ───────── */
 
 /** 一卷位面专题的全部内容：首页、层面、领主 */
-export async function getPlane(id: 'abyss' | 'baator' | 'celestia' | 'elysium' | 'arborea') {
+export async function getPlane(id: 'abyss' | 'baator' | 'celestia' | 'elysium' | 'arborea' | 'ysgard' | 'arcadia' | 'bytopia' | 'beastlands') {
   const [hub] = await getCollection(id);
   const layers = (await getCollection(`${id}Layers`)).sort((a, b) => a.data.order - b.data.order);
   const lords = (await getCollection(`${id}Lords`)).sort((a, b) => a.data.order - b.data.order);

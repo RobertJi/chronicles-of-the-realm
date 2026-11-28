@@ -65,7 +65,7 @@ const KIND: Record<string, string> = { 敌: 'foe', 盟: 'ally', 谋: 'ally', 情
         <p class="lede">{hub.lede}</p>
         <ul class="counts">
           <li><b class="latin">{layers.length}</b>层面</li>
-          <li><b class="latin">{lords.length}</b>{P.lordWord}</li>
+          {lords.length > 0 && <li><b class="latin">{lords.length}</b>{P.lordWord}</li>}
           {cards > 0 && <li><b class="latin">{cards}</b>数据卡</li>}
         </ul>
       </div>
@@ -75,12 +75,12 @@ const KIND: Record<string, string> = { 敌: 'foe', 盟: 'ally', 谋: 'ally', 情
     <nav class="subnav" aria-label="专题目录">
       <div class="wrap">
         <a href="#overview">综述</a>
-        <a href="#history">历史</a>
+        {hub.history.length > 0 && <a href="#history">历史</a>}
         <a href="#bloodwar">{T.bloodwar}</a>
         <a href="#denizens">{T.denizens}</a>
         <a href="#hazards">{T.hazards}</a>
         <a href="#layers">层面图志</a>
-        <a href="#lords">{P.lordWord}图鉴</a>
+        {lords.length > 0 && <a href="#lords">{P.lordWord}图鉴</a>}
         {hub.politics.length > 0 && <a href="#politics">势力</a>}
         {hub.minor && <a href="#minor">{T.minor}</a>}
         {hub.extras.map((x) => <a href={`#${x.id}`}>{x.title}</a>)}
@@ -114,6 +114,7 @@ const KIND: Record<string, string> = { 敌: 'foe', 盟: 'ally', 谋: 'ally', 情
       </aside>
     </section>
 
+{hub.history.length > 0 && (
     <section class="wrap block" id="history">
       <div class="gilt-rule" aria-hidden="true"><span></span></div>
       <h2 class="block-title">历史</h2>
@@ -132,6 +133,7 @@ const KIND: Record<string, string> = { 敌: 'foe', 盟: 'ally', 谋: 'ally', 情
         }
       </ol>
     </section>
+    )}
 
     <section class="wrap block" id="bloodwar">
       <div class="gilt-rule" aria-hidden="true"><span></span></div>
@@ -167,6 +169,7 @@ const KIND: Record<string, string> = { 敌: 'foe', 盟: 'ally', 谋: 'ally', 情
           ))
         }
       </dl>
+      {hub.ladder && (
       <div class="ladder">
         <p>{hub.ladder.intro}</p>
         <ol>
@@ -178,11 +181,14 @@ const KIND: Record<string, string> = { 敌: 'foe', 盟: 'ally', 谋: 'ally', 情
               </li>
             ))
           }
+          {lords.length > 0 && (
           <li class="top">
             {crs.length > 0 && <span class="latin">{crs[0]}–{crs[crs.length - 1]}</span>}{T.ladderTop}
           </li>
+          )}
         </ol>
       </div>
+      )}
     </section>
 
     <section class="wrap block" id="hazards">
@@ -232,6 +238,7 @@ const KIND: Record<string, string> = { 敌: 'foe', 盟: 'ally', 谋: 'ally', 情
       </ol>
     </section>
 
+{lords.length > 0 && (
     <section class="wrap block" id="lords">
       <div class="gilt-rule" aria-hidden="true"><span></span></div>
       <h2 class="block-title">{P.lordWord}图鉴</h2>
@@ -254,6 +261,7 @@ const KIND: Record<string, string> = { 敌: 'foe', 盟: 'ally', 谋: 'ally', 情
         }
       </ul>
     </section>
+    )}
 
     {
       hub.politics.length > 0 && (

@@ -201,6 +201,10 @@ const baatorLayers = layersOf('baator');
 const celestiaLayers = layersOf('celestia');
 const elysiumLayers = layersOf('elysium');
 const arboreaLayers = layersOf('arborea');
+const ysgardLayers = layersOf('ysgard');
+const arcadiaLayers = layersOf('arcadia');
+const bytopiaLayers = layersOf('bytopia');
+const beastlandsLayers = layersOf('beastlands');
 
 /** 恶魔的数据卡（精简版）的各项数值 */
 const demonStat = z.object({
@@ -276,6 +280,10 @@ const baatorLords = lordsOf('baator');
 const celestiaLords = lordsOf('celestia');
 const elysiumLords = lordsOf('elysium');
 const arboreaLords = lordsOf('arborea');
+const ysgardLords = lordsOf('ysgard');
+const arcadiaLords = lordsOf('arcadia');
+const bytopiaLords = lordsOf('bytopia');
+const beastlandsLords = lordsOf('beastlands');
 
 /* ───────── 生物库 ───────── */
 
@@ -318,7 +326,7 @@ const hubSchema = z.object({
     bloodwar: z.object({ image: z.string(), alt: z.string(), body: z.string() }),
     denizens: z.array(z.object({ name: z.string(), en: z.string(), image: z.string(), alt: z.string(), body: z.string() })),
     others: z.array(pair),
-    ladder: z.object({ intro: z.string(), rungs: z.array(z.tuple([z.number(), z.string()])) }),
+    ladder: z.object({ intro: z.string(), rungs: z.array(z.tuple([z.number(), z.string()])) }).optional(),
     hazards: z.array(z.object({ name: z.string(), en: z.string(), cr: z.number().optional(), body: z.string() })),
     politics: z.array(z.tuple([z.string(), z.string(), z.string(), z.string()])), // 关系、领主甲、领主乙、缘由
     faerun: z.object({ title: z.string(), body: z.string(), link: z.string().optional(), linkText: z.string().optional() }).optional(),
@@ -360,5 +368,9 @@ const baator = hubOf('baator');
 const celestia = hubOf('celestia');
 const elysium = hubOf('elysium');
 const arborea = hubOf('arborea');
+const ysgard = hubOf('ysgard');
+const arcadia = hubOf('arcadia');
+const bytopia = hubOf('bytopia');
+const beastlands = hubOf('beastlands');
 
-export const collections = { characters, chronicles, gazetteer, abyss, abyssLayers, abyssLords, baator, baatorLayers, baatorLords, celestia, celestiaLayers, celestiaLords, elysium, elysiumLayers, elysiumLords, arborea, arboreaLayers, arboreaLords, creatures };
+export const collections = { characters, chronicles, gazetteer, abyss, abyssLayers, abyssLords, baator, baatorLayers, baatorLords, celestia, celestiaLayers, celestiaLords, elysium, elysiumLayers, elysiumLords, arborea, arboreaLayers, arboreaLords, ysgard, ysgardLayers, ysgardLords, arcadia, arcadiaLayers, arcadiaLords, bytopia, bytopiaLayers, bytopiaLords, beastlands, beastlandsLayers, beastlandsLords, creatures };

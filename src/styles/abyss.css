@@ -1410,3 +1410,23 @@ body:has(.abyss) {
 .abyss.arborea {
   --ember:#c7a6f0;
 }
+
+/* 约瑟园：强调色是峡湾的青 */
+.abyss.ysgard {
+  --ember:#5fb8c8;
+}
+
+/* 世外桃源：强调色是树皮的铜色 */
+.abyss.arcadia {
+  --ember:#d9a070;
+}
+
+/* 双生天堂：强调色是淡金 */
+.abyss.bytopia {
+  --ember:#ecd06a;
+}
+
+/* 兽野：强调色是林子的绿 */
+.abyss.beastlands {
+  --ember:#6fc08a;
+}

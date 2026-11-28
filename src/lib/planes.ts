@@ -3,7 +3,7 @@
  * 各卷共用同一套页面（首页、层面页、领主页），内容各自放在 src/content/<id>/ 下。
  */
 export interface Plane {
-  id: 'abyss' | 'baator' | 'celestia' | 'elysium' | 'arborea';
+  id: 'abyss' | 'baator' | 'celestia' | 'elysium' | 'arborea' | 'ysgard' | 'arcadia' | 'bytopia' | 'beastlands';
   /** 路径前缀，如 /abyss */
   base: string;
   name: string;
@@ -46,5 +46,21 @@ export const PLANES: Record<Plane['id'], Plane> = {
   arborea: {
     id: 'arborea', base: '/arborea', name: '阿伯里亚', theme: 'arborea', heroPalette: ['#2a2445', '#c7a6f0'], heroMotif: 'clouds',
     lordWord: '圣贤', symbolWord: '标记', toPrev: '往上', toNext: '往下', noCr: '圣贤', noCard: '手头的资料没有这位圣贤的数值。',
+  },
+  ysgard: {
+    id: 'ysgard', base: '/ysgard', name: '约瑟园', theme: 'ysgard', heroPalette: ['#1f3a44', '#5fb8c8'], heroMotif: 'clouds',
+    lordWord: '领主', symbolWord: '徽记', toPrev: '往上', toNext: '往下', noCr: '—', noCard: '手头的资料没有数值。',
+  },
+  arcadia: {
+    id: 'arcadia', base: '/arcadia', name: '世外桃源', theme: 'arcadia', heroPalette: ['#3a2a1f', '#d9a070'], heroMotif: 'clouds',
+    lordWord: '领主', symbolWord: '徽记', toPrev: '往上', toNext: '往下', noCr: '—', noCard: '手头的资料没有数值。',
+  },
+  bytopia: {
+    id: 'bytopia', base: '/bytopia', name: '双生天堂', theme: 'bytopia', heroPalette: ['#3a3418', '#ecd06a'], heroMotif: 'clouds',
+    lordWord: '领主', symbolWord: '徽记', toPrev: '去对面', toNext: '去对面', noCr: '—', noCard: '手头的资料没有数值。',
+  },
+  beastlands: {
+    id: 'beastlands', base: '/beastlands', name: '兽野', theme: 'beastlands', heroPalette: ['#1f3a24', '#6fc08a'], heroMotif: 'clouds',
+    lordWord: '领主', symbolWord: '徽记', toPrev: '往亮处', toNext: '往暗处', noCr: '—', noCard: '手头的资料没有数值。',
   },
 };
