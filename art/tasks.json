@@ -2024,6 +2024,564 @@
       "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A single emblem centered on a plain deep lapis-blue background (#1b2a5a, not black) with a large pale gold circle behind it. Symmetrical, iconic, drawn like an enamel badge, lots of empty space. The emblem: a perfect human skull with a large mushroom growing out of the top. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
       "notes": "邪徽 15 张要成套：同样的深蓝底、同样大小的淡金圆、同样的线条粗细。",
       "source": "imagegen:exec-fd6efbbe-6d69-4ed8-9ee3-e447b2e9d9a4"
+    },
+    {
+      "key": "bestiary/alkilith.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物库「懒惰魔」画像；生物库列表",
+      "brief": "一摊磷绿色的黏稠物，上面漂着几只眼睛，正从排水口里往外漫",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Alkilith: a pool of phosphorescent green slime with several eyes floating on its surface, oozing out of a drain in a dark alley. Palette: phosphor green, ink black, deep lapis. Plain background with one large circle behind the creature, Art Nouveau poster composition. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/armanite.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物库「铁骑魔」画像；生物库列表",
+      "brief": "半人马形的重甲恶魔：马身，苍白的人身，粗角，全身板甲，骑枪放平冲锋",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Armanite: a centaur-like demon in ornate full plate armor: a powerful horse body, a pale humanoid torso, thick horns, charging with a leveled lance. Palette: steel gray, bone white, ink black, ember sparks. Plain background with one large circle behind the creature, Art Nouveau poster composition. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/babau.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物库「巴布魔」画像；生物库列表",
+      "brief": "瘦得像蒙着黑皮的骷髅，后脑一只弯角，全身淌着发红的黏液，半隐在阴影里",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Babau: a gaunt demon like a skeleton wrapped in tight black leathery skin, a single curved horn sweeping back from its skull, coated in glistening reddish slime, half hidden in shadow. Palette: ink black, oxblood red sheen, deep lapis. Plain background with one large circle behind the creature, Art Nouveau poster composition. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/balor.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物库「巴洛炎魔」画像；生物库列表",
+      "brief": "十二尺高的暗红恶魔，弯角、蝠翼展开，全身裹在平涂的火焰里，一手闪电形长剑，一手火鞭",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Balor: a twelve-foot dark red demon with curved horns and vast spread bat wings, wreathed in flat stylized flames, a jagged lightning-shaped sword in one hand and a whip of fire in the other. Palette: oxblood red, ember orange flames, ink black wings. Plain background with one large circle behind the creature, Art Nouveau poster composition. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/bar-lgura.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物库「猿魔」画像；生物库列表",
+      "brief": "橙红长毛的大猩猩形恶魔，獠牙外翻，六指，一手攀着藤蔓，一手夹着一个昏过去的人",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Bar-lgura: an orange-furred gorilla-like demon with jutting tusks and six-fingered hands, swinging from a jungle vine with one arm and carrying an unconscious person under the other. Palette: burnt orange fur, jungle green, ink black. Plain background with one large circle behind the creature, Art Nouveau poster composition. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/bulezau.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物库「布雷祖魔」画像；生物库列表",
+      "brief": "山羊头、弯角、瘦长结实的恶魔，带刺的尾巴，手持比自己还高的刺叉，低头准备冲锋",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Bulezau: a goat-headed demon with long curved horns, a lean muscular body and a spiked tail, gripping an oversized ranseur taller than itself, head lowered to charge. Palette: rust brown, bronze, stone gray. Plain background with one large circle behind the creature, Art Nouveau poster composition. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/chasme.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物库「裂隙魔」画像；生物库列表",
+      "brief": "马那么大的苍蝇，复眼之间一张扭曲的人脸，前肢是带爪的手，额上一根角，悬停在半空",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Chasme: a horse-sized demonic fly with a distorted human face between its compound eyes, clawed human hands for forelimbs and a single horn, hovering in mid-air. Palette: iridescent green-black, dusty ochre, pale gold wings. Plain background with one large circle behind the creature, Art Nouveau poster composition. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/dretch.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物库「怯魔」画像；生物库列表",
+      "brief": "矮胖秃头的小恶魔，皮肤松垮，四肢细长，缩着肩膀回头张望",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Dretch: a squat, bald, flabby little demon with rubbery sagging skin and thin gangly limbs, hunched and glancing nervously over its shoulder. Palette: sickly gray-green, ink black, a little ember. Plain background with one large circle behind the creature, Art Nouveau poster composition. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/dybbuk.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物库「恶灵魔」画像；生物库列表",
+      "brief": "半透明的水母形恶魔，拖着卷须，悬在一具躺着的人形上方",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Dybbuk: a translucent jellyfish-like demon trailing long tendrils, hovering over a figure lying still on a stone slab. Palette: pale teal translucence, deep lapis, ink black. Plain background with one large circle behind the creature, Art Nouveau poster composition. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/ekolid.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物库「植卵魔」画像；生物库列表",
+      "brief": "狗那么大的虫形恶魔：六根螯刺、薄翅、细长的口器，周围几只同类在飞",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Ekolid: a dog-sized insectoid demon with six stinger limbs, thin translucent wings and needle mouthparts, with a few more of its kind flying around it. Palette: ink black carapace, dull purple, sickly yellow. Plain background with one large circle behind the creature, Art Nouveau poster composition. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/ghour.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物库「牛魔」画像；生物库列表",
+      "brief": "粗壮的长角牛形恶魔，站在迷宫的石廊里，身后有两只同类",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Ghour: a brutish, heavily built horned bull-like demon standing in a stone labyrinth corridor, with two more of its kind behind it. Palette: stone gray-brown, bone horns, torch gold. Plain background with one large circle behind the creature, Art Nouveau poster composition. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/glabrezu.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物库「迷诱魔」画像；生物库列表",
+      "brief": "十五尺高的犬首恶魔，四条手臂：上面一对蟹钳，胸前一对人手正摊开像在开价，紫色的眼睛",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Glabrezu: a fifteen-foot dog-headed demon with four arms: two huge crab pincers above and two small human hands at its chest, held open as if offering a bargain; violet eyes. Palette: russet brown, violet eyes, tarnished gold. Plain background with one large circle behind the creature, Art Nouveau poster composition. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/goristro.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物库「巨牛魔」画像；生物库列表",
+      "brief": "二十多尺高的野牛头巨魔，前臂粗如树干，弓背用指节撑地，正撞穿一堵石墙",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Goristro: a towering bison-headed demon over twenty feet tall with tree-trunk forearms, walking on its knuckles, smashing through a stone wall. Palette: black-brown fur, stone gray, ember orange. Plain background with one large circle behind the creature, Art Nouveau poster composition. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/guecubu.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物库「睡梦魔」画像；生物库列表",
+      "brief": "一张空床，被子下隆起一个熟睡的人形；床头上方悬着一团几乎看不见的人形雾气，只有一圈淡淡的轮廓",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Guecubu: a sleeping figure under a blanket; hovering just above the headboard is an almost invisible humanoid shape, shown only as a faint pale outline in the air. Palette: deep lapis night, pale violet outline, one gold moon. Plain background with one large circle behind the creature, Art Nouveau poster composition. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/hezrou.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物库「狂战魔」画像；生物库列表",
+      "brief": "直立的巨型蟾蜍恶魔，前臂是人的手臂，背上一排尖刺，周身一圈淡绿的臭气",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Hezrou: a huge upright toad-like demon with human arms in place of forelegs, a row of spines down its back and a wide mouth of blunt teeth, surrounded by a faint green haze. Palette: swamp green, mustard, ink black. Plain background with one large circle behind the creature, Art Nouveau poster composition. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/kelvezu.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物库「暗杀魔」画像；生物库列表",
+      "brief": "披斗篷的瘦削恶魔，混在一群背影中间，只有它回过头来，手里一把细长的匕首",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Kelvezu: a slender cloaked demon standing among a crowd of figures seen from behind; only it has turned to look back, a thin dagger in its hand. Palette: ink black, steel blue, one pale gold eye. Plain background with one large circle behind the creature, Art Nouveau poster composition. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/klurichir.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物库「督军魔」画像；生物库列表",
+      "brief": "四臂有翼的巨魔，腹部裂开一张满是利齿的大嘴，守在一口深井的边缘",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Klurichir: a massive winged demon with four arms and a huge fanged mouth splitting its belly, standing guard at the edge of a bottomless shaft. Palette: deep lapis, ember orange, ink black. Plain background with one large circle behind the creature, Art Nouveau poster composition. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/lilitu.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物库「摄魔」画像；生物库列表",
+      "brief": "女祭司打扮的美貌女子，长袍、圣徽、祝祷的手势；袍子后面露出分成四股的蝎尾",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Lilitu: a beautiful woman dressed as a priestess in long robes with a holy symbol, hand raised in blessing; behind the robe, a tail that splits into four stinger-tipped ends is just visible. Palette: white and wine robes, pale gold, deep lapis. Plain background with one large circle behind the creature, Art Nouveau poster composition. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/mane.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物库「原魔」画像；生物库列表",
+      "brief": "苍白浮肿的小个子恶魔，眼神空洞，咧嘴呆笑，爪子细小；身后是排成长队的同类剪影",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Mane: a small, pale, bloated humanoid demon with vacant white eyes, a slack idiot grin and small claws, shuffling forward; behind it a long queue of identical silhouettes. Palette: bone white, ash gray, deep lapis. Plain background with one large circle behind the creature, Art Nouveau poster composition. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/marilith.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物库「六臂蛇魔」画像；生物库列表",
+      "brief": "上半身是六臂女子，每只手一把长剑，下半身是盘起的巨蟒，身后是军阵的剪影",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Marilith: a demon with the upper body of a tall woman with six arms, each holding a longsword, and the lower body of a great coiled serpent; ranks of soldiers in silhouette behind. Palette: jungle green scales, bronze, pale gold blades. Plain background with one large circle behind the creature, Art Nouveau poster composition. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/molydeus.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物库「狼蛇魔」画像；生物库列表",
+      "brief": "十二尺高的暗红恶魔，一颗狼头和一颗长颈蛇头，手持巨斧，脚下是成排戴锁链的恶魔剪影",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Molydeus: a twelve-foot dark red demon with two heads, a snarling wolf head and a serpent head on a long neck, holding a great battleaxe; a line of chained demon silhouettes at its feet. Palette: oxblood red, ember orange, cold iron gray. Plain background with one large circle behind the creature, Art Nouveau poster composition. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/myrmyxicus.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物库「畸鳗魔」画像；生物库列表",
+      "brief": "深海里一个巨大的蛇形恶魔剪影，四条手臂，几条小船在它上方的水面上",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Myrmyxicus: a colossal serpentine sea demon with four arms seen mostly as a silhouette in deep water, tiny boats on the surface far above it. Palette: ink black, deep sea blue, pale teal. Plain background with one large circle behind the creature, Art Nouveau poster composition. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/nalfeshnee.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物库「判魂魔」画像；生物库列表",
+      "brief": "二十尺高的肥硕恶魔，野猪头、人猿躯干、一对小翅膀，坐在高台后像个法官",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Nalfeshnee: a twenty-foot corpulent demon with a boar head, an ape-like body and absurdly small feathered wings, seated behind a high bench like a judge. Palette: tarnished gold, oxblood drapery, ink black. Plain background with one large circle behind the creature, Art Nouveau poster composition. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/quasit.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物库「夸塞魔」画像；生物库列表",
+      "brief": "一尺半高的小魔，尖角、蝠翼、带刺的尾巴，蹲在一摞书上坏笑",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Quasit: a tiny imp-like demon, a foot and a half tall, with small horns, bat wings and a barbed tail, perched on a stack of spellbooks with a sly grin. Palette: moss green, deep lapis, pale gold. Plain background with one large circle behind the creature, Art Nouveau poster composition. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/retriever.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物库「猎魔蛛」画像；生物库列表",
+      "brief": "大象那么高的蜘蛛形构装体，四只镰刀前爪，头上四只眼各亮一种颜色：红、蓝、黄、灰",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Retriever: an elephant-sized spider-shaped construct with four scythe-like forelegs and four eyes glowing in four different colors: red, blue, yellow and gray. Palette: ink black metal, ember orange, cold blue, pale gold. Plain background with one large circle behind the creature, Art Nouveau poster composition. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/rutterkin.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物库「畸魔」画像；生物库列表",
+      "brief": "比例歪斜的人形恶魔：一长一短的手臂、驼背、被揉皱的脸，手持长柄钳",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Rutterkin: a deformed humanoid demon with mismatched arms, a twisted spine and a crumpled face, holding a long-handled iron snap-tong weapon. Palette: dull brown, ash gray, ink black. Plain background with one large circle behind the creature, Art Nouveau poster composition. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/sibriex.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物库「巨颅魔」画像；生物库列表",
+      "brief": "一颗浮在半空的巨大溃烂头颅，身下垂着萎缩的躯干和四条锁链，锁链拴着小小的奴仆",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Sibriex: a gigantic rotting floating head with a withered little body dangling beneath it and four chains hanging down, each chained to a small servant creature. Palette: ink black, verdigris green, bone white. Plain background with one large circle behind the creature, Art Nouveau poster composition. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/succubus.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物库「魅魔」画像；生物库列表",
+      "brief": "有蝠翼和小角的美貌女子，穿高领长裙，从容地回头一瞥",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Succubus: a beautiful woman with small horns and folded bat wings, wearing an elegant high-collared gown that covers her fully, glancing back over her shoulder with a calm half smile. Palette: wine red, rose, pale gold, ink black wings. Plain background with one large circle behind the creature, Art Nouveau poster composition. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/vrock.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物库「弗洛魔」画像；生物库列表",
+      "brief": "秃鹫头、人身、巨翼的恶魔，一身脏灰羽毛，蹲在石山顶上展翅",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Vrock: a vulture-headed humanoid demon with huge feathered wings and dirty gray plumage, crouched on a jagged rock spire with wings half spread. Palette: ash gray feathers, dusty ochre sky, oxblood sun. Plain background with one large circle behind the creature, Art Nouveau poster composition. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/wastrilith.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物库「水鳗魔」画像；生物库列表",
+      "brief": "巨鳗形的水生恶魔，上半截有手臂和满口利齿，周围的水随它卷成漩涡",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Wastrilith: a giant eel-like aquatic demon with arms and a mouth full of fangs, the water around it twisting into a whirlpool at its command. Palette: deep sea blue, teal, ink black. Plain background with one large circle behind the creature, Art Nouveau poster composition. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/yochlol.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物库「蜡融妖」画像；生物库列表",
+      "brief": "一根七尺高、正在融化的蜡烛状软肉，中间一颗血红的眼珠，八条触手在周围舞动；身后是一张巨网",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Yochlol: a seven-foot column of melting, wax-like yellow flesh with a single blood-red eye in its center and eight whip-like tentacles lashing around it; a vast spider web behind. Palette: wax yellow, deep violet, silver web, one red eye. Plain background with one large circle behind the creature, Art Nouveau poster composition. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
     }
   ]
 }

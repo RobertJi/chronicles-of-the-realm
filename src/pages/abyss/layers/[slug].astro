@@ -4,6 +4,7 @@ import Base from '../../../layouts/Base.astro';
 import Plate from '../../../components/abyss/Plate.astro';
 import { emblemArt, layerArt } from '../../../lib/abyss-art';
 import { getAbyssLayers, getAbyssLords } from '../../../lib/content';
+import { createLinker } from '../../../lib/lexicon.mjs';
 import '../../../styles/abyss.css';
 
 export async function getStaticPaths() {
@@ -23,6 +24,9 @@ export async function getStaticPaths() {
 const { entry, prev, next, rulers } = Astro.props;
 const d = entry.data;
 const { Content } = await render(entry);
+// 正文里提到的生物和领主自动加链接，每个名字只链第一次
+const lk = createLinker();
+const body = entry.rendered?.html;
 // 支配者一栏：文字说明与领主名字相同时只显示领主卡
 const showRulerText = d.rulerText !== rulers.map((r) => r.data.name).join('、');
 ---
@@ -49,7 +53,7 @@ const showRulerText = d.rulerText !== rulers.map((r) => r.data.name).join('、')
     <div class="wrap layer-body">
       <div>
         <p class="summary">{d.tagline}</p>
-        <div class="prose illuminated"><Content /></div>
+        <div class="prose illuminated">{body ? <Fragment set:html={lk.html(body)} /> : <Content />}</div>
       </div>
       <aside>
         <h2 class="sub">支配者</h2>
@@ -71,7 +75,7 @@ const showRulerText = d.rulerText !== rulers.map((r) => r.data.name).join('、')
           d.hooks.length > 0 && (
             <>
               <h2 class="sub">冒险引子</h2>
-              <ul class="hooks">{d.hooks.map((h) => <li>{h}</li>)}</ul>
+              <ul class="hooks">{d.hooks.map((h) => <li set:html={lk.text(h)} />)}</ul>
             </>
           )
         }
@@ -87,7 +91,7 @@ const showRulerText = d.rulerText !== rulers.map((r) => r.data.name).join('、')
               <li>
                 <h3>{s.name}</h3>
                 {s.en && <p class="en latin">{s.en}</p>}
-                <p>{s.text}</p>
+                <p set:html={lk.text(s.text)} />
               </li>
             ))}
           </ul>

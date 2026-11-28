@@ -1,0 +1,114 @@
+---
+import { render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Plate from '../../components/abyss/Plate.astro';
+import LordArch from '../../components/abyss/LordArch.astro';
+import DemonSheet from '../../components/abyss/DemonSheet.astro';
+import { scene } from '../../lib/abyss-art';
+import { getCreatures } from '../../lib/content';
+import { createLinker, findMentions } from '../../lib/lexicon.mjs';
+import '../../styles/abyss.css';
+
+export async function getStaticPaths() {
+  const list = await getCreatures();
+  return list.map((entry, i) => ({
+    params: { slug: entry.id },
+    props: { entry, prev: list[(i - 1 + list.length) % list.length], next: list[(i + 1) % list.length] },
+  }));
+}
+
+const { entry, prev, next } = Astro.props;
+const d = entry.data;
+const href = `/bestiary/${entry.id}/`;
+const { Content } = await render(entry);
+const lk = createLinker({ self: href });
+const body = entry.rendered?.html;
+const mentions = findMentions(href);
+---
+
+<Base title={`${d.name} · 生物库`} description={d.tagline}>
+  <article class="abyss">
+    <div class="wrap">
+      <p class="crumb"><a href="/bestiary/">生物库</a><span>/</span>{d.family}</p>
+    </div>
+
+    <div class="wrap lord-hero">
+      <div class="lord-portrait">
+        <LordArch slug={d.slug} image={d.portrait} palette={d.palette} alt={`${d.name}画像`} caption loading="eager" />
+      </div>
+      <div class="lord-text">
+        <p class="epithet">{d.role}</p>
+        <h1>{d.name}</h1>
+        <p class="name-en latin">{d.en}</p>
+        {d.aliases.length > 0 && <p class="titles">又译{d.aliases.join('、')}</p>}
+        <p class="summary">{d.tagline}</p>
+        <dl class="facts">
+          <div>
+            <dt>族类</dt>
+            <dd>{d.family}</dd>
+          </div>
+          <div>
+            <dt>挑战等级</dt>
+            <dd><span class="latin">{d.cr ?? '—'}</span></dd>
+          </div>
+          <div>
+            <dt>出处</dt>
+            <dd>{d.source}</dd>
+          </div>
+        </dl>
+        <div class="prose">{body ? <Fragment set:html={lk.html(body)} /> : <Content />}</div>
+      </div>
+    </div>
+
+    <div class="wrap lord-data">
+      {
+        d.stat && d.cr ? (
+          <DemonSheet name={d.name} cr={d.cr} stat={d.stat} link={lk.text} />
+        ) : (
+          <section class="sheet nocard">
+            <div class="sheet-head"><h2>数据卡</h2><p>暂无</p></div>
+            <p>数据出自{d.source}，手头的资料没有收录。拿到原书后补在这个文件的 <code>stat</code> 字段里即可。</p>
+          </section>
+        )
+      }
+
+      {
+        d.gallery.length > 0 && (
+          <section>
+            <h2 class="sub">更多插图</h2>
+            <ul class="more-art">
+              {d.gallery.map((g) => (
+                <li>
+                  <Plate image={g.image} art={scene(g.image, d.palette, 'figure', 600, 400)} alt={g.caption} shape="ev" width={1200} height={800} />
+                  <p>{g.caption}</p>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )
+      }
+
+      {
+        mentions.length > 0 && (
+          <section>
+            <h2 class="sub">在哪里提到过</h2>
+            <p class="mentions">
+              {mentions.map((m) => (
+                <a href={m.href}>
+                  <small>{m.kind}</small>
+                  {m.label}
+                </a>
+              ))}
+            </p>
+          </section>
+        )
+      }
+    </div>
+
+    <nav class="wrap pager" aria-label="生物翻页">
+      <a href={`/bestiary/${prev.id}/`}><span>上一种</span>{prev.data.name}</a>
+      <a href="/bestiary/" class="mid">全部生物</a>
+      <a href={`/bestiary/${next.id}/`}><span>下一种</span>{next.data.name}</a>
+    </nav>
+  </article>
+</Base>

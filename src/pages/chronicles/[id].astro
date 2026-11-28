@@ -4,6 +4,7 @@ import { getEntries, render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import PromptNote from '../../components/PromptNote.astro';
 import { getChronicles } from '../../lib/content';
+import { createLinker } from '../../lib/lexicon.mjs';
 
 export async function getStaticPaths() {
   const list = await getChronicles();
@@ -17,6 +18,8 @@ const { entry, prev, next } = Astro.props;
 const { data } = entry;
 const { Content } = await render(entry);
 const people = await getEntries(data.characters);
+// 正文里提到生物库里的生物或深渊领主时自动加链接
+const lexBody = entry.rendered?.html ? createLinker().html(entry.rendered.html) : undefined;
 ---
 
 <Base title={data.title} description={data.summary}>
@@ -56,7 +59,7 @@ const people = await getEntries(data.characters);
     }
 
     <div class="prose illuminated body">
-      <Content />
+      {lexBody ? <Fragment set:html={lexBody} /> : <Content />}
     </div>
 
     <nav class="pager" aria-label="上一章与下一章">

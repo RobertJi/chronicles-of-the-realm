@@ -12,7 +12,8 @@
     "preview": "astro preview",
     "check": "astro check",
     "art:check": "node scripts/art-check.mjs",
-    "art:check:remote": "node scripts/art-check.mjs --remote"
+    "art:check:remote": "node scripts/art-check.mjs --remote",
+    "names:check": "node scripts/names-check.mjs"
   },
   "dependencies": {
     "@fontsource/im-fell-english": "^5.3.0",

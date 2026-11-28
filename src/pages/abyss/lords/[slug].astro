@@ -6,6 +6,7 @@ import LordArch from '../../../components/abyss/LordArch.astro';
 import DemonSheet from '../../../components/abyss/DemonSheet.astro';
 import { emblemArt } from '../../../lib/abyss-art';
 import { getAbyssLayers, getAbyssLords } from '../../../lib/content';
+import { createLinker } from '../../../lib/lexicon.mjs';
 import '../../../styles/abyss.css';
 
 export async function getStaticPaths() {
@@ -25,6 +26,9 @@ export async function getStaticPaths() {
 const { entry, prev, next, realms } = Astro.props;
 const d = entry.data;
 const { Content } = await render(entry);
+// 正文里提到的生物和其他领主自动加链接，每个名字只链第一次
+const lk = createLinker({ self: `/abyss/lords/${entry.id}/` });
+const body = entry.rendered?.html;
 ---
 
 <Base title={`${d.name} · 无底深渊`} description={d.tagline}>
@@ -70,14 +74,14 @@ const { Content } = await render(entry);
             </dd>
           </div>
         </dl>
-        <div class="prose"><Content /></div>
+        <div class="prose">{body ? <Fragment set:html={lk.html(body)} /> : <Content />}</div>
       </div>
     </div>
 
     <div class="wrap lord-data">
       {
         d.stat && d.cr ? (
-          <DemonSheet name={d.name} cr={d.cr} stat={d.stat} />
+          <DemonSheet name={d.name} cr={d.cr} stat={d.stat} link={lk.text} />
         ) : (
           <section class="sheet nocard">
             <div class="sheet-head"><h2>数据卡</h2><p>无</p></div>
@@ -90,7 +94,7 @@ const { Content } = await render(entry);
           d.tactics && (
             <section class="col">
               <h2 class="sub">战术</h2>
-              <p>{d.tactics}</p>
+              <p set:html={lk.text(d.tactics)} />
             </section>
           )
         }
@@ -101,7 +105,7 @@ const { Content } = await render(entry);
               d.relations.map(([k, v]) => (
                 <div>
                   <dt>{k}</dt>
-                  <dd>{v}</dd>
+                  <dd set:html={lk.text(v)} />
                 </div>
               ))
             }

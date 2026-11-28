@@ -6,8 +6,11 @@ interface Props {
   name: string;
   cr: number;
   stat: NonNullable<CollectionEntry<'abyssLords'>['data']['stat']>;
+  /** 把文字里的生物名变成链接；不传则原样显示 */
+  link?: (s: string) => string;
 }
-const { name, cr, stat: st } = Astro.props;
+const { name, cr, stat: st, link } = Astro.props;
+const rich = (s: string) => (link ? link(s) : s.replace(/&/g, '&amp;').replace(/</g, '&lt;'));
 
 const AB = [
   ['力量', 'Str'],
@@ -25,7 +28,7 @@ const mod = (a: number | null) => (a === null ? '—' : `${Math.floor((a - 10) /
     <h2>数据卡</h2>
     <p class="latin">Challenge Rating {cr}</p>
   </div>
-  <p class="classline">混乱邪恶 · {st.type}</p>
+  <p class="classline">{st.alignment ?? '混乱邪恶'} · {st.type}</p>
 
   <ul class="abilities">
     {
@@ -41,7 +44,7 @@ const mod = (a: number | null) => (a === null ? '—' : `${Math.floor((a - 10) /
   </ul>
 
   <dl class="combat">
-    <div><dt>生命</dt><dd><span class="latin">{st.hp}</span>（<span class="latin">{st.hd}</span> HD）</dd></div>
+    <div><dt>生命</dt><dd><span class="latin">{st.hp}</span>（<span class="latin">{st.dice ?? st.hd}</span>{st.dice ? '' : ' HD'}）</dd></div>
     <div><dt>先攻</dt><dd><span class="latin">{st.init}</span></dd></div>
     <div><dt>速度</dt><dd>{st.speed}</dd></div>
     <div><dt>基本攻击 / 擒抱</dt><dd><span class="latin">{st.bab}</span> / <span class="latin">{st.grapple}</span></dd></div>
@@ -85,19 +88,21 @@ const mod = (a: number | null) => (a === null ? '—' : `${Math.floor((a - 10) /
       <h3>防御</h3>
       <ul class="tags">{st.defenses.map((x) => <li>{x}</li>)}</ul>
     </div>
-    <div>
-      <h3>类法术能力（施法者等级 20）</h3>
-      <ul class="spells">
-        {
-          st.sla.map(([f, t]) => (
-            <li>
-              <span>{f}</span>
-              {t}
-            </li>
-          ))
-        }
-      </ul>
-    </div>
+    {
+      st.sla.length > 0 && (
+        <div>
+          <h3>类法术能力（施法者等级 {st.cl ?? 20}）</h3>
+          <ul class="spells">
+            {st.sla.map(([f, t]) => (
+              <li>
+                <span>{f}</span>
+                {t}
+              </li>
+            ))}
+          </ul>
+        </div>
+      )
+    }
     <div>
       <h3>特殊能力</h3>
       <dl class="specials">
@@ -105,7 +110,7 @@ const mod = (a: number | null) => (a === null ? '—' : `${Math.floor((a - 10) /
           st.specials.map(([n, t]) => (
             <div>
               <dt>{n}</dt>
-              <dd>{t}</dd>
+              <dd set:html={rich(t)} />
             </div>
           ))
         }

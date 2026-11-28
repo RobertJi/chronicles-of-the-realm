@@ -26,3 +26,12 @@ export async function getAbyssLayers() {
 export async function getAbyssLords() {
   return (await getCollection('abyssLords')).sort((a, b) => a.data.order - b.data.order);
 }
+
+/* ───────── 生物库 ───────── */
+
+/** 按挑战等级从低到高；没有数据的排在同级之后 */
+export async function getCreatures() {
+  return (await getCollection('creatures')).sort(
+    (a, b) => (a.data.cr ?? 99) - (b.data.cr ?? 99) || a.data.name.localeCompare(b.data.name, 'zh'),
+  );
+}

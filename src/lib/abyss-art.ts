@@ -269,8 +269,12 @@ const GLYPH: Record<string, string> = {
   lolth: `<ellipse cx="50" cy="58" rx="10" ry="14" class="f"/><circle cx="50" cy="39" r="6" class="f"/><g>${legs}</g><g transform="translate(100 0) scale(-1 1)">${legs}</g>`,
 };
 
+/** 没有专属线稿时用的通用恶魔头像 */
+const GENERIC =
+  '<path d="M30 16C24 32 30 44 40 48M70 16C76 32 70 44 60 48"/><path d="M36 46Q50 36 64 46V62Q50 84 36 62Z"/><circle cx="44" cy="56" r="3" class="f"/><circle cx="56" cy="56" r="3" class="f"/>';
+
 function glyph(slug: string, x: number, y: number, size: number, color: string): string {
-  return `<g transform="translate(${x} ${y}) scale(${size / 100})" fill="none" stroke="${color}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="--f:${color}">${GLYPH[slug] ?? ''}</g>`;
+  return `<g transform="translate(${x} ${y}) scale(${size / 100})" fill="none" stroke="${color}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="--f:${color}">${GLYPH[slug] ?? GENERIC}</g>`;
 }
 
 /** 领主立绘的占位：配色圆盘上的邪徽线稿 */

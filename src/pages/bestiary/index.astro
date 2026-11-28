@@ -1,0 +1,60 @@
+---
+import Base from '../../layouts/Base.astro';
+import LordArch from '../../components/abyss/LordArch.astro';
+import { getCreatures } from '../../lib/content';
+import '../../styles/abyss.css';
+
+const all = await getCreatures();
+// 分族展示，族内按挑战等级从低到高
+const ORDER = ['塔那厘', '奥比里斯', '洛玛拉', '其他恶魔', '构装'];
+const NOTE: Record<string, string> = {
+  塔那厘: '如今数量最多的恶魔，由混乱邪恶的凡人灵魂演变而来',
+  奥比里斯: '最古老的恶魔，看一眼就会落下疯病',
+  洛玛拉: '没有实体，靠附身行动',
+  其他恶魔: '住在深渊，不属于以上三族',
+  构装: '造出来的东西',
+};
+const families = [...new Set([...ORDER, ...all.map((c) => c.data.family)])]
+  .map((f) => ({ name: f, list: all.filter((c) => c.data.family === f) }))
+  .filter((f) => f.list.length);
+---
+
+<Base title="生物库" description="全站统一的生物名录：每种生物一个标准称谓、一页介绍、一张数据卡。">
+  <div class="abyss">
+    <header class="wrap bestiary-head">
+      <p class="kicker">名录</p>
+      <h1>生物库</h1>
+      <p class="hero-en latin">Bestiary</p>
+      <p class="lede">
+        每种生物在这里有一个标准称谓。站内正文提到它们的时候，名字会连到对应的这一页。目前收录 {all.length} 种，都来自无底深渊；恶魔领主另见<a href="/abyss/#lords">领主图鉴</a>。
+      </p>
+    </header>
+
+    {
+      families.map((f) => (
+        <section class="wrap">
+          <h2 class="family">
+            {f.name}
+            <small>{NOTE[f.name] ?? ''}</small>
+          </h2>
+          <ul class="gallery small">
+            {f.list.map(({ id, data: d }) => (
+              <li>
+                <a href={`/bestiary/${id}/`}>
+                  <LordArch slug={d.slug} image={d.portrait} palette={d.palette} alt={`${d.name}画像`} />
+                  <span class="g-epithet">{d.role}</span>
+                  <span class="g-name">{d.name}</span>
+                  <span class="g-en latin">{d.en}</span>
+                  <span class="g-meta">
+                    <b class="latin">{d.cr ? `CR ${d.cr}` : 'CR —'}</b>
+                    {!d.stat && ' · 暂无数据卡'}
+                  </span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ))
+    }
+  </div>
+</Base>

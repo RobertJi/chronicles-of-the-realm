@@ -19,6 +19,7 @@ src/
   content/
     characters/      人物卡，一个 .md 文件一个人物
     chronicles/      编年史，一个 .md 文件一章故事
+    creatures/       生物库，一个 .md 文件一种生物
     abyss/           无底深渊专题：hub.yaml 是专题首页，layers/ 一层一个文件，lords/ 一位领主一个文件
   content.config.ts  人物卡与编年史的字段定义
   components/        尖拱画框、数据卡、人物变迁时间线
@@ -42,6 +43,15 @@ assets.config.mjs    图片网址前缀（R2）
 - 专题首页的综述、历史、血战、势力、其他层面，改 `hub.yaml`。
 
 图位在真图上传到 R2 之前显示一幅占位示意画，画法在 `src/lib/abyss-art.ts`。新加的层面要在那里的 `LAYER_MOTIF` 里挑一种标志物，新加的领主要在 `GLYPH` 里画一个邪徽线稿，不加也能显示，只是占位画比较素。
+
+## 生物库与名词链接
+
+页面在 `/bestiary/`。一种生物一个文件，放在 `src/content/creatures/`：
+
+- `name` 是全站的标准称谓，`aliases` 是其他译名。
+- 站内正文（深渊专题、编年史）提到标准名或别名时，页面会自动把它变成指向介绍页的链接，每页每个名字只链第一次。领主的名字同样处理。做这件事的是 `src/lib/lexicon.mjs`。
+- 加一种生物：复制一个现有文件改。有可靠数据就写 `stat`，没有就写 `stat: null`，页面会显示「暂无数据卡」。介绍里需要更多插图，写在 `gallery` 里。
+- `npm run names:check` 列出正文里用了别名的地方，方便统一改成标准名；两个条目抢同一个名字时会报错。
 
 ## 新增一个人物
 

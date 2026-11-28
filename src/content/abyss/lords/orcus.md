@@ -1,6 +1,7 @@
 ---
 order: 2
 slug: orcus
+aliases: [奥喀斯, 欧库斯]
 name: 奥库斯
 en: Orcus
 epithet: 不死大君

@@ -4,6 +4,7 @@ import Plate from '../../components/abyss/Plate.astro';
 import LordArch from '../../components/abyss/LordArch.astro';
 import { layerArt, scene, type Motif } from '../../lib/abyss-art';
 import { getAbyssHub, getAbyssLayers, getAbyssLords } from '../../lib/content';
+import { createLinker } from '../../lib/lexicon.mjs';
 import '../../styles/abyss.css';
 
 const hub = await getAbyssHub();
@@ -13,6 +14,8 @@ const lords = await getAbyssLords();
 const lordName = (slug: string) => lords.find((l) => l.id === slug)?.data.name ?? slug;
 const layerNo = (slug: string) => layers.find((l) => l.id === slug)?.data.number ?? '';
 const paras = (s: string) => s.trim().split(/\n\s*\n/);
+// 正文里提到的生物和领主自动加链接。首页很长，每一节各用一个链接器，名字在每节里第一次出现时加链接
+const L = { overview: createLinker(), history: createLinker(), bloodwar: createLinker(), denizens: createLinker(), hazards: createLinker(), minor: createLinker() };
 const cards = lords.filter((l) => l.data.stat).length;
 const crs = lords.flatMap((l) => (l.data.cr ? [l.data.cr] : [])).sort((a, b) => a - b);
 
@@ -69,7 +72,7 @@ const KIND: Record<string, string> = { 敌: 'foe', 盟: 'ally', 谋: 'ally', 情
           hub.overview.map((o) => (
             <>
               <h2>{o.heading}</h2>
-              {paras(o.body).map((p) => <p>{p}</p>)}
+              {paras(o.body).map((p) => <p set:html={L.overview.text(p)} />)}
             </>
           ))
         }
@@ -100,7 +103,7 @@ const KIND: Record<string, string> = { 敌: 'foe', 盟: 'ally', 谋: 'ally', 情
               {e.image && <Plate image={e.image} art={scene(e.image, HIST[i % 4][0], HIST[i % 4][1], 600, 400)} alt={e.alt} shape="ev" width={1200} height={800} />}
               <div>
                 <h3>{e.title}</h3>
-                {paras(e.body).map((p) => <p>{p}</p>)}
+                {paras(e.body).map((p) => <p set:html={L.history.text(p)} />)}
               </div>
             </li>
           ))
@@ -112,7 +115,7 @@ const KIND: Record<string, string> = { 敌: 'foe', 盟: 'ally', 谋: 'ally', 情
       <div class="gilt-rule" aria-hidden="true"><span></span></div>
       <h2 class="block-title">血战</h2>
       <Plate image={hub.bloodwar.image} art={scene('bloodwar', ['#2a1b3a', '#8d93b8'], 'army', 1600, 700)} alt={hub.bloodwar.alt} shape="wide" width={1600} height={900} />
-      <div class="prose cols">{paras(hub.bloodwar.body).map((p) => <p>{p}</p>)}</div>
+      <div class="prose cols">{paras(hub.bloodwar.body).map((p) => <p set:html={L.bloodwar.text(p)} />)}</div>
     </section>
 
     <section class="wrap block" id="denizens">
@@ -126,7 +129,7 @@ const KIND: Record<string, string> = { 敌: 'foe', 盟: 'ally', 谋: 'ally', 情
               <div class="body">
                 <h3>{x.name}</h3>
                 <p class="en latin">{x.en}</p>
-                <p>{x.body}</p>
+                <p set:html={L.denizens.text(x.body)} />
               </div>
             </li>
           ))
@@ -137,7 +140,7 @@ const KIND: Record<string, string> = { 敌: 'foe', 盟: 'ally', 谋: 'ally', 情
           hub.others.map(([k, v]) => (
             <div>
               <dt>{k}</dt>
-              <dd>{v}</dd>
+              <dd set:html={L.denizens.text(v)} />
             </div>
           ))
         }
@@ -149,7 +152,7 @@ const KIND: Record<string, string> = { 敌: 'foe', 盟: 'ally', 谋: 'ally', 情
             hub.ladder.rungs.map(([cr, name]) => (
               <li>
                 <span class="latin">{cr}</span>
-                {name}
+                <Fragment set:html={createLinker().text(name)} />
               </li>
             ))
           }
@@ -170,7 +173,7 @@ const KIND: Record<string, string> = { 敌: 'foe', 盟: 'ally', 谋: 'ally', 情
               <p class="cr latin">CR {x.cr}</p>
               <h3>{x.name}</h3>
               <p class="en latin">{x.en}</p>
-              <p>{x.body}</p>
+              <p set:html={L.hazards.text(x.body)} />
             </li>
           ))
         }
@@ -273,8 +276,8 @@ const KIND: Record<string, string> = { 敌: 'foe', 盟: 'ally', 谋: 'ally', 情
                     {zh}
                     <span class="latin">{en}</span>
                   </th>
-                  <td>{who}</td>
-                  <td>{note}</td>
+                  <td set:html={L.minor.text(who)} />
+                  <td set:html={L.minor.text(note)} />
                 </tr>
               ))
             }

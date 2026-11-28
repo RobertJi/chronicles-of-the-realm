@@ -1107,3 +1107,82 @@ body:has(.abyss) {
 .abyss .prose p {
   margin: 0 0 1.1em;
 }
+
+/* ───────── 生物库 ───────── */
+.abyss .bestiary-head {
+  text-align: center;
+  padding: clamp(2.5rem, 6vw, 4.5rem) 0 1rem;
+}
+.abyss .bestiary-head h1 {
+  font-size: var(--step-5);
+  letter-spacing: 0.3em;
+  line-height: 1.1;
+}
+.abyss .bestiary-head .lede {
+  margin: 1.5rem auto 0;
+  max-width: 34em;
+  font-size: var(--step-0);
+  color: var(--vellum-dim);
+}
+.abyss .family {
+  display: flex;
+  align-items: baseline;
+  gap: 1rem;
+  margin: 3.5rem 0 2rem;
+  padding-bottom: 0.6rem;
+  border-bottom: 1px solid var(--gilt-soft);
+  color: var(--gilt);
+  font-size: var(--step-1);
+  letter-spacing: 0.25em;
+}
+.abyss .family small {
+  color: var(--vellum-dim);
+  font-size: 0.85rem;
+  letter-spacing: 0.05em;
+  font-weight: 400;
+}
+.abyss .gallery.small {
+  grid-template-columns: repeat(auto-fill, minmax(9.5rem, 1fr));
+  gap: 2rem 1.5rem;
+}
+.abyss .gallery .g-tag {
+  color: var(--vellum-dim);
+  font-size: 0.78rem;
+  margin-top: 0.3rem;
+  line-height: 1.5;
+}
+.abyss .mentions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+.abyss .mentions a {
+  border: 1px solid var(--lapis-line);
+  border-radius: 999px;
+  padding: 0.15rem 1rem;
+  font-size: 0.9rem;
+  text-decoration: none;
+}
+.abyss .mentions a:hover {
+  border-color: var(--gilt);
+}
+.abyss .mentions small {
+  color: var(--vellum-dim);
+  margin-right: 0.5em;
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+}
+.abyss .more-art {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(18rem, 1fr));
+  gap: 1.5rem;
+}
+.abyss .more-art p {
+  color: var(--vellum-dim);
+  font-size: 0.85rem;
+  text-align: center;
+  margin-top: 0.6rem;
+}
+.abyss .nocard p + p {
+  margin-top: 0.5rem;
+}

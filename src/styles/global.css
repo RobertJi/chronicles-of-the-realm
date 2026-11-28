@@ -220,3 +220,12 @@ h4 {
     transition-duration: 0.001ms !important;
   }
 }
+
+/* 正文里自动加上的名词链接（生物、领主），比普通链接低调一些 */
+a.lex {
+  text-decoration: underline dotted var(--gilt-soft);
+  text-underline-offset: 0.3em;
+}
+a.lex:hover {
+  text-decoration-style: solid;
+}

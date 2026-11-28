@@ -177,6 +177,9 @@ const abyssLayers = defineCollection({
 /** 恶魔领主的 3.5 版数据卡（精简版） */
 const demonStat = z.object({
   type: z.string(),
+  alignment: z.string().optional(), // 不写则为「混乱邪恶」
+  dice: z.string().optional(), // 生命骰算式，如「10d10+80」；不写则显示「N HD」
+  cl: z.number().int().optional(), // 类法术能力的施法者等级，不写则为 20
   hd: z.number().int(),
   hp: z.number().int(),
   init: z.string(),
@@ -206,6 +209,7 @@ const abyssLords = defineCollection({
   loader: glob({ pattern: '*.md', base: './src/content/abyss/lords' }),
   schema: z.object({
     slug: z.string(),
+    aliases: z.array(z.string()).default([]), // 其他译名，正文里出现时同样会链接到这一页
     order: z.number(),
     name: z.string(),
     en: z.string(),
@@ -224,6 +228,32 @@ const abyssLords = defineCollection({
     stat: demonStat.nullable(),
     tactics: z.string().default(''),
     relations: z.array(pair).default([]),
+  }),
+});
+
+/* ───────── 生物库 ───────── */
+
+/**
+ * 生物：一个 Markdown 文件 = 一种生物，正文写介绍。
+ * name 是全站的标准称谓，aliases 是其他译名。正文里提到任何一个，页面都会自动链接到这种生物的介绍页。
+ */
+const creatures = defineCollection({
+  loader: glob({ pattern: '*.md', base: './src/content/creatures' }),
+  schema: z.object({
+    slug: z.string(),
+    name: z.string(),
+    en: z.string(),
+    aliases: z.array(z.string()).default([]),
+    family: z.string(), // 塔那厘 / 奥比里斯 / 洛玛拉 / 其他恶魔 / 构装
+    cr: z.number().nullable(),
+    role: z.string(), // 一个词说它是干什么的
+    tagline: z.string(),
+    portrait: z.string(), // R2 路径
+    palette,
+    source: z.string(), // 数据出处
+    stat: demonStat.nullable(), // 没有可靠数据时写 null
+    /** 介绍里需要的更多插图 */
+    gallery: z.array(z.object({ image: z.string(), caption: z.string() })).default([]),
   }),
 });
 
@@ -254,4 +284,4 @@ const abyss = defineCollection({
   }),
 });
 
-export const collections = { characters, chronicles, abyss, abyssLayers, abyssLords };
+export const collections = { characters, chronicles, abyss, abyssLayers, abyssLords, creatures };
