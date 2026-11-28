@@ -1400,3 +1400,8 @@ body:has(.abyss) {
 .abyss .extras p+p {
   margin-top:.6em;
 }
+
+/* 极乐境：强调色是草绿 */
+.abyss.elysium {
+  --ember:#b7d67a;
+}

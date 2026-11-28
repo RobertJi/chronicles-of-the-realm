@@ -199,6 +199,7 @@ const layersOf = (plane: string) => defineCollection({ loader: glob({ pattern: '
 const abyssLayers = layersOf('abyss');
 const baatorLayers = layersOf('baator');
 const celestiaLayers = layersOf('celestia');
+const elysiumLayers = layersOf('elysium');
 
 /** 恶魔的数据卡（精简版）的各项数值 */
 const demonStat = z.object({
@@ -272,6 +273,7 @@ const lordsOf = (plane: string) => defineCollection({ loader: glob({ pattern: '*
 const abyssLords = lordsOf('abyss');
 const baatorLords = lordsOf('baator');
 const celestiaLords = lordsOf('celestia');
+const elysiumLords = lordsOf('elysium');
 
 /* ───────── 生物库 ───────── */
 
@@ -354,5 +356,6 @@ const hubOf = (plane: string) => defineCollection({ loader: glob({ pattern: 'hub
 const abyss = hubOf('abyss');
 const baator = hubOf('baator');
 const celestia = hubOf('celestia');
+const elysium = hubOf('elysium');
 
-export const collections = { characters, chronicles, gazetteer, abyss, abyssLayers, abyssLords, baator, baatorLayers, baatorLords, celestia, celestiaLayers, celestiaLords, creatures };
+export const collections = { characters, chronicles, gazetteer, abyss, abyssLayers, abyssLords, baator, baatorLayers, baatorLords, celestia, celestiaLayers, celestiaLords, elysium, elysiumLayers, elysiumLords, creatures };

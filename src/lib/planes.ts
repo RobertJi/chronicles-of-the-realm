@@ -3,7 +3,7 @@
  * 各卷共用同一套页面（首页、层面页、领主页），内容各自放在 src/content/<id>/ 下。
  */
 export interface Plane {
-  id: 'abyss' | 'baator' | 'celestia';
+  id: 'abyss' | 'baator' | 'celestia' | 'elysium';
   /** 路径前缀，如 /abyss */
   base: string;
   name: string;
@@ -38,5 +38,9 @@ export const PLANES: Record<Plane['id'], Plane> = {
     id: 'celestia', base: '/celestia', name: '七重天堂山', theme: 'celestia', heroPalette: ['#26335a', '#a9c7e8'], heroMotif: 'clouds',
     lordWord: '圣贤', symbolWord: '圣徽', toPrev: '往下', toNext: '往上', noCr: '天界圣贤',
     noCard: '手头的资料没有这位圣贤的数值。',
+  },
+  elysium: {
+    id: 'elysium', base: '/elysium', name: '极乐境', theme: 'elysium', heroPalette: ['#2f4a2c', '#b7d67a'], heroMotif: 'clouds',
+    lordWord: '圣贤', symbolWord: '兽形', toPrev: '往下游', toNext: '往上游', noCr: '圣贤', noCard: '手头的资料没有这位圣贤的数值。',
   },
 };

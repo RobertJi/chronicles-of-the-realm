@@ -4270,6 +4270,527 @@
         "abyss/hero.webp"
       ],
       "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Crypt Warden: a skeletal guardian in a fine polished breastplate, holding a heavy steel shield and a bastard sword, standing before a saint's tomb, a gentle golden light in its eye sockets, dignified and solemn rather than frightening. Palette: bone white, steel grey, pale gold, deep lapis. Plain background with one large circle behind the creature, Art Nouveau poster composition. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "elysium/hero.webp",
+      "status": "todo",
+      "kind": "cover",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "极乐境首页主图；地理志目录封面",
+      "brief": "一条宽阔平缓的大河穿过开满花的草场，远处是白色的山，天很亮，河上有一条小船",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A broad, slow, shining river winding through endless flowering meadows, gentle wooded hills, white mountains far away under a bright warm sky; one small boat on the river. Palette: meadow green, soft gold, sky blue, white. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark.",
+      "notes": "极乐境这一卷的画风基准图，先画这张。和 abyss/hero.webp、celestia/hero.webp 同一套画法，主色换成草绿和淡金。"
+    },
+    {
+      "key": "elysium/history/origin.webp",
+      "status": "todo",
+      "kind": "history",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "极乐境首页「历史」· 没有记下来的来历",
+      "brief": "草场上一群半人半兽的生灵望着一条大河，都是背影",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A small group of noble beast-headed humanoids seen from behind, standing in a meadow and looking at a wide river at dawn. Palette: meadow green, pale gold, soft blue. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "elysium/history/succession.webp",
+      "status": "todo",
+      "kind": "history",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "极乐境首页「历史」· 位子有来有去",
+      "brief": "一位年老的鹿角天界生灵把手搭在一位年轻的肩上，身后站着另外五位",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. An old horned celestial lays a hand on the shoulder of a young one; five other beast-headed figures stand behind, watching kindly. Palette: warm gold, russet, meadow green. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "elysium/history/manath.webp",
+      "status": "todo",
+      "kind": "history",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "极乐境首页「历史」· 新来的公爵",
+      "brief": "一位头生公羊弯角的年轻公爵笑着向另外五位走去",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A young ram-horned satyr-like duke with red-gold fur walks smiling toward five waiting companions. Palette: russet, gold, meadow green. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "elysium/companions.webp",
+      "status": "todo",
+      "kind": "history",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "极乐境首页「同行」",
+      "brief": "狮首、鸟翼女子、弯角、马首女子、黑狼、白熊，六位并肩走在原野上",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, Six celestial companions walking side by side across a flowering field: a golden lion-headed man in robes, a woman with white wings for arms, a ram-horned man, a towering horse-headed woman, a great black wolf on all fours, a huge white bear in robes. Seen at middle distance. Palette: meadow green, gold, white. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "elysium/races/guardinal.webp",
+      "status": "todo",
+      "kind": "race",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "极乐境首页「居民」· 盖丁天族",
+      "brief": "三位兽首人身的天界生灵：马首、熊首、鸟翼",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Three noble beast-featured celestials standing together: a horse-headed one, a bear-headed one, and one with wings for arms. Plain background with a large pale-gold circle. Palette: meadow green, gold, white. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "elysium/races/thrush.webp",
+      "status": "todo",
+      "kind": "race",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "极乐境首页「居民」· 乐土画眉",
+      "brief": "一只羽色鲜艳的鸣禽停在开花的枝上唱歌",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A brightly colored songbird perched on a flowering branch, singing. Plain background with a large pale-gold circle. Palette: bright orange, teal, meadow green. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "elysium/layers/amoria.webp",
+      "status": "todo",
+      "kind": "layer",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "层面页「阿莫利亚」封面；极乐境首页层面图志缩略图（第 1 层）",
+      "brief": "起伏的草场和林地，一座雕成白天鹅的窄木桥跨过急流，远处是村庄",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. Rolling meadows and woods with small villages; in the foreground a narrow carved wooden bridge shaped like a white swan with wings reaching to both banks of a swift river. Palette: meadow green, white, soft gold. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "elysium/layers/eronia.webp",
+      "status": "todo",
+      "kind": "layer",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "层面页「厄洛尼亚」封面；极乐境首页层面图志缩略图（第 2 层）",
+      "brief": "白色花岗岩的陡峭山谷，山高过发亮的云，河在谷底拐弯，四座山中间一个小湖边有一座大木屋",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. Steep mountains of white granite rising above bright clouds, a river winding along the bottom of a deep valley, and a great timber lodge beside a small lake between four peaks. Palette: white granite, pale blue, pine green. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "elysium/layers/belierin.webp",
+      "status": "todo",
+      "kind": "layer",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "层面页「贝利林」封面；极乐境首页层面图志缩略图（第 3 层）",
+      "brief": "望不到边的沼泽和红树林，罩着一层发光的雾，水道分岔",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. An endless marsh of braided channels, sandbars and mangroves under a softly glowing mist; nothing else visible. Quiet and slightly eerie. Palette: grey green, pale teal glow, dark water. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "elysium/layers/thalasia.webp",
+      "status": "todo",
+      "kind": "layer",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "层面页「萨拉希亚」封面；极乐境首页层面图志缩略图（第 4 层）",
+      "brief": "没有边的海上散着白沙小岛，一块礁石上立着一座没有屋顶的神庙，太阳正在上面",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. An endless calm sea dotted with white-sand islands and lagoons; on one small rock stands a roofless temple open to the sky, the sun directly above it. Palette: turquoise, white, gold. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "elysium/lords/talisid.webp",
+      "status": "todo",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "圣贤页「塔利希德」主立绘；极乐境首页圣贤图鉴",
+      "brief": "九尺高的狮首人身，金色的毛和鬃，深色的眼睛，穿讲究的袍子，一根爪子捋着下巴的须",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Talisid: a nine-foot lion-headed man of muscular build with golden fur and a regal golden mane, dark penetrating eyes, wearing exquisite robes, stroking his chin whiskers with one claw. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: gold, deep green, ivory. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "elysium/lords/sathia.webp",
+      "status": "todo",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "圣贤页「萨西娅」主立绘；极乐境首页圣贤图鉴",
+      "brief": "高挑的女子，手臂的位置是一对雪白带绿斑的翼，头发像羽毛兜帽，金色的眼睛，翡翠色的脚爪，身边绕着小鸟",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Sathia: a tall lithe woman with powerful wings instead of arms, snow-white feathers flecked with green, hair like a feathery cowl, bright gold eyes, emerald-green talons for feet, small birds fluttering around her. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: white, emerald, gold, sky blue. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "elysium/lords/manath.webp",
+      "status": "todo",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "圣贤页「马纳斯」主立绘；极乐境首页圣贤图鉴",
+      "brief": "六尺高，一对公羊弯角，赤着的胸口是红到金的蓬松的毛，灰黑的分瓣蹄，一点坏笑",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Manath: a six-foot satyr-like man crowned with magnificent curved ram horns, shaggy fur shading from red to gold to autumn yellow on his bare chest, ash-black cloven hooves, a wry endearing smile. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: russet, gold, autumn yellow, deep green. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "elysium/lords/vhara.webp",
+      "status": "todo",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "圣贤页「瓦拉」主立绘；极乐境首页圣贤图鉴",
+      "brief": "十五尺高的马首女子，英雄的肩膀，梳得齐整的长鬃，手里一束花，稳重好看",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Vhara: a towering statuesque woman with a horse-like head, heroic shoulders, a long neatly groomed mane down her back, hoofed legs, holding a bouquet of flowers, lovely and poised. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: chestnut, cream, flower pink, meadow green. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "elysium/lords/kharash.webp",
+      "status": "todo",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "圣贤页「卡拉什」主立绘；极乐境首页圣贤图鉴",
+      "brief": "十尺长的狼形生灵四肢着地从暗处走出来，黑褐色的毛，黄玉色的眼睛，咧嘴笑",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Kharash: a ten-foot wolf-like celestial stepping out of shadow on all fours, sleek black and brown fur, topaz eyes, a broad smile showing pearly fangs. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: black, brown, topaz yellow, deep green. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "elysium/lords/bharrai.webp",
+      "status": "todo",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "圣贤页「巴莱」主立绘；极乐境首页圣贤图鉴",
+      "brief": "十八尺高、两腿站立的白熊，冰蓝色的眼睛，穿一尘不染的袍子，身后是湖边的大屋",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Bharrai: an eighteen-foot bipedal bear with thick snow-white fur, eyes like shards of blue ice, massive paws, wearing immaculate fine robes; a lodge by a mountain lake far behind. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: snow white, ice blue, pine green, gold. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "elysium/emblems/talisid.webp",
+      "status": "todo",
+      "kind": "emblem",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "圣贤页「塔利希德」兽形",
+      "brief": "狮首；深绿底，背后淡金色的圆",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A single emblem centered on a plain deep forest-green background (#1f3a2a, not black) with a large pale-gold circle behind it. Symmetrical, iconic, drawn like an enamel badge, lots of empty space. The emblem: a lion head in profile with a full mane. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark.",
+      "notes": "兽形 6 张要成套：同样的深绿底、同样大小的淡金色圆、同样的线条粗细。"
+    },
+    {
+      "key": "elysium/emblems/sathia.webp",
+      "status": "todo",
+      "kind": "emblem",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "圣贤页「萨西娅」兽形",
+      "brief": "展翼的鸟；深绿底，背后淡金色的圆",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A single emblem centered on a plain deep forest-green background (#1f3a2a, not black) with a large pale-gold circle behind it. Symmetrical, iconic, drawn like an enamel badge, lots of empty space. The emblem: a bird with spread wings seen from the front. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark.",
+      "notes": "兽形 6 张要成套：同样的深绿底、同样大小的淡金色圆、同样的线条粗细。"
+    },
+    {
+      "key": "elysium/emblems/manath.webp",
+      "status": "todo",
+      "kind": "emblem",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "圣贤页「马纳斯」兽形",
+      "brief": "一对公羊弯角；深绿底，背后淡金色的圆",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A single emblem centered on a plain deep forest-green background (#1f3a2a, not black) with a large pale-gold circle behind it. Symmetrical, iconic, drawn like an enamel badge, lots of empty space. The emblem: a pair of curved ram horns. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark.",
+      "notes": "兽形 6 张要成套：同样的深绿底、同样大小的淡金色圆、同样的线条粗细。"
+    },
+    {
+      "key": "elysium/emblems/vhara.webp",
+      "status": "todo",
+      "kind": "emblem",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "圣贤页「瓦拉」兽形",
+      "brief": "马首；深绿底，背后淡金色的圆",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A single emblem centered on a plain deep forest-green background (#1f3a2a, not black) with a large pale-gold circle behind it. Symmetrical, iconic, drawn like an enamel badge, lots of empty space. The emblem: a horse head in profile with a flowing mane. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark.",
+      "notes": "兽形 6 张要成套：同样的深绿底、同样大小的淡金色圆、同样的线条粗细。"
+    },
+    {
+      "key": "elysium/emblems/kharash.webp",
+      "status": "todo",
+      "kind": "emblem",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "圣贤页「卡拉什」兽形",
+      "brief": "狼首；深绿底，背后淡金色的圆",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A single emblem centered on a plain deep forest-green background (#1f3a2a, not black) with a large pale-gold circle behind it. Symmetrical, iconic, drawn like an enamel badge, lots of empty space. The emblem: a wolf head in profile. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark.",
+      "notes": "兽形 6 张要成套：同样的深绿底、同样大小的淡金色圆、同样的线条粗细。"
+    },
+    {
+      "key": "elysium/emblems/bharrai.webp",
+      "status": "todo",
+      "kind": "emblem",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "圣贤页「巴莱」兽形",
+      "brief": "熊首；深绿底，背后淡金色的圆",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A single emblem centered on a plain deep forest-green background (#1f3a2a, not black) with a large pale-gold circle behind it. Symmetrical, iconic, drawn like an enamel badge, lots of empty space. The emblem: a bear head seen from the front. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark.",
+      "notes": "兽形 6 张要成套：同样的深绿底、同样大小的淡金色圆、同样的线条粗细。"
+    },
+    {
+      "key": "bestiary/musteval.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物库「鼬首天使」画像；生物库列表",
+      "brief": "两尺高的细长人形，雪貂的脸，白毛，粉红的眼睛，正在跑",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Musteval: a two-foot slim humanoid with a ferret face, tufted ears, white fur and pink eyes, caught mid-dash. Plain background with one large circle behind the creature, Art Nouveau poster composition. Palette: white, soft pink, meadow green. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/equinal.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物库「马首天使」画像；生物库列表",
+      "brief": "八尺高、桶一样的胸膛，马首，握成蹄子的拳头，乱蓬蓬的鬃",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Equinal: an eight-foot barrel-chested humanoid with a draft-horse head, fists curled like hooves, a wild mane, good-natured and boisterous. Plain background with one large circle behind the creature, Art Nouveau poster composition. Palette: chestnut, cream, meadow green. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/ursinal.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物库「熊首天使」画像；生物库列表",
+      "brief": "八尺高、两腿站立的熊，金褐色的毛，神情和善，手里一本书",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Ursinal: an eight-foot bipedal bear with golden-brown fur and a kind expression, holding an open book. Plain background with one large circle behind the creature, Art Nouveau poster composition. Palette: golden brown, cream, deep green. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/elysian-thrush.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物库「乐土画眉」画像；生物库列表",
+      "brief": "一只羽色鲜艳的鸣禽停在开花的枝上",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Elysian Thrush: a brightly colored two-foot songbird perched on a flowering branch, singing. Plain background with one large circle behind the creature, Art Nouveau poster composition. Palette: bright orange, teal, meadow green. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/avoral.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物库「鹏羽天使」画像；生物库列表",
+      "brief": "人形，手臂的位置是一对长翼，脸像人，羽毛做的头发，脚是爪",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Avoral: a humanoid with long wings instead of arms, a human-like face, feathers for hair, taloned feet. Plain background with one large circle behind the creature, Art Nouveau poster composition. Palette: white, tan, sky blue. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/leonal.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物库「狮首神使」画像；生物库列表",
+      "brief": "狮首人身，金色的毛和鬃，结实的身子",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Leonal: a muscular lion-headed humanoid with golden fur and mane. Plain background with one large circle behind the creature, Art Nouveau poster composition. Palette: gold, tawny, deep green. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
     }
   ]
 }
