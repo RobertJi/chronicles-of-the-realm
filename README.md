@@ -22,6 +22,7 @@ src/
     creatures/       生物库，一个 .md 文件一种生物
     abyss/           无底深渊专题：hub.yaml 是专题首页，layers/ 一层一个文件，lords/ 一位领主一个文件
     baator/          巴托九狱专题：文件的摆法和 abyss/ 一样
+    celestia/        七重天堂山专题：同上
   content.config.ts  人物卡与编年史的字段定义
   components/        尖拱画框、数据卡、人物变迁时间线
   pages/             页面路由
@@ -31,6 +32,7 @@ art/
   README.md          美术协作说明：画风、人物外形、上传规则
   ABYSS.md           无底深渊专题的美术说明
   BAATOR.md          巴托九狱专题的美术说明
+  CELESTIA.md        七重天堂山专题的美术说明
 assets.config.mjs    图片网址前缀（R2）
 ```
 
@@ -43,13 +45,13 @@ assets.config.mjs    图片网址前缀（R2）
 - 专题页面做好了就填 `href`（如 `/abyss/`），目录里显示成一张带封面的大卡，打开这个专题时导航里亮的是「地理志」。
 - 没填 `href` 的显示在「待写」里，不能点。不想预告就删掉那个文件。
 
-## 位面专题：无底深渊、巴托九狱
+## 位面专题：无底深渊、巴托九狱、七重天堂山
 
-无底深渊在 `/abyss/`，巴托九狱在 `/baator/`。两卷共用同一套页面：首页、层面页、领主页都在 `src/components/plane/`，各卷在 `src/pages/<卷>/` 下只有几个很短的文件。各卷的名字、路径和强调色登记在 `src/lib/planes.ts`。
+无底深渊在 `/abyss/`，巴托九狱在 `/baator/`，七重天堂山在 `/celestia/`。三卷共用同一套页面：首页、层面页、领主页都在 `src/components/plane/`，各卷在 `src/pages/<卷>/` 下只有几个很短的文件。各卷的名字、路径、强调色和几处说法（统治者叫领主还是圣贤，往后一层是往下还是往上）登记在 `src/lib/planes.ts`。
 
-首页上的小标题和提示语默认用深渊那一卷的说法，别的卷在自己 `hub.yaml` 的 `labels` 里改。`faerun` 和 `minor` 两段可以不写。
+首页上的小标题和提示语默认用深渊那一卷的说法，别的卷在自己 `hub.yaml` 的 `labels` 里改。`faerun` 和 `minor` 两段可以不写，`politics` 留空时「势力」一节不显示。
 
-再加一卷：在 `src/lib/planes.ts` 登记，在 `src/content.config.ts` 照 `baator` 加三个集合，在 `src/lib/lexicon.mjs` 的两处卷名列表里加上它，照 `src/pages/baator/` 建页面文件，最后在 `src/content/gazetteer/` 里填 `href`。
+再加一卷：在 `src/lib/planes.ts` 登记，在 `src/content.config.ts` 照 `baator` 加三个集合，在 `src/lib/lexicon.mjs` 的两处卷名列表里加上它，照 `src/pages/baator/` 建页面文件，在 `src/lib/content.ts` 的 `getPlane` 和 `src/styles/abyss.css` 里加上它，最后在 `src/content/gazetteer/` 里填 `href`。
 
 内容的写法以深渊为例，都在 `src/content/abyss/`：
 

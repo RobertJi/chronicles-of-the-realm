@@ -23,7 +23,7 @@ const body = entry.rendered?.html;
 <Base title={`${d.name} · ${P.name}`} description={d.tagline}>
   <article class:list={['abyss', P.theme]}>
     <div class="wrap">
-      <p class="crumb"><a href="/gazetteer/">地理志</a><span>/</span><a href={`${P.base}/`}>{P.name}</a><span>/</span><a href={`${P.base}/#lords`}>领主图鉴</a></p>
+      <p class="crumb"><a href="/gazetteer/">地理志</a><span>/</span><a href={`${P.base}/`}>{P.name}</a><span>/</span><a href={`${P.base}/#lords`}>{P.lordWord}图鉴</a></p>
     </div>
 
     <div class="wrap lord-hero">
@@ -39,7 +39,7 @@ const body = entry.rendered?.html;
         <dl class="facts">
           <div>
             <dt>种族</dt>
-            <dd>{d.race} · {d.cr ? <>挑战等级 <span class="latin">{d.cr}</span>{d.crNote && `（${d.crNote}）`}</> : '神祇'}</dd>
+            <dd>{d.race} · {d.cr ? <>挑战等级 <span class="latin">{d.cr}</span>{d.crNote && `（${d.crNote}）`}</> : P.noCr}</dd>
           </div>
           <div>
             <dt>国度</dt>
@@ -56,9 +56,9 @@ const body = entry.rendered?.html;
           </div>
           {d.domains && <div><dt>牧师领域</dt><dd>{d.domains}</dd></div>}
           <div class="symbol">
-            <dt>邪徽</dt>
+            <dt>{P.symbolWord}</dt>
             <dd>
-              <Plate image={d.emblem} art={emblemArt(d.slug)} alt={`${d.name}的邪徽`} shape="emblem" width={800} height={800} caption={false} />
+              <Plate image={d.emblem} art={emblemArt(d.slug)} alt={`${d.name}的${P.symbolWord}`} shape="emblem" width={800} height={800} caption={false} />
               <span>{d.symbol}</span>
             </dd>
           </div>
@@ -74,7 +74,7 @@ const body = entry.rendered?.html;
         ) : (
           <section class="sheet nocard">
             <div class="sheet-head"><h2>数据卡</h2><p>无</p></div>
-            <p>她是神祇，不按恶魔领主的数值衡量。</p>
+            <p>{P.noCard}</p>
           </section>
         )
       }
@@ -103,9 +103,9 @@ const body = entry.rendered?.html;
       </div>
     </div>
 
-    <nav class="wrap pager" aria-label="领主翻页">
+    <nav class="wrap pager" aria-label={`${P.lordWord}翻页`}>
       <a href={`${P.base}/lords/${prev.id}/`}><span>上一位</span>{prev.data.name}</a>
-      <a href={`${P.base}/#lords`} class="mid">全部领主</a>
+      <a href={`${P.base}/#lords`} class="mid">全部{P.lordWord}</a>
       <a href={`${P.base}/lords/${next.id}/`}><span>下一位</span>{next.data.name}</a>
     </nav>
   </article>

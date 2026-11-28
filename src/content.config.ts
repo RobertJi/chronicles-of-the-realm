@@ -198,6 +198,7 @@ const layerSchema = z.object({
 const layersOf = (plane: string) => defineCollection({ loader: glob({ pattern: '*.md', base: `./src/content/${plane}/layers` }), schema: layerSchema });
 const abyssLayers = layersOf('abyss');
 const baatorLayers = layersOf('baator');
+const celestiaLayers = layersOf('celestia');
 
 /** 恶魔的数据卡（精简版）的各项数值 */
 const demonStat = z.object({
@@ -266,6 +267,7 @@ const lordSchema = z.object({
 const lordsOf = (plane: string) => defineCollection({ loader: glob({ pattern: '*.md', base: `./src/content/${plane}/lords` }), schema: lordSchema });
 const abyssLords = lordsOf('abyss');
 const baatorLords = lordsOf('baator');
+const celestiaLords = lordsOf('celestia');
 
 /* ───────── 生物库 ───────── */
 
@@ -336,5 +338,6 @@ const hubSchema = z.object({
 const hubOf = (plane: string) => defineCollection({ loader: glob({ pattern: 'hub.yaml', base: `./src/content/${plane}` }), schema: hubSchema });
 const abyss = hubOf('abyss');
 const baator = hubOf('baator');
+const celestia = hubOf('celestia');
 
-export const collections = { characters, chronicles, gazetteer, abyss, abyssLayers, abyssLords, baator, baatorLayers, baatorLords, creatures };
+export const collections = { characters, chronicles, gazetteer, abyss, abyssLayers, abyssLords, baator, baatorLayers, baatorLords, celestia, celestiaLayers, celestiaLords, creatures };

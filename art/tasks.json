@@ -3552,6 +3552,706 @@
         "abyss/hero.webp"
       ],
       "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Abishai: five slender winged devils with dragon-like heads and scales standing in a row, colored black, blue, green, red and white. Palette: the five dragon colors on deep lapis, pale gold. Plain background with one large circle behind the creature, Art Nouveau poster composition. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "celestia/hero.webp",
+      "status": "todo",
+      "kind": "cover",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "七重天堂山首页主图；地理志目录封面",
+      "brief": "一座高得看不见顶的山从平静的银色海面升起，夜空满是银星，山分七段，越往上越亮，山顶融进一团金光",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures: a single colossal mountain rising from a calm silver sea under a dark sky full of bright silver constellations. The mountain is banded into seven tiers, each a little brighter than the one below: silver, gold, pearl, crystal, platinum, glittering gems, and a summit dissolving into pure golden light. Tiny floating lights (lantern archons) drift over the water in the foreground. White stone city at the shore. Palette: deep lapis night sky, silver blue, pale gold summit, pearl white. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark.",
+      "notes": "天堂山这一卷的画风基准图，先画这张。和 abyss/hero.webp、baator/hero.webp 同一套画法，主色换成银蓝和淡金。"
+    },
+    {
+      "key": "celestia/history/martyrs.webp",
+      "status": "todo",
+      "kind": "history",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "天堂山首页「历史」· 七位殉道者",
+      "brief": "七个发光的人影并排站在山脚的海边，身后是刚升起的山",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Seven tall luminous winged figures standing in a row on the shore of a silver sea, seen from behind, facing a great mountain. Each holds an open book. Palette: silver blue, pale gold figures, deep lapis sky. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "celestia/history/succession.webp",
+      "status": "todo",
+      "kind": "history",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "天堂山首页「历史」· 位子换了人",
+      "brief": "一位神使单膝跪着，一团金光落在它身上，它的轮廓正在变成另一个更高大的有翼人形",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. An archon kneels on one knee as a column of golden light descends on it; its outline is changing into a taller winged figure holding a book. Six other winged figures stand watching in a half circle. Palette: pale gold light, silver blue, pearl white. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "celestia/history/triel.webp",
+      "status": "todo",
+      "kind": "history",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "天堂山首页「历史」· 掉下去的那一位",
+      "brief": "一位俊美的有翼神使站在山崖边回头望，脚下拖着的影子里是一对苍蝇的复眼",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A beautiful winged archon stands at the edge of a mountain cliff, looking back over his shoulder. His long shadow falling down the cliff has the shape of a bloated creature with compound fly eyes. Far below, a dark red glow. Palette: pearl white and silver for the archon, ink black shadow, a thread of ruby below. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "celestia/ascent.webp",
+      "status": "todo",
+      "kind": "history",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "天堂山首页「登山」",
+      "brief": "一串小小的灯火沿着山路盘旋而上，越高越亮，最高处是一座光做的桥，桥头站着一位持剑的天使",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A winding mountain path spiraling upward, traced by a long line of small floating lights that grow brighter as they climb. At the very top a bridge made of pure light arcs into a golden glow, with a single winged angel standing guard at its foot. Seen from far away. Palette: deep lapis, silver blue, pale gold. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "celestia/races/lantern.webp",
+      "status": "todo",
+      "kind": "race",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "天堂山首页「居民」· 灯神使",
+      "brief": "一群拳头大的柔和光球漂在夜里的海面上，水里映着它们的倒影",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A cluster of small soft glowing orbs of light floating low over a dark calm sea, their reflections on the water. Plain night background. Palette: pale gold orbs, silver blue water, deep lapis. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "celestia/races/archon.webp",
+      "status": "todo",
+      "kind": "race",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "天堂山首页「居民」· 神使",
+      "brief": "一位犬首人身的战士拄着巨剑，身后一位持长号的有翼神使",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A noble dog-headed humanoid warrior in simple armor resting both hands on a greatsword; behind him a beautiful winged figure holding a six-foot silver trumpet. Plain dark background with one large silver circle behind them. Palette: silver, warm tan fur, pearl white wings, deep lapis. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "celestia/races/angel.webp",
+      "status": "todo",
+      "kind": "race",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "天堂山首页「居民」· 天使",
+      "brief": "三位有翼的天使并肩而立：一位持硬头锤，一位翡翠色皮肤持巨剑，一位金色皮肤持长弓",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Three winged angels standing side by side: one human-like holding a heavy mace, one bald with emerald skin holding a greatsword, one with golden skin holding a longbow. Plain dark background with one large pale gold circle behind them. Palette: pearl white wings, emerald, gold, deep lapis. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "celestia/layers/lunia.webp",
+      "status": "todo",
+      "kind": "layer",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "层面页「露尼亚」封面；天堂山首页层面图志缩略图（第 1 层）",
+      "brief": "永夜的星空下，一片平静的银色海，岸边是白石砌的城，海面上漂着光点",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. Under a permanently dark sky full of bright silver constellations, a calm silver sea laps at the foot of a mountain. A city of white stone stands on the shore, a marble citadel beside it. Small lights drift over the water. Palette: deep lapis, silver, pearl white. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "celestia/layers/mercuria.webp",
+      "status": "todo",
+      "kind": "layer",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "层面页「墨丘利亚」封面；天堂山首页层面图志缩略图（第 2 层）",
+      "brief": "金色的光里，平缓的青绿山谷，四条河汇流处立着一座金色的高塔，山坡上散着陵墓和纪念碑",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A land bathed in warm golden light: gentle hills and green valleys. Four rivers meet in a valley where a slender four-hundred-foot golden spire stands. Monuments and tombs of fallen warriors dot the slopes. A palace of mithral and gems floats in the far sky. Palette: gold, soft green, pearl white. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "celestia/layers/venya.webp",
+      "status": "todo",
+      "kind": "layer",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "层面页「维尼亚」封面；天堂山首页层面图志缩略图（第 3 层）",
+      "brief": "珍珠白的天空下，雪坡、溪水、一层层梯田，远处是半身人的圆门小屋",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. Under a pearl-white sky, snowy slopes with clear brooks and neat terraced fields. Small round-doored halfling houses among tended woodlands in the distance. Palette: pearl white, pale blue snow, soft green terraces, warm gold windows. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "celestia/layers/solania.webp",
+      "status": "todo",
+      "kind": "layer",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "层面页「索拉尼亚」封面；天堂山首页层面图志缩略图（第 4 层）",
+      "brief": "擦亮的银色天空下，山谷里是发光的雾，每一座山峰上都有一座修道院或圣堂",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. Under a sky like burnished silver, valleys filled with softly glowing fog. Every mountain peak carries a monastery, shrine or cathedral. A dwarven forge glows inside one mountainside. Palette: silver, crystal blue, luminous white fog, a little forge orange. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "celestia/layers/mertion.webp",
+      "status": "todo",
+      "kind": "layer",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "层面页「默提昂」封面；天堂山首页层面图志缩略图（第 5 层）",
+      "brief": "宽阔的平原上立着巨大的黑色穹顶，一座座城塞前是列队的圣武士和天使",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. Wide plains and gentle slopes under a platinum sky. Instead of peaks, enormous smooth black domes rise from the land. Before a great citadel, ordered ranks of paladins and winged celestials muster with banners. Palette: platinum white, ink black domes, silver armor, pale gold banners. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "celestia/layers/jovar.webp",
+      "status": "todo",
+      "kind": "layer",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "层面页「约瓦尔」封面；天堂山首页层面图志缩略图（第 6 层）",
+      "brief": "嵌满红宝石和石榴石的山丘中间，一座七级台地的宝石塔庙，顶上有一座光做的桥伸向天空",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. Hills studded with glittering rubies and garnets. In the center a seven-terraced ziggurat city built of gems, a stair on each face. From its top a bridge of pure light arcs up into the sky. Palette: ruby and garnet red, gold, pearl white light, deep lapis. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "celestia/layers/chronias.webp",
+      "status": "todo",
+      "kind": "layer",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "层面页「克罗尼亚斯」封面；天堂山首页层面图志缩略图（第 7 层）",
+      "brief": "山顶只有光：一道门敞开着，门里是一片看不清的金色",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. The summit: almost nothing but light. A tall open gate with no doors, and beyond it a field of soft golden radiance in which nothing can be made out. One tiny figure stands before the gate. Mostly empty space. Palette: pale gold, white, a rim of deep lapis at the bottom. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "celestia/lords/barachiel.webp",
+      "status": "todo",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "圣贤页「巴拉基勒」主立绘；天堂山首页圣贤图鉴",
+      "brief": "九尺高、无性别而男相的神使，银色皮肤，银羽双翼，深紫色的眼睛，缀着发光星辰的紫袍，手持一卷文书；背景是海边的大理石要塞",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Barachiel: a nine-foot regal androgynous archon with masculine features, silver skin, silver-feathered wings, dark purple eyes, wearing a long violet robe speckled with glowing stars, holding a scroll. Behind him a marble citadel on a silver shore. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: silver, violet, deep lapis, pale gold stars. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "celestia/emblems/barachiel.webp",
+      "status": "todo",
+      "kind": "emblem",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "圣贤页「巴拉基勒」圣徽",
+      "brief": "狮子；深蓝底，背后银白色的圆",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A single emblem centered on a plain deep lapis-blue background (#1b2a5a, not black) with a large silver-white circle behind it. Symmetrical, iconic, drawn like an enamel badge, lots of empty space. The emblem: a lion's head in profile. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark.",
+      "notes": "圣徽 7 张要成套：同样的深蓝底、同样大小的银白色圆、同样的线条粗细。七位的标志是狮、牛、龙、鹰、熊、犬、驴，出自《守序位面》。"
+    },
+    {
+      "key": "celestia/lords/domiel.webp",
+      "status": "todo",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "圣贤页「多米勒」主立绘；天堂山首页圣贤图鉴",
+      "brief": "十二尺高、魁梧的有翼神使，双手拄一柄巨剑，神情严厉而平静；背景是金色的高塔",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Domiel: a twelve-foot muscular winged archon resting both hands on a magnificent greatsword, stern and calm. Behind him a tall golden spire. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: gold, warm bronze skin, pearl white wings, deep lapis. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "celestia/emblems/domiel.webp",
+      "status": "todo",
+      "kind": "emblem",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "圣贤页「多米勒」圣徽",
+      "brief": "牛；深蓝底，背后银白色的圆",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A single emblem centered on a plain deep lapis-blue background (#1b2a5a, not black) with a large silver-white circle behind it. Symmetrical, iconic, drawn like an enamel badge, lots of empty space. The emblem: an ox's head seen from the front. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark.",
+      "notes": "圣徽 7 张要成套：同样的深蓝底、同样大小的银白色圆、同样的线条粗细。七位的标志是狮、牛、龙、鹰、熊、犬、驴，出自《守序位面》。"
+    },
+    {
+      "key": "celestia/lords/erathaol.webp",
+      "status": "todo",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "圣贤页「厄拉索尔」主立绘；天堂山首页圣贤图鉴",
+      "brief": "看不出男女的有翼神使，手持一根长杖，一头是火一头是霜，身边漂着打开的书；背景是水下的珍珠厅堂",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Erathaol: an androgynous winged archon holding an ornate quarterstaff that burns at one end and is rimed with frost at the other, open books floating around. Behind, a pearl-lined underwater hall. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: pearl white, sea teal, ember and ice blue accents. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "celestia/emblems/erathaol.webp",
+      "status": "todo",
+      "kind": "emblem",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "圣贤页「厄拉索尔」圣徽",
+      "brief": "龙；深蓝底，背后银白色的圆",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A single emblem centered on a plain deep lapis-blue background (#1b2a5a, not black) with a large silver-white circle behind it. Symmetrical, iconic, drawn like an enamel badge, lots of empty space. The emblem: a coiled dragon forming a circle. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark.",
+      "notes": "圣徽 7 张要成套：同样的深蓝底、同样大小的银白色圆、同样的线条粗细。七位的标志是狮、牛、龙、鹰、熊、犬、驴，出自《守序位面》。"
+    },
+    {
+      "key": "celestia/lords/pistis-sophia.webp",
+      "status": "todo",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "圣贤页「皮斯缇丝·索菲亚」主立绘；天堂山首页圣贤图鉴",
+      "brief": "一位衣着朴素的女性有翼神使，赤足，羽毛映着光，走在起雾的山路上",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Pistis Sophia: a female winged archon in a plain monk's robe, barefoot, her feathers catching the light, walking a misty mountain path with one hand extended in help. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: crystal blue, white mist, soft silver, pale gold. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "celestia/emblems/pistis-sophia.webp",
+      "status": "todo",
+      "kind": "emblem",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "圣贤页「皮斯缇丝·索菲亚」圣徽",
+      "brief": "鹰；深蓝底，背后银白色的圆",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A single emblem centered on a plain deep lapis-blue background (#1b2a5a, not black) with a large silver-white circle behind it. Symmetrical, iconic, drawn like an enamel badge, lots of empty space. The emblem: an eagle with wings spread. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark.",
+      "notes": "圣徽 7 张要成套：同样的深蓝底、同样大小的银白色圆、同样的线条粗细。七位的标志是狮、牛、龙、鹰、熊、犬、驴，出自《守序位面》。"
+    },
+    {
+      "key": "celestia/lords/raziel.webp",
+      "status": "todo",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "圣贤页「拉结尔」主立绘；天堂山首页圣贤图鉴",
+      "brief": "披甲的有翼神使骑在一匹天界战马上，手持长剑，身后是列队的圣武士",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Raziel: an armored winged archon mounted on a noble celestial warhorse, sword raised, with ranks of paladins behind him. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: platinum white, steel, ember orange star, deep lapis. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "celestia/emblems/raziel.webp",
+      "status": "todo",
+      "kind": "emblem",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "圣贤页「拉结尔」圣徽",
+      "brief": "熊；深蓝底，背后银白色的圆",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A single emblem centered on a plain deep lapis-blue background (#1b2a5a, not black) with a large silver-white circle behind it. Symmetrical, iconic, drawn like an enamel badge, lots of empty space. The emblem: a standing bear in profile. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark.",
+      "notes": "圣徽 7 张要成套：同样的深蓝底、同样大小的银白色圆、同样的线条粗细。七位的标志是狮、牛、龙、鹰、熊、犬、驴，出自《守序位面》。"
+    },
+    {
+      "key": "celestia/lords/sealtiel.webp",
+      "status": "todo",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "圣贤页「西尔提勒」主立绘；天堂山首页圣贤图鉴",
+      "brief": "九尺高、无性别而男相的有翼神使，手持一根裹着白色火焰的巨棒，站在一道门前",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Sealtiel: a nine-foot androgynous winged archon with masculine features, holding a greatclub wreathed in white holy flame, standing guard before a great gate at the top of a gem-built stair. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: garnet red, white flame, pale gold, deep lapis. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "celestia/emblems/sealtiel.webp",
+      "status": "todo",
+      "kind": "emblem",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "圣贤页「西尔提勒」圣徽",
+      "brief": "犬；深蓝底，背后银白色的圆",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A single emblem centered on a plain deep lapis-blue background (#1b2a5a, not black) with a large silver-white circle behind it. Symmetrical, iconic, drawn like an enamel badge, lots of empty space. The emblem: a seated guard dog in profile. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark.",
+      "notes": "圣徽 7 张要成套：同样的深蓝底、同样大小的银白色圆、同样的线条粗细。七位的标志是狮、牛、龙、鹰、熊、犬、驴，出自《守序位面》。"
+    },
+    {
+      "key": "celestia/lords/zaphkiel.webp",
+      "status": "todo",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "圣贤页「扎夫基尔」主立绘；天堂山首页圣贤图鉴",
+      "brief": "没有人形：一团翻涌的金色光，光里隐约有一对翼的轮廓，前面摊开一本书",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Zaphkiel: no clear body: a roiling vortex of golden light in which only the faint outline of wings can be guessed, an open book resting before it. Mostly light and empty space. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: pale gold, white, a rim of deep lapis. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "celestia/emblems/zaphkiel.webp",
+      "status": "todo",
+      "kind": "emblem",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "圣贤页「扎夫基尔」圣徽",
+      "brief": "驴；深蓝底，背后银白色的圆",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A single emblem centered on a plain deep lapis-blue background (#1b2a5a, not black) with a large silver-white circle behind it. Symmetrical, iconic, drawn like an enamel badge, lots of empty space. The emblem: a donkey's head in profile, humble and gentle. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark.",
+      "notes": "圣徽 7 张要成套：同样的深蓝底、同样大小的银白色圆、同样的线条粗细。七位的标志是狮、牛、龙、鹰、熊、犬、驴，出自《守序位面》。"
+    },
+    {
+      "key": "bestiary/lantern-archon.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物库「灯神使」画像；生物库列表",
+      "brief": "一团拳头大的柔和光球浮在半空，周围一圈淡淡的光晕",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Lantern Archon: a small floating orb of soft warm light with a faint halo, nothing else. Palette: pale gold, silver blue. Plain background with one large circle behind the creature, Art Nouveau poster composition. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/hound-archon.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物库「猎犬神使」画像；生物库列表",
+      "brief": "犬首人身的战士，肌肉结实，简朴的甲，双手握巨剑",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Hound Archon: a muscular dog-headed humanoid warrior in simple armor holding a greatsword, noble and alert. Palette: warm tan, silver, deep lapis. Plain background with one large circle behind the creature, Art Nouveau poster composition. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/trumpet-archon.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物库「号角神使」画像；生物库列表",
+      "brief": "极美的有翼人形，手持一支六尺长的银号",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Trumpet Archon: a beautiful winged humanoid holding a gleaming six-foot silver trumpet. Palette: silver, pearl white, violet. Plain background with one large circle behind the creature, Art Nouveau poster composition. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/owl-archon.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物库「枭神使」画像；生物库列表",
+      "brief": "猫头鹰样子的天界生灵，展开双翼在夜空里滑翔",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Owl Archon: a large owl-like celestial being gliding with wings spread, wise eyes. Palette: ash gray, bone white, pale gold eyes. Plain background with one large circle behind the creature, Art Nouveau poster composition. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/warden-archon.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物库「守卫神使」画像；生物库列表",
+      "brief": "熊的样子，戴着金属的护腕和腰带，站在一道门前",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Warden Archon: a bear-like celestial guardian wearing metal bracers and a girdle, standing before a gate. Palette: warm brown, platinum, deep lapis. Plain background with one large circle behind the creature, Art Nouveau poster composition. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/sword-archon.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物库「剑神使」画像；生物库列表",
+      "brief": "人形的天界战士，两条前臂化成剑刃，穿着胸甲",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Sword Archon: a humanoid celestial warrior in a breastplate whose forearms have become long blades. Palette: steel, ember orange, pearl white. Plain background with one large circle behind the creature, Art Nouveau poster composition. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/throne-archon.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物库「座神使」画像；生物库列表",
+      "brief": "披全身甲的高大神使，端坐在一张简朴的石座上，神情庄重",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Throne Archon: a tall archon in full plate armor seated on a plain stone throne, grave and just. Palette: platinum, pale gold, deep lapis. Plain background with one large circle behind the creature, Art Nouveau poster composition. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/astral-deva.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物库「星界天使」画像；生物库列表",
+      "brief": "七尺半高、极好看的人形，一对羽翼，手持重型硬头锤",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Astral Deva: a seven-foot beautiful human-like angel with feathered wings holding a heavy mace. Palette: pearl white, soft gold, lapis. Plain background with one large circle behind the creature, Art Nouveau poster composition. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/planetar.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物库「行星天使」画像；生物库列表",
+      "brief": "九尺高、无发、翡翠色皮肤的天使，白羽双翼，手持巨剑",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Planetar: a nine-foot bald angel with emerald skin and white feathered wings holding a greatsword. Palette: emerald, pearl white, gold. Plain background with one large circle behind the creature, Art Nouveau poster composition. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/solar.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物库「太阳天使」画像；生物库列表",
+      "brief": "九尺高、金色皮肤的天使，一对极大的白翼，一手巨剑一手长弓",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Solar: a nine-foot angel with golden skin and immense white wings, a greatsword in one hand and a longbow on the back. Palette: gold, pearl white, deep lapis. Plain background with one large circle behind the creature, Art Nouveau poster composition. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
     }
   ]
 }

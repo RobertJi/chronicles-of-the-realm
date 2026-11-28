@@ -1360,3 +1360,8 @@ body:has(.abyss) {
 .abyss.baator {
   --ember:#cf3f4f;
 }
+
+/* 七重天堂山：强调色是银蓝 */
+.abyss.celestia {
+  --ember:#a9c7e8;
+}

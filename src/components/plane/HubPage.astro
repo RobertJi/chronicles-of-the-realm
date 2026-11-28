@@ -65,8 +65,8 @@ const KIND: Record<string, string> = { 敌: 'foe', 盟: 'ally', 谋: 'ally', 情
         <p class="lede">{hub.lede}</p>
         <ul class="counts">
           <li><b class="latin">{layers.length}</b>层面</li>
-          <li><b class="latin">{lords.length}</b>领主</li>
-          <li><b class="latin">{cards}</b>数据卡</li>
+          <li><b class="latin">{lords.length}</b>{P.lordWord}</li>
+          {cards > 0 && <li><b class="latin">{cards}</b>数据卡</li>}
         </ul>
       </div>
       <Plate image={hub.cover} art={scene(`${P.id}-hero`, P.heroPalette, P.heroMotif as Motif, 800, 520)} alt={hub.coverAlt} shape="hero-img" width={1600} height={900} loading="eager" />
@@ -80,8 +80,8 @@ const KIND: Record<string, string> = { 敌: 'foe', 盟: 'ally', 谋: 'ally', 情
         <a href="#denizens">{T.denizens}</a>
         <a href="#hazards">{T.hazards}</a>
         <a href="#layers">层面图志</a>
-        <a href="#lords">领主图鉴</a>
-        <a href="#politics">势力</a>
+        <a href="#lords">{P.lordWord}图鉴</a>
+        {hub.politics.length > 0 && <a href="#politics">势力</a>}
         {hub.minor && <a href="#minor">{T.minor}</a>}
         <a href="#sources">来源</a>
       </div>
@@ -178,7 +178,7 @@ const KIND: Record<string, string> = { 敌: 'foe', 盟: 'ally', 谋: 'ally', 情
             ))
           }
           <li class="top">
-            <span class="latin">{crs[0]}–{crs[crs.length - 1]}</span>{T.ladderTop}
+            {crs.length > 0 && <span class="latin">{crs[0]}–{crs[crs.length - 1]}</span>}{T.ladderTop}
           </li>
         </ol>
       </div>
@@ -233,7 +233,7 @@ const KIND: Record<string, string> = { 敌: 'foe', 盟: 'ally', 谋: 'ally', 情
 
     <section class="wrap block" id="lords">
       <div class="gilt-rule" aria-hidden="true"><span></span></div>
-      <h2 class="block-title">领主图鉴</h2>
+      <h2 class="block-title">{P.lordWord}图鉴</h2>
       <p class="block-lede">{T.lordsLede}</p>
       <ul class="gallery">
         {
@@ -254,34 +254,38 @@ const KIND: Record<string, string> = { 敌: 'foe', 盟: 'ally', 谋: 'ally', 情
       </ul>
     </section>
 
-    <section class="wrap block" id="politics">
-      <div class="gilt-rule" aria-hidden="true"><span></span></div>
-      <h2 class="block-title">势力</h2>
-      <ul class="politics">
-        {
-          hub.politics.map(([k, a, b, why]) => (
-            <li>
-              <span class:list={['rel-kind', `k-${KIND[k] ?? 'near'}`]}>{k}</span>
-              <span class="pair">
-                <a href={`${P.base}/lords/${a}/`}>{lordName(a)}</a>
-                <i>×</i>
-                <a href={`${P.base}/lords/${b}/`}>{lordName(b)}</a>
-              </span>
-              <span class="why">{why}</span>
-            </li>
-          ))
-        }
-      </ul>
-      {
-        hub.faerun && (
-          <aside class="callout">
-            <h3>{hub.faerun.title}</h3>
-            {paras(hub.faerun.body).map((p) => <p>{p}</p>)}
-            {hub.faerun.link && <p><a href={hub.faerun.link}>{hub.faerun.linkText}</a></p>}
-          </aside>
-        )
-      }
-    </section>
+    {
+      hub.politics.length > 0 && (
+        <section class="wrap block" id="politics">
+          <div class="gilt-rule" aria-hidden="true"><span></span></div>
+          <h2 class="block-title">势力</h2>
+          <ul class="politics">
+            {
+              hub.politics.map(([k, a, b, why]) => (
+                <li>
+                  <span class:list={['rel-kind', `k-${KIND[k] ?? 'near'}`]}>{k}</span>
+                  <span class="pair">
+                    <a href={`${P.base}/lords/${a}/`}>{lordName(a)}</a>
+                    <i>×</i>
+                    <a href={`${P.base}/lords/${b}/`}>{lordName(b)}</a>
+                  </span>
+                  <span class="why">{why}</span>
+                </li>
+              ))
+            }
+          </ul>
+          {
+            hub.faerun && (
+              <aside class="callout">
+                <h3>{hub.faerun.title}</h3>
+                {paras(hub.faerun.body).map((p) => <p>{p}</p>)}
+                {hub.faerun.link && <p><a href={hub.faerun.link}>{hub.faerun.linkText}</a></p>}
+              </aside>
+            )
+          }
+        </section>
+      )
+    }
 
     {
       hub.minor && ((m) => (
