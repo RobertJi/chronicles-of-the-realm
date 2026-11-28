@@ -4791,6 +4791,401 @@
         "abyss/hero.webp"
       ],
       "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Leonal: a muscular lion-headed humanoid with golden fur and mane. Plain background with one large circle behind the creature, Art Nouveau poster composition. Palette: gold, tawny, deep green. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "arborea/hero.webp",
+      "status": "todo",
+      "kind": "cover",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "阿伯里亚首页主图；地理志目录封面",
+      "brief": "星空下一片秋色的森林，林子正中一座水晶宫殿的尖顶穿出树冠",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. An autumn-colored sylvan forest under a deep starlit sky; from the heart of the woodland the crystalline spires of a palace break through the canopy. Palette: deep violet-blue, autumn gold and russet, silver stars. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark.",
+      "notes": "阿伯里亚这一卷的画风基准图，先画这张。和 abyss/hero.webp、celestia/hero.webp 同一套画法，主色换成星光紫和秋天的金。"
+    },
+    {
+      "key": "arborea/history/morwel.webp",
+      "status": "todo",
+      "kind": "history",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "阿伯里亚首页「历史」· 一直是她",
+      "brief": "披星光斗篷的女王坐在水晶宫殿里，身后是星空",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A queen in a mantle of stars seated in a crystalline hall open to a starry sky, seen from a respectful distance. Palette: violet, silver, pale gold. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "arborea/history/consorts.webp",
+      "status": "todo",
+      "kind": "history",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "阿伯里亚首页「历史」· 女王的伴侣们",
+      "brief": "女王一边是穿午夜蓝星袍的男子，一边是持双弯刀的银发女战士",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A starry-mantled queen standing between a handsome man in a midnight-blue robe with silver stars and a stocky silver-haired warrior woman holding two scimitars. Palette: violet, midnight blue, silver. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "arborea/history/vaeros.webp",
+      "status": "todo",
+      "kind": "history",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "阿伯里亚首页「历史」· 死在深渊的那一位",
+      "brief": "一位持光剑的星袍男子独自走向一道裂开的黑色深渊，背影",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A lone elf-like man in a star-patterned robe holding a sword of light, seen from behind, walking toward a black jagged chasm. Palette: deep violet, black, one bright blade of light. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "arborea/court.webp",
+      "status": "todo",
+      "kind": "history",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "阿伯里亚首页「宫廷」",
+      "brief": "水晶墙的大殿里在跳舞，女王在中间，周围是各样的爱刺天族和小仙子",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A dance in a great hall with crystalline walls under the stars: a radiant queen at the center, elf-like celestials and tiny winged sprites around her, a serpent-bodied musician playing a silver flute. Seen at middle distance. Palette: violet, silver, autumn gold. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "arborea/races/eladrin.webp",
+      "status": "todo",
+      "kind": "race",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "阿伯里亚首页「居民」· 爱刺天族",
+      "brief": "三位精灵样貌的天界生灵：一位身边飘着彩光球，一位半身是火，一位脚下起旋风",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Three elf-like celestials: one beside a floating globe of rainbow light, one half turned into a pillar of flame, one with a whirlwind rising at her feet. Plain background with a large silver circle. Palette: violet, gold, flame orange. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "arborea/races/elves.webp",
+      "status": "todo",
+      "kind": "race",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "阿伯里亚首页「居民」· 阿梵多的精灵",
+      "brief": "密林里两位披兽皮的精灵战士仰头看一根粗如高塔的带刺藤蔓",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Two elven barbarians in furs looking up at a colossal thorny vine as thick as a tower piercing the forest canopy. Plain background with a large silver circle. Palette: forest green, violet shade, bone white thorns. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "arborea/layers/arvandor.webp",
+      "status": "todo",
+      "kind": "layer",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "层面页「阿梵多」封面；阿伯里亚首页层面图志缩略图（第 1 层）",
+      "brief": "一片杂乱茂密的森林，各种各样的树，一根带刺的巨藤像塔一样穿出树冠",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A wild tangled forest of countless kinds of trees and undergrowth; far off, one enormous thorny vine as thick as a tower pierces the canopy. Palette: deep forest green, violet shadow, gold light. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "arborea/layers/aquallor.webp",
+      "status": "todo",
+      "kind": "layer",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "层面页「阿夸洛」封面；阿伯里亚首页层面图志缩略图（第 2 层）",
+      "brief": "一片没有岸的海，海面下透出一道门形的光",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. An endless sea with no shore under a starry sky; beneath the surface a door-shaped glow shines up through the water. Palette: deep blue, violet, silver. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "arborea/layers/mithardir.webp",
+      "status": "todo",
+      "kind": "layer",
+      "size": [
+        1600,
+        900
+      ],
+      "aspect": "16:9",
+      "format": "webp",
+      "usedBy": "层面页「密萨迪尔」封面；阿伯里亚首页层面图志缩略图（第 3 层）",
+      "brief": "白色的沙漠，沙丘一直到天边，远处沙上立着一道发光的门",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A desert of pure white sand, dunes to the horizon under a pale sky; far away a single glowing doorway stands on the sand. Mostly empty space. Palette: white, pale violet, soft gold. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "arborea/lords/morwel.webp",
+      "status": "todo",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "圣贤页「莫薇尔」主立绘；阿伯里亚首页圣贤图鉴",
+      "brief": "精灵样貌、美得不像凡间的女王，披一件星光斗篷，星子落地前熄灭，手持一柄光做的细剑",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Morwel: an elf-like queen of awesome otherworldly beauty wearing a shimmering mantle of stars that wink out before touching the ground, holding a rapier of brilliant light with playful confidence. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: violet, silver, starlight white. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "arborea/lords/faerinaal.webp",
+      "status": "todo",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "圣贤页「费瑞纳尔」主立绘；阿伯里亚首页圣贤图鉴",
+      "brief": "极俊美的精灵样貌男子，午夜蓝长袍缀着银星和符文，带一点坏笑，手持光剑",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Faerinaal: a breathtakingly handsome elf-like man with a mischievous smile, wearing an elaborate midnight-blue robe adorned with silver stars and arcane symbols, holding a longsword of light. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: midnight blue, silver, pale gold. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "arborea/lords/gwynharwyf.webp",
+      "status": "todo",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "圣贤页「格温哈薇芙」主立绘；阿伯里亚首页圣贤图鉴",
+      "brief": "矮而敦实的精灵女战士，乱蓬蓬的银白长发，玉绿的眼睛，棕色皮肤，双手各一柄映着彩虹的弯刀，脚边卷着沙的旋风",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Gwynharwyf: a short stocky elf warrior woman with a wild silver-white mane, jade-green eyes and tanned skin, holding a pair of gleaming scimitars that reflect every color of the rainbow, a whirl of glittering sand at her feet. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: silver white, tan, jade green, sand gold. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "arborea/emblems/morwel.webp",
+      "status": "todo",
+      "kind": "emblem",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "圣贤页「莫薇尔」标记",
+      "brief": "一圈星；深紫蓝底，背后银白色的圆",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A single emblem centered on a plain deep violet-blue background (#221c44, not black) with a large silver-white circle behind it. Symmetrical, iconic, drawn like an enamel badge, lots of empty space. The emblem: a ring of seven small stars. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark.",
+      "notes": "标记 3 张要成套：同样的深紫蓝底、同样大小的银白色圆、同样的线条粗细。"
+    },
+    {
+      "key": "arborea/emblems/faerinaal.webp",
+      "status": "todo",
+      "kind": "emblem",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "圣贤页「费瑞纳尔」标记",
+      "brief": "银星和符文；深紫蓝底，背后银白色的圆",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A single emblem centered on a plain deep violet-blue background (#221c44, not black) with a large silver-white circle behind it. Symmetrical, iconic, drawn like an enamel badge, lots of empty space. The emblem: a single eight-pointed silver star surrounded by small arcane runes. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark.",
+      "notes": "标记 3 张要成套：同样的深紫蓝底、同样大小的银白色圆、同样的线条粗细。"
+    },
+    {
+      "key": "arborea/emblems/gwynharwyf.webp",
+      "status": "todo",
+      "kind": "emblem",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "圣贤页「格温哈薇芙」标记",
+      "brief": "一对交叉的弯刀；深紫蓝底，背后银白色的圆",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A single emblem centered on a plain deep violet-blue background (#221c44, not black) with a large silver-white circle behind it. Symmetrical, iconic, drawn like an enamel badge, lots of empty space. The emblem: two crossed scimitars. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark.",
+      "notes": "标记 3 张要成套：同样的深紫蓝底、同样大小的银白色圆、同样的线条粗细。"
+    },
+    {
+      "key": "bestiary/coure.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物库「库尔天使」画像；生物库列表",
+      "brief": "两尺高的小精灵，花花绿绿的衣裳，乱糟糟的亮发，一对长薄翼",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Coure: a two-foot slender sprite-like elf in bright mismatched clothes with unruly glistening hair and long gossamer wings, laughing. Plain background with one large circle behind the creature, Art Nouveau poster composition. Palette: pink, teal, violet. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/firre.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物库「菲尔天使」画像；生物库列表",
+      "brief": "红发的精灵，眼睛里有火苗，手持巨剑，身后一根火柱",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Firre: a red-haired elf with glowing eyes full of dancing flames, holding a greatsword, a pillar of fire behind. Plain background with one large circle behind the creature, Art Nouveau poster composition. Palette: flame orange, red, deep violet. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/shiradi.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物库「希拉迪天使」画像；生物库列表",
+      "brief": "十一尺高，古铜色皮肤和双翼，乱飞的黑发，手持带刺的大链子",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Shiradi: an eleven-foot statuesque muscular figure with gleaming bronze skin, twin bronze wings, wild black hair that moves on its own, holding a great spiked chain. Plain background with one large circle behind the creature, Art Nouveau poster composition. Palette: bronze, black, gold. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/tulani.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物库「图拉尼天使」画像；生物库列表",
+      "brief": "高挑的精灵贵族，金黄色的皮肤，紫色的眼睛，变色的长袍，手持光剑",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Tulani: a tall stately elven noble with pure yellow-gold skin and bright purple eyes in shimmering robes of shifting color, holding a sword of light. Plain background with one large circle behind the creature, Art Nouveau poster composition. Palette: gold, purple, iridescent white. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/bralani.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物库「勃拉尼天使」画像；生物库列表",
+      "brief": "银白头发的精灵战士，下半身化成一股旋风，手持弯刀",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Bralani: a silver-haired elf-like warrior holding a scimitar, the lower body dissolving into a whirlwind. Plain background with one large circle behind the creature, Art Nouveau poster composition. Palette: silver white, sand gold, violet. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/ghaele.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物库「迦勒天使」画像；生物库列表",
+      "brief": "披甲的精灵样貌骑士，眼睛发着光，手持巨剑",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Ghaele: a noble elf-like knight in elegant armor with softly glowing eyes holding a greatsword. Plain background with one large circle behind the creature, Art Nouveau poster composition. Palette: silver, pearl, violet. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
     }
   ]
 }

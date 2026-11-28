@@ -200,6 +200,7 @@ const abyssLayers = layersOf('abyss');
 const baatorLayers = layersOf('baator');
 const celestiaLayers = layersOf('celestia');
 const elysiumLayers = layersOf('elysium');
+const arboreaLayers = layersOf('arborea');
 
 /** 恶魔的数据卡（精简版）的各项数值 */
 const demonStat = z.object({
@@ -274,6 +275,7 @@ const abyssLords = lordsOf('abyss');
 const baatorLords = lordsOf('baator');
 const celestiaLords = lordsOf('celestia');
 const elysiumLords = lordsOf('elysium');
+const arboreaLords = lordsOf('arborea');
 
 /* ───────── 生物库 ───────── */
 
@@ -357,5 +359,6 @@ const abyss = hubOf('abyss');
 const baator = hubOf('baator');
 const celestia = hubOf('celestia');
 const elysium = hubOf('elysium');
+const arborea = hubOf('arborea');
 
-export const collections = { characters, chronicles, gazetteer, abyss, abyssLayers, abyssLords, baator, baatorLayers, baatorLords, celestia, celestiaLayers, celestiaLords, elysium, elysiumLayers, elysiumLords, creatures };
+export const collections = { characters, chronicles, gazetteer, abyss, abyssLayers, abyssLords, baator, baatorLayers, baatorLords, celestia, celestiaLayers, celestiaLords, elysium, elysiumLayers, elysiumLords, arborea, arboreaLayers, arboreaLords, creatures };
