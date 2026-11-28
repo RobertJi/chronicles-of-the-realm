@@ -1,4 +1,5 @@
 ---
+import { crText } from '../../lib/cr';
 import { render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import Plate from '../../components/abyss/Plate.astro';
@@ -52,7 +53,7 @@ const sourceText = books.length ? books.join('、') : (d.source ?? '—');
           </div>
           <div>
             <dt>挑战等级</dt>
-            <dd><span class="latin">{d.cr ?? '—'}</span></dd>
+            <dd><span class="latin">{crText(d.cr)}</span></dd>
           </div>
           <div>
             <dt>出处</dt>

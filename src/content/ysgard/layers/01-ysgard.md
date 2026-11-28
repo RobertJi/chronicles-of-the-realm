@@ -5,7 +5,7 @@ slug: ysgard
 name: 约瑟园
 en: "Ysgard"
 alias: "和位面同名"
-rulers: []
+rulers: ["kord", "olidammara"]
 rulerText: "寇德和奥利达玛拉的神国在这一层"
 traits: ["浮岳", "战场"]
 tagline: "三层里最出名、来的人最多的一层。大厅，冒烟的战场，往下通到冷海的山坡。"

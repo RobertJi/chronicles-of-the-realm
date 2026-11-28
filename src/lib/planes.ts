@@ -49,18 +49,18 @@ export const PLANES: Record<Plane['id'], Plane> = {
   },
   ysgard: {
     id: 'ysgard', base: '/ysgard', name: '约瑟园', theme: 'ysgard', heroPalette: ['#1f3a44', '#5fb8c8'], heroMotif: 'clouds',
-    lordWord: '领主', symbolWord: '徽记', toPrev: '往上', toNext: '往下', noCr: '—', noCard: '手头的资料没有数值。',
+    lordWord: '神祇', symbolWord: '圣徽', toPrev: '往上', toNext: '往下', noCr: '神祇，没有挑战等级', noCard: '手头的资料没有这位神的数值。',
   },
   arcadia: {
     id: 'arcadia', base: '/arcadia', name: '世外桃源', theme: 'arcadia', heroPalette: ['#3a2a1f', '#d9a070'], heroMotif: 'clouds',
-    lordWord: '领主', symbolWord: '徽记', toPrev: '往上', toNext: '往下', noCr: '—', noCard: '手头的资料没有数值。',
+    lordWord: '神祇', symbolWord: '圣徽', toPrev: '往上', toNext: '往下', noCr: '神祇，没有挑战等级', noCard: '手头的资料没有这位神的数值。',
   },
   bytopia: {
     id: 'bytopia', base: '/bytopia', name: '双生天堂', theme: 'bytopia', heroPalette: ['#3a3418', '#ecd06a'], heroMotif: 'clouds',
-    lordWord: '领主', symbolWord: '徽记', toPrev: '去对面', toNext: '去对面', noCr: '—', noCard: '手头的资料没有数值。',
+    lordWord: '神祇', symbolWord: '圣徽', toPrev: '去对面', toNext: '去对面', noCr: '神祇，没有挑战等级', noCard: '手头的资料没有这位神的数值。',
   },
   beastlands: {
     id: 'beastlands', base: '/beastlands', name: '兽野', theme: 'beastlands', heroPalette: ['#1f3a24', '#6fc08a'], heroMotif: 'clouds',
-    lordWord: '领主', symbolWord: '徽记', toPrev: '往亮处', toNext: '往暗处', noCr: '—', noCard: '手头的资料没有数值。',
+    lordWord: '神祇', symbolWord: '圣徽', toPrev: '往亮处', toNext: '往暗处', noCr: '神祇，没有挑战等级', noCard: '手头的资料没有这位神的数值。',
   },
 };

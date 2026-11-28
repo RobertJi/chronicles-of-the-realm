@@ -5740,6 +5740,361 @@
         "abyss/hero.webp"
       ],
       "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. A dense forest at night with a few silver shafts of moonlight reaching the forest floor, faint eyes in the dark, a silver moon and drifting stars in a gap of sky. Palette: night blue, silver, black green. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "ysgard/lords/kord.webp",
+      "status": "todo",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "神祇页「寇德」主图；首页神祇图鉴",
+      "brief": "肌肉极其发达的男人，红色长发和胡子，白色龙皮护手，蓝靴子，红皮格斗腰带，拄一柄巨剑",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A hugely muscular man with long red hair and beard, white dragonhide gauntlets, blue boots and a red leather fighting girdle, resting a greatsword on his shoulder, laughing. Three-quarter figure, plain dark background with a soft halo. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "ysgard/emblems/kord.webp",
+      "status": "todo",
+      "kind": "emblem",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "神祇页「寇德」圣徽",
+      "brief": "长矛和钉头锤排成的一颗星",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A star formed of crossed spears and maces. Single emblem centered on a plain dark field, like an engraved medallion. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "ysgard/lords/olidammara.webp",
+      "status": "todo",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "神祇页「奥利达玛拉」主图；首页神祇图鉴",
+      "brief": "棕发、橄榄色皮肤、眼睛带笑的浪荡男子，抱着一把琴，腰间一柄细剑，手边一张大笑的面具",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A rakish brown-haired man with olive skin and merry eyes, playing a lute, a rapier at his hip and a laughing mask hanging from his belt. Three-quarter figure, plain dark background with a soft halo. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "ysgard/emblems/olidammara.webp",
+      "status": "todo",
+      "kind": "emblem",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "神祇页「奥利达玛拉」圣徽",
+      "brief": "一张大笑的面具",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A laughing mask. Single emblem centered on a plain dark field, like an engraved medallion. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "arcadia/lords/st-cuthbert.webp",
+      "status": "todo",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "神祇页「圣库伯斯特」主图；首页神祇图鉴",
+      "brief": "白发、八字胡、穿板甲披红斗篷的男人，握一柄铜木的钉头锤，神情严厉",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A stern white-haired, mustached man in plate armor and a red cloak, gripping a heavy bronzewood mace. Three-quarter figure, plain dark background with a soft halo. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "arcadia/emblems/st-cuthbert.webp",
+      "status": "todo",
+      "kind": "emblem",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "神祇页「圣库伯斯特」圣徽",
+      "brief": "镶红宝石的星芒",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A starburst studded with rubies. Single emblem centered on a plain dark field, like an engraved medallion. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bytopia/lords/garl-glittergold.webp",
+      "status": "todo",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "神祇页「加尔·闪金」主图；首页神祇图鉴",
+      "brief": "金色皮肤的侏儒，眼睛是两颗宝石，长后摆的丝绸上衣，满身金首饰，一手按在胸口笑着，身边一柄战斧",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A handsome golden-skinned gnome with gemstones for eyes, in a long-tailed silk jacket and striped hose, covered in gold jewelry, hand on chest, smiling, a battleaxe beside him. Three-quarter figure, plain dark background with a soft halo. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bytopia/emblems/garl-glittergold.webp",
+      "status": "todo",
+      "kind": "emblem",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "神祇页「加尔·闪金」圣徽",
+      "brief": "一块金子",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A nugget of gold. Single emblem centered on a plain dark field, like an engraved medallion. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "beastlands/lords/ehlonna.webp",
+      "status": "todo",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "神祇页「艾罗娜」主图；首页神祇图鉴",
+      "brief": "金发的精灵女子，淡绿色的衣裙，发间缠着藤叶，持一张淡白色的长弓，身边一头独角兽",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A golden-haired elven woman in a pale green dress with leaves and vines in her hair, holding a pale white longbow, a unicorn beside her. Three-quarter figure, plain dark background with a soft halo. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "beastlands/emblems/ehlonna.webp",
+      "status": "todo",
+      "kind": "emblem",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "神祇页「艾罗娜」圣徽",
+      "brief": "人立的独角兽",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A rearing unicorn. Single emblem centered on a plain dark field, like an engraved medallion. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/formian-worker.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物页「弗米蚁工蚁」",
+      "brief": "斗牛犬大小的蚁形生灵，头胸竖着，粗笨的手，棕红色甲壳",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A bulldog-sized ant-centaur creature with a brownish-red carapace, upright head and thorax, humanlike shoulders and blunt-clawed hands, carrying a stone block. Full figure, plain background with one large pale circle. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/formian-warrior.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物页「弗米蚁兵蚁」",
+      "brief": "小马大小的蚁形战士，有力的颚、利爪，腹部一根刺",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A pony-sized ant-centaur warrior with a brownish-red carapace, powerful mandibles, sharp claws and a stinger on its abdomen. Full figure, plain background with one large pale circle. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/formian-taskmaster.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物页「弗米蚁监工」",
+      "brief": "没有嘴的蚁形生灵，身后跟着一个目光呆滞的人形奴隶",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A pony-sized ant-centaur with no mouth at all, sharp claws and a stinger; a blank-eyed humanoid thrall stands behind it. Full figure, plain background with one large pale circle. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/formian-myrmarch.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物页「弗米蚁将」",
+      "brief": "马一般大的蚁形统领，戴一顶讲究的青铜盔，手持标枪",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A horse-sized ant-centaur commander wearing an elaborate bronze helmet, humanlike hands holding a javelin, stinger raised. Full figure, plain background with one large pale circle. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/formian-queen.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物页「弗米蚁后」",
+      "brief": "巨大臃肿的蚁后卧在王室里，腿已萎缩，四周是卵",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A gigantic bloated ant queen resting in a geometric royal chamber, legs atrophied, rows of eggs around her. Full figure, plain background with one large pale circle. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/fire-giant.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物页「火巨人」",
+      "brief": "煤黑皮肤、火红头发的巨人，熏黑的钢半身甲，拄一柄巨剑",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A giant like a mammoth dwarf with coal-black skin and flaming red hair, in blackened steel half-plate, leaning on a huge greatsword, lava glow behind. Full figure, plain background with one large pale circle. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/centaur.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物页「半人马」",
+      "brief": "林间的半人马，张弓搭箭",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A centaur among trees with a drawn longbow, longsword at its side. Full figure, plain background with one large pale circle. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/lillend.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物页「翼蛇人」",
+      "brief": "上身是女子、下身是彩色长蛇、背生花纹鸟翼的生灵，抱着一把琴",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A being with a woman's upper body, the lower body of a multicolored serpent and huge patterned bird wings, holding a lyre. Full figure, plain background with one large pale circle. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/cervidal.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物页「鹿首天使」",
+      "brief": "披暗红短毛、头顶一对长弯角、长着蹄子的人形",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A slim muscular humanoid covered in short dark red fur, with long curved horns, hooves, and horn-plated hands, regal bearing. Full figure, plain background with one large pale circle. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/lupinal.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物页「狼首天使」",
+      "brief": "狼首人身、神情沉着的猎手，一身灰毛",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A wolf-headed humanoid with grey fur and backward-bending legs, poised and regal, in light leather armor. Full figure, plain background with one large pale circle. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
     }
   ]
 }

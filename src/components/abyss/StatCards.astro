@@ -1,4 +1,5 @@
 ---
+import { crText } from '../../lib/cr';
 /**
  * 一种生物或一位领主的全部数据卡。
  * 只有一个来源时就是一张卡；多个来源时排成一组，点来源切换。
@@ -39,7 +40,7 @@ const linkOf = (i: number) => (i === 0 || !freshLink ? link : freshLink());
             tabindex={i === 0 ? 0 : -1}
           >
             {s.source}
-            <small>{[s.edition, crOf(s) != null && `CR ${crOf(s)}`].filter(Boolean).join(' · ')}</small>
+            <small>{[s.edition, crOf(s) != null && `CR ${crText(crOf(s))}`].filter(Boolean).join(' · ')}</small>
           </button>
         ))}
       </div>

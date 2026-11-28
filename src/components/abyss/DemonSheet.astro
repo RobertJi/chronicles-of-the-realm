@@ -1,4 +1,5 @@
 ---
+import { crText } from '../../lib/cr';
 /** 一份恶魔数据卡：数值的精简版，版式与人物卡的数据卡一致。多个来源时由 StatCards 排成可切换的一组 */
 import type { CollectionEntry } from 'astro:content';
 
@@ -26,7 +27,7 @@ const mod = (a: number | null) => (a === null ? '—' : `${Math.floor((a - 10) /
 <section class="sheet" aria-label={`${name}数据卡，${st.source}${st.edition ?? ''}`}>
   <div class="sheet-head">
     <h2>数据卡</h2>
-    <p class="latin">Challenge Rating {cr ?? '—'}</p>
+    <p class="latin">Challenge Rating {crText(cr)}</p>
   </div>
   <p class="classline">{st.alignment ?? '混乱邪恶'} · {st.type}</p>
   <p class="sheet-src">数据出自{st.source}{st.edition && `（${st.edition}）`}</p>
@@ -48,12 +49,12 @@ const mod = (a: number | null) => (a === null ? '—' : `${Math.floor((a - 10) /
     <div><dt>生命</dt><dd><span class="latin">{st.hp}</span>（<span class="latin">{st.dice ?? st.hd}</span>{st.dice ? '' : ' HD'}）</dd></div>
     <div><dt>先攻</dt><dd><span class="latin">{st.init}</span></dd></div>
     <div><dt>速度</dt><dd>{st.speed}</dd></div>
-    <div><dt>基本攻击 / 擒抱</dt><dd><span class="latin">{st.bab}</span> / <span class="latin">{st.grapple}</span></dd></div>
+    {st.bab && <div><dt>基本攻击 / 擒抱</dt><dd><span class="latin">{st.bab}</span> / <span class="latin">{st.grapple ?? '—'}</span></dd></div>}
     <div><dt>占据 / 触及</dt><dd>{st.space}</dd></div>
     <div class="wide">
       <dt>防御等级</dt>
       <dd>
-        <span class="latin">{st.ac}</span>，接触 <span class="latin">{st.touch}</span>，措手不及 <span class="latin">{st.flat}</span>
+        <span class="latin">{st.ac}</span>{st.touch != null && <>，接触 <span class="latin">{st.touch}</span></>}{st.flat != null && <>，措手不及 <span class="latin">{st.flat}</span></>}
         <small>（{st.acNote}）</small>
       </dd>
     </div>

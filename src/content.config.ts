@@ -218,11 +218,11 @@ const demonStat = z.object({
   senses: z.string(),
   speed: z.string(),
   ac: z.number().int(),
-  touch: z.number().int(),
-  flat: z.number().int(),
+  touch: z.number().int().optional(), // 3 版的神祇数据没有这一项
+  flat: z.number().int().optional(), // 3 版的神祇数据没有这一项
   acNote: z.string(),
-  bab: z.string(),
-  grapple: z.string(),
+  bab: z.string().optional(), // 3 版的神祇数据没有这一项
+  grapple: z.string().optional(), // 3 版的神祇数据没有这一项
   space: z.string(),
   fort: z.string(),
   ref: z.string(),

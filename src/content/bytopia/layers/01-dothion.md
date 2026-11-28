@@ -5,7 +5,7 @@ slug: dothion
 name: 杜希诺
 en: "Dothion"
 alias: "田园"
-rulers: []
+rulers: ["garl-glittergold"]
 rulerText: "加尔·闪金和侏儒诸神"
 traits: ["驯服了的田园", "人多的一边"]
 tagline: "人多的那一层，侏儒的家。庄园的田，驯熟的林子，路边的小作坊。"

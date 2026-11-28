@@ -5,7 +5,7 @@ slug: krigala
 name: 克里伽拉
 en: "Krigala"
 alias: "永远的下午"
-rulers: []
+rulers: ["ehlonna"]
 rulerText: "艾罗娜和斯凯里特的神国在这一层"
 traits: ["永远是下午", "欧申纳斯河穿过"]
 tagline: "永远是下午。欧申纳斯河把这一层劈成两半，两岸的树枝在河上搭成拱。"
