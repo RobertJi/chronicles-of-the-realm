@@ -6578,6 +6578,276 @@
         "aurelia/portrait.webp"
       ],
       "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A xag-ya: a floating sphere of radiant energy trailing tendrils of white lightning. Plain background with one large pale circle. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/djinni.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物页「气巨灵」",
+      "brief": "裹头巾的气巨灵，下半身是旋风",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A turbaned djinni whose lower body is a whirlwind. Full figure, plain background with one large pale circle. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/efreeti.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物页「火巨灵」",
+      "brief": "肤色如烧红黄铜、头上冒火的火巨灵",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. An efreeti with red-hot brass skin and flaming hair, in rich robes. Full figure, plain background with one large pale circle. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/janni.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物页「小巨灵」",
+      "brief": "披链甲、佩弯刀的沙漠游牧者模样的小巨灵",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A janni like a desert nomad in chainmail with a scimitar and longbow. Full figure, plain background with one large pale circle. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/dao.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物页「土巨灵」",
+      "brief": "粗壮、满身宝石的土巨灵",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A burly dao genie hung with gems. Full figure, plain background with one large pale circle. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/marid.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物页「水巨灵」",
+      "brief": "披珍珠珊瑚的水巨灵，下半身是浪",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A proud marid adorned with pearls and coral, lower body a wave. Full figure, plain background with one large pale circle. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/air-elemental.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物页「气元素」",
+      "brief": "有两点亮光当眼睛的旋风",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. An air elemental: a whirling column of wind with two glowing eyes. Full figure, plain background with one large pale circle. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/earth-elemental.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物页「土元素」",
+      "brief": "像一座会走的小山的石头人形",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. An earth elemental like a walking hill of stone with clublike arms. Full figure, plain background with one large pale circle. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/fire-elemental.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物页「火元素」",
+      "brief": "有人形轮廓的火",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A fire elemental: a humanoid pillar of flame. Full figure, plain background with one large pale circle. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/water-elemental.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物页「水元素」",
+      "brief": "卷成人形的漩涡",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A water elemental: a humanoid whirlpool with pounding watery arms. Full figure, plain background with one large pale circle. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/invisible-stalker.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物页「隐形潜伏怪」",
+      "brief": "空气里一个只靠扭曲的轮廓看得出的高大人形",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. An invisible stalker suggested only by a tall humanoid distortion in the air. Full figure, plain background with one large pale circle. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/azer.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物页「火矮人」",
+      "brief": "黄铜色皮肤、须发是火的矮人，披鳞甲持战锤",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. An azer: a brass-skinned dwarf with flames for hair and beard, in scale mail with a warhammer. Full figure, plain background with one large pale circle. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/arrowhawk.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物页「箭鹰」",
+      "brief": "四翼、前后各有喙状头的蛇形飞禽，尾巴放电",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. An arrowhawk: a serpentine bird with four wings and a crackling electric tail. Full figure, plain background with one large pale circle. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/ravid.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物页「拉维德」",
+      "brief": "发白光的长蛇形生灵，一只爪",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A ravid: a glowing white serpentine creature with a single claw. Full figure, plain background with one large pale circle. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/xag-ya.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物页「泽格亚」",
+      "brief": "发暖光的球，垂着触须",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A xag-ya: a warm glowing translucent globe trailing tentacles, two eye-like spots. Full figure, plain background with one large pale circle. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bestiary/xeg-yi.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物页「泽格伊」",
+      "brief": "发冷光的暗球，垂着触须",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A xeg-yi: a cold dark translucent globe trailing tentacles, two eye-like spots. Full figure, plain background with one large pale circle. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
     }
   ]
 }
