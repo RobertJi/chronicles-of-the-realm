@@ -28,7 +28,7 @@ export interface Plane {
 export const PLANES: Record<Plane['id'], Plane> = {
   abyss: {
     id: 'abyss', base: '/abyss', name: '无底深渊', theme: '', heroPalette: ['#7a2630', '#c9682e'], heroMotif: 'pits',
-    lordWord: '领主', symbolWord: '邪徽', toPrev: '往上', toNext: '往下', noCr: '神祇', noCard: '她是神祇，不按恶魔领主的数值衡量。',
+    lordWord: '领主', symbolWord: '邪徽', toPrev: '往上', toNext: '往下', noCr: '没有挑战等级', noCard: '她是神祇，不按恶魔领主的数值衡量。',
   },
   baator: {
     id: 'baator', base: '/baator', name: '巴托九狱', theme: 'baator', heroPalette: ['#4a1f24', '#cf3f4f'], heroMotif: 'towers',
