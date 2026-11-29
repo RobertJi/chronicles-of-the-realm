@@ -1,0 +1,41 @@
+---
+/** 一部的目录：按组列出每一卷，像手抄本卷首的目次 */
+import type { CollectionEntry } from 'astro:content';
+import Sigil from './Sigil.astro';
+
+interface Props {
+  groups: { name: string; en: string; slugs: string[] }[];
+  entries: CollectionEntry<'gazetteer'>[];
+}
+const { groups, entries } = Astro.props;
+const bySlug = new Map(entries.map((e) => [e.data.slug, e.data]));
+const filled = groups
+  .map((g) => ({ ...g, items: g.slugs.flatMap((s) => (bySlug.has(s) ? [bySlug.get(s)!] : [])) }))
+  .filter((g) => g.items.length > 0);
+---
+
+<section class="gz-index" aria-label="目录">
+  {
+    filled.map((g) => (
+      <div class="gz-index-group">
+        <h2 class="gz-index-title">
+          {g.name}
+          <span class="latin">{g.en}</span>
+        </h2>
+        <ol>
+          {g.items.map((d) => (
+            <li style={`--p1:${d.palette[1]}`}>
+              <Sigil slug={d.slug} color={d.palette[1]} />
+              <div class="gz-index-text">
+                <h3>{d.href ? <a href={d.href}>{d.name}</a> : <span>{d.name}</span>}</h3>
+                <p class="gz-index-en latin">{d.en}</p>
+                <p class="gz-index-align">{d.href ? d.alignment : '待写'}</p>
+                <p class="gz-index-tag">{d.tagline}</p>
+              </div>
+            </li>
+          ))}
+        </ol>
+      </div>
+    ))
+  }
+</section>

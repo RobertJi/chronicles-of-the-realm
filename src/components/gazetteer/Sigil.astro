@@ -1,0 +1,34 @@
+---
+/**
+ * 目录里每一卷前面的小记号。
+ * 外层位面：一枚小罗盘，亮的那一格就是它在轮上的位置（外域亮中心）。
+ * 内层、过渡位面：炼金符号。
+ */
+import { WHEEL, HUB, GLYPH, alignColor, wheelDeg } from '../../lib/cosmos';
+import { annulus } from '../../lib/gz-geom';
+
+interface Props {
+  slug: string;
+  color?: string; // 炼金符号的颜色
+}
+const { slug, color } = Astro.props;
+const deg = wheelDeg(slug);
+const onWheel = deg !== undefined || slug === HUB;
+const cells = WHEEL.map((_, i) => ({ d: annulus(27, 44, i * 22.5 - 11.25 + 1.2, i * 22.5 + 11.25 - 1.2), on: i * 22.5 === deg }));
+---
+
+{
+  onWheel ? (
+    <svg class="gz-sigil" viewBox="-50 -50 100 100" aria-hidden="true">
+      {cells.map((c) => (
+        <path d={c.d} class={c.on ? 'is-on' : ''} style={c.on ? `fill:${alignColor(deg!)}` : undefined} />
+      ))}
+      <circle r="19" class={slug === HUB ? 'is-hub is-on' : 'is-hub'} />
+    </svg>
+  ) : (
+    <svg class="gz-sigil is-glyph" viewBox="-14 -14 28 28" aria-hidden="true" style={color ? `--glyph:${color}` : undefined}>
+      <circle r="13" class="gz-sigil-ring" />
+      <path d={GLYPH[slug] ?? GLYPH.astral} class="gz-sigil-mark" />
+    </svg>
+  )
+}

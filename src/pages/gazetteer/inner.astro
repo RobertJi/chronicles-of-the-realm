@@ -1,0 +1,24 @@
+---
+/** 地理志 · 内层位面：元素浑天仪 */
+import SectionShell from '../../components/gazetteer/SectionShell.astro';
+import SectionHead from '../../components/gazetteer/SectionHead.astro';
+import Instrument from '../../components/gazetteer/Instrument.astro';
+import Armillary from '../../components/gazetteer/Armillary.astro';
+import Panel from '../../components/gazetteer/Panel.astro';
+import PlaneIndex from '../../components/gazetteer/PlaneIndex.astro';
+import { getGazetteer } from '../../lib/content';
+import { SECTIONS, INNER_GROUPS } from '../../lib/cosmos';
+
+const S = SECTIONS.find((s) => s.id === 'inner')!;
+const entries = (await getGazetteer()).filter((e) => e.data.kind === S.kind);
+const initial = 'fire';
+---
+
+<SectionShell id="inner">
+  <Instrument name={S.instrument} hint={S.hint} initial={initial}>
+    <SectionHead slot="head" id="inner" count={entries.filter((e) => e.data.href).length} />
+    <Armillary slot="figure" entries={entries} initial={initial} />
+    {entries.map((e) => <Panel entry={e} show={e.data.slug === initial} />)}
+  </Instrument>
+  <PlaneIndex groups={INNER_GROUPS} entries={entries} />
+</SectionShell>

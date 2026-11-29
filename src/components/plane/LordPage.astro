@@ -6,12 +6,15 @@ import LordArch from '../../components/abyss/LordArch.astro';
 import StatCards from '../../components/abyss/StatCards.astro';
 import { emblemArt } from '../../lib/abyss-art';
 import { PLANES, type Plane } from '../../lib/planes';
+import { SECTIONS, sectionOfKind } from '../../lib/cosmos';
 import { createLinker } from '../../lib/lexicon.mjs';
 import '../../styles/abyss.css';
 
 
 const { plane, entry, prev, next, realms } = Astro.props;
 const P = PLANES[plane as Plane['id']];
+// 面包屑里的那一部：外层、内层或过渡位面
+const section = sectionOfKind(P.kind ?? '外层位面') ?? SECTIONS[0];
 const d = entry.data;
 const { Content } = await render(entry);
 // 正文里提到的生物和其他领主自动加链接，每个名字只链第一次
@@ -23,7 +26,7 @@ const body = entry.rendered?.html;
 <Base title={`${d.name} · ${P.name}`} description={d.tagline}>
   <article class:list={['abyss', P.theme]}>
     <div class="wrap">
-      <p class="crumb"><a href="/gazetteer/">地理志</a><span>/</span><a href={`${P.base}/`}>{P.name}</a><span>/</span><a href={`${P.base}/#lords`}>{P.lordWord}图鉴</a></p>
+      <p class="crumb"><a href="/gazetteer/">地理志</a><span>/</span><a href={section.href}>{section.name}</a><span>/</span><a href={`${P.base}/`}>{P.name}</a><span>/</span><a href={`${P.base}/#lords`}>{P.lordWord}图鉴</a></p>
     </div>
 
     <div class="wrap lord-hero">

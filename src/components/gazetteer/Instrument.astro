@@ -1,0 +1,112 @@
+---
+/**
+ * 一部的主图和说明牌。图里带 data-plane 的元素是可以指的位面，
+ * 说明牌带 data-panel，镜子里的图带 data-lens，指针带 data-needle。
+ */
+interface Props {
+  name: string; // 这张图叫什么
+  hint: string;
+  initial: string; // 默认显示哪一卷
+  wide?: boolean; // 图是横的（诸界总图）
+}
+const { name, hint, initial, wide = false } = Astro.props;
+---
+
+<section class:list={['gz-instrument', { 'is-wide': wide }]} data-instrument data-current={initial} aria-label={name}>
+  <div class="gz-ihead"><slot name="head" /></div>
+  <figure class="gz-figure">
+    <slot name="figure" />
+    <figcaption>
+      <span class="gz-figure-name">{name}</span>
+      <span class="gz-figure-hint">{hint}</span>
+    </figcaption>
+  </figure>
+  <div class="gz-panels" aria-live="polite">
+    <slot />
+  </div>
+</section>
+
+<script>
+  /* 指向图上的位面：换说明牌、换镜子里的图、转指针。
+     鼠标悬停就换；触屏上第一下只是选中，再点一下才进去。 */
+  for (const root of document.querySelectorAll<HTMLElement>('[data-instrument]')) {
+    const targets = [...root.querySelectorAll<SVGElement | HTMLElement>('[data-plane]')];
+    const panels = [...root.querySelectorAll<HTMLElement>('[data-panel]')];
+    const lenses = [...root.querySelectorAll<SVGGElement>('[data-lens]')];
+    const needle = root.querySelector<SVGGElement>('[data-needle]');
+    const latin = [...root.querySelectorAll<SVGTextElement>('[data-latin]')];
+    let current = root.dataset.current ?? '';
+    let pointer = 'mouse';
+    let turn = 0; // 指针累计转过的角度，好走最短的路
+
+    const degOf = (slug: string) => {
+      const t = targets.find((el) => el.dataset.plane === slug);
+      return t?.dataset.deg ? Number(t.dataset.deg) : undefined;
+    };
+
+    const point = (slug: string) => {
+      if (!needle) return;
+      const deg = degOf(slug);
+      if (deg === undefined) {
+        needle.classList.add('is-rest');
+        return;
+      }
+      needle.classList.remove('is-rest');
+      const from = ((turn % 360) + 360) % 360;
+      let delta = deg - from;
+      if (delta > 180) delta -= 360;
+      if (delta < -180) delta += 360;
+      turn += delta;
+      needle.style.setProperty('--turn', `${turn}deg`);
+    };
+
+    const activate = (slug: string) => {
+      if (!slug || slug === current) return;
+      current = slug;
+      root.dataset.current = slug;
+      for (const t of targets) t.classList.toggle('is-active', t.dataset.plane === slug);
+      for (const p of panels) p.hidden = p.dataset.panel !== slug;
+      for (const l of lenses) {
+        const on = l.dataset.lens === slug;
+        const img = l.querySelector<SVGImageElement>('image[data-src]');
+        if (on && img && !img.getAttribute('href')) img.setAttribute('href', img.dataset.src!);
+        l.classList.toggle('is-on', on);
+      }
+      for (const el of latin) el.classList.toggle('is-active', el.dataset.latin === slug);
+      point(slug);
+    };
+
+    // 初始状态
+    for (const t of targets) t.classList.toggle('is-active', t.dataset.plane === current);
+    for (const el of latin) el.classList.toggle('is-active', el.dataset.latin === current);
+    const startDeg = degOf(current);
+    if (startDeg !== undefined) turn = startDeg;
+    if (needle) {
+      needle.style.setProperty('--turn', `${turn}deg`);
+      needle.classList.toggle('is-rest', startDeg === undefined);
+    }
+
+    let pressing = false; // 按下到松开之间获得的焦点不算「指向」，交给 click 判断
+    root.addEventListener('pointerdown', (e) => {
+      pointer = e.pointerType;
+      pressing = true;
+    });
+    root.addEventListener('pointerup', () => setTimeout(() => (pressing = false), 0));
+    root.addEventListener('pointercancel', () => (pressing = false));
+    for (const t of targets) {
+      const slug = t.dataset.plane ?? '';
+      t.addEventListener('pointerenter', (e) => {
+        if (e.pointerType === 'mouse') activate(slug);
+      });
+      t.addEventListener('focus', () => {
+        if (!pressing) activate(slug);
+      });
+      t.addEventListener('click', (e) => {
+        if (pointer !== 'mouse' && slug !== current) {
+          e.preventDefault();
+          activate(slug);
+        }
+      });
+    }
+  }
+</script>

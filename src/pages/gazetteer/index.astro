@@ -1,75 +1,77 @@
 ---
 /**
- * 地理志：各个位面、地区的专题都从这里进。
- * 一个专题在 src/content/gazetteer/ 里有一个文件；写了 href 的是已经成卷的，没写的显示为「待写」。
+ * 地理志首页：一张诸界总图，下面是三部的目录。
+ * 一卷属于哪一部看 src/content/gazetteer/ 里的 kind；三部的定义在 src/lib/cosmos.ts。
  */
 import Base from '../../layouts/Base.astro';
-import Plate from '../../components/abyss/Plate.astro';
-import { scene, type Motif } from '../../lib/abyss-art';
+import CosmosMap from '../../components/gazetteer/CosmosMap.astro';
+import Emblem from '../../components/gazetteer/Emblem.astro';
 import { getGazetteer } from '../../lib/content';
-import '../../styles/abyss.css';
+import { SECTIONS, WHEEL, HUB, ARMILLARY } from '../../lib/cosmos';
+import '../../styles/gazetteer.css';
 
-const regions = await getGazetteer();
-const ready = regions.filter((r) => r.data.href);
-const planned = regions.filter((r) => !r.data.href);
-const lede = '位面和地方。一处一卷，写它的样子、它的历史、住在那里的东西。';
+const all = await getGazetteer();
+const lede = '位面和地方。一处一卷，写它的样子、它的历史、住在那里的东西。按大轮的宇宙观分成三部。';
+
+// 每部目录里各卷的顺序：外层按罗盘从守序善良起，内层从生到死，过渡位面按 order
+const ORDER: Record<string, string[]> = {
+  外层位面: [HUB, ...WHEEL.map((w) => w.slug).slice(14), ...WHEEL.map((w) => w.slug).slice(0, 14)],
+  内层位面: ARMILLARY.order,
+};
+const sections = SECTIONS.map((s) => {
+  const list = all.filter((e) => e.data.kind === s.kind).map((e) => e.data);
+  const order = ORDER[s.kind];
+  if (order) list.sort((a, b) => order.indexOf(a.slug) - order.indexOf(b.slug));
+  return { ...s, list, ready: list.filter((d) => d.href).length };
+});
+const others = all.filter((e) => !SECTIONS.some((s) => s.kind === e.data.kind)).map((e) => e.data);
 ---
 
 <Base title="地理志" description={lede}>
-  <div class="abyss gazetteer">
-    <header class="wrap gaz-head">
-      <p class="gaz-kicker latin">Gazetteer</p>
+  <div class="gz gz-home">
+    <header class="wrap gz-home-head">
       <h1>地理志</h1>
-      <p class="lede">{lede}</p>
+      <p class="gz-head-en latin">A Gazetteer of the Planes</p>
+      <p class="gz-lede">{lede}</p>
     </header>
 
-    <section class="wrap gaz-list" aria-label="已成卷">
+    <figure class="wrap gz-home-map">
+      <CosmosMap mode="overview" entries={all} />
+      <figcaption>诸界总图：点一部进去。</figcaption>
+    </figure>
+
+    <section class="wrap gz-parts" aria-label="三部">
       {
-        ready.map(({ data: d, rendered }) => (
-          <article class="gaz-card">
-            <a class="gaz-cover" href={d.href} tabindex="-1" aria-hidden="true">
-              <Plate
-                image={d.cover}
-                art={scene(d.slug, d.palette, d.motif as Motif, 800, 520)}
-                alt=""
-                shape="hero-img"
-                width={1600}
-                height={900}
-                caption={false}
-                loading="eager"
-              />
+        sections.map((s) => (
+          <article class="gz-part">
+            <a class="gz-part-head" href={s.href}>
+              <Emblem id={s.id} />
+              <span>
+                <h2>{s.name}</h2>
+                <span class="gz-part-en latin">{s.en}</span>
+              </span>
             </a>
-            <div class="gaz-text">
-              <p class="gaz-kind">{[d.kind, d.alignment].filter(Boolean).join(' · ')}</p>
-              <h2>
-                <a href={d.href}>{d.name}</a>
-              </h2>
-              <p class="hero-en latin">{d.en}</p>
-              <p class="gaz-tagline">{d.tagline}</p>
-              {rendered?.html && <div class="gaz-body" set:html={rendered.html} />}
-              {d.traits.length > 0 && <ul class="tags">{d.traits.map((t) => <li>{t}</li>)}</ul>}
-              <p class="gaz-go">
-                <a href={d.href}>翻开这一卷</a>
-              </p>
-            </div>
+            <p class="gz-part-lede">{s.lede}</p>
+            <p class="gz-part-count">
+              {s.instrument}，已成 {s.ready} 卷
+            </p>
+            <ul class="gz-part-list">
+              {s.list.map((d) => (
+                <li>{d.href ? <a href={d.href}>{d.name}</a> : <span class="is-planned">{d.name}</span>}</li>
+              ))}
+            </ul>
           </article>
         ))
       }
     </section>
 
     {
-      planned.length > 0 && (
-        <section class="wrap gaz-planned">
-          <h2 class="block-title">待写</h2>
-          <ul>
-            {planned.map(({ data: d }) => (
-              <li>
-                <Plate art={scene(d.slug, d.palette, d.motif as Motif, 800, 450)} shape="thumb" width={800} height={450} caption={false} />
-                <p class="gaz-kind">{[d.kind, d.alignment].filter(Boolean).join(' · ')}</p>
-                <h3>{d.name}</h3>
-                <p class="g-en latin">{d.en}</p>
-                <p class="gaz-tagline">{d.tagline}</p>
-              </li>
+      others.length > 0 && (
+        <section class="wrap gz-parts-more" aria-label="别处">
+          <h2>别处</h2>
+          <ul class="gz-part-list">
+            {others.map((d) => (
+              <li>{d.href ? <a href={d.href}>{d.name}</a> : <span class="is-planned">{d.name}</span>}</li>
             ))}
           </ul>
         </section>

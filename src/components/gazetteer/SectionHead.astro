@@ -1,0 +1,17 @@
+---
+/** 一部的标题，放在仪器旁边那一栏的顶上 */
+import { SECTIONS, type SectionId } from '../../lib/cosmos';
+
+interface Props {
+  id: SectionId;
+  count: number;
+}
+const { id, count } = Astro.props;
+const S = SECTIONS.find((s) => s.id === id)!;
+---
+
+<header class="gz-head">
+  <h1>{S.name}</h1>
+  <p class="gz-head-en latin">{S.en}</p>
+  <p class="gz-lede">{S.lede}已成 {count} 卷。</p>
+</header>

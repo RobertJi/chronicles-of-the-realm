@@ -1,0 +1,990 @@
+/* ============================================================
+   地理志 · 三部的图
+   沿用站点的青金石、金箔、牛皮纸色。每一部有一张「仪器」：
+   外层是诸界罗盘，内层是元素浑天仪，过渡位面是三重帷幕。
+   规则都收在 .gz 之下。
+   ============================================================ */
+
+.gz {
+  --gz-night: var(--lapis-night);
+  --gz-dim: rgba(236, 227, 204, 0.62);
+  padding-bottom: 2rem;
+}
+.gz p,
+.gz ol,
+.gz ul {
+  margin: 0;
+  padding: 0;
+}
+.gz ol,
+.gz ul {
+  list-style: none;
+}
+
+/* ---------- 页头 ---------- */
+
+.gz-crumb {
+  padding-top: clamp(1.6rem, 4vw, 2.6rem);
+  font-size: var(--step--1);
+  letter-spacing: 0.16em;
+  color: var(--vellum-dim);
+}
+.gz-crumb a {
+  text-decoration: none;
+}
+.gz-crumb span {
+  margin: 0 0.7em;
+  opacity: 0.5;
+}
+.gz-head h1 {
+  font-size: var(--step-4);
+  letter-spacing: 0.14em;
+  line-height: 1.1;
+}
+.gz-head-en {
+  font-style: italic;
+  font-size: var(--step-1);
+  color: var(--vellum-dim);
+  margin-top: 0.3rem;
+}
+.gz-lede {
+  margin-top: 1rem;
+  color: var(--gz-dim);
+  line-height: 1.8;
+}
+.gz-ihead {
+  grid-area: head;
+  padding-bottom: 1.8rem;
+  margin-bottom: 1.8rem;
+  border-bottom: 1px solid var(--gilt-soft);
+}
+
+/* ---------- 仪器与说明牌 ---------- */
+
+.gz-instrument {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(18rem, 0.65fr);
+  grid-template-rows: auto 1fr;
+  grid-template-areas:
+    'fig head'
+    'fig panels';
+  column-gap: clamp(2rem, 5vw, 4.5rem);
+  margin-top: 1.2rem;
+}
+.gz-instrument.is-wide {
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  grid-template-rows: auto auto;
+  grid-template-areas:
+    'fig fig'
+    'head panels';
+  row-gap: 3rem;
+}
+.gz-instrument.is-wide .gz-ihead {
+  border-bottom: 0;
+  margin: 0;
+}
+.gz-figure {
+  grid-area: fig;
+  margin: 0;
+}
+.gz-panels {
+  grid-area: panels;
+}
+.gz-figure svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+  margin-inline: auto;
+}
+.gz-figure .gz-wheel {
+  max-width: min(100%, calc(100vh - 10rem));
+}
+.gz-figure figcaption {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.3rem;
+  margin-top: 0.8rem;
+  text-align: center;
+}
+.gz-figure-name {
+  color: var(--gilt);
+  letter-spacing: 0.5em;
+  font-weight: 700;
+  padding-left: 0.5em;
+}
+.gz-figure-hint {
+  font-size: var(--step--1);
+  color: var(--vellum-dim);
+}
+
+.gz-panels {
+  position: relative;
+}
+.gz-panel {
+  --rule: var(--p1, var(--gilt));
+}
+.gz-panel[hidden] {
+  display: none;
+}
+.gz-panel-cover {
+  aspect-ratio: 16 / 9;
+  border: 1px solid var(--gilt-soft);
+  padding: 5px;
+  margin-bottom: 1.6rem;
+  background: var(--p0, var(--lapis));
+}
+.gz-panel-cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.gz-panel-align {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  color: var(--verdigris);
+  font-size: var(--step--1);
+  letter-spacing: 0.24em;
+}
+.gz-panel-align::before {
+  content: '';
+  width: 2.5rem;
+  height: 2px;
+  background: var(--rule);
+}
+.gz-panel-name {
+  font-size: var(--step-3);
+  letter-spacing: 0.08em;
+  margin-top: 0.9rem;
+}
+.gz-panel-name a {
+  text-decoration: none;
+}
+.gz-panel-en {
+  font-style: italic;
+  font-size: var(--step-1);
+  color: var(--vellum-dim);
+  margin-top: 0.3rem;
+}
+.gz-panel-tag {
+  font-size: var(--step-1);
+  line-height: 1.7;
+  margin-top: 1.3rem;
+}
+.gz-panel-body {
+  color: var(--gz-dim);
+  margin-top: 0.8rem;
+}
+.gz-panel-body p + p {
+  margin-top: 0.6rem;
+}
+.gz-panel-traits {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.2rem 1.1rem;
+  margin-top: 1.1rem;
+  font-size: var(--step--1);
+}
+.gz-panel-traits li {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+.gz-panel-traits li::before {
+  content: '';
+  width: 5px;
+  height: 5px;
+  transform: rotate(45deg);
+  border: 1px solid var(--gilt);
+}
+.gz-open {
+  display: inline-block;
+  margin-top: 1.8rem;
+  padding: 0.55rem 1.5rem 0.55rem 1.8rem;
+  border: 1px solid var(--gilt-soft);
+  color: var(--gilt);
+  letter-spacing: 0.3em;
+  text-decoration: none;
+}
+.gz-open:hover {
+  border-color: var(--gilt);
+  background: rgba(207, 169, 74, 0.08);
+}
+.gz-open.is-planned {
+  color: var(--vellum-dim);
+  border-style: dashed;
+}
+
+/* ---------- 诸界罗盘 ---------- */
+
+.gz-wheel text {
+  font-family: var(--serif);
+  text-anchor: middle;
+  dominant-baseline: central;
+}
+.gz-axis line {
+  stroke: var(--gilt);
+  stroke-width: 1.5;
+}
+.gz-axis text {
+  fill: var(--gilt);
+  font-size: 40px;
+  font-weight: 900;
+}
+.gz-axis text.is-two {
+  font-size: 30px;
+  letter-spacing: 0.1em;
+}
+.gz-edge {
+  fill: none;
+  stroke: var(--gilt-soft);
+  stroke-width: 1.5;
+}
+.gz-edge.is-thin {
+  stroke: var(--lapis-line);
+  stroke-width: 1;
+}
+.gz-ticks line {
+  stroke: var(--gilt-soft);
+  stroke-width: 1;
+}
+.gz-ticks line.is-major {
+  stroke: var(--gilt);
+  stroke-width: 1.5;
+}
+.gz-latin text {
+  font-family: var(--fell-sc);
+  font-size: 18px;
+  letter-spacing: 0.06em;
+  fill: var(--vellum-dim);
+  dominant-baseline: auto;
+  transition: fill 0.3s;
+}
+.gz-latin text.is-active {
+  fill: var(--gilt);
+}
+
+.gz-sector {
+  cursor: pointer;
+  outline: none;
+}
+.gz-sector-body {
+  transform-origin: 0 0;
+  transition: transform 0.4s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+.gz-sector-fill {
+  fill: var(--p0);
+  stroke: rgba(207, 169, 74, 0.3);
+  stroke-width: 1.2;
+}
+.gz-sector-glow {
+  fill: var(--p1);
+  opacity: 0;
+  transition: opacity 0.4s;
+}
+.gz-sector-rim {
+  fill: var(--p1);
+  opacity: 0.9;
+}
+.gz-sector-name {
+  fill: var(--vellum);
+  font-size: 26px;
+  font-weight: 900;
+}
+.gz-sector.is-active .gz-sector-body {
+  transform: translate(var(--dx), var(--dy));
+}
+.gz-sector.is-active .gz-sector-glow {
+  opacity: 0.28;
+}
+.gz-sector.is-active .gz-sector-fill,
+.gz-sector:focus-visible .gz-sector-fill {
+  stroke: var(--gilt);
+  stroke-width: 2;
+}
+.gz-sector:focus-visible .gz-sector-glow {
+  opacity: 0.28;
+}
+.gz-sector-empty {
+  fill: none;
+  stroke: var(--lapis-line);
+  stroke-dasharray: 4 6;
+}
+
+.gz-align text {
+  fill: var(--lapis-night);
+  font-size: 17px;
+  font-weight: 900;
+  letter-spacing: 0.05em;
+}
+.gz-needle {
+  transform-origin: 0 0;
+  transform: rotate(var(--turn, 0deg));
+  transition:
+    transform 0.8s cubic-bezier(0.34, 1.3, 0.5, 1),
+    opacity 0.3s;
+}
+.gz-needle path,
+.gz-needle circle {
+  fill: var(--gilt);
+  stroke: var(--lapis-night);
+  stroke-width: 1.5;
+  paint-order: stroke;
+}
+.gz-needle.is-rest {
+  opacity: 0;
+}
+
+.gz-lens {
+  cursor: pointer;
+  outline: none;
+}
+.gz-lens [data-lens] {
+  opacity: 0;
+  transition: opacity 0.6s;
+}
+.gz-lens [data-lens].is-on {
+  opacity: 1;
+}
+.gz-lens-ring {
+  fill: none;
+  stroke: var(--gilt);
+  stroke-width: 2;
+}
+.gz-lens-ring.is-thin {
+  stroke: var(--gilt-soft);
+  stroke-width: 1;
+}
+.gz-lens.is-active .gz-lens-ring.is-thin,
+.gz-lens:focus-visible .gz-lens-ring.is-thin {
+  stroke: var(--gilt);
+  stroke-width: 2;
+}
+
+/* ---------- 元素浑天仪 ---------- */
+
+.gz-figure .gz-armillary {
+  max-width: min(100%, calc(100vh - 10rem));
+}
+.gz-armillary text {
+  font-family: var(--serif);
+  text-anchor: middle;
+  dominant-baseline: central;
+}
+.arm-edge {
+  fill: none;
+  stroke: var(--gilt-soft);
+  stroke-width: 1.5;
+}
+.arm-ticks line {
+  stroke: var(--gilt-soft);
+}
+.arm-ticks line.is-long {
+  stroke: var(--gilt);
+  stroke-width: 1.5;
+}
+.arm-axis {
+  stroke: var(--gilt);
+  stroke-width: 1.2;
+  opacity: 0.6;
+}
+.arm-back path {
+  fill: none;
+  stroke: var(--gilt-soft);
+  stroke-width: 1.5;
+  stroke-dasharray: 3 7;
+}
+.arm-front path {
+  fill: none;
+  stroke: var(--gilt);
+  stroke-width: 2.5;
+}
+.arm-back path.is-thin {
+  stroke-width: 1;
+}
+.arm-front path.is-thin {
+  stroke-width: 1.2;
+  opacity: 0.55;
+}
+.arm-rays line {
+  stroke: #fff0b0;
+  stroke-width: 2;
+  stroke-linecap: round;
+  opacity: 0.8;
+}
+.arm-corona {
+  fill: none;
+  stroke: #8a7ab0;
+  stroke-width: 2;
+  opacity: 0.7;
+}
+.arm-corona.is-thin {
+  stroke-width: 1;
+  opacity: 0.35;
+}
+.arm-minor circle {
+  fill: var(--lapis-night);
+  stroke: var(--vellum-dim);
+  stroke-width: 1.2;
+}
+.arm-minor text {
+  fill: var(--vellum-dim);
+  font-size: 20px;
+  letter-spacing: 0.1em;
+}
+.arm-minor .is-back {
+  opacity: 0.55;
+}
+.arm-orb {
+  cursor: pointer;
+  outline: none;
+}
+.arm-orb-body {
+  transition: transform 0.4s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+.arm-orb-halo {
+  fill: none;
+  stroke: var(--p1);
+  stroke-width: 2;
+  opacity: 0;
+  transition: opacity 0.4s;
+}
+.arm-orb-glyph {
+  fill: none;
+  stroke: var(--vellum);
+  stroke-width: 0.45;
+  stroke-linejoin: round;
+  opacity: 0.85;
+}
+.arm-orb-ring {
+  fill: none;
+  stroke: var(--gilt);
+  stroke-width: 2;
+}
+.arm-orb-badge circle {
+  fill: var(--lapis-night);
+  stroke: var(--gilt);
+  stroke-width: 1.5;
+}
+.arm-orb-badge text {
+  fill: var(--gilt);
+  font-size: 22px;
+  font-weight: 900;
+}
+.arm-orb.is-active .arm-orb-body,
+.arm-orb:focus-visible .arm-orb-body {
+  transform: scale(1.12);
+}
+.arm-orb.is-active .arm-orb-halo,
+.arm-orb:focus-visible .arm-orb-halo {
+  opacity: 1;
+}
+.arm-orb.is-active .arm-orb-badge circle {
+  fill: var(--gilt);
+}
+.arm-orb.is-active .arm-orb-badge text {
+  fill: var(--lapis-night);
+}
+.gz-panel-cover {
+  position: relative;
+  overflow: hidden;
+}
+.gz-panel-cover > svg,
+.gz-panel-cover > img {
+  position: absolute;
+  inset: 5px;
+  width: calc(100% - 10px);
+  height: calc(100% - 10px);
+  object-fit: cover;
+}
+
+/* ---------- 诸界总图 ---------- */
+
+.gz-cosmos text {
+  font-family: var(--serif);
+  text-anchor: middle;
+  dominant-baseline: central;
+}
+.cm-horizon {
+  stroke: var(--gilt-soft);
+  stroke-width: 1.5;
+}
+.cm-border-ether {
+  fill: none;
+  stroke: #a8d0c8;
+  stroke-width: 1.2;
+  stroke-dasharray: 2 6;
+  opacity: 0.6;
+}
+.cm-ethereal path {
+  fill: none;
+  stroke: #a8d0c8;
+  stroke-width: 2;
+  stroke-linecap: round;
+}
+.cm-astral circle {
+  fill: #e6e8f2;
+}
+.cm-astral path {
+  fill: none;
+  stroke: #c8ccdc;
+  stroke-width: 1.2;
+  opacity: 0.7;
+}
+.cm-shadow line {
+  stroke: #b4b4c4;
+  stroke-width: 1.4;
+}
+.cm-shadow-rim {
+  fill: none;
+  stroke: #9a9aa8;
+  stroke-width: 1.2;
+  stroke-dasharray: 3 5;
+  opacity: 0.7;
+}
+.cm-prime ellipse {
+  fill: none;
+  stroke: var(--gilt);
+  stroke-width: 1;
+  opacity: 0.55;
+}
+.cm-prime-ring {
+  fill: none;
+  stroke: var(--gilt);
+  stroke-width: 2;
+}
+.cm-prime-label {
+  fill: var(--vellum-dim);
+  font-size: 22px;
+  letter-spacing: 0.3em;
+}
+.cm-hit {
+  fill: transparent;
+}
+.cm-line {
+  fill: none;
+  stroke: var(--gilt);
+  stroke-width: 2;
+}
+.cm-line.is-thin {
+  stroke: var(--gilt-soft);
+  stroke-width: 1.2;
+}
+.cm-sun {
+  fill: #fff0b0;
+}
+.cm-void {
+  fill: #0c0c14;
+  stroke: #8a7ab0;
+  stroke-width: 2;
+}
+.cm-dot {
+  stroke: var(--lapis-night);
+  stroke-width: 2;
+}
+.cm-cell {
+  opacity: 0.62;
+  transition: opacity 0.3s;
+}
+.cm-label {
+  fill: var(--vellum);
+  font-size: 34px;
+  font-weight: 900;
+  letter-spacing: 0.2em;
+}
+.cm-sub {
+  fill: var(--gilt);
+  font-size: 22px;
+  letter-spacing: 0.1em;
+}
+.cm-veil-label {
+  fill: var(--vellum);
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: 0.24em;
+  transition: fill 0.3s;
+}
+.cm-cluster,
+.cm-veil {
+  cursor: pointer;
+  outline: none;
+}
+.cm-cluster:hover .cm-label,
+.cm-cluster:focus-visible .cm-label {
+  fill: var(--gilt);
+}
+.cm-outer:hover .cm-cell,
+.cm-outer:focus-visible .cm-cell {
+  opacity: 1;
+}
+.cm-cluster:focus-visible .cm-hit,
+.cm-veil:focus-visible .cm-hit {
+  stroke: var(--gilt-soft);
+  stroke-dasharray: 4 6;
+}
+.cm-veil.is-active .cm-veil-label {
+  fill: var(--p1);
+}
+.gz-cosmos.is-transitive .cm-cluster .cm-label {
+  font-size: 28px;
+}
+/* 过渡位面页：指着哪一层帷幕，别的两层就淡下去 */
+.gz-cosmos.is-transitive .cm-veils > g {
+  transition: opacity 0.4s;
+}
+[data-current='ethereal'] .gz-cosmos .cm-astral,
+[data-current='ethereal'] .gz-cosmos .cm-shadow,
+[data-current='astral'] .gz-cosmos .cm-ethereal,
+[data-current='astral'] .gz-cosmos .cm-shadow,
+[data-current='shadow'] .gz-cosmos .cm-ethereal,
+[data-current='shadow'] .gz-cosmos .cm-astral {
+  opacity: 0.25;
+}
+.gz-figure .gz-cosmos {
+  max-height: calc(100vh - 12rem);
+}
+
+/* ---------- 目录 ---------- */
+
+.gz-index {
+  margin-top: clamp(4rem, 9vw, 7rem);
+  display: grid;
+  gap: 3.5rem;
+}
+.gz-index-group {
+  display: grid;
+  grid-template-columns: 11rem minmax(0, 1fr);
+  gap: 2rem;
+  border-top: 1px solid var(--gilt-soft);
+  padding-top: 1.4rem;
+}
+.gz-index-title {
+  font-size: var(--step-2);
+  letter-spacing: 0.12em;
+  display: flex;
+  flex-direction: column;
+}
+.gz-index-title .latin {
+  font-style: italic;
+  font-weight: 400;
+  font-size: var(--step-0);
+  color: var(--vellum-dim);
+  margin-top: 0.2rem;
+}
+.gz-index ol {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.8rem 2.5rem;
+}
+.gz-index li {
+  display: grid;
+  grid-template-columns: 3.4rem minmax(0, 1fr);
+  gap: 1.1rem;
+  align-items: start;
+}
+.gz-index h3 {
+  font-size: var(--step-1);
+  letter-spacing: 0.08em;
+}
+.gz-index h3 a {
+  text-decoration: none;
+}
+.gz-index-en {
+  font-style: italic;
+  color: var(--vellum-dim);
+  font-size: var(--step--1);
+}
+.gz-index-align {
+  color: var(--verdigris);
+  font-size: var(--step--1);
+  letter-spacing: 0.16em;
+  margin-top: 0.35rem;
+}
+.gz-index-tag {
+  color: var(--gz-dim);
+  font-size: var(--step--1);
+  line-height: 1.75;
+  margin-top: 0.3rem;
+}
+
+.gz-sigil {
+  width: 3.4rem;
+  height: 3.4rem;
+  margin-top: 0.15rem;
+}
+.gz-sigil path {
+  fill: var(--lapis-line);
+}
+.gz-sigil .is-hub {
+  fill: none;
+  stroke: var(--lapis-line);
+  stroke-width: 2;
+}
+.gz-sigil .is-hub.is-on {
+  fill: var(--gilt);
+  stroke: var(--gilt);
+}
+.gz-sigil.is-glyph .gz-sigil-ring {
+  fill: none;
+  stroke: var(--gilt-soft);
+  stroke-width: 0.8;
+}
+.gz-sigil.is-glyph .gz-sigil-mark {
+  fill: none;
+  stroke: var(--glyph, var(--gilt));
+  stroke-width: 1.3;
+  stroke-linejoin: round;
+}
+
+/* ---------- 另外两部 ---------- */
+
+.gz-others {
+  margin-top: clamp(4rem, 9vw, 6.5rem);
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  border-top: 1px solid var(--gilt-soft);
+  border-bottom: 1px solid var(--gilt-soft);
+}
+.gz-others a {
+  display: flex;
+  align-items: center;
+  gap: 1.3rem;
+  padding: 1.6rem 0;
+  text-decoration: none;
+}
+.gz-others a + a {
+  border-left: 1px solid var(--gilt-soft);
+  padding-left: 2rem;
+}
+.gz-others-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.4;
+}
+.gz-others-name {
+  font-weight: 900;
+  font-size: var(--step-1);
+  letter-spacing: 0.12em;
+}
+.gz-others-en {
+  font-style: italic;
+  color: var(--vellum-dim);
+  font-size: var(--step--1);
+}
+.gz-emblem {
+  width: 3.4rem;
+  height: 3.4rem;
+  flex: none;
+}
+.gz-emblem .e-fill {
+  fill: var(--gilt-soft);
+}
+.gz-emblem .e-line {
+  fill: none;
+  stroke: var(--gilt);
+  stroke-width: 2;
+}
+.gz-emblem .e-line.is-thin {
+  stroke-width: 1.2;
+  opacity: 0.7;
+}
+.gz-emblem .e-sun {
+  fill: var(--gilt);
+}
+.gz-emblem .e-void {
+  fill: #0c0c14;
+  stroke: var(--gilt);
+  stroke-width: 1.5;
+}
+a:hover .gz-emblem .e-fill {
+  fill: var(--gilt);
+}
+
+/* ---------- 地理志首页 ---------- */
+
+.gz-home-head {
+  padding: clamp(2.5rem, 6vw, 4rem) 0 0;
+  text-align: center;
+}
+.gz-home-head h1 {
+  font-size: var(--step-5);
+  letter-spacing: 0.3em;
+  padding-left: 0.3em;
+  line-height: 1.1;
+}
+.gz-home-head .gz-head-en {
+  font-size: var(--step-1);
+}
+.gz-home-head .gz-lede {
+  max-width: 28em;
+  margin: 1rem auto 0;
+}
+.gz-home-map {
+  margin-top: clamp(1rem, 3vw, 2rem);
+  margin-bottom: 0;
+}
+.gz-home-map svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.gz-home-map figcaption {
+  text-align: center;
+  font-size: var(--step--1);
+  color: var(--vellum-dim);
+  margin-top: 0.4rem;
+}
+.gz-parts {
+  margin-top: clamp(3.5rem, 8vw, 6rem);
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border-top: 1px solid var(--gilt-soft);
+}
+.gz-part {
+  padding: 2rem clamp(1.2rem, 2.5vw, 2.2rem) 0;
+}
+.gz-part:first-child {
+  padding-left: 0;
+}
+.gz-part:last-child {
+  padding-right: 0;
+}
+.gz-part + .gz-part {
+  border-left: 1px solid var(--gilt-soft);
+}
+.gz-part-head {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  text-decoration: none;
+}
+.gz-part-head h2 {
+  font-size: var(--step-2);
+  letter-spacing: 0.14em;
+}
+.gz-part-en {
+  display: block;
+  font-style: italic;
+  color: var(--vellum-dim);
+  font-size: var(--step--1);
+}
+.gz-part-lede {
+  margin-top: 1.2rem;
+  color: var(--gz-dim);
+  line-height: 1.8;
+}
+.gz-part-count {
+  margin-top: 1rem;
+  color: var(--gilt);
+  font-size: var(--step--1);
+  letter-spacing: 0.16em;
+}
+.gz-part-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem 1.3rem;
+  margin-top: 0.9rem;
+}
+.gz-part-list a {
+  text-decoration: none;
+}
+.gz-part-list .is-planned {
+  color: var(--vellum-dim);
+}
+.gz-parts-more {
+  margin-top: 3rem;
+  border-top: 1px solid var(--gilt-soft);
+  padding-top: 1.6rem;
+}
+.gz-parts-more h2 {
+  font-size: var(--step-1);
+  letter-spacing: 0.14em;
+}
+
+/* ---------- 窄屏 ---------- */
+
+@media (max-width: 960px) {
+  .gz-instrument,
+  .gz-instrument.is-wide {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    grid-template-areas: 'head' 'fig' 'panels';
+  }
+  .gz-ihead {
+    border-bottom: 0;
+    margin-bottom: 0.5rem;
+  }
+  .gz-panels {
+    margin-top: 2rem;
+  }
+  .gz-figure {
+    max-width: 40rem;
+    margin-inline: auto;
+    width: 100%;
+  }
+  .gz-index-group {
+    grid-template-columns: 1fr;
+    gap: 1.2rem;
+  }
+}
+@media (max-width: 860px) {
+  .gz-parts {
+    grid-template-columns: 1fr;
+  }
+  .gz-part,
+  .gz-part:first-child,
+  .gz-part:last-child {
+    padding: 1.8rem 0;
+  }
+  .gz-part + .gz-part {
+    border-left: 0;
+    border-top: 1px solid var(--gilt-soft);
+  }
+}
+@media (max-width: 640px) {
+  /* 总图在手机上缩得很小，字放大一些 */
+  .gz-cosmos .cm-label {
+    font-size: 50px;
+  }
+  .gz-cosmos.is-transitive .cm-cluster .cm-label {
+    font-size: 44px;
+  }
+  .gz-cosmos .cm-sub {
+    font-size: 32px;
+  }
+  .gz-cosmos .cm-veil-label {
+    font-size: 42px;
+  }
+  .gz-cosmos .cm-prime-label {
+    font-size: 30px;
+  }
+  .gz-figure {
+    margin-inline: calc(-0.5 * var(--gutter));
+    width: calc(100% + var(--gutter));
+  }
+  .gz-index ol {
+    grid-template-columns: 1fr;
+  }
+  .gz-others {
+    grid-template-columns: 1fr;
+  }
+  .gz-others a + a {
+    border-left: 0;
+    border-top: 1px solid var(--gilt-soft);
+    padding-left: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gz-sector-body,
+  .gz-sector-glow,
+  .gz-needle,
+  .gz-cosmos.is-transitive .cm-veils > g,
+  .arm-orb-body,
+  .arm-orb-halo,
+  .gz-lens [data-lens] {
+    transition: none;
+  }
+}

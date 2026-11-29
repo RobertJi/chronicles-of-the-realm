@@ -1,0 +1,52 @@
+---
+/** 三部各自的徽记：罗盘、浑天仪、帷幕。用在首页的三部和页尾的「另外两部」 */
+import type { SectionId } from '../../lib/cosmos';
+import { WHEEL } from '../../lib/cosmos';
+import { annulus } from '../../lib/gz-geom';
+
+interface Props {
+  id: SectionId;
+}
+const { id } = Astro.props;
+const cells = WHEEL.map((_, i) => annulus(26, 42, i * 22.5 - 10, i * 22.5 + 10));
+---
+
+<svg class="gz-emblem" viewBox="-50 -50 100 100" aria-hidden="true">
+  {
+    id === 'outer' && (
+      <>
+        {cells.map((d) => (
+          <path d={d} class="e-fill" />
+        ))}
+        <circle r="18" class="e-line" />
+        <circle r="47" class="e-line is-thin" />
+      </>
+    )
+  }
+  {
+    id === 'inner' && (
+      <>
+        <line x1="0" y1="-44" x2="0" y2="44" class="e-line is-thin" />
+        <ellipse rx="40" ry="13" class="e-line" />
+        <path d="M-32-24A40 44 0 0 1 32-24M-32 24A40 44 0 0 0 32 24" class="e-line is-thin" />
+        <circle cy="-40" r="7" class="e-sun" />
+        <circle cy="40" r="7" class="e-void" />
+        <circle cx="40" r="4.5" class="e-fill" />
+        <circle cx="-40" r="4.5" class="e-fill" />
+        <circle cy="13" r="4.5" class="e-fill" />
+        <circle cy="-13" r="4.5" class="e-fill" />
+      </>
+    )
+  }
+  {
+    id === 'transitive' && (
+      <>
+        <circle cy="-8" r="12" class="e-fill" />
+        <path d="M-44-8Q-30-22-16-8T12-8M-44 2Q-30-12-16 2" class="e-line is-thin" />
+        <path d="M14-10L46-26M14-6L46-6M14-2L46 14" class="e-line is-thin" />
+        <line x1="-46" y1="14" x2="46" y2="14" class="e-line" />
+        <circle cy="36" r="12" class="e-void" />
+      </>
+    )
+  }
+</svg>

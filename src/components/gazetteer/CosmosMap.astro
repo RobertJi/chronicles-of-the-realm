@@ -1,0 +1,213 @@
+---
+/**
+ * 诸界总图：大轮宇宙的剖面。
+ * 左边是内层位面（缩小的浑天仪），右边是外层位面（缩小的罗盘），中间是主物质界。
+ * 以太像雾一样从主物质界漫向内层，星界的银线从主物质界牵向外层，阴影是主物质界在地平线下的倒影。
+ *
+ * mode="overview"：首页用，三部各是一个链接。
+ * mode="transitive"：过渡位面页用，三重帷幕各是一卷，可以指；两边的内外层只是去那一部的链接。
+ */
+import type { CollectionEntry } from 'astro:content';
+import { SECTIONS, WHEEL, fx } from '../../lib/cosmos';
+import { annulus } from '../../lib/gz-geom';
+
+interface Props {
+  mode: 'overview' | 'transitive';
+  entries: CollectionEntry<'gazetteer'>[]; // 全部各卷
+}
+const { mode, entries } = Astro.props;
+const bySlug = new Map(entries.map((e) => [e.data.slug, e.data]));
+const count = (kind: string) => entries.filter((e) => e.data.kind === kind && e.data.href).length;
+const sec = Object.fromEntries(SECTIONS.map((s) => [s.id, { ...s, count: count(s.kind) }]));
+
+// 由字符串得到固定的伪随机数，保证每次构建的星点一样
+let seed = 7;
+const rnd = () => ((seed = (seed * 16807) % 2147483647) - 1) / 2147483646;
+
+const PRIME = { x: 700, y: 270, r: 64 };
+const HORIZON = 392;
+const SHADOW = { x: 700, y: HORIZON + (HORIZON - PRIME.y), r: PRIME.r };
+const INNER = { x: 190, y: 270, r: 118 };
+const OUTER = { x: 1210, y: 270, r: 124 };
+
+// 外层：小罗盘
+const wheelCells = WHEEL.map((w, i) => ({
+  d: annulus(OUTER.r * 0.55, OUTER.r, i * 22.5 - 10.5, i * 22.5 + 10.5),
+  c: bySlug.get(w.slug)?.palette[1] ?? '#3a4266',
+}));
+
+// 内层：小浑天仪
+const elemDots = [
+  { slug: 'fire', az: 45 },
+  { slug: 'earth', az: 135 },
+  { slug: 'water', az: 225 },
+  { slug: 'air', az: 315 },
+].map((e) => {
+  const a = (e.az * Math.PI) / 180;
+  return { x: fx(INNER.x + INNER.r * 0.82 * Math.cos(a)), y: fx(INNER.y + INNER.r * 0.3 * Math.sin(a)), c: bySlug.get(e.slug)?.palette[1] ?? '#cfa94a' };
+});
+
+// 星界：银线从主物质界牵到罗盘
+const cords = Array.from({ length: 9 }, (_, i) => {
+  const t = (i - 4) / 4; // -1..1
+  const sx = PRIME.x + PRIME.r * 0.98;
+  const sy = PRIME.y + t * PRIME.r * 0.55;
+  const ex = OUTER.x - OUTER.r * Math.cos(t * 0.9);
+  const ey = OUTER.y + OUTER.r * Math.sin(t * 0.9);
+  const mx = (sx + ex) / 2;
+  return `M${fx(sx)} ${fx(sy)}C${fx(mx)} ${fx(sy + t * 18)} ${fx(mx)} ${fx(ey - t * 10)} ${fx(ex)} ${fx(ey)}`;
+});
+const stars = Array.from({ length: 46 }, () => ({
+  x: fx(PRIME.x + 90 + rnd() * 330),
+  y: fx(PRIME.y - 150 + rnd() * 290),
+  r: fx(0.8 + rnd() * 1.8),
+  o: fx(0.25 + rnd() * 0.6),
+}));
+
+// 以太：一层层雾从主物质界漫向浑天仪
+const mists = Array.from({ length: 7 }, (_, i) => {
+  const y = PRIME.y - 66 + i * 22;
+  const amp = 9 + (i % 3) * 4;
+  const x0 = INNER.x + INNER.r + 14;
+  const x1 = PRIME.x - PRIME.r - 10;
+  const w = (x1 - x0) / 6;
+  let d = `M${x0} ${y}`;
+  for (let k = 0; k < 6; k++) d += `Q${fx(x0 + w * k + w / 2)} ${y + (k % 2 ? amp : -amp)} ${fx(x0 + w * (k + 1))} ${y}`;
+  return { d, o: fx(0.18 + 0.5 * (1 - Math.abs(i - 3) / 3)) };
+});
+
+// 阴影：倒影上的水纹
+const ripples = Array.from({ length: 7 }, (_, i) => {
+  const y = HORIZON + 22 + i * 16;
+  const half = 150 - i * 12;
+  return { x0: SHADOW.x - half, x1: SHADOW.x + half, y, o: fx(0.7 - i * 0.08) };
+});
+
+const veils = [
+  {
+    slug: 'ethereal',
+    label: '以太位面',
+    lx: (INNER.x + INNER.r + PRIME.x - PRIME.r) / 2,
+    ly: PRIME.y - 104,
+    hit: `M${INNER.x + INNER.r + 4} ${PRIME.y - 92}H${PRIME.x - PRIME.r + 6}V${PRIME.y + 92}H${INNER.x + INNER.r + 4}Z`,
+  },
+  {
+    slug: 'astral',
+    label: '星界',
+    lx: (PRIME.x + PRIME.r + OUTER.x - OUTER.r) / 2,
+    ly: PRIME.y - 170,
+    hit: `M${PRIME.x + PRIME.r - 6} ${PRIME.y - 160}H${OUTER.x - OUTER.r - 4}V${PRIME.y + 150}H${PRIME.x + PRIME.r - 6}Z`,
+  },
+  {
+    slug: 'shadow',
+    label: '阴影位面',
+    lx: SHADOW.x + SHADOW.r + 104,
+    ly: SHADOW.y - 6,
+    hit: `M${SHADOW.x - 190} ${HORIZON + 4}H${SHADOW.x + 250}V${SHADOW.y + SHADOW.r + 20}H${SHADOW.x - 190}Z`,
+  },
+].map((v) => ({ ...v, d: bySlug.get(v.slug) }));
+
+const isOverview = mode === 'overview';
+---
+
+<svg class:list={['gz-cosmos', `is-${mode}`]} viewBox={isOverview ? "0 70 1400 640" : "0 70 1400 560"} role="group" aria-label="诸界总图：内层位面、过渡位面、外层位面">
+  <defs>
+    <radialGradient id="cm-prime" cx="0.38" cy="0.32" r="0.8">
+      <stop offset="0" stop-color="#6fae9d" />
+      <stop offset="0.6" stop-color="#2f5a6a" />
+      <stop offset="1" stop-color="#1b2a3a" />
+    </radialGradient>
+    <linearGradient id="cm-shadow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6a6a7a" stop-opacity="0.9" />
+      <stop offset="1" stop-color="#16161a" stop-opacity="0" />
+    </linearGradient>
+    <radialGradient id="cm-sun">
+      <stop offset="0" stop-color="#fff0b0" />
+      <stop offset="1" stop-color="#fff0b0" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <!-- 地平线 -->
+  <line class="cm-horizon" x1="40" y1={HORIZON} x2="1360" y2={HORIZON} />
+
+  <!-- 过渡位面：三重帷幕 -->
+  <g class="cm-veils">
+    <g class="cm-ethereal" aria-hidden="true">
+      <circle class="cm-border-ether" cx={PRIME.x} cy={PRIME.y} r={PRIME.r + 16} />
+      {mists.map((m) => <path d={m.d} style={`opacity:${m.o}`} />)}
+    </g>
+    <g class="cm-astral" aria-hidden="true">
+      {stars.map((s) => <circle cx={s.x} cy={s.y} r={s.r} style={`opacity:${s.o}`} />)}
+      {cords.map((d) => <path d={d} />)}
+    </g>
+    <g class="cm-shadow" aria-hidden="true">
+      {ripples.map((r) => <line x1={r.x0} y1={r.y} x2={r.x1} y2={r.y} style={`opacity:${r.o}`} />)}
+      <circle cx={SHADOW.x} cy={SHADOW.y} r={SHADOW.r} fill="url(#cm-shadow)" />
+      <circle class="cm-shadow-rim" cx={SHADOW.x} cy={SHADOW.y} r={SHADOW.r} />
+    </g>
+  </g>
+
+  <!-- 主物质界 -->
+  <g class="cm-prime" aria-hidden="true">
+    <circle cx={PRIME.x} cy={PRIME.y} r={PRIME.r} fill="url(#cm-prime)" />
+    <ellipse cx={PRIME.x} cy={PRIME.y} rx={PRIME.r} ry={PRIME.r * 0.3} />
+    <ellipse cx={PRIME.x} cy={PRIME.y} rx={PRIME.r * 0.42} ry={PRIME.r} />
+    <circle class="cm-prime-ring" cx={PRIME.x} cy={PRIME.y} r={PRIME.r} />
+    <text class="cm-prime-label" x={PRIME.x} y={PRIME.y + PRIME.r + 38}>主物质界</text>
+  </g>
+
+  <!-- 内层位面：小浑天仪 -->
+  <a class="cm-cluster cm-inner" href={sec.inner.href} aria-label={`内层位面，${sec.inner.count} 卷`}>
+    <circle class="cm-hit" cx={INNER.x} cy={INNER.y} r={INNER.r + 30} />
+    <circle class="cm-line is-thin" cx={INNER.x} cy={INNER.y} r={INNER.r} />
+    <line class="cm-line is-thin" x1={INNER.x} y1={INNER.y - INNER.r - 14} x2={INNER.x} y2={INNER.y + INNER.r + 14} />
+    <ellipse class="cm-line" cx={INNER.x} cy={INNER.y} rx={INNER.r * 0.82} ry={INNER.r * 0.3} />
+    <circle cx={INNER.x} cy={INNER.y - INNER.r * 0.86} r="34" fill="url(#cm-sun)" />
+    <circle cx={INNER.x} cy={INNER.y - INNER.r * 0.86} r="12" class="cm-sun" />
+    <circle cx={INNER.x} cy={INNER.y + INNER.r * 0.86} r="12" class="cm-void" />
+    {elemDots.map((e) => <circle cx={e.x} cy={e.y} r="11" style={`fill:${e.c}`} class="cm-dot" />)}
+    <text class="cm-label" x={INNER.x} y={INNER.y + INNER.r + 62}>内层位面</text>
+    <text class="cm-sub" x={INNER.x} y={INNER.y + INNER.r + 94}>{`${sec.inner.count} 卷`}</text>
+  </a>
+
+  <!-- 外层位面：小罗盘 -->
+  <a class="cm-cluster cm-outer" href={sec.outer.href} aria-label={`外层位面，${sec.outer.count} 卷`}>
+    <circle class="cm-hit" cx={OUTER.x} cy={OUTER.y} r={OUTER.r + 30} />
+    {wheelCells.map((c) => <path d={c.d} transform={`translate(${OUTER.x} ${OUTER.y})`} style={`fill:${c.c}`} class="cm-cell" />)}
+    <circle class="cm-line" cx={OUTER.x} cy={OUTER.y} r={OUTER.r * 0.48} />
+    <circle class="cm-line is-thin" cx={OUTER.x} cy={OUTER.y} r={OUTER.r + 10} />
+    <line class="cm-line" x1={OUTER.x} y1={OUTER.y - 40} x2={OUTER.x} y2={OUTER.y + 14} />
+    <circle class="cm-sun" cx={OUTER.x} cy={OUTER.y - 40} r="5" />
+    <text class="cm-label" x={OUTER.x} y={OUTER.y + OUTER.r + 56}>外层位面</text>
+    <text class="cm-sub" x={OUTER.x} y={OUTER.y + OUTER.r + 88}>{`${sec.outer.count} 卷`}</text>
+  </a>
+
+  <!-- 三重帷幕的标签和可点的范围 -->
+  {
+    isOverview ? (
+      <a class="cm-cluster cm-trans" href={sec.transitive.href} aria-label={`过渡位面，${sec.transitive.count} 卷`}>
+        {veils.map((v) => (
+          <path class="cm-hit" d={v.hit} />
+        ))}
+        {veils.map((v) => (
+          <text class="cm-veil-label" x={fx(v.lx)} y={fx(v.ly)}>
+            {v.label}
+          </text>
+        ))}
+        <text class="cm-label" x={PRIME.x} y={SHADOW.y + SHADOW.r + 58}>过渡位面</text>
+        <text class="cm-sub" x={PRIME.x} y={SHADOW.y + SHADOW.r + 90}>{`${sec.transitive.count} 卷`}</text>
+      </a>
+    ) : (
+      veils.map((v) =>
+        v.d ? (
+          <a class="cm-veil" href={v.d.href ?? undefined} data-plane={v.slug} aria-label={v.d.name} style={`--p1:${v.d.palette[1]}`}>
+            <path class="cm-hit" d={v.hit} />
+            <text class="cm-veil-label" x={fx(v.lx)} y={fx(v.ly)}>
+              {v.label}
+            </text>
+          </a>
+        ) : null,
+      )
+    )
+  }
+</svg>

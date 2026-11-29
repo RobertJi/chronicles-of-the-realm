@@ -1,0 +1,26 @@
+---
+/** 地理志 · 过渡位面：三重帷幕 */
+import SectionShell from '../../components/gazetteer/SectionShell.astro';
+import SectionHead from '../../components/gazetteer/SectionHead.astro';
+import Instrument from '../../components/gazetteer/Instrument.astro';
+import CosmosMap from '../../components/gazetteer/CosmosMap.astro';
+import Panel from '../../components/gazetteer/Panel.astro';
+import PlaneIndex from '../../components/gazetteer/PlaneIndex.astro';
+import { getGazetteer } from '../../lib/content';
+import { SECTIONS } from '../../lib/cosmos';
+
+const S = SECTIONS.find((s) => s.id === 'transitive')!;
+const all = await getGazetteer();
+const entries = all.filter((e) => e.data.kind === S.kind);
+const initial = 'astral';
+const groups = [{ name: '三重帷幕', en: 'The Three Veils', slugs: ['ethereal', 'astral', 'shadow'] }];
+---
+
+<SectionShell id="transitive">
+  <Instrument name={S.instrument} hint={S.hint} initial={initial} wide>
+    <SectionHead slot="head" id="transitive" count={entries.filter((e) => e.data.href).length} />
+    <CosmosMap slot="figure" mode="transitive" entries={all} />
+    {entries.map((e) => <Panel entry={e} show={e.data.slug === initial} />)}
+  </Instrument>
+  <PlaneIndex groups={groups} entries={entries} />
+</SectionShell>

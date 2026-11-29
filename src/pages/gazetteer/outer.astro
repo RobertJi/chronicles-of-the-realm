@@ -1,0 +1,24 @@
+---
+/** 地理志 · 外层位面：诸界罗盘 */
+import SectionShell from '../../components/gazetteer/SectionShell.astro';
+import Instrument from '../../components/gazetteer/Instrument.astro';
+import Wheel from '../../components/gazetteer/Wheel.astro';
+import SectionHead from '../../components/gazetteer/SectionHead.astro';
+import Panel from '../../components/gazetteer/Panel.astro';
+import PlaneIndex from '../../components/gazetteer/PlaneIndex.astro';
+import { getGazetteer } from '../../lib/content';
+import { SECTIONS, HUB, OUTER_GROUPS } from '../../lib/cosmos';
+
+const S = SECTIONS.find((s) => s.id === 'outer')!;
+const entries = (await getGazetteer()).filter((e) => e.data.kind === S.kind);
+const initial = HUB;
+---
+
+<SectionShell id="outer">
+  <Instrument name={S.instrument} hint={S.hint} initial={initial}>
+    <SectionHead slot="head" id="outer" count={entries.filter((e) => e.data.href).length} />
+    <Wheel slot="figure" entries={entries} initial={initial} />
+    {entries.map((e) => <Panel entry={e} show={e.data.slug === initial} />)}
+  </Instrument>
+  <PlaneIndex groups={OUTER_GROUPS} entries={entries} />
+</SectionShell>

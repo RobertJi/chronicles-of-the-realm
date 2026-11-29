@@ -1,0 +1,215 @@
+---
+/**
+ * 元素浑天仪：内层位面画成一架斜看的浑天仪。
+ * 四元素在赤道上，火与水、气与土两两相对；正能量在上极，负能量在下极。
+ * 赤道上元素之间是副元素位面，元素和两极之间的纬圈上是类元素位面，都还没成卷，只标暗点。
+ */
+import type { CollectionEntry } from 'astro:content';
+import { asset } from '../../lib/assets';
+import { GLYPH, fx } from '../../lib/cosmos';
+
+interface Props {
+  entries: CollectionEntry<'gazetteer'>[];
+  initial: string;
+}
+const { entries, initial } = Astro.props;
+const bySlug = new Map(entries.map((e) => [e.data.slug, e.data]));
+
+// 投影：X 向右，Y 向上（两极），Z 向前（朝向读者）
+const SX = 360;
+const SY = 400;
+const SZ = 170;
+const proj = (lat: number, az: number) => {
+  const la = (lat * Math.PI) / 180;
+  const a = (az * Math.PI) / 180;
+  const X = Math.cos(la) * Math.cos(a);
+  const Z = Math.cos(la) * Math.sin(a);
+  const Y = Math.sin(la);
+  return { x: fx(SX * X), y: fx(-SY * Y + SZ * Z), z: Z };
+};
+
+/** 一条纬圈或经圈，按前后拆成两段：后半虚线，前半实线 */
+function ring(points: { x: number; y: number; z: number }[]) {
+  const back: string[] = [];
+  const front: string[] = [];
+  let prev: 'b' | 'f' | null = null;
+  for (const p of points) {
+    const side = p.z < -0.001 ? 'b' : 'f';
+    const list = side === 'b' ? back : front;
+    list.push(`${side === prev ? 'L' : 'M'}${p.x} ${p.y}`);
+    prev = side;
+  }
+  return { back: back.join(''), front: front.join('') };
+}
+const steps = (from: number, to: number, n = 96) => Array.from({ length: n + 1 }, (_, i) => from + ((to - from) * i) / n);
+
+const equator = ring(steps(0, 360).map((az) => proj(0, az)));
+const tropics = [35, -35].map((lat) => ring(steps(0, 360).map((az) => proj(lat, az))));
+// 两个大经圈：过火与水、过气与土
+const meridians = [45, 135].map((az) => ring(steps(0, 360).map((t) => proj(t <= 180 ? 90 - t : t - 270, t <= 180 ? az : az + 180))));
+
+// 元素方位：火在右前，水在左后，土在左前，气在右后
+const AZ: Record<string, number> = { fire: 45, earth: 135, water: 225, air: 315 };
+const ORB = 70;
+const POLE = 78;
+const orbs = [
+  ...Object.entries(AZ).map(([slug, az]) => ({ slug, ...proj(0, az), r: ORB, mark: { fire: '火', earth: '土', water: '水', air: '气' }[slug]! })),
+  { slug: 'positive', x: 0, y: -SY, z: 0, r: POLE, mark: '生' },
+  { slug: 'negative', x: 0, y: SY, z: 0, r: POLE, mark: '死' },
+]
+  .map((o) => ({ ...o, d: bySlug.get(o.slug) }))
+  .sort((a, b) => a.z - b.z); // 后面的先画
+
+const para = [
+  { az: 0, name: '烟' },
+  { az: 90, name: '岩浆' },
+  { az: 180, name: '软泥' },
+  { az: 270, name: '冰' },
+].map((p) => ({ ...p, ...proj(0, p.az) }));
+const quasi = [
+  { az: 45, pos: '光辉', neg: '灰烬' },
+  { az: 135, pos: '矿石', neg: '尘埃' },
+  { az: 225, pos: '蒸汽', neg: '盐' },
+  { az: 315, pos: '闪电', neg: '真空' },
+].flatMap((q) => [
+  { name: q.pos, ...proj(35, q.az) },
+  { name: q.neg, ...proj(-35, q.az) },
+]);
+
+// 外圈刻度
+const ticks = Array.from({ length: 72 }, (_, i) => {
+  const a = (i * 5 * Math.PI) / 180;
+  const long = i % 6 === 0;
+  const r0 = 500;
+  const r1 = long ? 520 : 510;
+  return { x0: fx(r0 * Math.sin(a)), y0: fx(-r0 * Math.cos(a)), x1: fx(r1 * Math.sin(a)), y1: fx(-r1 * Math.cos(a)), long };
+});
+// 正能量的光芒
+const rays = Array.from({ length: 32 }, (_, i) => {
+  const a = (i * 360) / 32;
+  const t = (a * Math.PI) / 180;
+  const r0 = POLE + 10;
+  const r1 = POLE + (i % 2 ? 22 : 40);
+  return { x0: fx(r0 * Math.sin(t)), y0: fx(-SY - r0 * Math.cos(t)), x1: fx(r1 * Math.sin(t)), y1: fx(-SY - r1 * Math.cos(t)) };
+});
+
+---
+
+<svg class="gz-armillary" viewBox="-560 -560 1120 1120" role="group" aria-label="元素浑天仪：内层位面">
+  <defs>
+    {orbs.map((o) => <clipPath id={`orb-${o.slug}`}><circle r={o.r} /></clipPath>)}
+    {
+      orbs.map((o) =>
+        o.d ? (
+          o.slug === 'negative' ? (
+            <radialGradient id={`jewel-${o.slug}`}>
+              <stop offset="0.55" stop-color={o.d.palette[1]} stop-opacity="0" />
+              <stop offset="1" stop-color={o.d.palette[1]} stop-opacity="0.9" />
+            </radialGradient>
+          ) : (
+            <radialGradient id={`jewel-${o.slug}`} cx="0.36" cy="0.3" r="0.85">
+              <stop offset="0" stop-color={o.d.palette[1]} />
+              <stop offset="0.55" stop-color={o.d.palette[1]} stop-opacity="0.45" />
+              <stop offset="1" stop-color={o.d.palette[0]} stop-opacity="0" />
+            </radialGradient>
+          )
+        ) : null,
+      )
+    }
+    <radialGradient id="arm-sun">
+      <stop offset="0.6" stop-color="#fff0b0" stop-opacity="0.35" />
+      <stop offset="1" stop-color="#fff0b0" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="arm-void">
+      <stop offset="0.62" stop-color="#8a7ab0" stop-opacity="0.45" />
+      <stop offset="1" stop-color="#8a7ab0" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <!-- 外圈子午环 -->
+  <circle class="arm-edge" r="500" />
+  <g class="arm-ticks" aria-hidden="true">
+    {ticks.map((t) => <line class={t.long ? 'is-long' : ''} x1={t.x0} y1={t.y0} x2={t.x1} y2={t.y1} />)}
+  </g>
+  <line class="arm-axis" x1="0" y1="-545" x2="0" y2="545" />
+
+  <!-- 后半圈 -->
+  <g class="arm-back" aria-hidden="true">
+    <path d={equator.back} />
+    {tropics.map((t) => <path d={t.back} class="is-thin" />)}
+    {meridians.map((m) => <path d={m.back} class="is-thin" />)}
+  </g>
+
+  <!-- 两极的光 -->
+  <circle cx="0" cy={-SY} r={POLE + 50} fill="url(#arm-sun)" aria-hidden="true" />
+  <g class="arm-rays" aria-hidden="true">
+    {rays.map((r) => <line x1={r.x0} y1={r.y0} x2={r.x1} y2={r.y1} />)}
+  </g>
+  <circle cx="0" cy={SY} r={POLE + 46} fill="url(#arm-void)" aria-hidden="true" />
+  <circle class="arm-corona" cx="0" cy={SY} r={POLE + 14} />
+  <circle class="arm-corona is-thin" cx="0" cy={SY} r={POLE + 26} />
+
+  <!-- 副元素、类元素：暗点 -->
+  <g class="arm-minor" aria-hidden="true">
+    {para.map((p) => (
+      <g transform={`translate(${p.x} ${p.y})`} class={p.z < 0 ? 'is-back' : ''}>
+        <circle r="7" />
+        <text y="-18">{p.name}</text>
+      </g>
+    ))}
+    {quasi.map((q) => (
+      <g transform={`translate(${q.x} ${q.y})`} class={q.z < 0 ? 'is-back' : ''}>
+        <circle r="5" />
+        <text y="-15">{q.name}</text>
+      </g>
+    ))}
+  </g>
+
+  <!-- 前半圈 -->
+  <g class="arm-front" aria-hidden="true">
+    <path d={equator.front} />
+    {tropics.map((t) => <path d={t.front} class="is-thin" />)}
+    {meridians.map((m) => <path d={m.front} class="is-thin" />)}
+  </g>
+
+  <!-- 六个位面 -->
+  {
+    orbs.map((o) =>
+      o.d ? (
+        <a
+          class="arm-orb"
+          href={o.d.href ?? undefined}
+          data-plane={o.slug}
+          aria-label={o.d.name}
+          transform={`translate(${o.x} ${o.y})`}
+          style={`--p0:${o.d.palette[0]};--p1:${o.d.palette[1]}`}
+        >
+          <g class="arm-orb-body">
+            <circle class="arm-orb-halo" r={o.r + 12} />
+            <g clip-path={`url(#orb-${o.slug})`}>
+              <circle r={o.r} style={`fill:${o.d.palette[0]}`} />
+              <circle r={o.r} fill={`url(#jewel-${o.slug})`} />
+              <path class="arm-orb-glyph" d={GLYPH[o.slug]} transform={`scale(${fx(o.r / 22)})`} />
+              {o.d.cover && (
+                <image
+                  href={asset(o.d.cover)}
+                  x={-o.r * 1.78}
+                  y={-o.r}
+                  width={o.r * 3.56}
+                  height={o.r * 2}
+                  preserveAspectRatio="xMidYMid slice"
+                  onerror="this.remove()"
+                />
+              )}
+            </g>
+            <circle class="arm-orb-ring" r={o.r} />
+            <g class="arm-orb-badge" transform={`translate(${fx(o.r * 0.72)} ${fx(o.r * 0.72)})`}>
+              <circle r="21" />
+              <text>{o.mark}</text>
+            </g>
+          </g>
+        </a>
+      ) : null,
+    )
+  }
+</svg>

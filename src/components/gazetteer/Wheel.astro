@@ -1,0 +1,191 @@
+---
+/**
+ * 诸界罗盘：外层十六个位面按阵营围成一圈，外域居中做镜子。
+ * 由内到外：镜子（外域，或指向的位面的题图）→ 阵营环 → 十六个位面 → 刻度 → 拉丁名刻环 → 四方阵营字。
+ */
+import type { CollectionEntry } from 'astro:content';
+import { asset } from '../../lib/assets';
+import { scene, type Motif } from '../../lib/abyss-art';
+import { WHEEL, HUB, ALIGN_MARKS, alignColor, polar, fx } from '../../lib/cosmos';
+import { annulus, arc, sectorLabel } from '../../lib/gz-geom';
+
+interface Props {
+  entries: CollectionEntry<'gazetteer'>[];
+  initial: string;
+}
+const { entries, initial } = Astro.props;
+const bySlug = new Map(entries.map((e) => [e.data.slug, e.data]));
+
+const R = { lens: 205, alignIn: 222, alignOut: 252, in: 270, rim: 420, out: 440, tick: 452, text: 480, edge: 500 };
+const SPAN = 22.5;
+
+const sectors = WHEEL.map((w, i) => {
+  const deg = i * SPAN;
+  const d = bySlug.get(w.slug);
+  const [dx, dy] = polar(12, deg);
+  const flip = deg > 90 && deg < 270;
+  return {
+    ...w,
+    deg,
+    d,
+    dx: fx(dx),
+    dy: fx(dy),
+    body: annulus(R.in, R.out, deg - SPAN / 2, deg + SPAN / 2),
+    rim: annulus(R.rim, R.out, deg - SPAN / 2, deg + SPAN / 2),
+    chars: d ? sectorLabel(d.name, deg, 345, 28) : [],
+    latinPath: arc(flip ? R.text + 13 : R.text, deg - SPAN / 2 + 1, deg + SPAN / 2 - 1, flip),
+  };
+});
+
+// 阵营环：分成 64 小段，颜色沿圈渐变
+const ALIGN_STEPS = 64;
+const alignSegs = Array.from({ length: ALIGN_STEPS }, (_, i) => {
+  const a0 = (i * 360) / ALIGN_STEPS;
+  const a1 = ((i + 1) * 360) / ALIGN_STEPS;
+  return { d: annulus(R.alignIn, R.alignOut, a0 - 0.05, a1 + 0.05), c: alignColor((a0 + a1) / 2) };
+});
+
+// 刻度：每格四小刻，格界一长刻
+const ticks = Array.from({ length: 64 }, (_, i) => {
+  const deg = i * (SPAN / 4) + SPAN / 2;
+  const major = i % 4 === 0;
+  const [x0, y0] = polar(major ? R.tick - 8 : R.tick, deg);
+  const [x1, y1] = polar(major ? R.tick + 16 : R.tick + 7, deg);
+  return { x0: fx(x0), y0: fx(y0), x1: fx(x1), y1: fx(y1), major };
+});
+
+const hub = bySlug.get(HUB);
+const lensPlanes = [hub, ...sectors.map((s) => s.d)].filter((d): d is NonNullable<typeof d> => !!d);
+// 题图还没传上去时，镜子里先放占位示意画
+const lensArt = (d: NonNullable<typeof hub>) =>
+  scene(d.slug, d.palette, d.motif as Motif, 820, 410).replace('<svg ', `<svg x="${-R.lens * 2}" y="${-R.lens}" width="${R.lens * 4}" height="${R.lens * 2}" `);
+
+const axis = [
+  { text: '善', deg: 0 },
+  { text: '混乱', deg: 90 },
+  { text: '恶', deg: 180 },
+  { text: '守序', deg: 270 },
+].map((a) => {
+  const [x, y] = polar(540, a.deg);
+  return { ...a, x: fx(x), y: fx(y) };
+});
+const cross = [0, 90, 180, 270].map((deg) => {
+  const [x0, y0] = polar(R.edge + 6, deg);
+  const [x1, y1] = polar(R.edge + 22, deg);
+  return { x0: fx(x0), y0: fx(y0), x1: fx(x1), y1: fx(y1) };
+});
+---
+
+<svg class="gz-wheel" viewBox="-580 -580 1160 1160" role="group" aria-label="诸界罗盘：外层位面按阵营排成一圈">
+  <defs>
+    <clipPath id="wheel-lens"><circle r={R.lens} /></clipPath>
+    <radialGradient id="wheel-vignette">
+      <stop offset="0.55" stop-color="#1b1f33" stop-opacity="0" />
+      <stop offset="1" stop-color="#1b1f33" stop-opacity="0.85" />
+    </radialGradient>
+  </defs>
+
+  <!-- 四方阵营 -->
+  <g class="gz-axis" aria-hidden="true">
+    {cross.map((c) => <line x1={c.x0} y1={c.y0} x2={c.x1} y2={c.y1} />)}
+    {axis.map((a) => (
+      <text x={a.x} y={a.y} class={a.text.length > 1 ? 'is-two' : ''}>{a.text}</text>
+    ))}
+  </g>
+
+  <!-- 外缘、刻度、拉丁名 -->
+  <circle class="gz-edge" r={R.edge} />
+  <circle class="gz-edge is-thin" r={R.tick - 8} />
+  <g class="gz-ticks" aria-hidden="true">
+    {ticks.map((t) => <line class={t.major ? 'is-major' : ''} x1={t.x0} y1={t.y0} x2={t.x1} y2={t.y1} />)}
+  </g>
+  <g class="gz-latin" aria-hidden="true">
+    {sectors.map((s, i) => (
+      <>
+        <path id={`wl-${i}`} d={s.latinPath} fill="none" />
+        <text data-latin={s.slug}>
+          <textPath href={`#wl-${i}`} startOffset="50%">{s.latin}</textPath>
+        </text>
+      </>
+    ))}
+  </g>
+
+  <!-- 十六个位面 -->
+  <g class="gz-sectors">
+    {sectors.map((s) =>
+      s.d ? (
+        <a
+          class="gz-sector"
+          href={s.d.href ?? undefined}
+          data-plane={s.slug}
+          data-deg={s.deg}
+          aria-label={`${s.d.name}，${s.d.alignment ?? ''}`}
+          style={`--p0:${s.d.palette[0]};--p1:${s.d.palette[1]};--dx:${s.dx}px;--dy:${s.dy}px`}
+        >
+          <g class="gz-sector-body">
+            <path class="gz-sector-fill" d={s.body} />
+            <path class="gz-sector-glow" d={s.body} />
+            <path class="gz-sector-rim" d={s.rim} />
+            {s.chars.map((c) => (
+              <text class="gz-sector-name" x={c.x} y={c.y}>
+                {c.ch}
+              </text>
+            ))}
+          </g>
+        </a>
+      ) : (
+        <path class="gz-sector-empty" d={s.body} />
+      ),
+    )}
+  </g>
+
+  <!-- 阵营环 -->
+  <g class="gz-align" aria-hidden="true">
+    {alignSegs.map((s) => <path d={s.d} fill={s.c} />)}
+    {ALIGN_MARKS.map((m) => {
+      const [x, y] = polar((R.alignIn + R.alignOut) / 2, m.deg);
+      const flip = m.deg > 90 && m.deg < 270;
+      return (
+        <text transform={`translate(${fx(x)} ${fx(y)}) rotate(${flip ? m.deg + 180 : m.deg})`}>{m.text}</text>
+      );
+    })}
+  </g>
+
+  <!-- 指针：从镜框伸到格子上 -->
+  <g class="gz-needle" data-needle aria-hidden="true">
+    <path class="gz-needle-shaft" d={`M-2.2 ${-(R.lens + 9)}L0 ${-(R.in + 8)}L2.2 ${-(R.lens + 9)}Z`} />
+    <path class="gz-needle-head" d={`M0 ${-(R.alignOut - 4)}L8 ${-(R.alignOut + 7)}L0 ${-(R.in + 8)}L-8 ${-(R.alignOut + 7)}Z`} />
+    <circle class="gz-needle-foot" cy={-(R.lens + 9)} r="4" />
+  </g>
+
+  <!-- 镜子：外域 -->
+  {
+    hub && (
+      <a class="gz-lens" href={hub.href ?? undefined} data-plane={hub.slug} aria-label={`${hub.name}，罗盘正中`}>
+        <circle class="gz-lens-ground" r={R.lens} style={`fill:${hub.palette[0]}`} />
+        <g clip-path="url(#wheel-lens)">
+          {lensPlanes.map((d) => (
+            <g data-lens={d.slug} class={d.slug === initial ? 'is-on' : ''}>
+              <Fragment set:html={lensArt(d)} />
+              {d.cover && (
+                <image
+                  data-src={asset(d.cover)}
+                  href={d.slug === initial ? asset(d.cover) : undefined}
+                  x={-R.lens * 1.4}
+                  y={-R.lens}
+                  width={R.lens * 2.8}
+                  height={R.lens * 2}
+                  preserveAspectRatio="xMidYMid slice"
+                  onerror="this.remove()"
+                />
+              )}
+            </g>
+          ))}
+          <circle r={R.lens} fill="url(#wheel-vignette)" />
+        </g>
+        <circle class="gz-lens-ring" r={R.lens} />
+        <circle class="gz-lens-ring is-thin" r={R.lens + 8} />
+      </a>
+    )
+  }
+</svg>
