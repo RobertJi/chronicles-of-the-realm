@@ -16,7 +16,7 @@ interface Props {
 const { entries, initial } = Astro.props;
 const bySlug = new Map(entries.map((e) => [e.data.slug, e.data]));
 
-const R = { lens: 205, alignIn: 222, alignOut: 252, in: 270, rim: 420, out: 440, tick: 452, text: 480, edge: 500 };
+const R = { lens: 205, alignIn: 220, alignOut: 250, in: 280, rim: 420, out: 440, tick: 452, text: 480, edge: 500 };
 const SPAN = 22.5;
 
 const sectors = WHEEL.map((w, i) => {
@@ -46,6 +46,13 @@ const alignSegs = Array.from({ length: ALIGN_STEPS }, (_, i) => {
 });
 
 // 刻度：每格四小刻，格界一长刻
+// 阵营名沿阵营环排成弧形字，下半圈反向走，字才是正的
+const alignArcs = ALIGN_MARKS.map((m, i) => ({
+  ...m,
+  id: `wa-${i}`,
+  d: arc((R.alignIn + R.alignOut) / 2, m.deg - 17, m.deg + 17, m.deg > 90 && m.deg < 270),
+}));
+
 const ticks = Array.from({ length: 64 }, (_, i) => {
   const deg = i * (SPAN / 4) + SPAN / 2;
   const major = i % 4 === 0;
@@ -61,9 +68,9 @@ const lensArt = (d: NonNullable<typeof hub>) =>
   scene(d.slug, d.palette, d.motif as Motif, 820, 410).replace('<svg ', `<svg x="${-R.lens * 2}" y="${-R.lens}" width="${R.lens * 4}" height="${R.lens * 2}" `);
 
 const axis = [
-  { text: '善', deg: 0 },
+  { text: '善良', deg: 0 },
   { text: '混乱', deg: 90 },
-  { text: '恶', deg: 180 },
+  { text: '邪恶', deg: 180 },
   { text: '守序', deg: 270 },
 ].map((a) => {
   const [x, y] = polar(540, a.deg);
@@ -89,7 +96,7 @@ const cross = [0, 90, 180, 270].map((deg) => {
   <g class="gz-axis" aria-hidden="true">
     {cross.map((c) => <line x1={c.x0} y1={c.y0} x2={c.x1} y2={c.y1} />)}
     {axis.map((a) => (
-      <text x={a.x} y={a.y} class={a.text.length > 1 ? 'is-two' : ''}>{a.text}</text>
+      <text x={a.x} y={a.y}>{a.text}</text>
     ))}
   </g>
 
@@ -142,20 +149,19 @@ const cross = [0, 90, 180, 270].map((deg) => {
   <!-- 阵营环 -->
   <g class="gz-align" aria-hidden="true">
     {alignSegs.map((s) => <path d={s.d} fill={s.c} />)}
-    {ALIGN_MARKS.map((m) => {
-      const [x, y] = polar((R.alignIn + R.alignOut) / 2, m.deg);
-      const flip = m.deg > 90 && m.deg < 270;
-      return (
-        <text transform={`translate(${fx(x)} ${fx(y)}) rotate(${flip ? m.deg + 180 : m.deg})`}>{m.text}</text>
-      );
-    })}
+    {alignArcs.map((m) => (
+      <>
+        <path id={m.id} d={m.d} fill="none" />
+        <text>
+          <textPath href={`#${m.id}`} startOffset="50%">{m.text}</textPath>
+        </text>
+      </>
+    ))}
   </g>
 
-  <!-- 指针：从镜框伸到格子上 -->
+  <!-- 指针：一枚箭头，落在阵营环和格子之间的空隙里，不压字 -->
   <g class="gz-needle" data-needle aria-hidden="true">
-    <path class="gz-needle-shaft" d={`M-2.2 ${-(R.lens + 9)}L0 ${-(R.in + 8)}L2.2 ${-(R.lens + 9)}Z`} />
-    <path class="gz-needle-head" d={`M0 ${-(R.alignOut - 4)}L8 ${-(R.alignOut + 7)}L0 ${-(R.in + 8)}L-8 ${-(R.alignOut + 7)}Z`} />
-    <circle class="gz-needle-foot" cy={-(R.lens + 9)} r="4" />
+    <path d={`M-11 ${-(R.alignOut + 3)}L0 ${-(R.in - 3)}L11 ${-(R.alignOut + 3)}Z`} />
   </g>
 
   <!-- 镜子：外域 -->

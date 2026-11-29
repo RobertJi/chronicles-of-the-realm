@@ -1,7 +1,7 @@
 ---
 slug: arborea
 order: 5
-name: 阿伯里亚
+name: 奔放之野
 en: The Olympian Glades of Arborea
 kind: 外层位面
 alignment: 混乱善良

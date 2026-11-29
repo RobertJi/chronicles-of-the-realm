@@ -46,7 +46,7 @@ export const PLANES: Record<Plane['id'], Plane> = {
     lordWord: '圣贤', symbolWord: '兽形', toPrev: '往下游', toNext: '往上游', noCr: '圣贤', noCard: '手头的资料没有这位圣贤的数值。',
   },
   arborea: {
-    id: 'arborea', base: '/arborea', name: '阿伯里亚', theme: 'arborea', heroPalette: ['#2a2445', '#c7a6f0'], heroMotif: 'clouds',
+    id: 'arborea', base: '/arborea', name: '奔放之野', theme: 'arborea', heroPalette: ['#2a2445', '#c7a6f0'], heroMotif: 'clouds',
     lordWord: '圣贤', symbolWord: '标记', toPrev: '往上', toNext: '往下', noCr: '圣贤', noCard: '手头的资料没有这位圣贤的数值。',
   },
   ysgard: {
@@ -122,7 +122,7 @@ export const PLANES: Record<Plane['id'], Plane> = {
     lordWord: '领主', symbolWord: '徽记', toPrev: '往上', toNext: '往下', noCr: '—', noCard: '手头的资料没有数值。',
   },
   hades: {
-    id: 'hades', base: '/hades', name: '哈迪斯', theme: 'hades', heroPalette: ['#232427', '#a9abae'], heroMotif: 'clouds',
+    id: 'hades', base: '/hades', name: '灰色荒野', theme: 'hades', heroPalette: ['#232427', '#a9abae'], heroMotif: 'clouds',
     lordWord: '领主', symbolWord: '徽记', toPrev: '往上', toNext: '往下', noCr: '—', noCard: '手头的资料没有数值。',
   },
   gehenna: {

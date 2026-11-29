@@ -1,8 +1,8 @@
 ---
 slug: firre
-name: 菲尔天使
+name: 红焰天使
 en: "Firre"
-aliases: []
+aliases: [菲尔天使]
 family: 爱刺天族
 cr: 10
 role: 护艺者

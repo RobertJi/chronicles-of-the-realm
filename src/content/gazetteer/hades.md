@@ -1,7 +1,7 @@
 ---
 slug: hades
 order: 24
-name: 哈迪斯
+name: 灰色荒野
 en: The Gray Waste of Hades
 kind: 外层位面
 alignment: 中立邪恶

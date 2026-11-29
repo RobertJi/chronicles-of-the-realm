@@ -230,11 +230,8 @@
 }
 .gz-axis text {
   fill: var(--gilt);
-  font-size: 40px;
-  font-weight: 900;
-}
-.gz-axis text.is-two {
   font-size: 30px;
+  font-weight: 900;
   letter-spacing: 0.1em;
 }
 .gz-edge {
@@ -315,9 +312,9 @@
 
 .gz-align text {
   fill: var(--lapis-night);
-  font-size: 17px;
+  font-size: 15px;
   font-weight: 900;
-  letter-spacing: 0.05em;
+  letter-spacing: 0.18em;
 }
 .gz-needle {
   transform-origin: 0 0;

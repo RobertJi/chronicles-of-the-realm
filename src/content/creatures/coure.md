@@ -1,8 +1,8 @@
 ---
 slug: coure
-name: 库尔天使
+name: 圣光天使
 en: "Coure"
-aliases: []
+aliases: [库尔天使]
 family: 爱刺天族
 cr: 2
 role: 信使

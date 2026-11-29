@@ -1,4 +1,4 @@
-# 阿伯里亚 · 美术说明
+# 奔放之野 · 美术说明
 
 这一卷的图在 `art/tasks.json` 里，key 以 `arborea/` 开头，另有六张生物画像在 `bestiary/` 下。
 

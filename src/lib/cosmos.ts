@@ -81,16 +81,16 @@ export const WHEEL: { slug: string; latin: string }[] = [
 /** 罗盘正中的位面 */
 export const HUB = 'outlands';
 
-/** 阵营环上的八个刻字，角度同罗盘（0 = 正上方，顺时针） */
-export const ALIGN_MARKS: { deg: number; text: string; full: string }[] = [
-  { deg: 0, text: '中善', full: '中立善良' },
-  { deg: 45, text: '混善', full: '混乱善良' },
-  { deg: 90, text: '混中', full: '混乱中立' },
-  { deg: 135, text: '混恶', full: '混乱邪恶' },
-  { deg: 180, text: '中恶', full: '中立邪恶' },
-  { deg: 225, text: '守恶', full: '守序邪恶' },
-  { deg: 270, text: '守中', full: '守序中立' },
-  { deg: 315, text: '守善', full: '守序善良' },
+/** 阵营环上的八个阵营名，角度同罗盘（0 = 正上方，顺时针） */
+export const ALIGN_MARKS: { deg: number; text: string }[] = [
+  { deg: 0, text: '中立善良' },
+  { deg: 45, text: '混乱善良' },
+  { deg: 90, text: '混乱中立' },
+  { deg: 135, text: '混乱邪恶' },
+  { deg: 180, text: '中立邪恶' },
+  { deg: 225, text: '守序邪恶' },
+  { deg: 270, text: '守序中立' },
+  { deg: 315, text: '守序善良' },
 ];
 
 /** 阵营的四种颜色：善金、恶血、守序银蓝、混乱紫 */
