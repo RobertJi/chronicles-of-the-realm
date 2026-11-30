@@ -67,13 +67,15 @@ const lensPlanes = [hub, ...sectors.map((s) => s.d)].filter((d): d is NonNullabl
 const lensArt = (d: NonNullable<typeof hub>) =>
   scene(d.slug, d.palette, d.motif as Motif, 820, 410).replace('<svg ', `<svg x="${-R.lens * 2}" y="${-R.lens}" width="${R.lens * 4}" height="${R.lens * 2}" `);
 
+// 四方的阵营词：字的内沿落在十字刻线外头，不压线也不贴着外圈
+const AXIS_GAP = R.edge + 34;
 const axis = [
-  { text: '善良', deg: 0 },
-  { text: '混乱', deg: 90 },
-  { text: '邪恶', deg: 180 },
-  { text: '守序', deg: 270 },
+  { text: '善良', deg: 0, anchor: 'middle', r: AXIS_GAP + 16 },
+  { text: '混乱', deg: 90, anchor: 'start', r: AXIS_GAP },
+  { text: '邪恶', deg: 180, anchor: 'middle', r: AXIS_GAP + 16 },
+  { text: '守序', deg: 270, anchor: 'end', r: AXIS_GAP },
 ].map((a) => {
-  const [x, y] = polar(540, a.deg);
+  const [x, y] = polar(a.r, a.deg);
   return { ...a, x: fx(x), y: fx(y) };
 });
 const cross = [0, 90, 180, 270].map((deg) => {
@@ -83,7 +85,7 @@ const cross = [0, 90, 180, 270].map((deg) => {
 });
 ---
 
-<svg class="gz-wheel" viewBox="-580 -580 1160 1160" role="group" aria-label="诸界罗盘：外层位面按阵营排成一圈">
+<svg class="gz-wheel" viewBox="-625 -585 1250 1170" role="group" aria-label="诸界罗盘：外层位面按阵营排成一圈">
   <defs>
     <clipPath id="wheel-lens"><circle r={R.lens} /></clipPath>
     <radialGradient id="wheel-vignette">
@@ -96,7 +98,7 @@ const cross = [0, 90, 180, 270].map((deg) => {
   <g class="gz-axis" aria-hidden="true">
     {cross.map((c) => <line x1={c.x0} y1={c.y0} x2={c.x1} y2={c.y1} />)}
     {axis.map((a) => (
-      <text x={a.x} y={a.y}>{a.text}</text>
+      <text x={a.x} y={a.y} style={`text-anchor:${a.anchor}`}>{a.text}</text>
     ))}
   </g>
 
