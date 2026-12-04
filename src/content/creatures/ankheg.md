@@ -7,6 +7,7 @@ family: 魔兽
 cr: 3
 role: 伏击者
 tagline: "在田地底下打洞的大虫，爱吃鲜肉。"
+portrait: bestiary/ankheg.webp
 palette: ["#3a2c1c", "#d2a35a"]
 source: "《怪物图鉴》3.5 版"
 facts:

@@ -7,6 +7,7 @@ family: 异怪
 cr: 13
 role: 暴君
 tagline: "浮在半空的大圆球，正中一只巨眼，头顶十条眼柄。"
+portrait: bestiary/beholder.webp
 palette: ["#2b2440", "#9d8fc4"]
 source: "《怪物图鉴》3.5 版"
 facts:

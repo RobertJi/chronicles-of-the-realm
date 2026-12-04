@@ -7,6 +7,7 @@ family: 魔兽
 cr: 7
 role: 掠食者
 tagline: "披着甲壳在土里钻行的巨兽，只知道吃。"
+portrait: bestiary/bulette.webp
 palette: ["#3a2c1c", "#d2a35a"]
 source: "《怪物图鉴》3.5 版"
 facts:

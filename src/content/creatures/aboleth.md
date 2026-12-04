@@ -7,6 +7,7 @@ family: 异怪
 cr: 7
 role: 奴役者
 tagline: "地底深水里的古老大鱼，靠心灵的力量役使别的生物。"
+portrait: bestiary/aboleth.webp
 palette: ["#2b2440", "#9d8fc4"]
 source: "《怪物图鉴》3.5 版"
 facts:

@@ -8303,6 +8303,78 @@
       ],
       "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide landscape, no close-up figures. Lightless void slashed by razor-thin shards of black ice, a faint infinite wall of black ice beyond. Palette: black, deep blue edge glints. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark.",
       "source": "imagegen:exec-3765e854-a2a1-4846-bd1c-72d882b276f3"
+    },
+    {
+      "key": "bestiary/aboleth.webp",
+      "status": "done",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物页「底栖魔鱼」",
+      "brief": "地底水中的底栖魔鱼，三只竖排眼睛、四条触手、黏液鱼身",
+      "reference": [
+        "bestiary/hezrou.webp"
+      ],
+      "prompt": "Match the reference's art style: clean Art Nouveau illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, limited palette of deep lapis, muted gold, copper, sage green and ivory, simple decorative background with clean empty space. Use the supplied monster image only as a STYLE reference, not subject. Portrait 3:4 composition, single full creature clearly readable, centered against a dark plain background and one large muted gold circular disk. No text, no border frame, no watermark. Subject: An aboleth in an underground lake: an enormous ancient elongated fish with a broad flattened head, exactly three small amber eyes in a single vertical line on the front of its face, exactly four long muscular tentacles growing from the sides of its head, powerful tapering fish tail and low dorsal fin. Olive and slate blue slimy hide with restrained gold highlights. Three-quarter view, entire fish and four curving tentacles visible; sparse stylized underwater ripples. No legs, no humanoids.",
+      "source": "imagegen:exec-418e44d3-9e13-40a7-8cff-9f7ba0f967e3"
+    },
+    {
+      "key": "bestiary/ankheg.webp",
+      "status": "done",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物页「掘地虫」",
+      "brief": "六足掘地虫，铜褐甲壳、巨颚，从浅土中探身",
+      "reference": [
+        "bestiary/hezrou.webp"
+      ],
+      "prompt": "Match the reference's art style: clean Art Nouveau illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, limited palette of deep lapis, muted gold, copper, sage green and ivory, simple decorative background with clean empty space. Use the supplied monster image only as a STYLE reference, not subject. Portrait 3:4 composition, single full creature clearly readable, centered against a dark plain background and one large muted gold circular disk. No text, no border frame, no watermark. Subject: An ankheg, a massive burrowing insect with exactly six segmented legs, rust copper chitin armor, long segmented abdomen, small antennae and a pair of enormous curved mandibles. Three-quarter side view emerging from a small mound of earth, all six legs readable, whole creature within frame. Sage green joints, ivory highlights, dark lapis background. No wings, no humanoid anatomy.",
+      "source": "imagegen:exec-57ba5ab1-ca3b-4496-b4b4-c8b1970e633c"
+    },
+    {
+      "key": "bestiary/beholder.webp",
+      "status": "done",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物页「眼魔」",
+      "brief": "悬浮球形眼魔，中央巨眼、十条眼柄、獠牙大口",
+      "reference": [
+        "bestiary/hezrou.webp"
+      ],
+      "prompt": "Match the reference's art style: clean Art Nouveau illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, limited palette of deep lapis, muted gold, copper, sage green and ivory, simple decorative background with clean empty space. Use the supplied monster image only as a STYLE reference, not subject. Portrait 3:4 composition, single full creature clearly readable, centered against a dark plain background and one large muted gold circular disk. No text, no border frame, no watermark. Subject: A beholder: a single floating spherical monster with one large central eye, a wide toothy mouth below it, and exactly TEN separate serpentine eyestalks attached to the upper hemisphere, each terminating in one small eye. Arrange five distinct stalks on either side, countable and separated, all ten ends visible, plus the one central eye. Muted purple and copper hide, ivory teeth, golden irises. Full silhouette floating above a tiny cave floor shadow. No arms, no legs, no additional creatures.",
+      "source": "imagegen:exec-404f8737-cdd0-4c98-a2fe-067357d20c81"
+    },
+    {
+      "key": "bestiary/bulette.webp",
+      "status": "done",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物页「陆鲨」",
+      "brief": "四足陆鲨，蓝灰甲片、鲨形头部与背鳍、掘土巨爪",
+      "reference": [
+        "bestiary/hezrou.webp"
+      ],
+      "prompt": "Match the reference's art style: clean Art Nouveau illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, limited palette of deep lapis, muted gold, copper, sage green and ivory, simple decorative background with clean empty space. Use the supplied monster image only as a STYLE reference, not subject. Portrait 3:4 composition, single full creature clearly readable, centered against a dark plain background and one large muted gold circular disk. No text, no border frame, no watermark. Subject: A bulette landshark: a massive low-slung four-legged terrestrial predator with an armored shark-shaped wedge head, small eyes, powerful toothed jaws, overlapping slate-blue armor plates, a triangular dorsal fin and exactly four muscular legs ending in large ivory digging claws. Entire stocky quadruped visible in three-quarter side view, short heavy tail, standing over a few angular clods of earth. Copper highlights, dark lapis background. A land animal, no water, no humanoids.",
+      "source": "imagegen:exec-771a8ae1-f4d2-42f9-8af6-9dddd897c9c0"
     }
   ]
 }
