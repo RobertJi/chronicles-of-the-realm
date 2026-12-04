@@ -339,6 +339,8 @@ const creatures = defineCollection({
     portrait: z.string().optional(), // R2 路径；只有简介、还没排画的条目不写
     palette,
     source: z.string().optional(), // 没有数据卡时写它出自哪本书；有数据卡时出处写在卡里
+    /** 写 false 就不进名词库：正文里出现这个名字时不自动加链接。狼、马、精灵这类常用词用 */
+    link: z.boolean().default(true),
     /** 只收简介的条目：几项基本信息和它在书里的页码，不配数据卡 */
     facts: z
       .object({

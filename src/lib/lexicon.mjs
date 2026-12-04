@@ -41,6 +41,7 @@ export function loadLexicon() {
   const entries = [];
   for (const f of files('creatures')) {
     const d = readFront(f);
+    if (d.get('link') === 'false') continue; // 常用词不进名词库
     entries.push({ kind: 'creature', slug: d.get('slug'), name: d.get('name'), aliases: d.list('aliases'), href: `/bestiary/${d.get('slug')}/`, file: f });
   }
   for (const plane of ['abyss', 'baator', 'celestia', 'elysium', 'arborea', 'ysgard', 'arcadia', 'bytopia', 'beastlands', 'air', 'earth', 'fire', 'water', 'negative', 'positive', 'astral', 'ethereal', 'shadow', 'outlands', 'limbo', 'mechanus', 'pandemonium', 'carceri', 'hades', 'gehenna', 'acheron'])
