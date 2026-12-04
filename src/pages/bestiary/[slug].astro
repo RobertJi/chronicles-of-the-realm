@@ -30,7 +30,9 @@ const books = [...new Set(d.stats.map((s) => s.source))];
 const sourceText = books.length ? books.join('、') : (d.source ?? '—');
 /** 只收简介的条目：出处后面带页码，不显示「暂无数据卡」 */
 const f = d.facts;
-const sourceFull = f && !books.length ? `${sourceText}，第 ${f.page} 页` : sourceText;
+/** 简介条目后来补了数据卡的：书名和页码留着，数据卡的来源排在后面 */
+const bookLine = f && d.source ? `${d.source}，第 ${f.page} 页` : null;
+const sourceFull = bookLine ? [bookLine, ...books.filter((b) => b !== d.source)].join('；') : sourceText;
 ---
 
 <Base title={`${d.name} · 生物库`} description={d.tagline}>

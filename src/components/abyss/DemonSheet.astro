@@ -86,10 +86,14 @@ const mod = (a: number | null) => (a === null ? '—' : `${Math.floor((a - 10) /
   </div>
 
   <div class="lists">
-    <div>
-      <h3>防御</h3>
-      <ul class="tags">{st.defenses.map((x) => <li>{x}</li>)}</ul>
-    </div>
+    {
+      st.defenses.length > 0 && (
+        <div>
+          <h3>防御</h3>
+          <ul class="tags">{st.defenses.map((x) => <li>{x}</li>)}</ul>
+        </div>
+      )
+    }
     {
       st.sla.length > 0 && (
         <div>
@@ -105,24 +109,52 @@ const mod = (a: number | null) => (a === null ? '—' : `${Math.floor((a - 10) /
         </div>
       )
     }
-    <div>
-      <h3>特殊能力</h3>
-      <dl class="specials">
-        {
-          st.specials.map(([n, t]) => (
-            <div>
-              <dt>{n}</dt>
-              <dd set:html={rich(t)} />
-            </div>
-          ))
-        }
-      </dl>
-    </div>
+    {
+      st.specials.length > 0 && (
+        <div>
+          <h3>特殊能力</h3>
+          <dl class="specials">
+            {
+              st.specials.map(([n, t]) => (
+                <div>
+                  <dt>{n}</dt>
+                  <dd set:html={rich(t)} />
+                </div>
+              ))
+            }
+          </dl>
+        </div>
+      )
+    }
     {
       st.gear && (
         <div>
           <h3>装备</h3>
           <p>{st.gear}</p>
+        </div>
+      )
+    }
+    {
+      st.skills && (
+        <div>
+          <h3>技能</h3>
+          <p>{st.skills}</p>
+        </div>
+      )
+    }
+    {
+      st.feats && (
+        <div>
+          <h3>专长</h3>
+          <p>{st.feats}</p>
+        </div>
+      )
+    }
+    {
+      st.ecology && (
+        <div>
+          <h3>生态</h3>
+          <p>{st.ecology}</p>
         </div>
       )
     }
