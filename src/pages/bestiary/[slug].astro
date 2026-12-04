@@ -28,6 +28,9 @@ const mentions = findMentions(href);
 /** 出处：数据卡的来源去重；没有数据卡时用 source 字段 */
 const books = [...new Set(d.stats.map((s) => s.source))];
 const sourceText = books.length ? books.join('、') : (d.source ?? '—');
+/** 只收简介的条目：出处后面带页码，不显示「暂无数据卡」 */
+const f = d.facts;
+const sourceFull = f && !books.length ? `${sourceText}，第 ${f.page} 页` : sourceText;
 ---
 
 <Base title={`${d.name} · 生物库`} description={d.tagline}>
@@ -53,11 +56,29 @@ const sourceText = books.length ? books.join('、') : (d.source ?? '—');
           </div>
           <div>
             <dt>挑战等级</dt>
-            <dd><span class="latin">{crText(d.cr)}</span></dd>
+            <dd><span class="latin">{f?.crText ?? crText(d.cr)}</span></dd>
           </div>
+          {
+            f && (
+              <>
+                <div>
+                  <dt>类型</dt>
+                  <dd>{f.type}</dd>
+                </div>
+                <div>
+                  <dt>阵营</dt>
+                  <dd>{f.alignment}</dd>
+                </div>
+                <div>
+                  <dt>出没地</dt>
+                  <dd>{f.habitat}</dd>
+                </div>
+              </>
+            )
+          }
           <div>
             <dt>出处</dt>
-            <dd>{sourceText}</dd>
+            <dd>{sourceFull}</dd>
           </div>
         </dl>
         <div class="prose">{body ? <Fragment set:html={lk.html(body)} /> : <Content />}</div>
@@ -68,7 +89,7 @@ const sourceText = books.length ? books.join('、') : (d.source ?? '—');
       {
         d.stats.length > 0 ? (
           <StatCards name={d.name} cr={d.cr} stats={d.stats} link={lk.text} freshLink={() => createLinker({ self: href }).text} />
-        ) : (
+        ) : f ? null : (
           <section class="sheet nocard">
             <div class="sheet-head"><h2>数据卡</h2><p>暂无</p></div>
             <p>数据出自{sourceText}，手头的资料没有收录。拿到原书后补在这个文件的 <code>stats</code> 字段里即可。</p>

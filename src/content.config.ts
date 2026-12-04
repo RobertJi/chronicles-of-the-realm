@@ -336,9 +336,19 @@ const creatures = defineCollection({
     cr: z.number().nullable(),
     role: z.string(), // 一个词说它是干什么的
     tagline: z.string(),
-    portrait: z.string(), // R2 路径
+    portrait: z.string().optional(), // R2 路径；只有简介、还没排画的条目不写
     palette,
     source: z.string().optional(), // 没有数据卡时写它出自哪本书；有数据卡时出处写在卡里
+    /** 只收简介的条目：几项基本信息和它在书里的页码，不配数据卡 */
+    facts: z
+      .object({
+        type: z.string(), // 体型和类型
+        alignment: z.string(),
+        habitat: z.string(), // 出没地
+        page: z.number().int(), // 书里的页码
+        crText: z.string().optional(), // 一个条目有几档挑战等级时写范围，如「1/2 到 10」
+      })
+      .optional(),
     stats: z.array(statCard).default([]), // 没有可靠数据时写 []
     /** 介绍里需要的更多插图 */
     gallery: z.array(z.object({ image: z.string(), caption: z.string() })).default([]),

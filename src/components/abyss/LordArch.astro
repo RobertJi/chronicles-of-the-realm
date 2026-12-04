@@ -8,7 +8,7 @@ import { portraitArt } from '../../lib/abyss-art';
 
 interface Props {
   slug: string;
-  image: string; // R2 路径
+  image?: string; // R2 路径；不写就只显示占位画
   palette: string[];
   alt: string;
   caption?: boolean;
@@ -20,9 +20,9 @@ const { slug, image, palette, alt, caption = false, loading = 'lazy' } = Astro.p
 <figure class="arch">
   <div class="arch-window">
     <Fragment set:html={portraitArt(slug, palette)} />
-    <img src={asset(image)} alt={alt} width="1080" height="1440" loading={loading} decoding="async" onerror="this.remove()" />
+    {image && <img src={asset(image)} alt={alt} width="1080" height="1440" loading={loading} decoding="async" onerror="this.remove()" />}
     {
-      caption && (
+      caption && image && (
         <figcaption>
           <span>待绘</span>
           {image}

@@ -1,0 +1,19 @@
+---
+slug: bebilith
+name: 贝比利斯魔蛛
+en: "Bebilith"
+aliases: []
+family: 其他恶魔
+cr: 10
+role: 猎魔者
+tagline: "深渊里专门捕食别的恶魔的巨蛛。"
+palette: ["#3a1418", "#d8684a"]
+source: "《怪物图鉴》3.5 版"
+facts:
+  type: "超大型异界生物（混乱、邪恶、跨位面）"
+  alignment: "总是混乱邪恶"
+  habitat: "无底深渊"
+  page: 42
+stats: []
+---
+它不属于塔那厘，也不听谁的号令。它吐网缠住猎物，牙上有剧毒，前爪专撕铠甲和盾牌。
