@@ -4,8 +4,8 @@ section: orgs
 order: 28
 name: "卓尔"
 en: "The Dark Elves"
-aliases: ["黑暗精灵"]
-role: "卓尔"
+aliases: []
+role: "黑暗精灵"
 tagline: "被赶进幽暗地域的精灵，一万年里只学会了更狠。"
 facts:
   - ["阵营", "邪恶"]
