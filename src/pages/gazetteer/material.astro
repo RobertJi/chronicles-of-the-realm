@@ -1,0 +1,162 @@
+---
+/** 地理志 · 主物质界：一个世界一卷，现在只有费伦 */
+import Base from '../../layouts/Base.astro';
+import Emblem from '../../components/gazetteer/Emblem.astro';
+import { getFaerun } from '../../lib/content';
+import { MATERIAL, PARTS } from '../../lib/cosmos';
+import { FAERUN, FAERUN_SHELVES, faerunHref } from '../../lib/faerun';
+import { getGods } from '../../lib/legends';
+import '../../styles/gazetteer.css';
+
+const faerunAll = await getFaerun();
+const shelves = FAERUN_SHELVES.map((s) => ({ ...s, count: faerunAll.filter((e) => e.data.section === s.id).length })).filter((s) => s.count > 0);
+const others = PARTS.filter((p) => p.id !== 'material');
+// 住所写在主物质界的神
+const gods = (await getGods()).filter((g) => g.homes.some((h) => h.plane === MATERIAL.name));
+---
+
+<Base title={`${MATERIAL.name}｜地理志`} description={MATERIAL.lede}>
+  <div class="gz gz-material">
+    <div class="wrap gz-crumb"><a href="/gazetteer/">地理志</a><span aria-hidden="true">/</span>{MATERIAL.name}</div>
+
+    <header class="wrap gz-head mp-head">
+      <Emblem id="material" />
+      <div>
+        <h1>{MATERIAL.name}</h1>
+        <p class="gz-head-en latin">{MATERIAL.en}</p>
+      </div>
+    </header>
+    <div class="wrap">
+      <div class="mp-intro">
+      <p class="gz-lede">{MATERIAL.lede}已成 1 卷。</p>
+      <p class="gz-lede">
+        照 3 版的说法，一个战役世界有它自己的一个主物质界，各带一套外层位面：核心规则书和灰鹰用<a href="/gazetteer/outer/">大轮</a
+        >，费伦用世界树。两个主物质界不直接相通，要借<a href="/shadow/">阴影位面</a>过去。
+      </p>
+      </div>
+    </div>
+
+    <section class="wrap mp-worlds" aria-label="各个世界">
+      <article class="mp-world">
+        <a class="gz-part-head" href={FAERUN.href}>
+          <Emblem id="faerun" />
+          <span>
+            <h2>{FAERUN.name}</h2>
+            <span class="gz-part-en latin">{FAERUN.en} · Toril</span>
+          </span>
+        </a>
+        <p class="gz-part-lede">{FAERUN.lede}</p>
+        <ul class="mp-shelves">
+          {
+            shelves.map((s) => (
+              <li>
+                <a href={faerunHref(s.id)}>{s.name}</a>
+                <span class="mp-count">
+                  {s.count} {s.noun}
+                </span>
+                <p>{s.lede}</p>
+              </li>
+            ))
+          }
+        </ul>
+      </article>
+    </section>
+
+    {
+      gods.length > 0 && (
+        <section class="wrap mp-gods" aria-label="住在主物质界的神">
+          <h2>住在主物质界的神</h2>
+          <p class="gz-lede">多数神住在外层位面，这几位照 3 版《神祇与半神》住在主物质界。那本书用的是大轮，说的不是托瑞尔。</p>
+          <ul class="gz-part-list">
+            {gods.map((g) => (
+              <li>
+                <a href={g.href}>{g.name}</a>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )
+    }
+
+    <nav class="wrap gz-others" aria-label="地理志别的几部">
+      {
+        others.map((o) => (
+          <a href={o.href}>
+            <Emblem id={o.id} />
+            <span class="gz-others-text">
+              <span class="gz-others-name">{o.name}</span>
+              <span class="gz-others-en latin">{o.en}</span>
+            </span>
+          </a>
+        ))
+      }
+    </nav>
+  </div>
+</Base>
+
+<style>
+  .mp-head {
+    display: flex;
+    align-items: center;
+    gap: 1.4rem;
+    margin-top: clamp(1.6rem, 4vw, 2.8rem);
+  }
+  .mp-head :global(.gz-emblem) {
+    width: 5rem;
+    height: 5rem;
+  }
+  .mp-intro,
+  .mp-gods .gz-lede {
+    max-width: 46rem;
+  }
+  .mp-worlds {
+    margin-top: clamp(2.5rem, 6vw, 4rem);
+    border-top: 1px solid var(--gilt-soft);
+  }
+  .mp-world {
+    padding: 2rem 0 0;
+  }
+  .mp-world .gz-part-lede {
+    max-width: 46rem;
+  }
+  .mp-shelves {
+    list-style: none;
+    margin: 1.8rem 0 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+    gap: 1px;
+    background: var(--gilt-soft);
+    border: 1px solid var(--gilt-soft);
+  }
+  .mp-shelves li {
+    padding: 1.2rem 1.3rem 1.4rem;
+    background: var(--lapis-night, #14172a);
+  }
+  .mp-shelves a {
+    font-weight: 900;
+    font-size: var(--step-1);
+    letter-spacing: 0.1em;
+    text-decoration: none;
+    border-bottom: 1px solid var(--gilt);
+  }
+  .mp-count {
+    margin-left: 0.6rem;
+    color: var(--gilt);
+    font-size: var(--step--1);
+    letter-spacing: 0.12em;
+  }
+  .mp-shelves p {
+    margin: 0.7rem 0 0;
+    color: var(--gz-dim);
+    font-size: 0.9rem;
+    line-height: 1.75;
+  }
+  .mp-gods {
+    margin-top: clamp(2.5rem, 6vw, 4rem);
+  }
+  .mp-gods h2 {
+    font-size: var(--step-2);
+    letter-spacing: 0.14em;
+  }
+</style>

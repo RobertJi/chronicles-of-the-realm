@@ -1,11 +1,11 @@
 ---
-/** 各部的徽记：罗盘、浑天仪、帷幕，费伦是一棵世界树。用在首页的各部和页尾的「另外两部」 */
+/** 各部的徽记：罗盘、浑天仪、帷幕，主物质界是一颗有经纬线的球，费伦是一棵世界树。用在首页的各部和页尾的「别的几部」 */
 import type { SectionId } from '../../lib/cosmos';
 import { WHEEL } from '../../lib/cosmos';
 import { annulus } from '../../lib/gz-geom';
 
 interface Props {
-  id: SectionId | 'faerun';
+  id: SectionId | 'material' | 'faerun';
 }
 const { id } = Astro.props;
 const cells = WHEEL.map((_, i) => annulus(26, 42, i * 22.5 - 10, i * 22.5 + 10));
@@ -46,6 +46,17 @@ const cells = WHEEL.map((_, i) => annulus(26, 42, i * 22.5 - 10, i * 22.5 + 10))
         <path d="M14-10L46-26M14-6L46-6M14-2L46 14" class="e-line is-thin" />
         <line x1="-46" y1="14" x2="46" y2="14" class="e-line" />
         <circle cy="36" r="12" class="e-void" />
+      </>
+    )
+  }
+  {
+    id === 'material' && (
+      <>
+        <circle r="34" class="e-line" />
+        <ellipse rx="34" ry="11" class="e-line is-thin" />
+        <ellipse rx="13" ry="34" class="e-line is-thin" />
+        <circle cx="30" cy="-32" r="6" class="e-sun" />
+        <circle cx="-9" cy="-9" r="4" class="e-fill" />
       </>
     )
   }

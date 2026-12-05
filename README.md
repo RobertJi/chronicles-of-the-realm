@@ -49,7 +49,7 @@ assets.config.mjs    图片网址前缀（R2）
 
 ## 地理志
 
-页面在 `/gazetteer/`，主导航里的「地理志」。按大轮宇宙观分成三部，每部一页、一张图：
+页面在 `/gazetteer/`，主导航里的「地理志」。照 3 版的宇宙观分成四部。前三部是大轮的，每部一页、一张图；第四部是主物质界（`/gazetteer/material/`），一个世界一卷，现在只有费伦：
 
 - 外层位面 `/gazetteer/outer/`：诸界罗盘。十六个位面按阵营围成一圈，内圈的阵营环标出善恶、守序混乱的偏向，外域在正中做镜子，指向哪个位面就照出它的题图。
 - 内层位面 `/gazetteer/inner/`：元素浑天仪。四元素在赤道上，正负能量在两极；副元素、类元素位面标成暗点。
@@ -98,7 +98,7 @@ assets.config.mjs    图片网址前缀（R2）
 
 站里不设单独的「百科」。Notion 资料库里生物以外的内容，按题材分到两处。
 
-地理志的费伦一部，页面在 `/gazetteer/faerun/`：
+费伦是地理志主物质界一部里的一卷，页面在 `/gazetteer/faerun/`。主物质界一部的定义是 `src/lib/cosmos.ts` 的 `MATERIAL`，页面是 `src/pages/gazetteer/material.astro`；费伦诸界不在主物质界里，是费伦自己的宇宙，跟着这一卷走：
 
 - 四栏：费伦诸界、费伦大陆、费伦的势力、风土。栏在 `src/lib/faerun.ts` 登记。
 - 一条一个文件，放在 `src/content/faerun/<栏>/<slug>.md`。`order` 定次序，`facts` 是页面上方的几项基本信息，`groups` 是正文下面的分组小卡片（每张卡 `name`、`en`、`realm`、`body`），正文用 Markdown 写。

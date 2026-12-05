@@ -2735,7 +2735,7 @@
         - {"name": "剧痛", "en": "Agony", "icon": "gods/greyhawk/relics/agony.webp", "text": "+5 钉头锤，带混乱、邪恶、骇人三种特性。锤头照他的圣徽打，一面是恶魔的脸，一面是野猪的脸。骇人：每次出手都发出一声不像人间的哀嚎，30 尺内的敌人要过意志 DC 16，不过就战栗 3d6 轮，被打的那个不过则恐慌 3d6 轮；过了的一天之内不再受它影响，持锤人的同伴不受影响。施法者等级 20，重 8 磅。"}
       note: "照录《神祇与半神》。这本书是 3 版的，数据块里没有接触和措手不及的防御等级，没有基本攻击加值，也没有挑战等级，这里不补。神力的译名是这里定的。"
 - id: greyhawk/fharlanghn
-  god: {"name": "法兰恩", "en": "Fharlanghn", "text": "中等神，地平线、远方、旅行和道路的神。阵营绝对中立，圣徽是一个圆盘，上面一道弯线，弯线上方一弯朝上的新月。人称地平线上的居者。", "plane": "主物质位面", "href": ""}
+  god: {"name": "法兰恩", "en": "Fharlanghn", "text": "中等神，地平线、远方、旅行和道路的神。阵营绝对中立，圣徽是一个圆盘，上面一道弯线，弯线上方一弯朝上的新月。人称地平线上的居者。", "plane": "主物质界", "href": "/gazetteer/material/"}
   portrait: gods/greyhawk/fharlanghn.webp
   emblem: gods/greyhawk/emblems/fharlanghn.webp
   stats:
@@ -3001,7 +3001,7 @@
         - {"name": "日之权杖", "en": "Sunscepter", "icon": "gods/greyhawk/relics/sunscepter.webp", "text": "+5 重钉头锤，带瓦解和炽焰。施法者等级 25，重 8 磅。"}
       note: "照录《神祇与半神》。这本书是 3 版的，数据块里没有接触和措手不及的防御等级，没有基本攻击加值，也没有挑战等级，这里不补。神力的译名是这里定的。神力等级印的是 17，感官、灵光、职司感知几处印的都是十九，照录。靠力量的技能当自由动作做的难度上限、一轮的次数，扫描页上没有认出来。"
 - id: greyhawk/vecna
-  god: {"name": "维克那", "en": "Vecna", "text": "小神，秘密和阴谋的神。阵营中立邪恶，圣徽是一只攥着眼球的左手。人称残缺之主、低语者、一切隐秘之主。", "plane": "主物质位面", "href": ""}
+  god: {"name": "维克那", "en": "Vecna", "text": "小神，秘密和阴谋的神。阵营中立邪恶，圣徽是一只攥着眼球的左手。人称残缺之主、低语者、一切隐秘之主。", "plane": "主物质界", "href": "/gazetteer/material/"}
   portrait: gods/greyhawk/vecna.webp
   emblem: gods/greyhawk/emblems/vecna.webp
   stats:
@@ -3208,7 +3208,7 @@
         - ["造物", "能造和火或烹饪有关的小件魔法物品，比如火球魔杖、穆林德的汤匙，市价不超过三万金币。"]
       note: "照录《神祇与半神》。这本书是 3 版的，数据块里没有接触和措手不及的防御等级，没有基本攻击加值，也没有挑战等级，这里不补。神力的译名是这里定的。"
 - id: greek/pan
-  god: {"name": "潘", "en": "Pan", "text": "小神，自然、情欲、牧人和山岭的神。阵营混乱中立，圣徽是排箫。", "plane": "主物质位面", "href": ""}
+  god: {"name": "潘", "en": "Pan", "text": "小神，自然、情欲、牧人和山岭的神。阵营混乱中立，圣徽是排箫。", "plane": "主物质界", "href": "/gazetteer/material/"}
   portrait: gods/greek/pan.webp
   emblem: gods/greek/emblems/pan.webp
   stats:
@@ -3498,7 +3498,7 @@
         - {"name": "奥西里斯的王冠", "en": "Crown of Osiris", "icon": "gods/egyptian/relics/crown-of-osiris.webp", "text": "让他看见一切隐形的生物和物件，像真知术一样看穿一切幻术；以他为目标的 4 环以下法术一概无效。不是神的活物戴上它立刻死，变成一具听他号令的高等木乃伊。"}
       note: "照录《神祇与半神》。这本书是 3 版的，数据块里没有接触和措手不及的防御等级，没有基本攻击加值，也没有挑战等级，这里不补。神力的译名是这里定的。"
 - id: egyptian/sobek
-  god: {"name": "索贝克", "en": "Sobek", "text": "半神，水、河上的凶险、鳄鱼和湿地的神。阵营守序邪恶，圣徽是戴着角和羽饰头冠的鳄鱼头。", "plane": "主物质位面", "href": ""}
+  god: {"name": "索贝克", "en": "Sobek", "text": "半神，水、河上的凶险、鳄鱼和湿地的神。阵营守序邪恶，圣徽是戴着角和羽饰头冠的鳄鱼头。", "plane": "主物质界", "href": "/gazetteer/material/"}
   portrait: gods/egyptian/sobek.webp
   emblem: gods/egyptian/emblems/sobek.webp
   stats:

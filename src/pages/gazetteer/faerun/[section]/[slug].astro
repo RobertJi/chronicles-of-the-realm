@@ -3,6 +3,7 @@
 import EntryPage from '../../../../components/entry/EntryPage.astro';
 import { getFaerun } from '../../../../lib/content';
 import { FAERUN, faerunShelf, faerunHref } from '../../../../lib/faerun';
+import { MATERIAL } from '../../../../lib/cosmos';
 
 export async function getStaticPaths() {
   const all = await getFaerun();
@@ -26,6 +27,7 @@ const at = (e: typeof entry) => ({ href: faerunHref(s.id, e.data.slug), name: e.
   href={faerunHref(s.id, entry.data.slug)}
   crumbs={[
     { href: '/gazetteer/', label: '地理志' },
+    { href: MATERIAL.href, label: MATERIAL.name },
     { href: FAERUN.href, label: FAERUN.name },
     { href: faerunHref(s.id), label: s.name },
   ]}

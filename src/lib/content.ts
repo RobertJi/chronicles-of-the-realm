@@ -41,7 +41,7 @@ export async function getCreatures() {
 
 const byOrder = <T extends { data: { order: number; name: string } }>(a: T, b: T) => a.data.order - b.data.order || a.data.name.localeCompare(b.data.name, 'zh');
 
-/** 地理志费伦一部的条目；给了栏就只要那一栏 */
+/** 地理志费伦一卷的条目；给了栏就只要那一栏 */
 export async function getFaerun(section?: string) {
   return (await getCollection('faerun', (e) => !section || e.data.section === section)).sort(byOrder);
 }

@@ -1,8 +1,9 @@
 ---
-/** 地理志 · 费伦：诸界、大陆、势力、风土四栏的目录 */
+/** 地理志 · 主物质界 · 费伦：大陆、势力、风土、诸界四栏的目录 */
 import Base from '../../../layouts/Base.astro';
 import { getFaerun } from '../../../lib/content';
 import { FAERUN, FAERUN_SHELVES, faerunHref } from '../../../lib/faerun';
+import { MATERIAL } from '../../../lib/cosmos';
 import '../../../styles/abyss.css';
 
 const all = await getFaerun();
@@ -12,10 +13,10 @@ const shelves = FAERUN_SHELVES.map((s) => ({ ...s, list: all.filter((e) => e.dat
 <Base title={`${FAERUN.name} · 地理志`} description={FAERUN.lede}>
   <div class="abyss entry-hub">
     <div class="wrap">
-      <p class="crumb"><a href="/gazetteer/">地理志</a><span>/</span>{FAERUN.name}</p>
+      <p class="crumb"><a href="/gazetteer/">地理志</a><span>/</span><a href={MATERIAL.href}>{MATERIAL.name}</a><span>/</span>{FAERUN.name}</p>
     </div>
     <header class="wrap bestiary-head">
-      <p class="kicker">地理志</p>
+      <p class="kicker">{MATERIAL.name}</p>
       <h1>{FAERUN.name}</h1>
       <p class="hero-en latin">{FAERUN.en}</p>
       <p class="lede">{FAERUN.lede}住在这些界里的神，见<a href="/legends/">神明和传奇</a>。</p>

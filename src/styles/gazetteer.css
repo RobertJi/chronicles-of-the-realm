@@ -556,6 +556,19 @@
   fill: var(--vellum-dim);
   font-size: 22px;
   letter-spacing: 0.3em;
+  transition: fill 0.3s;
+}
+a.cm-prime {
+  cursor: pointer;
+  outline: none;
+}
+a.cm-prime:hover .cm-prime-label,
+a.cm-prime:focus-visible .cm-prime-label {
+  fill: var(--gilt);
+}
+.gz-part-sub {
+  margin-top: 0.8rem;
+  font-size: var(--step--1);
 }
 .cm-hit {
   fill: transparent;
@@ -740,7 +753,8 @@
 .gz-others {
   margin-top: clamp(4rem, 9vw, 6.5rem);
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
   border-top: 1px solid var(--gilt-soft);
   border-bottom: 1px solid var(--gilt-soft);
 }
@@ -972,6 +986,7 @@ a:hover .gz-emblem .e-fill {
     grid-template-columns: 1fr;
   }
   .gz-others {
+    grid-auto-flow: row;
     grid-template-columns: 1fr;
   }
   .gz-others a + a {

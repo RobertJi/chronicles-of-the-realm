@@ -4,11 +4,11 @@
  * 左边是内层位面（缩小的浑天仪），右边是外层位面（缩小的罗盘），中间是主物质界。
  * 以太像雾一样从主物质界漫向内层，星界的银线从主物质界牵向外层，阴影是主物质界在地平线下的倒影。
  *
- * mode="overview"：首页用，三部各是一个链接。
+ * mode="overview"：首页用，三部各是一个链接。中间的主物质界通向 /gazetteer/material/。
  * mode="transitive"：过渡位面页用，三重帷幕各是一卷，可以指；两边的内外层只是去那一部的链接。
  */
 import type { CollectionEntry } from 'astro:content';
-import { SECTIONS, WHEEL, fx } from '../../lib/cosmos';
+import { SECTIONS, MATERIAL, WHEEL, fx } from '../../lib/cosmos';
 import { annulus } from '../../lib/gz-geom';
 
 interface Props {
@@ -148,13 +148,13 @@ const isOverview = mode === 'overview';
   </g>
 
   <!-- 主物质界 -->
-  <g class="cm-prime" aria-hidden="true">
+  <a class="cm-prime" href={MATERIAL.href} aria-label="主物质界">
     <circle cx={PRIME.x} cy={PRIME.y} r={PRIME.r} fill="url(#cm-prime)" />
     <ellipse cx={PRIME.x} cy={PRIME.y} rx={PRIME.r} ry={PRIME.r * 0.3} />
     <ellipse cx={PRIME.x} cy={PRIME.y} rx={PRIME.r * 0.42} ry={PRIME.r} />
     <circle class="cm-prime-ring" cx={PRIME.x} cy={PRIME.y} r={PRIME.r} />
     <text class="cm-prime-label" x={PRIME.x} y={PRIME.y + PRIME.r + 38}>主物质界</text>
-  </g>
+  </a>
 
   <!-- 内层位面：小浑天仪 -->
   <a class="cm-cluster cm-inner" href={sec.inner.href} aria-label={`内层位面，${sec.inner.count} 卷`}>

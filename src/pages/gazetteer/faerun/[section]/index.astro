@@ -4,6 +4,7 @@ import Base from '../../../../layouts/Base.astro';
 import LordArch from '../../../../components/abyss/LordArch.astro';
 import { getFaerun } from '../../../../lib/content';
 import { FAERUN, FAERUN_SHELVES, faerunHref } from '../../../../lib/faerun';
+import { MATERIAL } from '../../../../lib/cosmos';
 import '../../../../styles/abyss.css';
 
 export async function getStaticPaths() {
@@ -19,7 +20,7 @@ const { s, list } = Astro.props;
 <Base title={`${s.name} · 地理志`} description={s.lede}>
   <div class="abyss entry-shelf">
     <div class="wrap">
-      <p class="crumb"><a href="/gazetteer/">地理志</a><span>/</span><a href={FAERUN.href}>{FAERUN.name}</a><span>/</span>{s.name}</p>
+      <p class="crumb"><a href="/gazetteer/">地理志</a><span>/</span><a href={MATERIAL.href}>{MATERIAL.name}</a><span>/</span><a href={FAERUN.href}>{FAERUN.name}</a><span>/</span>{s.name}</p>
     </div>
     <header class="wrap bestiary-head">
       <p class="kicker">{FAERUN.name}</p>

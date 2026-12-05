@@ -1,8 +1,8 @@
 ---
-/** 地理志一部的外框：面包屑、标题、正文（图和目录），页尾去另外两部 */
+/** 地理志一部的外框：面包屑、标题、正文（图和目录），页尾去别的三部 */
 import Base from '../../layouts/Base.astro';
 import Emblem from './Emblem.astro';
-import { SECTIONS, type SectionId } from '../../lib/cosmos';
+import { SECTIONS, PARTS, type SectionId } from '../../lib/cosmos';
 import '../../styles/gazetteer.css';
 
 interface Props {
@@ -10,7 +10,7 @@ interface Props {
 }
 const { id } = Astro.props;
 const S = SECTIONS.find((s) => s.id === id)!;
-const others = SECTIONS.filter((s) => s.id !== id);
+const others = PARTS.filter((s) => s.id !== id);
 ---
 
 <Base title={`${S.name}｜地理志`} description={S.lede}>
@@ -21,7 +21,7 @@ const others = SECTIONS.filter((s) => s.id !== id);
       <slot />
     </div>
 
-    <nav class="wrap gz-others" aria-label="地理志的另外两部">
+    <nav class="wrap gz-others" aria-label="地理志别的几部">
       {
         others.map((o) => (
           <a href={o.href}>

@@ -1,9 +1,10 @@
 /**
- * 地理志的宇宙图：把各卷按大轮宇宙观分成三部，并给每张图一个位置。
+ * 地理志的宇宙图：把各卷按 3 版的宇宙观分成四部，并给前三部的图一个位置。
  *
  * - 外层位面：十六个位面按阵营围成一圈（诸界罗盘），外域在正中。
  * - 内层位面：四元素在赤道上，正负能量在两极（元素浑天仪）。
  * - 过渡位面：星界、以太、阴影，画在主物质界周围（诸界总图）。
+ * - 主物质界：凡人住的世界，一个世界一卷。没有仪器，卷不在 gazetteer 集合里，见 MATERIAL。
  *
  * 一卷属于哪一部，看 src/content/gazetteer/ 里的 kind 字段。
  */
@@ -55,6 +56,18 @@ export const SECTIONS: Section[] = [
 ];
 
 export const sectionOfKind = (kind: string) => SECTIONS.find((s) => s.kind === kind);
+
+/** 第四部：主物质界。里面的卷是一个个世界，现在只有费伦（src/lib/faerun.ts） */
+export const MATERIAL = {
+  id: 'material' as const,
+  name: '主物质界',
+  en: 'The Material Plane',
+  href: '/gazetteer/material/',
+  lede: '凡人住的地方：有日月星辰，有山海城邦，别的位面都绕着它说话。一个世界一卷。',
+};
+
+/** 四部，页尾互相指路用 */
+export const PARTS: { id: SectionId | 'material'; name: string; en: string; href: string }[] = [...SECTIONS, MATERIAL];
 
 /* ───────── 诸界罗盘 ───────── */
 
