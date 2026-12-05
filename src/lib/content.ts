@@ -36,3 +36,12 @@ export async function getCreatures() {
     (a, b) => (a.data.cr ?? 99) - (b.data.cr ?? 99) || a.data.name.localeCompare(b.data.name, 'zh'),
   );
 }
+
+/* ───────── 百科 ───────── */
+
+/** 一个专区的全部条目，按 order，再按名字 */
+export async function getCodex(section?: string) {
+  return (await getCollection('codex', (e) => !section || e.data.section === section)).sort(
+    (a, b) => a.data.order - b.data.order || a.data.name.localeCompare(b.data.name, 'zh'),
+  );
+}

@@ -23,6 +23,7 @@ const nav: { href: string; label: string; also?: string[] }[] = [
   { href: '/chronicles/', label: '编年史' },
   { href: '/gazetteer/', label: '地理志', also: regions },
   { href: '/bestiary/', label: '生物' },
+  { href: '/codex/', label: '百科' },
 ];
 const current = (item: (typeof nav)[number]) => [item.href, ...(item.also ?? [])].some((p) => path.startsWith(p));
 ---

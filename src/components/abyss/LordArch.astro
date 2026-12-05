@@ -13,13 +13,14 @@ interface Props {
   alt: string;
   caption?: boolean;
   loading?: 'eager' | 'lazy';
+  mark?: string; // 百科专区的标记，见 abyss-art.ts 的 CODEX_MARK
 }
-const { slug, image, palette, alt, caption = false, loading = 'lazy' } = Astro.props;
+const { slug, image, palette, alt, caption = false, loading = 'lazy', mark } = Astro.props;
 ---
 
 <figure class="arch">
   <div class="arch-window">
-    <Fragment set:html={portraitArt(slug, palette)} />
+    <Fragment set:html={portraitArt(slug, palette, mark)} />
     {image && <img src={asset(image)} alt={alt} width="1080" height="1440" loading={loading} decoding="async" onerror="this.remove()" />}
     {
       caption && image && (

@@ -1,0 +1,130 @@
+---
+/** 百科的一个专区：条目目录。「诸神居所」是从费伦诸界各条的神祇领域里汇出来的一张表 */
+import Base from '../../../layouts/Base.astro';
+import LordArch from '../../../components/abyss/LordArch.astro';
+import { getCodex } from '../../../lib/content';
+import { CODEX } from '../../../lib/codex';
+import { crText } from '../../../lib/cr';
+import '../../../styles/abyss.css';
+
+export async function getStaticPaths() {
+  const all = await getCodex();
+  return CODEX.filter((s) => s.id === 'gods' || all.some((e) => e.data.section === s.id)).map((s) => ({
+    params: { section: s.id },
+    props: { s, list: all.filter((e) => e.data.section === s.id), realms: all.filter((e) => e.data.section === 'realms') },
+  }));
+}
+const { s, list, realms } = Astro.props;
+const gods =
+  s.id === 'gods'
+    ? realms
+        .flatMap((r) =>
+          r.data.groups
+            .filter((g) => g.title === '神祇领域')
+            .flatMap((g) => g.items.map((it) => ({ ...it, plane: r.data.name, href: `/codex/realms/${r.data.slug}/` }))),
+        )
+        .sort((a, b) => a.name.localeCompare(b.name, 'zh'))
+    : [];
+const count = s.id === 'gods' ? gods.length : list.length;
+---
+
+<Base title={`${s.name} · 百科`} description={s.lede}>
+  <div class="abyss codex">
+    <div class="wrap">
+      <p class="crumb"><a href="/codex/">百科</a><span>/</span>{s.name}</p>
+    </div>
+    <header class="wrap bestiary-head">
+      <p class="kicker">专区</p>
+      <h1>{s.name}</h1>
+      <p class="hero-en latin">{s.en}</p>
+      <p class="lede">
+        {`${s.lede}目前收录 ${count} ${s.noun}。`}
+      </p>
+    </header>
+
+    {
+      s.id === 'gods' ? (
+        <section class="wrap">
+          <div class="table-wrap">
+            <table class="gods">
+              <thead>
+                <tr>
+                  <th scope="col">神</th>
+                  <th scope="col">领地</th>
+                  <th scope="col">所在的界</th>
+                </tr>
+              </thead>
+              <tbody>
+                {gods.map((g) => (
+                  <tr>
+                    <th scope="row">
+                      {g.name}
+                      {g.en && <small class="latin">{g.en}</small>}
+                    </th>
+                    <td>{g.realm ?? '—'}</td>
+                    <td>
+                      <a href={g.href}>{g.plane}</a>
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </section>
+      ) : (
+        <section class="wrap">
+          <ul class="gallery small">
+            {list.map(({ data: d }) => (
+              <li>
+                <a href={`/codex/${s.id}/${d.slug}/`}>
+                  <LordArch slug={d.slug} palette={s.palette} mark={s.id} alt={`${d.name}的图位`} />
+                  <span class="g-epithet">{d.role}</span>
+                  <span class="g-name">{d.name}</span>
+                  <span class="g-en latin">{d.en}</span>
+                  {d.cr != null && (
+                    <span class="g-meta">
+                      <b class="latin">{`CR ${crText(d.cr)}`}</b>
+                    </span>
+                  )}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )
+    }
+  </div>
+</Base>
+
+<style>
+  .gods {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 4rem;
+  }
+  .gods th,
+  .gods td {
+    text-align: left;
+    padding: 0.6rem 0.8rem;
+    border-bottom: 1px solid rgba(201, 168, 106, 0.18);
+    vertical-align: top;
+    line-height: 1.6;
+  }
+  .gods thead th {
+    font-size: 0.85rem;
+    font-weight: 400;
+    opacity: 0.6;
+  }
+  .gods tbody th {
+    font-weight: 700;
+  }
+  .gods small {
+    display: block;
+    font-weight: 400;
+    font-style: italic;
+    opacity: 0.6;
+  }
+  .gods a {
+    color: inherit;
+  }
+</style>

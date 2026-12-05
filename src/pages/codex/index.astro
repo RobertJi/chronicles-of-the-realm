@@ -1,0 +1,111 @@
+---
+/** 百科首页：各专区的目录 */
+import Base from '../../layouts/Base.astro';
+import { getCodex } from '../../lib/content';
+import { CODEX } from '../../lib/codex';
+import '../../styles/abyss.css';
+
+const all = await getCodex();
+const realms = all.filter((e) => e.data.section === 'realms');
+const godCount = realms.flatMap((e) => e.data.groups.filter((g) => g.title === '神祇领域').flatMap((g) => g.items)).length;
+const sections = CODEX.map((s) => {
+  const list = all.filter((e) => e.data.section === s.id);
+  return { ...s, list, count: s.id === 'gods' ? godCount : list.length };
+}).filter((s) => s.count > 0);
+const lede = '位面、地方、组织、人物、器物。地理志写大轮上的诸界，生物库写生物，剩下的都收在这里。';
+---
+
+<Base title="百科" description={lede}>
+  <div class="abyss codex">
+    <header class="wrap bestiary-head">
+      <p class="kicker">专区</p>
+      <h1>百科</h1>
+      <p class="hero-en latin">Codex</p>
+      <p class="lede">{lede}</p>
+    </header>
+
+    <section class="wrap codex-parts">
+      {
+        sections.map((s) => (
+          <article class="codex-part">
+            <h2>
+              <a href={`/codex/${s.id}/`}>{s.name}</a>
+              <small class="latin">{s.en}</small>
+            </h2>
+            <p>{s.lede}</p>
+            <p class="codex-count">
+              共 {s.count} {s.noun}
+            </p>
+            {s.list.length > 0 && (
+              <ul>
+                {s.list.slice(0, 12).map((e) => (
+                  <li>
+                    <a href={`/codex/${s.id}/${e.data.slug}/`}>{e.data.name}</a>
+                  </li>
+                ))}
+                {s.list.length > 12 && (
+                  <li>
+                    <a href={`/codex/${s.id}/`}>……全部</a>
+                  </li>
+                )}
+              </ul>
+            )}
+          </article>
+        ))
+      }
+    </section>
+  </div>
+</Base>
+
+<style>
+  .codex-parts {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 2rem 2.5rem;
+    padding-bottom: 4rem;
+  }
+  .codex-part h2 {
+    margin: 0 0 0.4rem;
+    font-size: 1.5rem;
+  }
+  .codex-part h2 a {
+    color: inherit;
+    text-decoration: none;
+    border-bottom: 1px solid var(--gilt, #c9a86a);
+  }
+  .codex-part h2 small {
+    display: block;
+    margin-top: 0.3rem;
+    font-size: 0.85rem;
+    font-weight: 400;
+    opacity: 0.6;
+    font-style: italic;
+  }
+  .codex-part p {
+    margin: 0.5rem 0;
+    line-height: 1.8;
+    opacity: 0.85;
+  }
+  .codex-part .codex-count {
+    font-size: 0.85rem;
+    opacity: 0.6;
+  }
+  .codex-part ul {
+    list-style: none;
+    margin: 0.6rem 0 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem 1rem;
+    font-size: 0.95rem;
+  }
+  .codex-part ul a {
+    color: inherit;
+    text-decoration: none;
+    opacity: 0.85;
+  }
+  .codex-part ul a:hover {
+    opacity: 1;
+    text-decoration: underline;
+  }
+</style>

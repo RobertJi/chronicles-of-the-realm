@@ -273,16 +273,28 @@ const GLYPH: Record<string, string> = {
   lolth: `<ellipse cx="50" cy="58" rx="10" ry="14" class="f"/><circle cx="50" cy="39" r="6" class="f"/><g>${legs}</g><g transform="translate(100 0) scale(-1 1)">${legs}</g>`,
 };
 
+/** 百科各专区的标记，条目没有图的时候画在圆盘上 */
+const CODEX_MARK: Record<string, string> = {
+  realms: '<path d="M50 94V44M50 66C38 60 30 52 28 40M50 56C62 50 70 44 72 32M50 44C47 34 48 26 50 20"/><circle cx="27" cy="33" r="7"/><circle cx="73" cy="25" r="7"/><circle cx="50" cy="13" r="7"/><path d="M34 94h32"/>',
+  lands: '<circle cx="50" cy="50" r="36"/><path d="M50 8L57 43L92 50L57 57L50 92L43 57L8 50L43 43Z"/><circle cx="50" cy="50" r="4" class="f"/>',
+  orgs: '<path d="M24 14H76V56Q76 78 50 92Q24 78 24 56Z"/><path d="M24 36H76M50 36V88"/>',
+  powers: '<path d="M18 74L12 30L34 50L50 20L66 50L88 30L82 74Z"/><path d="M18 84H82"/><circle cx="50" cy="62" r="4" class="f"/>',
+  artifacts: '<path d="M30 16H70L90 40L50 90L10 40Z"/><path d="M10 40H90M30 16L40 40L50 90M70 16L60 40L50 90M40 40L50 16L60 40"/>',
+  races: '<circle cx="50" cy="32" r="16"/><path d="M18 92C18 66 32 56 50 56C68 56 82 66 82 92"/><path d="M34 30L22 18M66 30L78 18"/>',
+  lore: '<path d="M50 28C40 18 24 18 12 22V82C24 78 40 78 50 88C60 78 76 78 88 82V22C76 18 60 18 50 28ZM50 28V88"/><path d="M22 36H40M22 48H40M60 36H78M60 48H78" stroke-width="1.6"/>',
+};
+
 /** 没有专属线稿时用的通用恶魔头像 */
 const GENERIC =
   '<path d="M30 16C24 32 30 44 40 48M70 16C76 32 70 44 60 48"/><path d="M36 46Q50 36 64 46V62Q50 84 36 62Z"/><circle cx="44" cy="56" r="3" class="f"/><circle cx="56" cy="56" r="3" class="f"/>';
 
-function glyph(slug: string, x: number, y: number, size: number, color: string): string {
-  return `<g transform="translate(${x} ${y}) scale(${size / 100})" fill="none" stroke="${color}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="--f:${color}">${GLYPH[slug] ?? GENERIC}</g>`;
+function glyph(slug: string, x: number, y: number, size: number, color: string, mark?: string): string {
+  const art = (mark && CODEX_MARK[mark]) ?? GLYPH[slug] ?? GENERIC;
+  return `<g transform="translate(${x} ${y}) scale(${size / 100})" fill="none" stroke="${color}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="--f:${color}">${art}</g>`;
 }
 
 /** 领主立绘的占位：配色圆盘上的邪徽线稿 */
-export function portraitArt(slug: string, pal: Pal): string {
+export function portraitArt(slug: string, pal: Pal, mark?: string): string {
   const [c1, c2] = pal;
   const g = uid();
   const r = rng(slug);
@@ -291,7 +303,7 @@ export function portraitArt(slug: string, pal: Pal): string {
     `<defs><linearGradient id="${g}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${mix(c1, NIGHT, 0.55)}"/><stop offset="1" stop-color="${mix(c1, c2, 0.2)}"/></linearGradient></defs>` +
     `<rect width="300" height="420" fill="url(#${g})"/>` +
     `<circle cx="150" cy="190" r="112" fill="none" stroke="${c2}" stroke-opacity=".35"/><circle cx="150" cy="190" r="98" fill="${c2}" opacity=".93"/>` +
-    glyph(slug, 84, 124, 132, NIGHT) +
+    glyph(slug, 84, 124, 132, NIGHT, mark) +
     ridge(r, 300, 420, 0.82, 0.03, 34, mix(c1, NIGHT, 0.5)) +
     ridge(r, 300, 420, 0.93, 0.02, 22, NIGHT) +
     `</svg>`
