@@ -1,5 +1,5 @@
 import { defineCollection, reference, z } from 'astro:content';
-import { glob } from 'astro/loaders';
+import { file, glob } from 'astro/loaders';
 import { GAIN_KINDS } from './lib/dnd';
 
 /** 3E 六项属性 */
@@ -393,6 +393,15 @@ const entrySchema = z.object({
 const entryLoader = (dir: string) => glob({ pattern: '*/*.md', base: `./src/content/${dir}`, generateId: ({ entry }) => entry.replace(/\.md$/, '') });
 const faerun = defineCollection({ loader: entryLoader('faerun'), schema: entrySchema });
 const legends = defineCollection({ loader: entryLoader('legends'), schema: entrySchema });
+/** 神的头像和圣徽：一位神一条，id 是「神系/锚点」。神的文字不在这里，见 src/lib/legends.ts */
+const godArt = defineCollection({
+  loader: file('./src/content/legends/gods.yaml'),
+  schema: z.object({
+    portrait: z.string(), // R2 路径
+    emblem: z.string(), // R2 路径
+    symbol: z.string().optional(), // 圣徽的文字；1 版的神写在 hub.yaml 里，这里不重复
+  }),
+});
 
 /** 专题首页：综述、历史、血战等，都在 hub.yaml 一个文件里。各卷共用 */
 const hubSchema = z.object({
@@ -473,4 +482,4 @@ const hades = hubOf('hades');
 const gehenna = hubOf('gehenna');
 const acheron = hubOf('acheron');
 
-export const collections = { characters, chronicles, gazetteer, abyss, abyssLayers, abyssLords, baator, baatorLayers, baatorLords, celestia, celestiaLayers, celestiaLords, elysium, elysiumLayers, elysiumLords, arborea, arboreaLayers, arboreaLords, ysgard, ysgardLayers, ysgardLords, arcadia, arcadiaLayers, arcadiaLords, bytopia, bytopiaLayers, bytopiaLords, beastlands, beastlandsLayers, beastlandsLords, air, airLayers, airLords, earth, earthLayers, earthLords, fire, fireLayers, fireLords, water, waterLayers, waterLords, negative, negativeLayers, negativeLords, positive, positiveLayers, positiveLords, astral, astralLayers, astralLords, ethereal, etherealLayers, etherealLords, shadow, shadowLayers, shadowLords, outlands, outlandsLayers, outlandsLords, limbo, limboLayers, limboLords, mechanus, mechanusLayers, mechanusLords, pandemonium, pandemoniumLayers, pandemoniumLords, carceri, carceriLayers, carceriLords, hades, hadesLayers, hadesLords, gehenna, gehennaLayers, gehennaLords, acheron, acheronLayers, acheronLords, creatures, faerun, legends };
+export const collections = { characters, chronicles, gazetteer, abyss, abyssLayers, abyssLords, baator, baatorLayers, baatorLords, celestia, celestiaLayers, celestiaLords, elysium, elysiumLayers, elysiumLords, arborea, arboreaLayers, arboreaLords, ysgard, ysgardLayers, ysgardLords, arcadia, arcadiaLayers, arcadiaLords, bytopia, bytopiaLayers, bytopiaLords, beastlands, beastlandsLayers, beastlandsLords, air, airLayers, airLords, earth, earthLayers, earthLords, fire, fireLayers, fireLords, water, waterLayers, waterLords, negative, negativeLayers, negativeLords, positive, positiveLayers, positiveLords, astral, astralLayers, astralLords, ethereal, etherealLayers, etherealLords, shadow, shadowLayers, shadowLords, outlands, outlandsLayers, outlandsLords, limbo, limboLayers, limboLords, mechanus, mechanusLayers, mechanusLords, pandemonium, pandemoniumLayers, pandemoniumLords, carceri, carceriLayers, carceriLords, hades, hadesLayers, hadesLords, gehenna, gehennaLayers, gehennaLords, acheron, acheronLayers, acheronLords, creatures, faerun, legends, godArt };

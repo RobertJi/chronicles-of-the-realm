@@ -280,6 +280,9 @@ const ENTRY_MARK: Record<string, string> = {
   orgs: '<path d="M24 14H76V56Q76 78 50 92Q24 78 24 56Z"/><path d="M24 36H76M50 36V88"/>',
   figures: '<path d="M18 74L12 30L34 50L50 20L66 50L88 30L82 74Z"/><path d="M18 84H82"/><circle cx="50" cy="62" r="4" class="f"/>',
   relics: '<path d="M30 16H70L90 40L50 90L10 40Z"/><path d="M10 40H90M30 16L40 40L50 90M70 16L60 40L50 90M40 40L50 16L60 40"/>',
+  // 神的头像占位：带光环的半身像；圣徽占位：八芒星
+  gods: '<circle cx="50" cy="36" r="24" stroke-width="1.6"/><circle cx="50" cy="38" r="13"/><path d="M20 94C20 70 33 60 50 60C67 60 80 70 80 94"/><path d="M50 4V10M22 14L26 19M78 14L74 19" stroke-width="1.6"/>',
+  seal: '<path d="M50 8L59 34L86 28L68 50L86 72L59 66L50 92L41 66L14 72L32 50L14 28L41 34Z"/><circle cx="50" cy="50" r="9"/>',
   notes: '<path d="M50 28C40 18 24 18 12 22V82C24 78 40 78 50 88C60 78 76 78 88 82V22C76 18 60 18 50 28ZM50 28V88"/><path d="M22 36H40M22 48H40M60 36H78M60 48H78" stroke-width="1.6"/>',
 };
 
@@ -310,6 +313,6 @@ export function portraitArt(slug: string, pal: Pal, mark?: string): string {
 }
 
 /** 邪徽的占位：深蓝底、淡金圆，与站内圣徽、装备图同一套 */
-export function emblemArt(slug: string): string {
-  return `<svg viewBox="0 0 200 200" aria-hidden="true"><rect width="200" height="200" fill="#1b2a5a"/><circle cx="100" cy="100" r="74" fill="#e3cf94"/>${glyph(slug, 45, 45, 110, '#1b1f33')}</svg>`;
+export function emblemArt(slug: string, mark?: string): string {
+  return `<svg viewBox="0 0 200 200" aria-hidden="true"><rect width="200" height="200" fill="#1b2a5a"/><circle cx="100" cy="100" r="74" fill="#e3cf94"/>${glyph(slug, 45, 45, 110, '#1b1f33', mark)}</svg>`;
 }

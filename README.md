@@ -41,6 +41,7 @@ art/
   OUTLANDS.md / LIMBO.md / MECHANUS.md   外域、混沌海、机械境的美术说明
   PANDEMONIUM.md / CARCERI.md   喧癫空隧、卡瑟利的美术说明
   HADES.md / GEHENNA.md / ACHERON.md   灰色荒野、焦热地狱、阿刻戎的美术说明
+  GODS.md            神明和传奇的美术说明：神的头像和圣徽
 assets.config.mjs    图片网址前缀（R2）
 ```
 
@@ -105,7 +106,8 @@ assets.config.mjs    图片网址前缀（R2）
 
 神明和传奇，页面在 `/legends/`，导航里有一项：
 
-- 首页按神系排，点一个神系进去是里面的神，一位一张卡。神系在 `src/lib/legends.ts` 的 `PANTHEONS` 里登记。
+- 首页按神系排，点一个神系进去是里面的神，一位一个图位，再点进去是这位神的一页（`/legends/pantheons/<神系>/<神>/`）。神系在 `src/lib/legends.ts` 的 `PANTHEONS` 里登记。
+- 图位是一个尖拱：里面是头像，圣徽做成圆章压在拱的下沿（`src/components/legends/GodFrame.astro`）。图的路径记在 `src/content/legends/gods.yaml`，一位神一条，`id` 是「神系/锚点」；费伦的神圣徽的文字也写在那里。地理志里有专页的神用专页的图。新加一位神要在这里加一条，并在 `art/tasks.json` 里加两条任务。
 - 神不单写文件，`getGods()` 从三处汇出来：各卷 `hub.yaml` 里 `id: ddg1e` 的一节（正文第一句写神话的名字，如「希腊神话。」）、费伦诸界各条里题目叫「神祇领域」的分组、各卷领主里 `race` 写「神祇」的。要改一位神的文字，回这三处改。
 - 费伦的神按它住的那一界归神系，对照表是 `FR_REALM`，个别不随住处的写在 `FR_GOD`。各族的神在 1 版的书和费伦诸界里都有的，并成一张卡，两处住所都列。
 - `hub.yaml` 里出现没登记的神话名字，构建会报错。

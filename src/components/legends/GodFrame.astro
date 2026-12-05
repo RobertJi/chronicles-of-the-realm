@@ -1,0 +1,51 @@
+---
+/**
+ * 一位神的图：尖拱里是头像，圣徽做成一枚圆章，压在拱的下沿正中，一半在画里一半在画外。
+ * 图没传上 R2 时，头像是带光环的半身剪影，圆章里是一颗八芒星。
+ */
+import LordArch from '../abyss/LordArch.astro';
+import Plate from '../abyss/Plate.astro';
+import { emblemArt } from '../../lib/abyss-art';
+import { pantheonPalette, type God } from '../../lib/legends';
+
+interface Props {
+  god: God;
+  loading?: 'eager' | 'lazy';
+}
+const { god: g, loading = 'lazy' } = Astro.props;
+---
+
+<span class="god-frame">
+  <LordArch slug={g.key} image={g.portrait} palette={pantheonPalette(g.pantheon)} mark="gods" alt={`${g.name}的头像`} loading={loading} />
+  <span class="god-seal" title={g.symbol ? `圣徽：${g.symbol}` : undefined}>
+    <Plate image={g.emblem} art={emblemArt(g.key, 'seal')} alt={`${g.name}的圣徽`} shape="emblem" width={800} height={800} caption={false} loading={loading} />
+  </span>
+</span>
+
+<style>
+  .god-frame {
+    position: relative;
+    display: block;
+    width: 100%;
+    /* 给压在下沿的圆章留出位置 */
+    margin-bottom: 17%;
+  }
+  .god-seal {
+    position: absolute;
+    left: 50%;
+    bottom: 0;
+    width: 36%;
+    aspect-ratio: 1;
+    transform: translate(-50%, 46%);
+    border-radius: 50%;
+    background: var(--lapis-night);
+    box-shadow:
+      0 0 0 4px var(--lapis-night),
+      0 0 0 5px var(--gilt);
+  }
+  .god-seal :global(.plate.emblem) {
+    width: 100%;
+    margin: 0;
+    border: 0;
+  }
+</style>

@@ -1,0 +1,64 @@
+---
+/** 一个神系：里面的神排成图位，头像下沿压着圣徽，点进去是那位神的一页 */
+import Base from '../../../../layouts/Base.astro';
+import GodFrame from '../../../../components/legends/GodFrame.astro';
+import { getPantheons } from '../../../../lib/legends';
+import '../../../../styles/abyss.css';
+
+export async function getStaticPaths() {
+  const all = await getPantheons();
+  return all.map((p, i) => ({
+    params: { id: p.id },
+    props: { p, prev: all[(i - 1 + all.length) % all.length], next: all[(i + 1) % all.length] },
+  }));
+}
+const { p, prev, next } = Astro.props;
+---
+
+<Base title={`${p.name} · 神明和传奇`} description={p.lede}>
+  <div class="abyss pantheon">
+    <div class="wrap">
+      <p class="crumb"><a href="/legends/">神明和传奇</a><span>/</span>{p.name}</p>
+    </div>
+    <header class="wrap bestiary-head">
+      <p class="kicker">{p.group}</p>
+      <h1>{p.name}</h1>
+      <p class="hero-en latin">{p.en}</p>
+      <p class="lede">{`${p.lede}共 ${p.gods.length} 位。`}</p>
+    </header>
+
+    <section class="wrap">
+      <ul class="gallery small gods">
+        {
+          p.gods.map((g) => (
+            <li id={g.key}>
+              <a href={g.href}>
+                <GodFrame god={g} />
+                <span class="g-epithet">{g.rankName || ' '}</span>
+                <span class="g-name">{g.name}</span>
+                <span class="g-en latin">{g.en}</span>
+                <span class="g-tag">{g.portfolio || `住在${g.homes[g.homes.length - 1].plane}`}</span>
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </section>
+
+    <nav class="wrap pager" aria-label="翻页">
+      <a href={`/legends/pantheons/${prev.id}/`}><span>上一个神系</span>{prev.name}</a>
+      <a href="/legends/" class="mid">神明和传奇</a>
+      <a href={`/legends/pantheons/${next.id}/`}><span>下一个神系</span>{next.name}</a>
+    </nav>
+  </div>
+</Base>
+
+<style>
+  .gods {
+    grid-template-columns: repeat(auto-fill, minmax(10.5rem, 1fr));
+    padding-bottom: 2rem;
+  }
+  .gods .g-epithet {
+    margin-top: 0.4rem;
+  }
+</style>

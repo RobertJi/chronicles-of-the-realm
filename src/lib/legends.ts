@@ -6,6 +6,9 @@
  * - 费伦诸界各条里题目叫「神祇领域」的分组：费伦的神，按它住的那一界归神系。
  * - 各卷领主里 race 写「神祇」的：别处没收到的，归灰鹰神系。
  * 要改一位神的文字，回这三处改。
+ *
+ * 头像和圣徽的图另记在 src/content/legends/gods.yaml：一位神一条，id 是「神系/锚点」。
+ * 费伦的神在 Notion 里没有圣徽的说法，圣徽的文字也写在那里。地理志里有专页的神用专页的图。
  */
 import { getCollection } from 'astro:content';
 import { getFaerun, getGazetteer } from './content';
@@ -54,6 +57,15 @@ export interface Pantheon {
   ddg?: string;
 }
 
+/** 占位画的配色，按组分：底色、圆盘 */
+const GROUP_PALETTE: Record<string, [string, string]> = {
+  人间的神话: ['#24304a', '#d8c088'],
+  小说里的神: ['#2c2440', '#b8a8d8'],
+  各个世界的神: ['#1f3340', '#a8c8c0'],
+  各族的神: ['#33291f', '#d0a878'],
+};
+export const pantheonPalette = (id: string) => GROUP_PALETTE[pantheon(id).group];
+
 export const PANTHEON_GROUPS = ['人间的神话', '小说里的神', '各个世界的神', '各族的神'];
 
 const DDG = '出自 1 版《神祇与半神》，只收书里写明住在外层、内层或过渡位面的神。';
@@ -92,7 +104,7 @@ export const PANTHEONS: Pantheon[] = [
     name: '灰鹰神系',
     en: 'Gods of Greyhawk',
     group: '各个世界的神',
-    lede: '地理志各卷里写了专页的几位神，点名字进去看。',
+    lede: '地理志各卷里写了专页的几位神。',
   },
   { id: 'elven', name: '精灵神系', en: 'The Seldarine', group: '各族的神', lede: '精灵的神。' },
   { id: 'dwarven', name: '矮人神系', en: 'The Morndinsamman', group: '各族的神', lede: '矮人的神，灰矮人的两位也算在这里。' },
@@ -144,14 +156,26 @@ export interface God {
   aka: string[]; // 站里另一处用的译名
   en: string;
   pantheon: string;
-  text: string; // 神力、掌管、阵营、圣徽
+  text: string; // 原文：神力、掌管、阵营、圣徽，后面可能还有几句
   rank: number; // 排序用：大神在前
   homes: GodHome[];
   lord?: string; // 地理志里有专页时的网址
+  /* 下面几项由 finish() 填 */
+  href: string;
+  rankName: string; // 大神、小神、半神、大泰坦
+  portfolio: string; // 掌管
+  alignment: string;
+  symbol: string; // 圣徽的文字
+  more: string; // 原文里剩下的话
+  portrait?: string; // R2 路径
+  emblem?: string; // R2 路径
 }
+type Draft = Omit<God, 'href' | 'rankName' | 'portfolio' | 'alignment' | 'symbol' | 'more'> & { lordSymbol?: string };
 
 const keyOf = (en: string) =>
   en
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
     .toLowerCase()
     .replace(/^the\s+/, '')
     .replace(/[^a-z0-9]+/g, '-')
@@ -161,8 +185,34 @@ const rankOf = (text: string) => (/^大神/.test(text) ? 0 : /^大泰坦/.test(t
 let cache: Promise<God[]> | undefined;
 export const getGods = () => (cache ??= build());
 
+/** 把「大神，雷神。阵营混乱善良，圣徽是锤子。」拆成几项，一句一句认 */
+function parse(text: string) {
+  const out = { rankName: '', portfolio: '', alignment: '', symbol: '', more: '' };
+  const rest: string[] = [];
+  const sentences = text.split('。').map((s) => s.trim()).filter(Boolean);
+  sentences.forEach((s, i) => {
+    if (i === 0) {
+      const m = s.match(/^(大神|小神|半神|大泰坦)(?:，|$)/);
+      if (m) {
+        out.rankName = m[1];
+        s = s.slice(m[0].length);
+        if (!s) return;
+      }
+    }
+    if (s.startsWith('阵营') && !out.alignment) {
+      const [a, sym] = s.slice(2).split('，圣徽是');
+      out.alignment = a;
+      if (sym) out.symbol = sym;
+    } else if (s.startsWith('圣徽是') && !out.symbol) out.symbol = s.slice(3);
+    else if (i === 0) out.portfolio = s;
+    else rest.push(s);
+  });
+  out.more = rest.length ? `${rest.join('。')}。` : '';
+  return out;
+}
+
 async function build(): Promise<God[]> {
-  const gods = new Map<string, God>();
+  const gods = new Map<string, Draft>();
   const planes = await getGazetteer();
 
   // 一、费伦诸界里的神
@@ -190,13 +240,13 @@ async function build(): Promise<God[]> {
   }
 
   // 二、1 版《神祇与半神》的神，写在各卷的 hub.yaml 里
-  const lords = new Map<string, { href: string; name: string; en: string; tagline: string; plane: string; planeHref: string; race: string }>();
+  const lords = new Map<string, { href: string; name: string; en: string; tagline: string; plane: string; planeHref: string; race: string; portrait: string; emblem: string; symbol: string }>();
   for (const p of planes) {
     const slug = p.data.slug;
     if (!p.data.href) continue;
     const [hub] = await getCollection(slug as 'abyss');
     for (const l of await getCollection(`${slug}Lords` as 'abyssLords')) {
-      lords.set(keyOf(l.data.en), { href: `/${slug}/lords/${l.data.slug}/`, name: l.data.name, en: l.data.en, tagline: l.data.tagline, plane: p.data.name, planeHref: p.data.href, race: l.data.race });
+      lords.set(keyOf(l.data.en), { href: `/${slug}/lords/${l.data.slug}/`, name: l.data.name, en: l.data.en, tagline: l.data.tagline, plane: p.data.name, planeHref: p.data.href, race: l.data.race, portrait: l.data.portrait, emblem: l.data.emblem, symbol: l.data.symbol });
     }
     const section = hub?.data.extras?.find((x: { id: string }) => x.id === 'ddg1e');
     for (const it of section?.items ?? []) {
@@ -226,13 +276,29 @@ async function build(): Promise<God[]> {
   // 三、地理志里写了专页的神：已有的挂上链接，没有的归灰鹰神系
   const byKey = new Map([...gods.values()].map((g) => [g.key, g]));
   for (const [key, l] of lords) {
+    const art = { lord: l.href, portrait: l.portrait, emblem: l.emblem, lordSymbol: l.symbol };
     const g = byKey.get(key);
-    if (g) g.lord = l.href;
+    if (g) Object.assign(g, art);
     else if (l.race === '神祇')
-      gods.set(`greyhawk:${key}`, { key, name: l.name, aka: [], en: l.en, pantheon: 'greyhawk', text: l.tagline, rank: 4, homes: [{ frame: '地理志', plane: l.plane, href: l.planeHref }], lord: l.href });
+      gods.set(`greyhawk:${key}`, { key, name: l.name, aka: [], en: l.en, pantheon: 'greyhawk', text: l.tagline, rank: 4, homes: [{ frame: '地理志', plane: l.plane, href: l.planeHref }], ...art });
   }
 
-  return [...gods.values()].sort((a, b) => a.rank - b.rank || a.name.localeCompare(b.name, 'zh'));
+  // 四、头像和圣徽的图
+  const art = new Map((await getCollection('godArt')).map((a) => [a.id, a.data]));
+  const finish = ({ lordSymbol, ...g }: Draft): God => {
+    const a = art.get(`${g.pantheon}/${g.key}`);
+    const parts = g.pantheon === 'greyhawk' ? { rankName: '', portfolio: '', alignment: '', symbol: '', more: g.text } : parse(g.text);
+    return {
+      ...g,
+      ...parts,
+      symbol: parts.symbol || lordSymbol || a?.symbol || '',
+      portrait: g.portrait ?? a?.portrait,
+      emblem: g.emblem ?? a?.emblem,
+      href: `/legends/pantheons/${g.pantheon}/${g.key}/`,
+    };
+  };
+
+  return [...gods.values()].map(finish).sort((a, b) => a.rank - b.rank || a.name.localeCompare(b.name, 'zh'));
 }
 
 /** 每个神系的神；没有神的神系不出现 */

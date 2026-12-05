@@ -1,0 +1,109 @@
+---
+/** 一位神的一页：头像和圣徽、神力、掌管、阵营，下面是他的住所 */
+import Base from '../../../../layouts/Base.astro';
+import GodFrame from '../../../../components/legends/GodFrame.astro';
+import { getPantheons } from '../../../../lib/legends';
+import { createLinker } from '../../../../lib/lexicon.mjs';
+import '../../../../styles/abyss.css';
+
+export async function getStaticPaths() {
+  const all = await getPantheons();
+  return all.flatMap((p) =>
+    p.gods.map((g, i) => ({
+      params: { id: p.id, god: g.key },
+      props: { p, g, prev: p.gods[(i - 1 + p.gods.length) % p.gods.length], next: p.gods[(i + 1) % p.gods.length] },
+    })),
+  );
+}
+const { p, g, prev, next } = Astro.props;
+const lk = createLinker({ self: g.lord ?? g.href });
+const up = `/legends/pantheons/${p.id}/`;
+const summary = g.portfolio ? `${g.portfolio}。` : g.more;
+const prose = g.portfolio ? g.more : '';
+const facts: [string, string][] = [
+  ['神系', p.name],
+  ['神力', g.rankName],
+  ['阵营', g.alignment],
+  ['圣徽', g.symbol],
+].filter(([, v]) => v) as [string, string][];
+const frames: Record<string, string> = { '1 版': '1 版《神祇与半神》', 费伦: '费伦诸界', 地理志: '地理志' };
+---
+
+<Base title={`${g.name} · ${p.name}`} description={summary || `${p.name}的一位神。`}>
+  <article class="abyss god">
+    <div class="wrap">
+      <p class="crumb"><a href="/legends/">神明和传奇</a><span>/</span><a href={up}>{p.name}</a></p>
+    </div>
+
+    <div class="wrap lord-hero">
+      <div class="lord-portrait">
+        <GodFrame god={g} loading="eager" />
+      </div>
+      <div class="lord-text">
+        <p class="epithet">{p.name}</p>
+        <h1>{g.name}</h1>
+        {g.en && <p class="name-en latin">{g.en}</p>}
+        {g.aka.length > 0 && <p class="titles">又译{g.aka.join('、')}</p>}
+        {summary && <p class="summary" set:html={lk.text(summary)} />}
+        <dl class="facts">
+          {
+            facts.map(([k, v]) => (
+              <div>
+                <dt>{k}</dt>
+                <dd>{k === '神系' ? <a href={up}>{v}</a> : v}</dd>
+              </div>
+            ))
+          }
+        </dl>
+        {prose && <div class="prose"><p set:html={lk.text(prose)} /></div>}
+        {
+          g.lord && (
+            <p class="god-lord">
+              地理志里有{g.name}的专页，写得更细：<a href={g.lord}>去看{g.name}</a>
+            </p>
+          )
+        }
+      </div>
+    </div>
+
+    <section class="wrap block">
+      <div class="gilt-rule" aria-hidden="true">
+        <span></span>
+      </div>
+      <h2 class="block-title">住所</h2>
+      <ul class="hazards extras">
+        {
+          g.homes.map((h) => (
+            <li>
+              <h3><a href={h.href}>{h.plane}</a></h3>
+              <p class="en latin">{[frames[h.frame] ?? h.frame, h.realm].filter(Boolean).join(' · ')}</p>
+              {h.note && <p set:html={lk.text(h.note)} />}
+            </li>
+          ))
+        }
+      </ul>
+    </section>
+
+    <nav class="wrap pager" aria-label="翻页">
+      {prev !== g ? <a href={prev.href}><span>上一位</span>{prev.name}</a> : <span />}
+      <a href={up} class="mid">{p.name}</a>
+      {next !== g ? <a href={next.href}><span>下一位</span>{next.name}</a> : <span />}
+    </nav>
+  </article>
+</Base>
+
+<style>
+  .facts a,
+  .hazards h3 a {
+    color: inherit;
+    text-decoration: none;
+    border-bottom: 1px solid var(--gilt-soft);
+  }
+  .god-lord {
+    margin-top: 1.5rem;
+    color: var(--vellum-dim);
+  }
+  .god-lord a {
+    color: var(--gilt);
+  }
+</style>
