@@ -4,12 +4,17 @@ name: 针刺魔
 en: "Spined Devil"
 aliases: [斯匹那魔]
 family: 巴特兹
-cr: null
+cr: 4.0
 role: 信差
 tagline: "会飞，会把身上的刺甩出去。"
 portrait: bestiary/spined-devil.webp
 palette: ["#4a2a1c", "#c9682e"]
 source: "《魔族法典Ⅱ》"
+facts:
+  type: "小型异界生物（巴特兹、邪恶、跨位面、守序）"
+  alignment: "总是守序邪恶"
+  habitat: "巴托九狱"
+  page: 136
 stats: []
 ---
 三尺高，像一只长满尖刺的滴水兽，一双蝠翼。
