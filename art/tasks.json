@@ -11701,6 +11701,916 @@
       "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A large raven. Single emblem centered on a plain dark field, like an engraved medallion. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
     },
     {
+      "key": "gods/monstrous/bahamut.webp",
+      "status": "todo",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 其他种族的神「巴哈姆特」头像",
+      "brief": "巴哈姆特（Bahamut），善龙和风的神。一条通体白金色的巨龙，鳞片发出柔和的光，眼睛的颜色随心情从天蓝变到冰白；身边有七只金丝雀跟着。画面见提示词",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A colossal platinum dragon with softly glowing scales and pale blue eyes, seven small golden canaries flying around him. Three-quarter figure, plain dark background with a soft halo. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gods/monstrous/emblems/bahamut.webp",
+      "status": "todo",
+      "kind": "emblem",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 其他种族的神「巴哈姆特」圣徽",
+      "brief": "乳白色星云上的一颗星",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A single bright star above a milky white nebula. Single emblem centered on a plain dark field, like an engraved medallion. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gods/greyhawk/boccob.webp",
+      "status": "todo",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 灰鹰神系「波卡柏」头像",
+      "brief": "波卡柏（Boccob），魔法、奥秘知识、预见和均衡的神。一位相貌端正、看不出年纪的男人，穿紫色长袍，袍上绣着会动的金色符文，手持一根法杖。画面见提示词",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A handsome ageless man in flowing purple robes embroidered with shimmering golden runes, holding a tall staff, calm and detached. Three-quarter figure, plain dark background with a soft halo. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gods/greyhawk/emblems/boccob.webp",
+      "status": "todo",
+      "kind": "emblem",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 灰鹰神系「波卡柏」圣徽",
+      "brief": "五边形里一只立在座上的眼睛",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. An open eye resting on a small pedestal inside a pentagon. Single emblem centered on a plain dark field, like an engraved medallion. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gods/greyhawk/erythnul.webp",
+      "status": "todo",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 灰鹰神系「艾瑞斯诺」头像",
+      "brief": "艾瑞斯诺（Erythnul），憎恨、嫉妒、恶意、恐慌、丑陋和屠杀的神。一个粗野的壮汉，红脸膛，红头发，皮肤粗糙发红，面目丑陋，手提一柄嵌着黑曜石尖刺的大锤；流出的血会变成怪物。画面见提示词",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A brutal hulking man with ruddy skin, wild red hair and an ugly scarred face, gripping a huge stone-spiked mace. Three-quarter figure, plain dark background with a soft halo. Somber and menacing, never gory. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gods/greyhawk/emblems/erythnul.webp",
+      "status": "todo",
+      "kind": "emblem",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 灰鹰神系「艾瑞斯诺」圣徽",
+      "brief": "半魔半野猪的面具",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A mask that is half demon face and half boar face. Single emblem centered on a plain dark field, like an engraved medallion. Somber and menacing, never gory. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gods/greyhawk/fharlanghn.webp",
+      "status": "todo",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 灰鹰神系「法兰恩」头像",
+      "brief": "法兰恩（Fharlanghn），地平线、远方、旅行和道路的神。一位饱经风霜的老旅人，白发白须，皮肤晒得黝黑起皱，绿眼睛，穿没有染色的朴素衣服和皮背心，拄一根长棍。画面见提示词",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A weathered old traveler with white hair and beard, sun-browned wrinkled skin and green eyes, in plain undyed clothes and a leather vest, leaning on a quarterstaff. Three-quarter figure, plain dark background with a soft halo. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gods/greyhawk/emblems/fharlanghn.webp",
+      "status": "todo",
+      "kind": "emblem",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 灰鹰神系「法兰恩」圣徽",
+      "brief": "一个圆盘，上面一道弯线，弯线上方一弯朝上的新月",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A disc with a curved horizon line across it and an upturned crescent above the line. Single emblem centered on a plain dark field, like an engraved medallion. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gods/greyhawk/heironeous.webp",
+      "status": "todo",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 灰鹰神系「海若尼斯」头像",
+      "brief": "海若尼斯（Heironeous），英勇、骑士精神、正义、荣誉、战争和胆魄的神。一位高大的人类骑士，古铜色皮肤，赤褐色头发，琥珀色眼睛，穿一身精良的锁子甲，持长剑和大盾。画面见提示词",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A tall knight with coppery skin, auburn hair and amber eyes, in fine chainmail, holding a longsword and a large steel shield. Three-quarter figure, plain dark background with a soft halo. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gods/greyhawk/emblems/heironeous.webp",
+      "status": "todo",
+      "kind": "emblem",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 灰鹰神系「海若尼斯」圣徽",
+      "brief": "握着一道闪电的拳头",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A clenched fist holding a lightning bolt. Single emblem centered on a plain dark field, like an engraved medallion. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gods/greyhawk/hextor.webp",
+      "status": "todo",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 灰鹰神系「赫克斯特」头像",
+      "brief": "赫克斯特（Hextor），暴政、战争、纷争、屠杀、冲突和强健的神。一个灰皮肤、六条手臂的可怖人形，每只手握一件不同的兵器，穿挂满骷髅装饰的铁鳞甲。画面见提示词",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A grey-skinned six-armed warrior with a fierce face, each hand holding a different weapon, wearing iron scale armor hung with small skull ornaments. Three-quarter figure, plain dark background with a soft halo. Somber and menacing, never gory. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gods/greyhawk/emblems/hextor.webp",
+      "status": "todo",
+      "kind": "emblem",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 灰鹰神系「赫克斯特」圣徽",
+      "brief": "握着六支红箭的拳头",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A gauntleted fist gripping six red arrows fanned out, points down. Single emblem centered on a plain dark field, like an engraved medallion. Somber and menacing, never gory. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gods/greyhawk/nerull.webp",
+      "status": "todo",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 灰鹰神系「奈落」头像",
+      "brief": "奈落（Nerull），死亡、黑暗、谋杀和冥界的神。一具暗红色的近乎骷髅的人形，披厚重的黑斗篷，兜帽下是墨绿色的眼睛、头发和牙齿，握一柄刃口是红色能量的乌木长镰。画面见提示词",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A rust-red almost skeletal figure in a heavy black hooded cloak, dull green eyes and hair, holding a gnarled ebony staff topped with a curved blade of red light, a scythe. Three-quarter figure, plain dark background with a soft halo. Somber and menacing, never gory. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gods/greyhawk/emblems/nerull.webp",
+      "status": "todo",
+      "kind": "emblem",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 灰鹰神系「奈落」圣徽",
+      "brief": "骷髅和镰刀",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A skull with a scythe behind it. Single emblem centered on a plain dark field, like an engraved medallion. Somber and menacing, never gory. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gods/greyhawk/obad-hai.webp",
+      "status": "todo",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 灰鹰神系「欧拜·海」头像",
+      "brief": "欧拜·海（Obad-Hai），自然、林地、自由、狩猎和野兽的神。一位瘦削、饱经风霜的老人，像隐士也像朝圣者，穿褐色和赤褐色的粗布衣，手里一根橡木长杖，腰间挂一支双簧的芦笛。画面见提示词",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A lean weathered old hermit in russet and brown homespun, holding an oak staff, a small wooden reed pipe at his belt, oak leaves around him. Three-quarter figure, plain dark background with a soft halo. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gods/greyhawk/emblems/obad-hai.webp",
+      "status": "todo",
+      "kind": "emblem",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 灰鹰神系「欧拜·海」圣徽",
+      "brief": "橡叶和橡实编成的面具",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A mask made of oak leaves and acorns. Single emblem centered on a plain dark field, like an engraved medallion. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gods/greyhawk/pelor.webp",
+      "status": "todo",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 灰鹰神系「培罗」头像",
+      "brief": "培罗（Pelor），太阳、光明、力量和医疗的神。一位穿白袍的老人，金色的乱发和胡须，浑身放出阳光一样的金光，手持一柄钉头锤权杖。画面见提示词",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. An old man in white robes with wild golden hair and beard, his whole figure radiating warm golden sunlight, holding a mace like a scepter. Three-quarter figure, plain dark background with a soft halo. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gods/greyhawk/emblems/pelor.webp",
+      "status": "todo",
+      "kind": "emblem",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 灰鹰神系「培罗」圣徽",
+      "brief": "一张太阳的脸",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A sun with a calm human face, surrounded by rays. Single emblem centered on a plain dark field, like an engraved medallion. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gods/greyhawk/vecna.webp",
+      "status": "todo",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 灰鹰神系「维克那」头像",
+      "brief": "维克那（Vecna），秘密和阴谋的神。一具干枯的巫妖，裹着华贵而破旧的袍子，缺了左手和左眼，空眼窝里一点幽光，握一柄匕首。画面见提示词",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A withered lich in rich tattered robes, missing his left hand and left eye, a faint light in the empty socket, holding a dagger. Three-quarter figure, plain dark background with a soft halo. Somber and menacing, never gory. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gods/greyhawk/emblems/vecna.webp",
+      "status": "todo",
+      "kind": "emblem",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 灰鹰神系「维克那」圣徽",
+      "brief": "一只攥着眼球的左手",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A left hand clutching a single eyeball. Single emblem centered on a plain dark field, like an engraved medallion. Somber and menacing, never gory. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gods/greyhawk/wee-jas.webp",
+      "status": "todo",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 灰鹰神系「薇·嘉丝」头像",
+      "brief": "薇·嘉丝（Wee Jas），死亡、魔法、虚荣和律法的神。一位端庄美艳的红发女子，穿华贵的长袍，佩骷髅形的首饰，神情冷峻，手持一柄匕首。画面见提示词",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A stately beautiful red-haired woman in an elegant dark gown with skull-shaped jewelry, stern expression, holding a slim dagger. Three-quarter figure, plain dark background with a soft halo. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gods/greyhawk/emblems/wee-jas.webp",
+      "status": "todo",
+      "kind": "emblem",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 灰鹰神系「薇·嘉丝」圣徽",
+      "brief": "裹在火焰里的红色骷髅",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A red skull wreathed in flames. Single emblem centered on a plain dark field, like an engraved medallion. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gods/greek/hephaestus.webp",
+      "status": "todo",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 希腊神系「赫淮斯托斯」头像",
+      "brief": "赫淮斯托斯（Hephaestus），锻造和手艺的神。一位肩宽臂粗的铁匠，蓬乱的黑发，没修的胡子，一条腿有残疾，系皮围裙，握一柄烧得发红的大战锤，身后是炉火。画面见提示词",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A broad-shouldered smith with shaggy black hair and an untrimmed beard, one lame leg, a leather apron, holding a great glowing warhammer, forge fire behind him. Three-quarter figure, plain dark background with a soft halo. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gods/greek/emblems/hephaestus.webp",
+      "status": "todo",
+      "kind": "emblem",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 希腊神系「赫淮斯托斯」圣徽",
+      "brief": "锤子和铁砧",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A hammer over an anvil. Single emblem centered on a plain dark field, like an engraved medallion. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gods/greek/hercules.webp",
+      "status": "todo",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 希腊神系「赫拉克勒斯」头像",
+      "brief": "赫拉克勒斯（Hercules），力量和冒险的神。一位筋肉虬结的壮汉，卷发短须，披涅墨亚狮皮当斗篷，狮头罩在头上，肩扛一根粗大的木棒。画面见提示词",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A hugely muscled man with curly hair and a short beard, a lion skin worn as a cloak with the lion's head as a hood, a great wooden club over his shoulder. Three-quarter figure, plain dark background with a soft halo. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gods/greek/emblems/hercules.webp",
+      "status": "todo",
+      "kind": "emblem",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 希腊神系「赫拉克勒斯」圣徽",
+      "brief": "狮子头",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A lion's head, front view. Single emblem centered on a plain dark field, like an engraved medallion. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gods/greek/hestia.webp",
+      "status": "todo",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 希腊神系「赫斯提亚」头像",
+      "brief": "赫斯提亚（Hestia），家、炉灶和家庭的神。一位端庄温和的女子，头上蒙着素净的头巾，穿朴素的长袍，守在一座燃着火的圆形炉灶旁。画面见提示词",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A gentle dignified woman with a plain veil over her hair and a simple long robe, tending a round hearth with a steady fire. Three-quarter figure, plain dark background with a soft halo. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gods/greek/emblems/hestia.webp",
+      "status": "todo",
+      "kind": "emblem",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 希腊神系「赫斯提亚」圣徽",
+      "brief": "炉灶",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A round hearth with a flame burning in it. Single emblem centered on a plain dark field, like an engraved medallion. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gods/greek/pan.webp",
+      "status": "todo",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 希腊神系「潘」头像",
+      "brief": "潘（Pan），自然、情欲、牧人和山岭的神。一位半人半羊的神，头上一对山羊角，山羊的腿和蹄子，蓄着乱蓬蓬的胡子，咧嘴笑着吹一支排箫，身后是山林。画面见提示词",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A god who is half man and half goat, with goat horns, shaggy goat legs and hooves, a scruffy beard and a grin, playing a set of pan pipes, wooded hills behind him. Three-quarter figure, plain dark background with a soft halo. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gods/greek/emblems/pan.webp",
+      "status": "todo",
+      "kind": "emblem",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 希腊神系「潘」圣徽",
+      "brief": "排箫",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A set of pan pipes. Single emblem centered on a plain dark field, like an engraved medallion. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gods/egyptian/re-horakhty.webp",
+      "status": "todo",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 埃及神系「拉-哈拉克提」头像",
+      "brief": "拉-哈拉克提（Re-Horakhty），贵族、太阳、至高权位和复仇的神。一位鹰头人身的神，头顶一轮被眼镜蛇盘绕的赤红日轮，穿法老的短裙和宽项圈，握一柄镰形剑，立在金色的太阳船上。画面见提示词",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A falcon-headed god crowned with a red sun disk encircled by a cobra, in a pharaoh's kilt and broad collar, holding a curved khopesh sword, standing on a golden boat. Three-quarter figure, plain dark background with a soft halo. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gods/egyptian/emblems/re-horakhty.webp",
+      "status": "todo",
+      "kind": "emblem",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 埃及神系「拉-哈拉克提」圣徽",
+      "brief": "一条蛇盘着的日轮",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A sun disk encircled by a serpent. Single emblem centered on a plain dark field, like an engraved medallion. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gods/egyptian/apep.webp",
+      "status": "todo",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 埃及神系「阿佩普」头像",
+      "brief": "阿佩普（Apep），邪恶、火和蛇的神。一条大得望不到尾的巨蛇，鳞片暗红如炭火，周身缠着火焰，盘在漆黑的冥河上，张口吐火。画面见提示词",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. An enormous serpent with dark ember-red scales wreathed in flames, coiled over a black river, mouth open and breathing fire. Three-quarter figure, plain dark background with a soft halo. Somber and menacing, never gory. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gods/egyptian/emblems/apep.webp",
+      "status": "todo",
+      "kind": "emblem",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 埃及神系「阿佩普」圣徽",
+      "brief": "一条燃烧的蛇",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A snake coiled and wreathed in flames. Single emblem centered on a plain dark field, like an engraved medallion. Somber and menacing, never gory. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gods/egyptian/hathor.webp",
+      "status": "todo",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 埃及神系「哈索尔」头像",
+      "brief": "哈索尔（Hathor），爱、音乐、舞蹈、月亮、命运和母性的神。一位面容温柔的女子，头顶一对牛角，角间托着一轮银白的月轮，穿白色长裙，手持叉铃，身边有一头白牛。画面见提示词",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A gentle woman crowned with cow horns holding a silver lunar disk between them, in a white linen dress, holding a sistrum rattle, a white cow beside her. Three-quarter figure, plain dark background with a soft halo. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gods/egyptian/emblems/hathor.webp",
+      "status": "todo",
+      "kind": "emblem",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 埃及神系「哈索尔」圣徽",
+      "brief": "顶着月轮的牛角牛头",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A horned cow's head with a lunar disk between the horns. Single emblem centered on a plain dark field, like an engraved medallion. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gods/egyptian/imhotep.webp",
+      "status": "todo",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 埃及神系「伊姆霍特普」头像",
+      "brief": "伊姆霍特普（Imhotep），手艺和医药的神。一位剃了头的中年书记官兼建筑师，穿素白亚麻长袍，膝上摊着莎草纸卷，手持一根长棍，身后是一座阶梯金字塔。画面见提示词",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A shaven-headed middle-aged scribe and architect in a plain white linen robe, a papyrus scroll open on his lap, a staff in his hand, a step pyramid behind him. Three-quarter figure, plain dark background with a soft halo. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gods/egyptian/emblems/imhotep.webp",
+      "status": "todo",
+      "kind": "emblem",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 埃及神系「伊姆霍特普」圣徽",
+      "brief": "一座阶梯金字塔",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A step pyramid. Single emblem centered on a plain dark field, like an engraved medallion. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gods/egyptian/nephthys.webp",
+      "status": "todo",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 埃及神系「涅芙缇丝」头像",
+      "brief": "涅芙缇丝（Nephthys），死亡和哀悼的神。一位神情哀戚的女子，展开一对护着死者的彩色长翼，头顶一对角围着月轮，穿贴身的长裙，一手持钉头锤。画面见提示词",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A sorrowful woman with long colorful feathered wings spread protectively, crowned with horns around a lunar disk, in a slim long dress, holding a mace. Three-quarter figure, plain dark background with a soft halo. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gods/egyptian/emblems/nephthys.webp",
+      "status": "todo",
+      "kind": "emblem",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 埃及神系「涅芙缇丝」圣徽",
+      "brief": "一对角围着月轮",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A pair of horns curving around a lunar disk. Single emblem centered on a plain dark field, like an engraved medallion. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gods/egyptian/osiris.webp",
+      "status": "todo",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 埃及神系「奥西里斯」头像",
+      "brief": "奥西里斯（Osiris），收成、自然和冥界的神。一位绿皮肤的法老，身体像木乃伊一样裹在白布里，头戴两侧插着羽毛的白冠，双手交叉在胸前，握着曲柄杖和连枷。画面见提示词",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A green-skinned pharaoh wrapped like a mummy in white linen, wearing a tall white crown with a feather on each side, arms crossed on his chest holding a crook and a flail. Three-quarter figure, plain dark background with a soft halo. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gods/egyptian/emblems/osiris.webp",
+      "status": "todo",
+      "kind": "emblem",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 埃及神系「奥西里斯」圣徽",
+      "brief": "曲柄杖和连枷",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A shepherd's crook and a flail, crossed. Single emblem centered on a plain dark field, like an engraved medallion. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gods/egyptian/sobek.webp",
+      "status": "todo",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 埃及神系「索贝克」头像",
+      "brief": "索贝克（Sobek），水、河上的凶险、鳄鱼和湿地的神。一位鳄鱼头人身的神，鳞皮墨绿，头戴一对角和两根高羽的头冠，穿法老的短裙，握一支短矛，半身浸在芦苇丛生的河水里。画面见提示词",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A crocodile-headed god with dark green scales, a headdress of two horns and two tall plumes, in a pharaoh's kilt, holding a short spear, waist-deep in a reedy river. Three-quarter figure, plain dark background with a soft halo. Somber and menacing, never gory. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gods/egyptian/emblems/sobek.webp",
+      "status": "todo",
+      "kind": "emblem",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 埃及神系「索贝克」圣徽",
+      "brief": "戴着角和羽饰头冠的鳄鱼头",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A crocodile head wearing a headdress of horns and plumes. Single emblem centered on a plain dark field, like an engraved medallion. Somber and menacing, never gory. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gods/norse/hermod.webp",
+      "status": "todo",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 北欧神系「赫尔莫德」头像",
+      "brief": "赫尔莫德（Hermod），幸运、传讯和自由的神。一位身手矫捷的年轻北欧信使，金发，披旅行斗篷，腰悬细剑和匕首，手握一卷信，骑在一匹飞奔的马旁。画面见提示词",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A swift young Norse messenger with blond hair and a travel cloak, a rapier and a dagger at his belt, a sealed scroll in his hand, a galloping horse beside him. Three-quarter figure, plain dark background with a soft halo. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gods/norse/emblems/hermod.webp",
+      "status": "todo",
+      "kind": "emblem",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 北欧神系「赫尔莫德」圣徽",
+      "brief": "长翅膀的卷轴",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A rolled scroll with a pair of wings. Single emblem centered on a plain dark field, like an engraved medallion. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gods/norse/njord.webp",
+      "status": "todo",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 北欧神系「尼约德」头像",
+      "brief": "尼约德（Njord），商贸、海和风的神。一位须发被海风吹乱的中年航海者，晒得黝黑，穿水手的羊毛衣和披风，握一支长矛立在长船的船头，身后是海和帆。画面见提示词",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A sun-browned middle-aged seafarer with wind-tossed hair and beard, in a wool tunic and cloak, holding a long spear at the prow of a longship, sea and sail behind him. Three-quarter figure, plain dark background with a soft halo. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gods/norse/emblems/njord.webp",
+      "status": "todo",
+      "kind": "emblem",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 北欧神系「尼约德」圣徽",
+      "brief": "一枚金币",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A single gold coin. Single emblem centered on a plain dark field, like an engraved medallion. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gods/norse/odur.webp",
+      "status": "todo",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 北欧神系「奥德」头像",
+      "brief": "奥德（Odur），光、太阳和旅行的神。一位金发的北欧战士，周身泛着日光，穿远行的装束，一手持发光的长剑，一手持一面亮得像镜子的大钢盾，肩上停一只鹰。画面见提示词",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A blond Norse warrior glowing with sunlight, dressed for a long journey, a shining sword in one hand and a mirror-bright large steel shield in the other, a hawk on his shoulder. Three-quarter figure, plain dark background with a soft halo. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gods/norse/emblems/odur.webp",
+      "status": "todo",
+      "kind": "emblem",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 北欧神系「奥德」圣徽",
+      "brief": "日轮",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A plain sun disk with short rays. Single emblem centered on a plain dark field, like an engraved medallion. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gods/norse/skadi.webp",
+      "status": "todo",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 北欧神系「斯卡蒂」头像",
+      "brief": "斯卡蒂（Skadi），大地和山岭的神。一位高大的女巨人猎手，白肤，长发结辫，裹着厚毛皮，握一柄结着冰霜的巨斧，立在雪山的山脊上，身后跟着一头巨熊。画面见提示词",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A tall pale giantess huntress with braided hair, wrapped in thick furs, holding a frost-rimed greataxe on a snowy mountain ridge, a great bear behind her. Three-quarter figure, plain dark background with a soft halo. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gods/norse/emblems/skadi.webp",
+      "status": "todo",
+      "kind": "emblem",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 北欧神系「斯卡蒂」圣徽",
+      "brief": "一座山峰",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A single mountain peak. Single emblem centered on a plain dark field, like an engraved medallion. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
+    },
+    {
       "key": "bestiary/alkilith.webp",
       "status": "done",
       "kind": "creature",

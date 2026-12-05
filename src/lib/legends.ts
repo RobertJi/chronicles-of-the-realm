@@ -3,6 +3,7 @@
  *
  * 神不单写文件，从站里已有的三处汇出来：
  * - 地理志各卷 hub.yaml 里 id 为 ddg1e 的一节：1 版《神祇与半神》的神，正文第一句写它属于哪个神话。
+ * - src/content/legends/gods.yaml 里带 god 的条目：只在 3 版《神祇与半神》里有的神。
  * - 费伦诸界各条里题目叫「神祇领域」的分组：费伦的神，按它住的那一界归神系。
  * - 各卷领主里 race 写「神祇」的：别处没收到的，归灰鹰神系。
  * 要改一位神的文字，回这三处改。
@@ -162,7 +163,7 @@ export interface God {
   lord?: string; // 地理志里有专页时的网址
   /* 下面几项由 finish() 填 */
   href: string;
-  rankName: string; // 大神、小神、半神、大泰坦
+  rankName: string; // 大神、中等神、小神、半神、大泰坦
   portfolio: string; // 掌管
   alignment: string;
   symbol: string; // 圣徽的文字
@@ -173,7 +174,7 @@ export interface God {
   stats: StatCard[]; // 数据卡：有专页的神用专页的，别的写在 gods.yaml
 }
 type StatCard = CollectionEntry<'abyssLords'>['data']['stats'][number];
-type Draft = Omit<God, 'href' | 'rankName' | 'portfolio' | 'alignment' | 'symbol' | 'more' | 'cr' | 'stats'> & { lordSymbol?: string; cr?: number | null; stats?: StatCard[] };
+type Draft = Omit<God, 'href' | 'rankName' | 'portfolio' | 'alignment' | 'symbol' | 'more' | 'cr' | 'stats'> & { lordSymbol?: string; cr?: number | null; stats?: StatCard[]; plain?: boolean };
 
 const keyOf = (en: string) =>
   en
@@ -183,7 +184,7 @@ const keyOf = (en: string) =>
     .replace(/^the\s+/, '')
     .replace(/[^a-z0-9]+/g, '-')
     .replace(/^-|-$/g, '');
-const rankOf = (text: string) => (/^大神/.test(text) ? 0 : /^大泰坦/.test(text) ? 1 : /^小神/.test(text) ? 2 : /^半神/.test(text) ? 3 : 4);
+const rankOf = (text: string) => (/^大神/.test(text) ? 0 : /^大泰坦/.test(text) ? 1 : /^中等神/.test(text) ? 1.5 : /^小神/.test(text) ? 2 : /^半神/.test(text) ? 3 : 4);
 
 let cache: Promise<God[]> | undefined;
 export const getGods = () => (cache ??= build());
@@ -195,7 +196,7 @@ function parse(text: string) {
   const sentences = text.split('。').map((s) => s.trim()).filter(Boolean);
   sentences.forEach((s, i) => {
     if (i === 0) {
-      const m = s.match(/^(大神|小神|半神|大泰坦)(?:，|$)/);
+      const m = s.match(/^(大神|中等神|小神|半神|大泰坦)(?:，|$)/);
       if (m) {
         out.rankName = m[1];
         s = s.slice(m[0].length);
@@ -283,14 +284,24 @@ async function build(): Promise<God[]> {
     const g = byKey.get(key);
     if (g) Object.assign(g, art);
     else if (l.race === '神祇')
-      gods.set(`greyhawk:${key}`, { key, name: l.name, aka: [], en: l.en, pantheon: 'greyhawk', text: l.tagline, rank: 4, homes: [{ frame: '地理志', plane: l.plane, href: l.planeHref }], ...art });
+      gods.set(`greyhawk:${key}`, { key, name: l.name, aka: [], en: l.en, pantheon: 'greyhawk', text: l.tagline, rank: 4, homes: [{ frame: '地理志', plane: l.plane, href: l.planeHref }], plain: true, ...art });
   }
 
-  // 四、头像和圣徽的图
-  const art = new Map((await getCollection('godArt')).map((a) => [a.id, a.data]));
-  const finish = ({ lordSymbol, ...g }: Draft): God => {
+  // 四、头像和圣徽的图；只在 3 版《神祇与半神》里有的神也从这里来
+  const arts = await getCollection('godArt');
+  const art = new Map(arts.map((a) => [a.id, a.data]));
+  const taken = new Set([...gods.values()].map((g) => `${g.pantheon}/${g.key}`));
+  for (const a of arts) {
+    const n = a.data.god;
+    if (!n) continue;
+    if (taken.has(a.id)) throw new Error(`gods.yaml：「${a.id}」站里别处已经有了，不要再写 god`);
+    const [pantheon, key] = a.id.split('/');
+    if (!PANTHEONS.some((x) => x.id === pantheon)) throw new Error(`gods.yaml：「${a.id}」的神系没有在 src/lib/legends.ts 登记`);
+    gods.set(`${pantheon}:${key}`, { key, name: n.name, aka: [], en: n.en, pantheon, text: n.text, rank: rankOf(n.text), homes: [{ frame: '3 版', plane: n.plane, href: n.href, note: n.note }] });
+  }
+  const finish = ({ lordSymbol, plain, ...g }: Draft): God => {
     const a = art.get(`${g.pantheon}/${g.key}`);
-    const parts = g.pantheon === 'greyhawk' ? { rankName: '', portfolio: '', alignment: '', symbol: '', more: g.text } : parse(g.text);
+    const parts = plain ? { rankName: '', portfolio: '', alignment: '', symbol: '', more: g.text } : parse(g.text);
     return {
       ...g,
       ...parts,

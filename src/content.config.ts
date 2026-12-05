@@ -393,13 +393,24 @@ const entrySchema = z.object({
 const entryLoader = (dir: string) => glob({ pattern: '*/*.md', base: `./src/content/${dir}`, generateId: ({ entry }) => entry.replace(/\.md$/, '') });
 const faerun = defineCollection({ loader: entryLoader('faerun'), schema: entrySchema });
 const legends = defineCollection({ loader: entryLoader('legends'), schema: entrySchema });
-/** 神的头像和圣徽：一位神一条，id 是「神系/锚点」。神的文字不在这里，见 src/lib/legends.ts */
+/** 神的头像、圣徽和数据卡：一位神一条，id 是「神系/锚点」。神的文字多半不在这里，见 src/lib/legends.ts */
 const godArt = defineCollection({
   loader: file('./src/content/legends/gods.yaml'),
   schema: z.object({
     portrait: z.string(), // R2 路径
     emblem: z.string(), // R2 路径
     symbol: z.string().optional(), // 圣徽的文字；1 版的神写在 hub.yaml 里，这里不重复
+    // 站里别处没写、只在 3 版《神祇与半神》里有的神：文字就写在这里。text 的写法和 hub.yaml 一样
+    god: z
+      .object({
+        name: z.string(),
+        en: z.string(),
+        text: z.string(), // 「中等神，魔法之神。阵营绝对中立，圣徽是五芒星里的眼睛。」
+        plane: z.string(), // 书里的住所
+        href: z.string().default(''), // 地理志里有这一卷就写网址
+        note: z.string().optional(),
+      })
+      .optional(),
     stats: z.array(statCard).default([]), // 数据卡，写法和生物库一样；有专页的神不在这里写
   }),
 });
