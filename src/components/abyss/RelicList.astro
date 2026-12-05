@@ -1,0 +1,100 @@
+---
+/**
+ * 数据卡里的神器：一件一格，左边是图标，右边是名字和介绍。
+ * 图没传上 R2 时，图标是深蓝底淡金圆上的一颗宝石线稿，和站里的装备图同一套。
+ */
+import Plate from './Plate.astro';
+import { emblemArt } from '../../lib/abyss-art';
+
+interface Props {
+  relics: { name: string; en?: string; icon?: string; text: string }[];
+  /** 把文字里的生物名变成链接 */
+  rich: (s: string) => string;
+}
+const { relics, rich } = Astro.props;
+---
+
+<ul class="relics">
+  {
+    relics.map((r) => (
+      <li>
+        <span class="relic-icon">
+          <Plate image={r.icon} art={emblemArt(r.name, 'relics')} alt={`${r.name}的图标`} shape="emblem" width={800} height={800} caption={false} />
+        </span>
+        <div class="relic-body">
+          <h4>
+            {r.name}
+            {r.en && <span class="en latin">{r.en}</span>}
+          </h4>
+          <p set:html={rich(r.text)} />
+        </div>
+      </li>
+    ))
+  }
+</ul>
+
+<style>
+  .relics {
+    list-style: none;
+    margin: 0.35rem 0 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr));
+    gap: 0.9rem;
+  }
+  .relics + :global(p) {
+    margin-top: 0.9rem;
+  }
+  li {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    gap: 0.9rem;
+    align-items: start;
+    padding: 0.8rem 0.9rem;
+    border: 1px solid var(--lapis-line);
+    background: rgba(27, 31, 51, 0.35);
+  }
+  .relic-icon {
+    display: block;
+    width: 4.5rem;
+    aspect-ratio: 1;
+    border-radius: 0.5rem;
+    overflow: hidden;
+    box-shadow:
+      0 0 0 1px var(--gilt),
+      0 0 0 4px var(--lapis-night),
+      0 0 0 5px var(--gilt-soft);
+    margin: 5px;
+  }
+  .relic-icon :global(.plate.emblem) {
+    --pad: 0px;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+  }
+  .relic-icon :global(.plate.emblem svg),
+  .relic-icon :global(.plate.emblem img) {
+    border-radius: 0;
+  }
+  h4 {
+    margin: 0;
+    font-size: 1rem;
+    font-weight: 900;
+    line-height: 1.4;
+    color: var(--vellum);
+  }
+  .en {
+    display: block;
+    font-size: 0.8rem;
+    font-weight: 400;
+    font-style: italic;
+    color: var(--vellum-dim);
+  }
+  p {
+    margin: 0.35rem 0 0;
+    font-size: 0.88rem;
+    line-height: 1.75;
+  }
+</style>

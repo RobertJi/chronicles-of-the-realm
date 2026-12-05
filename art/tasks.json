@@ -12611,6 +12611,703 @@
       "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A single mountain peak. Single emblem centered on a plain dark field, like an engraved medallion. Serene and luminous, never saccharine. No text, no letters, no border frame, no watermark."
     },
     {
+      "key": "gods/elven/relics/sahandrian.webp",
+      "status": "todo",
+      "kind": "item",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 精灵神系「柯瑞隆·拉瑞斯安」神器「萨罕德里安」",
+      "brief": "萨罕德里安（Sahandrian）。+5 长剑，带锋锐、疾速、混乱三种特性。画面见提示词",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Object illustration, no people: a slender elven longsword with a silver blade and a crescent-moon crossguard. Plain deep lapis-blue background (#1b2a5a, not black) with a large pale gold circle behind the object. One object, centered, bold simple silhouette that still reads at thumbnail size. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gods/elven/relics/kalwynrian.webp",
+      "status": "todo",
+      "kind": "item",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 精灵神系「柯瑞隆·拉瑞斯安」神器「卡尔温里安」",
+      "brief": "卡尔温里安（Kalwynrian）。+5 强力复合长弓（力量 +10），带混乱、远射、疾速三种特性。画面见提示词",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Object illustration, no people: a tall elegant elven composite longbow of pale wood with small star inlays, unstrung arrows beside it. Plain deep lapis-blue background (#1b2a5a, not black) with a large pale gold circle behind the object. One object, centered, bold simple silhouette that still reads at thumbnail size. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gods/dwarven/relics/soulhammer.webp",
+      "status": "todo",
+      "kind": "item",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 矮人神系「摩拉丁」神器「铸魂锤」",
+      "brief": "铸魂锤（Soulhammer）。+5 战锤，带神圣、守序、回力、投掷四种特性。画面见提示词",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Object illustration, no people: a heavy dwarven warhammer with a square rune-carved head glowing like forge-heated metal. Plain deep lapis-blue background (#1b2a5a, not black) with a large pale gold circle behind the object. One object, centered, bold simple silhouette that still reads at thumbnail size. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gods/halfling/relics/hornblade.webp",
+      "status": "todo",
+      "kind": "item",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 半身人神系「尤达拉」神器「角刃」",
+      "brief": "角刃（Hornblade）。+5 短剑，带守序、防御、疾速三种特性。画面见提示词",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Object illustration, no people: a short sword whose hilt is shaped like a small horn of plenty. Plain deep lapis-blue background (#1b2a5a, not black) with a large pale gold circle behind the object. One object, centered, bold simple silhouette that still reads at thumbnail size. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gods/orc/relics/bloodspear.webp",
+      "status": "todo",
+      "kind": "item",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 兽人神系「格乌什」神器「血矛」",
+      "brief": "血矛（Bloodspear）。+5 锋锐混乱邪恶的矛，伤害按长矛算，能在半矛到长矛之间随意变长短，所以他的触及多 5 尺，贴身的敌人也刺得到。画面见提示词",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Object illustration, no people: a brutal iron-headed spear with a dark red stained blade and a rough black shaft. Plain deep lapis-blue background (#1b2a5a, not black) with a large pale gold circle behind the object. One object, centered, bold simple silhouette that still reads at thumbnail size. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gods/monstrous/relics/foestinger.webp",
+      "status": "todo",
+      "kind": "item",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 其他种族的神「库图尔马克」神器「敌刺」",
+      "brief": "敌刺（Foestinger）。+5 半矛，带锋锐、守序、邪恶三种特性。画面见提示词",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Object illustration, no people: a short barbed spear with a point like a scorpion stinger. Plain deep lapis-blue background (#1b2a5a, not black) with a large pale gold circle behind the object. One object, centered, bold simple silhouette that still reads at thumbnail size. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gods/norse/relics/gungnir.webp",
+      "status": "todo",
+      "kind": "item",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 北欧神系「奥丁」神器「冈格尼尔」",
+      "brief": "冈格尼尔（Gungnir）。矮人造的 +5 短矛，带远射、幽冥之触、神圣、锋锐、回力、创伤几种特性，射程增量 80 尺。画面见提示词",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Object illustration, no people: a spear with an ash-wood shaft and a leaf-shaped head carved with runes. Plain deep lapis-blue background (#1b2a5a, not black) with a large pale gold circle behind the object. One object, centered, bold simple silhouette that still reads at thumbnail size. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gods/norse/relics/draupnir.webp",
+      "status": "todo",
+      "kind": "item",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 北欧神系「奥丁」神器「德罗普尼尔」",
+      "brief": "德罗普尼尔（Draupnir）。矮人打的金指环，值一百万金币，每到第九天滴出八只同样贵重的指环。画面见提示词",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Object illustration, no people: a heavy gold ring with eight smaller gold rings dripping from it like drops. Plain deep lapis-blue background (#1b2a5a, not black) with a large pale gold circle behind the object. One object, centered, bold simple silhouette that still reads at thumbnail size. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gods/norse/relics/hlidskjalf.webp",
+      "status": "todo",
+      "kind": "item",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 北欧神系「奥丁」神器「赫利兹斯基亚尔夫」",
+      "brief": "赫利兹斯基亚尔夫（Hlidskjalf）。至高王座。画面见提示词",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Object illustration, no people: a tall carved wooden high seat on a stepped dais, Norse knotwork on its posts, empty. Plain deep lapis-blue background (#1b2a5a, not black) with a large pale gold circle behind the object. One object, centered, bold simple silhouette that still reads at thumbnail size. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gods/norse/relics/skidbladnir.webp",
+      "status": "todo",
+      "kind": "item",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 北欧神系「弗雷」神器「斯基德布拉德尼尔」",
+      "brief": "斯基德布拉德尼尔（Skidbladnir）。矮人造的船，装得下全体阿萨神族，在陆上、海上、天上都能走，时速最高一百里，能叠起来放进口袋。画面见提示词",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Object illustration, no people: a small graceful Viking longship with a single square sail, floating above clouds. Plain deep lapis-blue background (#1b2a5a, not black) with a large pale gold circle behind the object. One object, centered, bold simple silhouette that still reads at thumbnail size. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gods/norse/relics/cloak-of-feathers.webp",
+      "status": "todo",
+      "kind": "item",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 北欧神系「芙蕾雅」神器「羽衣」",
+      "brief": "羽衣（Cloak of Feathers）。披上能飞，也能随意变成一只隼，数据按天界鹰算。画面见提示词",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Object illustration, no people: a cloak made of layered falcon feathers, spread open like wings. Plain deep lapis-blue background (#1b2a5a, not black) with a large pale gold circle behind the object. One object, centered, bold simple silhouette that still reads at thumbnail size. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gods/norse/relics/gjallarhorn.webp",
+      "status": "todo",
+      "kind": "item",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 北欧神系「海姆达尔」神器「加拉尔号角」",
+      "brief": "加拉尔号角（Gjallarhorn）。他一吹，所有活物都有机会听见，聆听难度在阿斯加德是 5，在米德加德是 10，在尼福尔海姆是 15；阿萨神族和华纳神族不管在哪里都听得见。画面见提示词",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Object illustration, no people: a great curved horn banded with gold, a leather strap hanging from it. Plain deep lapis-blue background (#1b2a5a, not black) with a large pale gold circle behind the object. One object, centered, bold simple silhouette that still reads at thumbnail size. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gods/norse/relics/mjolnir.webp",
+      "status": "todo",
+      "kind": "item",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 北欧神系「索尔」神器「妙尔尼尔」",
+      "brief": "妙尔尼尔（Mjolnir）。战锤，重约两吨，要翻倍的力量才使得动，伤害 4d8。画面见提示词",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Object illustration, no people: a short-handled warhammer with a massive rune-carved head, small lightning sparks around it. Plain deep lapis-blue background (#1b2a5a, not black) with a large pale gold circle behind the object. One object, centered, bold simple silhouette that still reads at thumbnail size. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gods/norse/relics/thor-belt.webp",
+      "status": "todo",
+      "kind": "item",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 北欧神系「索尔」神器「力量腰带」",
+      "brief": "力量腰带。让他的力量翻倍，数据卡上的属性已经算进去了。画面见提示词",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Object illustration, no people: a wide thick leather belt with a large iron buckle and Norse knotwork studs. Plain deep lapis-blue background (#1b2a5a, not black) with a large pale gold circle behind the object. One object, centered, bold simple silhouette that still reads at thumbnail size. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gods/norse/relics/thor-chariot.webp",
+      "status": "todo",
+      "kind": "item",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 北欧神系「索尔」神器「山羊车」",
+      "brief": "山羊车。能叠起来放进口袋，由两头山羊坦格里斯尼和坦格乔斯特拉着。画面见提示词",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Object illustration, no people: a small sturdy two-wheeled chariot drawn by two shaggy goats. Plain deep lapis-blue background (#1b2a5a, not black) with a large pale gold circle behind the object. One object, centered, bold simple silhouette that still reads at thumbnail size. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gods/greek/relics/aegis.webp",
+      "status": "todo",
+      "kind": "item",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 希腊神系「宙斯」神器「埃癸斯」",
+      "brief": "埃癸斯（Aegis）。+5 超大型钢盾，带重型防护。画面见提示词",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Object illustration, no people: a great round shield with a gorgon face with snakes for hair at its center and a fringe of small snakes around the rim. Plain deep lapis-blue background (#1b2a5a, not black) with a large pale gold circle behind the object. One object, centered, bold simple silhouette that still reads at thumbnail size. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gods/greek/relics/apollo-bow.webp",
+      "status": "todo",
+      "kind": "item",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 希腊神系「阿波罗」神器「阿波罗的弓」",
+      "brief": "阿波罗的弓。射的是 +5 箭。画面见提示词",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Object illustration, no people: a golden recurve bow with a quiver of golden arrows. Plain deep lapis-blue background (#1b2a5a, not black) with a large pale gold circle behind the object. One object, centered, bold simple silhouette that still reads at thumbnail size. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gods/greek/relics/athena-helmet.webp",
+      "status": "todo",
+      "kind": "item",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 希腊神系「雅典娜」神器「雅典娜的头盔」",
+      "brief": "雅典娜的头盔。能在她身边张开一圈反魔法力场，半径 10 到 150 尺，每轮可以当自由动作改半径，或者关掉、再打开。画面见提示词",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Object illustration, no people: a bronze Corinthian helmet with a tall horsehair crest. Plain deep lapis-blue background (#1b2a5a, not black) with a large pale gold circle behind the object. One object, centered, bold simple silhouette that still reads at thumbnail size. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gods/greek/relics/athena-shield.webp",
+      "status": "todo",
+      "kind": "item",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 希腊神系「雅典娜」神器「雅典娜的盾」",
+      "brief": "雅典娜的盾。不拿宙斯的埃癸斯的时候用的 +5 大钢盾，带强效防护，盾面也是美杜莎的头：开启后每轮放一次和美杜莎一样的凝视，150 尺内的凡人要过意志 DC 25，不过就变成石头。画面见提示词",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Object illustration, no people: a polished round steel shield with a stern gorgon face embossed at its center. Plain deep lapis-blue background (#1b2a5a, not black) with a large pale gold circle behind the object. One object, centered, bold simple silhouette that still reads at thumbnail size. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gods/greek/relics/hecate-dagger.webp",
+      "status": "todo",
+      "kind": "item",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 希腊神系「赫卡忒」神器「赫卡忒的匕首」",
+      "brief": "赫卡忒的匕首。+5 幽冥之触锋锐邪恶匕首。画面见提示词",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Object illustration, no people: a dark slender dagger with a crescent-moon pommel and a faint ghostly glow. Plain deep lapis-blue background (#1b2a5a, not black) with a large pale gold circle behind the object. One object, centered, bold simple silhouette that still reads at thumbnail size. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gods/greek/relics/caduceus.webp",
+      "status": "todo",
+      "kind": "item",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 希腊神系「赫耳墨斯」神器「双蛇杖」",
+      "brief": "双蛇杖（Caduceus）。缠着两条蛇、带翼的手杖，阿波罗送的，是他的标记。画面见提示词",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Object illustration, no people: a short staff with two snakes entwined around it and a pair of wings at the top. Plain deep lapis-blue background (#1b2a5a, not black) with a large pale gold circle behind the object. One object, centered, bold simple silhouette that still reads at thumbnail size. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gods/greyhawk/relics/staff-of-boccob.webp",
+      "status": "todo",
+      "kind": "item",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 灰鹰神系「波卡柏」神器「波卡柏之杖」",
+      "brief": "波卡柏之杖（Staff of Boccob）。法师之杖、力量法杖和一根 +5 防御长棍合在一起。画面见提示词",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Object illustration, no people: a tall wizard staff topped with an eye set inside a small pentagon, faint purple glow. Plain deep lapis-blue background (#1b2a5a, not black) with a large pale gold circle behind the object. One object, centered, bold simple silhouette that still reads at thumbnail size. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gods/greyhawk/relics/agony.webp",
+      "status": "todo",
+      "kind": "item",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 灰鹰神系「艾瑞斯诺」神器「剧痛」",
+      "brief": "剧痛（Agony）。+5 钉头锤，带混乱、邪恶、骇人三种特性。画面见提示词",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Object illustration, no people: a morningstar whose spiked head is a demon face on one side and a boar face on the other. Plain deep lapis-blue background (#1b2a5a, not black) with a large pale gold circle behind the object. One object, centered, bold simple silhouette that still reads at thumbnail size. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gods/greyhawk/relics/travelers-friend.webp",
+      "status": "todo",
+      "kind": "item",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 灰鹰神系「法兰恩」神器「旅人之友」",
+      "brief": "旅人之友（Traveler's Friend）。他的长棍，双头武器。画面见提示词",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Object illustration, no people: a plain well-worn wooden quarterstaff with iron-shod ends, a small pilgrim badge tied to it. Plain deep lapis-blue background (#1b2a5a, not black) with a large pale gold circle behind the object. One object, centered, bold simple silhouette that still reads at thumbnail size. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gods/greyhawk/relics/justicebringer.webp",
+      "status": "todo",
+      "kind": "item",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 灰鹰神系「海若尼斯」神器「伸张正义」",
+      "brief": "伸张正义（Justicebringer）。他打仗用的长剑，+5，带防御、神圣、幽冥之触。画面见提示词",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Object illustration, no people: a knightly longsword with a bright blade and a crossguard shaped like a lightning bolt. Plain deep lapis-blue background (#1b2a5a, not black) with a large pale gold circle behind the object. One object, centered, bold simple silhouette that still reads at thumbnail size. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gods/greyhawk/relics/executioner.webp",
+      "status": "todo",
+      "kind": "item",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 灰鹰神系「赫克斯特」神器「行刑者」",
+      "brief": "行刑者（Executioner）。他最爱用的轻连枷，+5，带守序、邪恶、幽冥之触。画面见提示词",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Object illustration, no people: a light flail with a short iron handle and a spiked iron ball on a chain. Plain deep lapis-blue background (#1b2a5a, not black) with a large pale gold circle behind the object. One object, centered, bold simple silhouette that still reads at thumbnail size. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gods/greyhawk/relics/lifecutter.webp",
+      "status": "todo",
+      "kind": "item",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 灰鹰神系「奈落」神器「断命」",
+      "brief": "断命（Lifecutter）。+5 镰刀，带光能、锋锐、疾速。画面见提示词",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Object illustration, no people: a gnarled ebony staff with a curved scythe blade made of red light at its top. Plain deep lapis-blue background (#1b2a5a, not black) with a large pale gold circle behind the object. One object, centered, bold simple silhouette that still reads at thumbnail size. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gods/greyhawk/relics/stormstouch.webp",
+      "status": "todo",
+      "kind": "item",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 灰鹰神系「欧拜·海」神器「风暴之触」",
+      "brief": "风暴之触（Stormstouch）。他的长棍，双头武器。画面见提示词",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Object illustration, no people: an oak quarterstaff, one end crackling with small lightning and the other end rimed with frost. Plain deep lapis-blue background (#1b2a5a, not black) with a large pale gold circle behind the object. One object, centered, bold simple silhouette that still reads at thumbnail size. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gods/greyhawk/relics/sunscepter.webp",
+      "status": "todo",
+      "kind": "item",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 灰鹰神系「培罗」神器「日之权杖」",
+      "brief": "日之权杖（Sunscepter）。+5 重钉头锤，带瓦解和炽焰。画面见提示词",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Object illustration, no people: a heavy mace whose head is a golden sun with rays, wreathed in a small flame. Plain deep lapis-blue background (#1b2a5a, not black) with a large pale gold circle behind the object. One object, centered, bold simple silhouette that still reads at thumbnail size. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gods/greyhawk/relics/afterthought.webp",
+      "status": "todo",
+      "kind": "item",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 灰鹰神系「维克那」神器「事后之思」",
+      "brief": "事后之思（Afterthought）。+5 匕首，带幽冥之触、创伤、邪恶。画面见提示词",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Object illustration, no people: a thin wicked dagger with an eye-shaped pommel. Plain deep lapis-blue background (#1b2a5a, not black) with a large pale gold circle behind the object. One object, centered, bold simple silhouette that still reads at thumbnail size. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gods/greyhawk/relics/discretion.webp",
+      "status": "todo",
+      "kind": "item",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 灰鹰神系「薇·嘉丝」神器「审慎」",
+      "brief": "审慎（Discretion）。+5 匕首，带守序、幽冥之触、锋锐。画面见提示词",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Object illustration, no people: a slim elegant dagger with a small red skull pommel. Plain deep lapis-blue background (#1b2a5a, not black) with a large pale gold circle behind the object. One object, centered, bold simple silhouette that still reads at thumbnail size. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gods/egyptian/relics/true-ankh.webp",
+      "status": "todo",
+      "kind": "item",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 埃及神系「阿努比斯」神器「真安卡」",
+      "brief": "真安卡（True Ankh）。一尺长的亮蓝色石头安卡，碰到任何生物的遗骸就施一道完全复生术。画面见提示词",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Object illustration, no people: an ankh carved from bright blue stone. Plain deep lapis-blue background (#1b2a5a, not black) with a large pale gold circle behind the object. One object, centered, bold simple silhouette that still reads at thumbnail size. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gods/egyptian/relics/scepter-of-thoth.webp",
+      "status": "todo",
+      "kind": "item",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 埃及神系「托特」神器「托特的权杖」",
+      "brief": "托特的权杖（Scepter of Thoth）。打仗时拿着，当权杖用，碰到人就放出一道毁灭术（升到 9 环），强韧 DC 23 通过则无效。画面见提示词",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Object illustration, no people: an Egyptian scepter topped with a small ibis head. Plain deep lapis-blue background (#1b2a5a, not black) with a large pale gold circle behind the object. One object, centered, bold simple silhouette that still reads at thumbnail size. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gods/greek/relics/nemean-lion-skin.webp",
+      "status": "todo",
+      "kind": "item",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 希腊神系「赫拉克勒斯」神器「涅墨亚狮皮」",
+      "brief": "涅墨亚狮皮（Skin of the Nemean Lion）。那头刀枪不入的狮子的皮，当斗篷披着。画面见提示词",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Object illustration, no people: a lion pelt cloak with the lion head as a hood, hung on a stand. Plain deep lapis-blue background (#1b2a5a, not black) with a large pale gold circle behind the object. One object, centered, bold simple silhouette that still reads at thumbnail size. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gods/greek/relics/pans-pipes.webp",
+      "status": "todo",
+      "kind": "item",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 希腊神系「潘」神器「潘的排箫」",
+      "brief": "潘的排箫（Pan's Pipes）。他一吹，20 尺内的凡间生物都对他生出好感，把他当亲近的朋友和伙伴，除非过意志豁免，难度等于他这次表演检定的结果。画面见提示词",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Object illustration, no people: a set of reed pan pipes bound with cord, ivy leaves around it. Plain deep lapis-blue background (#1b2a5a, not black) with a large pale gold circle behind the object. One object, centered, bold simple silhouette that still reads at thumbnail size. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "gods/egyptian/relics/crown-of-osiris.webp",
+      "status": "todo",
+      "kind": "item",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 埃及神系「奥西里斯」神器「奥西里斯的王冠」",
+      "brief": "奥西里斯的王冠（Crown of Osiris）。让他看见一切隐形的生物和物件，像真知术一样看穿一切幻术；以他为目标的 4 环以下法术一概无效。画面见提示词",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Object illustration, no people: a tall white Egyptian crown with a tall feather on each side. Plain deep lapis-blue background (#1b2a5a, not black) with a large pale gold circle behind the object. One object, centered, bold simple silhouette that still reads at thumbnail size. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "ysgard/relics/kelmar.webp",
+      "status": "todo",
+      "kind": "item",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "神祇页「寇德」神器「凯尔玛」",
+      "brief": "凯尔玛（Kelmar）。精金 +5 巨剑，对龙有克敌能力。画面见提示词",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Object illustration, no people: a huge greatsword of dark adamantine with a plain heavy hilt and a faintly glowing blade. Plain deep lapis-blue background (#1b2a5a, not black) with a large pale gold circle behind the object. One object, centered, bold simple silhouette that still reads at thumbnail size. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "ysgard/relics/swiftstrike.webp",
+      "status": "todo",
+      "kind": "item",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "神祇页「奥利达玛拉」神器「迅击」",
+      "brief": "迅击（Swiftstrike）。+5 细剑，带混乱、锋锐、疾速三种特殊能力。画面见提示词",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Object illustration, no people: a slim rapier with a swept hilt, a laughing mask worked into the guard. Plain deep lapis-blue background (#1b2a5a, not black) with a large pale gold circle behind the object. One object, centered, bold simple silhouette that still reads at thumbnail size. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "arcadia/relics/mace-of-cuthbert.webp",
+      "status": "todo",
+      "kind": "item",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "神祇页「圣库伯斯特」神器「库伯斯特之锤」",
+      "brief": "库伯斯特之锤（Mace of Cuthbert）。高等神器，+5 破灭神圣守序重钉头锤。画面见提示词",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Object illustration, no people: a plain heavy bronze-headed mace with a starburst of rubies on its head. Plain deep lapis-blue background (#1b2a5a, not black) with a large pale gold circle behind the object. One object, centered, bold simple silhouette that still reads at thumbnail size. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "beastlands/relics/jenevier.webp",
+      "status": "todo",
+      "kind": "item",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "神祇页「艾罗娜」神器「吉妮维尔」",
+      "brief": "吉妮维尔（Jenevier）。她最爱的兵器，一张淡白色木头的 +5 强力复合长弓，力量加值 +9，带神圣特殊能力。画面见提示词",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Object illustration, no people: a graceful longbow of pale white wood with a quiver of arrows fletched with green. Plain deep lapis-blue background (#1b2a5a, not black) with a large pale gold circle behind the object. One object, centered, bold simple silhouette that still reads at thumbnail size. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "bytopia/relics/arumdina.webp",
+      "status": "todo",
+      "kind": "item",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "神祇页「加尔·闪金」神器「阿伦迪娜」",
+      "brief": "阿伦迪娜（Arumdina）。+5 战斧，带幽冥之触、疾速、舞空三种特殊能力。画面见提示词",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Object illustration, no people: a double-bladed battleaxe of bright silvery mithral with a short haft set with small gems. Plain deep lapis-blue background (#1b2a5a, not black) with a large pale gold circle behind the object. One object, centered, bold simple silhouette that still reads at thumbnail size. No text, no letters, no border frame, no watermark."
+    },
+    {
       "key": "bestiary/alkilith.webp",
       "status": "done",
       "kind": "creature",

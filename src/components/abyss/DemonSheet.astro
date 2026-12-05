@@ -1,5 +1,6 @@
 ---
 import { crText } from '../../lib/cr';
+import RelicList from './RelicList.astro';
 /** 一份恶魔数据卡：数值的精简版，版式与人物卡的数据卡一致。多个来源时由 StatCards 排成可切换的一组 */
 import type { CollectionEntry } from 'astro:content';
 
@@ -12,6 +13,7 @@ interface Props {
 }
 const { name, cr, stat: st, link } = Astro.props;
 const rich = (s: string) => (link ? link(s) : s.replace(/&/g, '&amp;').replace(/</g, '&lt;'));
+const relics = st.relics ?? [];
 
 const AB = [
   ['力量', 'Str'],
@@ -127,10 +129,11 @@ const mod = (a: number | null) => (a === null ? '—' : `${Math.floor((a - 10) /
       )
     }
     {
-      st.gear && (
+      (relics.length > 0 || st.gear) && (
         <div>
           <h3>装备</h3>
-          <p>{st.gear}</p>
+          {relics.length > 0 && <RelicList relics={relics} rich={rich} />}
+          {st.gear && <p>{st.gear}</p>}
         </div>
       )
     }

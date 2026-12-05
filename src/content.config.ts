@@ -250,6 +250,17 @@ const demonStat = z.object({
   sla: z.array(pair), // 频率、法术列表
   specials: z.array(pair), // 名称、说明
   gear: z.string().optional(),
+  /** 神器一级的装备：一件一条，页面上排成图标加介绍。寻常装备仍写在 gear 里 */
+  relics: z
+    .array(
+      z.object({
+        name: z.string(),
+        en: z.string().optional(),
+        icon: z.string().optional(), // R2 路径，800×800
+        text: z.string(),
+      }),
+    )
+    .default([]),
   skills: z.string().optional(), // 技能一行，照来源抄
   feats: z.string().optional(), // 专长一行
   ecology: z.string().optional(), // 环境、组织、宝物
