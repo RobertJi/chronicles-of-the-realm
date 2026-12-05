@@ -1,11 +1,11 @@
 ---
-/** 三部各自的徽记：罗盘、浑天仪、帷幕。用在首页的三部和页尾的「另外两部」 */
+/** 各部的徽记：罗盘、浑天仪、帷幕，费伦是一棵世界树。用在首页的各部和页尾的「另外两部」 */
 import type { SectionId } from '../../lib/cosmos';
 import { WHEEL } from '../../lib/cosmos';
 import { annulus } from '../../lib/gz-geom';
 
 interface Props {
-  id: SectionId;
+  id: SectionId | 'faerun';
 }
 const { id } = Astro.props;
 const cells = WHEEL.map((_, i) => annulus(26, 42, i * 22.5 - 10, i * 22.5 + 10));
@@ -46,6 +46,17 @@ const cells = WHEEL.map((_, i) => annulus(26, 42, i * 22.5 - 10, i * 22.5 + 10))
         <path d="M14-10L46-26M14-6L46-6M14-2L46 14" class="e-line is-thin" />
         <line x1="-46" y1="14" x2="46" y2="14" class="e-line" />
         <circle cy="36" r="12" class="e-void" />
+      </>
+    )
+  }
+  {
+    id === 'faerun' && (
+      <>
+        <path d="M0 44V-6M0 18C-14 12-24 4-26-10M0 8C14 2 24-6 26-20M0-6C-3-16-2-24 0-30" class="e-line" />
+        <circle cx="-27" cy="-17" r="7" class="e-fill" />
+        <circle cx="27" cy="-27" r="7" class="e-fill" />
+        <circle cy="-37" r="7" class="e-sun" />
+        <line x1="-22" y1="44" x2="22" y2="44" class="e-line is-thin" />
       </>
     )
   }

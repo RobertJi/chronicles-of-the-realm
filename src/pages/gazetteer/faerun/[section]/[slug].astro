@@ -1,0 +1,35 @@
+---
+/** 地理志 · 费伦的一条 */
+import EntryPage from '../../../../components/entry/EntryPage.astro';
+import { getFaerun } from '../../../../lib/content';
+import { FAERUN, faerunShelf, faerunHref } from '../../../../lib/faerun';
+
+export async function getStaticPaths() {
+  const all = await getFaerun();
+  return all.map((entry) => {
+    const list = all.filter((e) => e.data.section === entry.data.section);
+    const i = list.indexOf(entry);
+    return {
+      params: { section: entry.data.section, slug: entry.data.slug },
+      props: { entry, prev: list[(i - 1 + list.length) % list.length], next: list[(i + 1) % list.length] },
+    };
+  });
+}
+const { entry, prev, next } = Astro.props;
+const s = faerunShelf(entry.data.section);
+const at = (e: typeof entry) => ({ href: faerunHref(s.id, e.data.slug), name: e.data.name });
+---
+
+<EntryPage
+  entry={entry}
+  shelf={s}
+  href={faerunHref(s.id, entry.data.slug)}
+  crumbs={[
+    { href: '/gazetteer/', label: '地理志' },
+    { href: FAERUN.href, label: FAERUN.name },
+    { href: faerunHref(s.id), label: s.name },
+  ]}
+  prev={prev !== entry ? at(prev) : undefined}
+  next={next !== entry ? at(next) : undefined}
+  up={{ href: faerunHref(s.id), label: s.name }}
+/>

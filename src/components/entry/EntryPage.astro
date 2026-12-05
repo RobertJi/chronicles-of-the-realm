@@ -1,0 +1,125 @@
+---
+/**
+ * 一条条目的整页：几项基本信息、正文、分组小卡片，带数据卡的再加数据卡。
+ * 费伦各栏和传奇的人物、器物都用它；面包屑和翻页的网址由调用的页面给。
+ */
+import type { CollectionEntry } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import LordArch from '../abyss/LordArch.astro';
+import StatCards from '../abyss/StatCards.astro';
+import type { Shelf } from '../../lib/faerun';
+import { crText } from '../../lib/cr';
+import { createLinker } from '../../lib/lexicon.mjs';
+import '../../styles/abyss.css';
+
+type Entry = CollectionEntry<'faerun'> | CollectionEntry<'legends'>;
+interface Props {
+  entry: Entry;
+  shelf: Shelf;
+  href: string; // 这一页自己的网址
+  crumbs: { href: string; label: string }[];
+  prev?: { href: string; name: string };
+  next?: { href: string; name: string };
+  up: { href: string; label: string };
+}
+const { entry, shelf: s, href, crumbs, prev, next, up } = Astro.props;
+const d = entry.data;
+const lk = createLinker({ self: href });
+const body = entry.rendered?.html ?? '';
+const paras = (t: string) => t.split(/\n\s*\n/).filter(Boolean);
+---
+
+<Base title={`${d.name} · ${up.label}`} description={d.tagline}>
+  <article class="abyss entry">
+    <div class="wrap">
+      <p class="crumb">
+        {
+          crumbs.map((c, i) => (
+            <>
+              {i > 0 && <span>/</span>}
+              <a href={c.href}>{c.label}</a>
+            </>
+          ))
+        }
+      </p>
+    </div>
+
+    <div class="wrap lord-hero">
+      <div class="lord-portrait">
+        <LordArch slug={d.slug} palette={s.palette} mark={s.id} alt={`${d.name}的图位`} loading="eager" />
+      </div>
+      <div class="lord-text">
+        {d.role && <p class="epithet">{d.role}</p>}
+        <h1>{d.name}</h1>
+        {d.en && <p class="name-en latin">{d.en}</p>}
+        {d.aliases.length > 0 && <p class="titles">又译{d.aliases.join('、')}</p>}
+        <p class="summary">{d.tagline}</p>
+        <dl class="facts">
+          {
+            d.cr != null && (
+              <div>
+                <dt>挑战等级</dt>
+                <dd>
+                  <span class="latin">{crText(d.cr)}</span>
+                </dd>
+              </div>
+            )
+          }
+          {
+            d.facts.map(([k, v]) => (
+              <div>
+                <dt>{k}</dt>
+                <dd set:html={lk.text(v)} />
+              </div>
+            ))
+          }
+          <div>
+            <dt>出处</dt>
+            <dd>{d.source}</dd>
+          </div>
+        </dl>
+        <div class="prose"><Fragment set:html={lk.html(body)} /></div>
+      </div>
+    </div>
+
+    {
+      d.groups.map((g) => {
+        const lx = createLinker({ self: href });
+        return (
+          <section class="wrap block">
+            <div class="gilt-rule" aria-hidden="true">
+              <span />
+            </div>
+            <h2 class="block-title">{g.title}</h2>
+            {g.lede && <p class="block-lede" set:html={lx.text(g.lede)} />}
+            <ul class="hazards extras">
+              {g.items.map((it) => (
+                <li>
+                  <h3>{it.name}</h3>
+                  {(it.en || it.realm) && <p class="en latin">{[it.en, it.realm].filter(Boolean).join(' · ')}</p>}
+                  {paras(it.body).map((p) => (
+                    <p set:html={lx.text(p)} />
+                  ))}
+                </li>
+              ))}
+            </ul>
+          </section>
+        );
+      })
+    }
+
+    {
+      d.stats.length > 0 && (
+        <div class="wrap lord-data">
+          <StatCards name={d.name} cr={d.cr ?? null} stats={d.stats} link={lk.text} freshLink={() => createLinker({ self: href }).text} />
+        </div>
+      )
+    }
+
+    <nav class="wrap pager" aria-label="翻页">
+      {prev ? <a href={prev.href}><span>上一条</span>{prev.name}</a> : <span />}
+      <a href={up.href} class="mid">{up.label}</a>
+      {next ? <a href={next.href}><span>下一条</span>{next.name}</a> : <span />}
+    </nav>
+  </article>
+</Base>

@@ -13,7 +13,7 @@ interface Props {
   alt: string;
   caption?: boolean;
   loading?: 'eager' | 'lazy';
-  mark?: string; // 百科专区的标记，见 abyss-art.ts 的 CODEX_MARK
+  mark?: string; // 费伦、传奇各栏的标记，见 abyss-art.ts 的 ENTRY_MARK
 }
 const { slug, image, palette, alt, caption = false, loading = 'lazy', mark } = Astro.props;
 ---

@@ -1,0 +1,109 @@
+---
+/** 地理志 · 费伦：诸界、大陆、势力、风土四栏的目录 */
+import Base from '../../../layouts/Base.astro';
+import { getFaerun } from '../../../lib/content';
+import { FAERUN, FAERUN_SHELVES, faerunHref } from '../../../lib/faerun';
+import '../../../styles/abyss.css';
+
+const all = await getFaerun();
+const shelves = FAERUN_SHELVES.map((s) => ({ ...s, list: all.filter((e) => e.data.section === s.id) })).filter((s) => s.list.length > 0);
+---
+
+<Base title={`${FAERUN.name} · 地理志`} description={FAERUN.lede}>
+  <div class="abyss entry-hub">
+    <div class="wrap">
+      <p class="crumb"><a href="/gazetteer/">地理志</a><span>/</span>{FAERUN.name}</p>
+    </div>
+    <header class="wrap bestiary-head">
+      <p class="kicker">地理志</p>
+      <h1>{FAERUN.name}</h1>
+      <p class="hero-en latin">{FAERUN.en}</p>
+      <p class="lede">{FAERUN.lede}住在这些界里的神，见<a href="/legends/">神明和传奇</a>。</p>
+    </header>
+
+    <section class="wrap shelf-parts">
+      {
+        shelves.map((s) => (
+          <article class="shelf-part">
+            <h2>
+              <a href={faerunHref(s.id)}>{s.name}</a>
+              <small class="latin">{s.en}</small>
+            </h2>
+            <p>{s.lede}</p>
+            <p class="shelf-count">
+              共 {s.list.length} {s.noun}
+            </p>
+            <ul>
+              {s.list.slice(0, 12).map((e) => (
+                <li>
+                  <a href={faerunHref(s.id, e.data.slug)}>{e.data.name}</a>
+                </li>
+              ))}
+              {s.list.length > 12 && (
+                <li>
+                  <a href={faerunHref(s.id)}>……全部</a>
+                </li>
+              )}
+            </ul>
+          </article>
+        ))
+      }
+    </section>
+  </div>
+</Base>
+
+<style>
+  .lede a {
+    color: inherit;
+  }
+  .shelf-parts {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 2rem 2.5rem;
+    padding-bottom: 4rem;
+  }
+  .shelf-part h2 {
+    margin: 0 0 0.4rem;
+    font-size: 1.5rem;
+  }
+  .shelf-part h2 a {
+    color: inherit;
+    text-decoration: none;
+    border-bottom: 1px solid var(--gilt, #c9a86a);
+  }
+  .shelf-part h2 small {
+    display: block;
+    margin-top: 0.3rem;
+    font-size: 0.85rem;
+    font-weight: 400;
+    opacity: 0.6;
+    font-style: italic;
+  }
+  .shelf-part p {
+    margin: 0.5rem 0;
+    line-height: 1.8;
+    opacity: 0.85;
+  }
+  .shelf-part .shelf-count {
+    font-size: 0.85rem;
+    opacity: 0.6;
+  }
+  .shelf-part ul {
+    list-style: none;
+    margin: 0.6rem 0 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem 1rem;
+    font-size: 0.95rem;
+  }
+  .shelf-part ul a {
+    color: inherit;
+    text-decoration: none;
+    opacity: 0.85;
+  }
+  .shelf-part ul a:hover {
+    opacity: 1;
+    text-decoration: underline;
+  }
+</style>

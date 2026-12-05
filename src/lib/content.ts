@@ -37,11 +37,16 @@ export async function getCreatures() {
   );
 }
 
-/* ───────── 百科 ───────── */
+/* ───────── 条目：费伦、传奇 ───────── */
 
-/** 一个专区的全部条目，按 order，再按名字 */
-export async function getCodex(section?: string) {
-  return (await getCollection('codex', (e) => !section || e.data.section === section)).sort(
-    (a, b) => a.data.order - b.data.order || a.data.name.localeCompare(b.data.name, 'zh'),
-  );
+const byOrder = <T extends { data: { order: number; name: string } }>(a: T, b: T) => a.data.order - b.data.order || a.data.name.localeCompare(b.data.name, 'zh');
+
+/** 地理志费伦一部的条目；给了栏就只要那一栏 */
+export async function getFaerun(section?: string) {
+  return (await getCollection('faerun', (e) => !section || e.data.section === section)).sort(byOrder);
+}
+
+/** 神明和传奇里的人物、器物；给了栏就只要那一栏 */
+export async function getLegends(section?: string) {
+  return (await getCollection('legends', (e) => !section || e.data.section === section)).sort(byOrder);
 }

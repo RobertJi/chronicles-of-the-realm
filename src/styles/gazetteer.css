@@ -839,6 +839,13 @@ a:hover .gz-emblem .e-fill {
   grid-template-columns: repeat(3, minmax(0, 1fr));
   border-top: 1px solid var(--gilt-soft);
 }
+.gz-parts-single {
+  grid-template-columns: 1fr;
+  margin-top: 3rem;
+}
+.gz-parts-single .gz-part-lede {
+  max-width: 46rem;
+}
 .gz-part {
   padding: 2rem clamp(1.2rem, 2.5vw, 2.2rem) 0;
 }

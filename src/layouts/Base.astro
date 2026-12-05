@@ -23,7 +23,7 @@ const nav: { href: string; label: string; also?: string[] }[] = [
   { href: '/chronicles/', label: '编年史' },
   { href: '/gazetteer/', label: '地理志', also: regions },
   { href: '/bestiary/', label: '生物' },
-  { href: '/codex/', label: '百科' },
+  { href: '/legends/', label: '神明和传奇' },
 ];
 const current = (item: (typeof nav)[number]) => [item.href, ...(item.also ?? [])].some((p) => path.startsWith(p));
 ---
@@ -152,6 +152,31 @@ const current = (item: (typeof nav)[number]) => [item.href, ...(item.also ?? [])
   nav a[aria-current='page'] {
     color: var(--gilt);
     border-bottom-color: var(--gilt);
+  }
+  .brand,
+  nav a {
+    white-space: nowrap;
+  }
+  /* 窄屏：站名一行，导航另起一行，放不下可以横向滑 */
+  @media (max-width: 720px) {
+    .bar {
+      flex-wrap: wrap;
+      row-gap: 0.2rem;
+      padding-block: 0.6rem 0.3rem;
+    }
+    nav {
+      width: 100%;
+      overflow-x: auto;
+    }
+    nav ul {
+      gap: 1rem;
+      justify-content: space-between;
+    }
+    nav a {
+      display: block;
+      letter-spacing: 0.08em;
+      font-size: 0.95rem;
+    }
   }
   main {
     min-height: 70vh;

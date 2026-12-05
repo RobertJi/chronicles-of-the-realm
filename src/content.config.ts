@@ -360,35 +360,39 @@ const creatures = defineCollection({
   }),
 });
 
-/** 百科：各专区的条目。专区在 src/lib/codex.ts 登记，文件放在 src/content/codex/<专区>/ 下 */
-const codex = defineCollection({
-  // 条目的 id 用「专区/文件名」：两个专区可以有同名的 slug（组织和种族里各有一条 drow）
-  loader: glob({ pattern: '*/*.md', base: './src/content/codex', generateId: ({ entry }) => entry.replace(/\.md$/, '') }),
-  schema: z.object({
-    slug: z.string(),
-    section: z.string(), // 专区的 id
-    order: z.number().default(100),
-    name: z.string(),
-    en: z.string().default(''),
-    aliases: z.array(z.string()).default([]),
-    role: z.string().default(''), // 名字上面的一行小字
-    tagline: z.string(),
-    cr: z.number().optional(), // 强者的挑战等级
-    facts: z.array(pair).default([]), // 几项基本信息：名目、内容
-    /** 正文后面的分组小卡片，如一界里各位神的领地 */
-    groups: z
-      .array(
-        z.object({
-          title: z.string(),
-          lede: z.string().optional(),
-          items: z.array(z.object({ name: z.string(), en: z.string().optional(), realm: z.string().optional(), body: z.string() })),
-        }),
-      )
-      .default([]),
-    stats: z.array(statCard).default([]),
-    source: z.string().default('Notion 资料库'),
-  }),
+/**
+ * 条目：一页几项基本信息、一段正文、几组小卡片，可以带数据卡。两处用它：
+ * - 地理志的费伦一部，文件在 src/content/faerun/<栏>/ 下，栏在 src/lib/faerun.ts 登记
+ * - 神明和传奇里的人物、器物，文件在 src/content/legends/<栏>/ 下，栏在 src/lib/legends.ts 登记
+ */
+const entrySchema = z.object({
+  slug: z.string(),
+  section: z.string(), // 栏的 id，和目录名一样
+  order: z.number().default(100),
+  name: z.string(),
+  en: z.string().default(''),
+  aliases: z.array(z.string()).default([]),
+  role: z.string().default(''), // 名字上面的一行小字
+  tagline: z.string(),
+  cr: z.number().optional(), // 人物的挑战等级
+  facts: z.array(pair).default([]), // 几项基本信息：名目、内容
+  /** 正文后面的分组小卡片，如一界里各位神的领地 */
+  groups: z
+    .array(
+      z.object({
+        title: z.string(),
+        lede: z.string().optional(),
+        items: z.array(z.object({ name: z.string(), en: z.string().optional(), realm: z.string().optional(), body: z.string() })),
+      }),
+    )
+    .default([]),
+  stats: z.array(statCard).default([]),
+  source: z.string().default('Notion 资料库'),
 });
+// 条目的 id 用「栏/文件名」，两栏里可以有同名的 slug
+const entryLoader = (dir: string) => glob({ pattern: '*/*.md', base: `./src/content/${dir}`, generateId: ({ entry }) => entry.replace(/\.md$/, '') });
+const faerun = defineCollection({ loader: entryLoader('faerun'), schema: entrySchema });
+const legends = defineCollection({ loader: entryLoader('legends'), schema: entrySchema });
 
 /** 专题首页：综述、历史、血战等，都在 hub.yaml 一个文件里。各卷共用 */
 const hubSchema = z.object({
@@ -469,4 +473,4 @@ const hades = hubOf('hades');
 const gehenna = hubOf('gehenna');
 const acheron = hubOf('acheron');
 
-export const collections = { characters, chronicles, gazetteer, abyss, abyssLayers, abyssLords, baator, baatorLayers, baatorLords, celestia, celestiaLayers, celestiaLords, elysium, elysiumLayers, elysiumLords, arborea, arboreaLayers, arboreaLords, ysgard, ysgardLayers, ysgardLords, arcadia, arcadiaLayers, arcadiaLords, bytopia, bytopiaLayers, bytopiaLords, beastlands, beastlandsLayers, beastlandsLords, air, airLayers, airLords, earth, earthLayers, earthLords, fire, fireLayers, fireLords, water, waterLayers, waterLords, negative, negativeLayers, negativeLords, positive, positiveLayers, positiveLords, astral, astralLayers, astralLords, ethereal, etherealLayers, etherealLords, shadow, shadowLayers, shadowLords, outlands, outlandsLayers, outlandsLords, limbo, limboLayers, limboLords, mechanus, mechanusLayers, mechanusLords, pandemonium, pandemoniumLayers, pandemoniumLords, carceri, carceriLayers, carceriLords, hades, hadesLayers, hadesLords, gehenna, gehennaLayers, gehennaLords, acheron, acheronLayers, acheronLords, creatures, codex };
+export const collections = { characters, chronicles, gazetteer, abyss, abyssLayers, abyssLords, baator, baatorLayers, baatorLords, celestia, celestiaLayers, celestiaLords, elysium, elysiumLayers, elysiumLords, arborea, arboreaLayers, arboreaLords, ysgard, ysgardLayers, ysgardLords, arcadia, arcadiaLayers, arcadiaLords, bytopia, bytopiaLayers, bytopiaLords, beastlands, beastlandsLayers, beastlandsLords, air, airLayers, airLords, earth, earthLayers, earthLords, fire, fireLayers, fireLords, water, waterLayers, waterLords, negative, negativeLayers, negativeLords, positive, positiveLayers, positiveLords, astral, astralLayers, astralLords, ethereal, etherealLayers, etherealLords, shadow, shadowLayers, shadowLords, outlands, outlandsLayers, outlandsLords, limbo, limboLayers, limboLords, mechanus, mechanusLayers, mechanusLords, pandemonium, pandemoniumLayers, pandemoniumLords, carceri, carceriLayers, carceriLords, hades, hadesLayers, hadesLords, gehenna, gehennaLayers, gehennaLords, acheron, acheronLayers, acheronLords, creatures, faerun, legends };

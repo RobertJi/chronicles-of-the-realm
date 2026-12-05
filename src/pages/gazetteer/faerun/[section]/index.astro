@@ -1,0 +1,48 @@
+---
+/** 地理志 · 费伦的一栏：条目的图位目录 */
+import Base from '../../../../layouts/Base.astro';
+import LordArch from '../../../../components/abyss/LordArch.astro';
+import { getFaerun } from '../../../../lib/content';
+import { FAERUN, FAERUN_SHELVES, faerunHref } from '../../../../lib/faerun';
+import '../../../../styles/abyss.css';
+
+export async function getStaticPaths() {
+  const all = await getFaerun();
+  return FAERUN_SHELVES.filter((s) => all.some((e) => e.data.section === s.id)).map((s) => ({
+    params: { section: s.id },
+    props: { s, list: all.filter((e) => e.data.section === s.id) },
+  }));
+}
+const { s, list } = Astro.props;
+---
+
+<Base title={`${s.name} · 地理志`} description={s.lede}>
+  <div class="abyss entry-shelf">
+    <div class="wrap">
+      <p class="crumb"><a href="/gazetteer/">地理志</a><span>/</span><a href={FAERUN.href}>{FAERUN.name}</a><span>/</span>{s.name}</p>
+    </div>
+    <header class="wrap bestiary-head">
+      <p class="kicker">{FAERUN.name}</p>
+      <h1>{s.name}</h1>
+      <p class="hero-en latin">{s.en}</p>
+      <p class="lede">{`${s.lede}目前收录 ${list.length} ${s.noun}。`}</p>
+    </header>
+
+    <section class="wrap">
+      <ul class="gallery small">
+        {
+          list.map(({ data: d }) => (
+            <li>
+              <a href={faerunHref(s.id, d.slug)}>
+                <LordArch slug={d.slug} palette={s.palette} mark={s.id} alt={`${d.name}的图位`} />
+                <span class="g-epithet">{d.role}</span>
+                <span class="g-name">{d.name}</span>
+                <span class="g-en latin">{d.en}</span>
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </section>
+  </div>
+</Base>
