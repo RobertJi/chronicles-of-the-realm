@@ -2,9 +2,9 @@
 slug: drow
 section: orgs
 order: 28
-name: "黑暗精灵"
+name: "卓尔"
 en: "The Dark Elves"
-aliases: []
+aliases: ["黑暗精灵"]
 role: "卓尔"
 tagline: "被赶进幽暗地域的精灵，一万年里只学会了更狠。"
 facts:

@@ -362,7 +362,8 @@ const creatures = defineCollection({
 
 /** 百科：各专区的条目。专区在 src/lib/codex.ts 登记，文件放在 src/content/codex/<专区>/ 下 */
 const codex = defineCollection({
-  loader: glob({ pattern: '*/*.md', base: './src/content/codex' }),
+  // 条目的 id 用「专区/文件名」：两个专区可以有同名的 slug（组织和种族里各有一条 drow）
+  loader: glob({ pattern: '*/*.md', base: './src/content/codex', generateId: ({ entry }) => entry.replace(/\.md$/, '') }),
   schema: z.object({
     slug: z.string(),
     section: z.string(), // 专区的 id

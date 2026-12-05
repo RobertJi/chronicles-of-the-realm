@@ -18,7 +18,7 @@ groups:
       - { name: "艾瑞尔·菲妮雅", en: "Aerdrie Faenya", realm: "禽之巢", body: "一座云做的宫殿，浮在森林和山巅之上的晴空里。天界的鹰、巨鹏、翼精灵的祈并者和天使同住。" }
       - { name: "柯瑞隆·拉瑞斯安、瑟哈宁·月弓", en: "Corellon Larethian / Sehanine Moonbow", realm: "弦月树林", body: "两位同住的庄严宫殿，象征性地摆在这一界的正中。" }
       - { name: "深海萨苏拉斯", en: "Deep Sashelas", realm: "烁光海", body: "一片碧绿的浅海，天界的海豚、鲸和大群的鱼在里面。" }
-      - { name: "伊莉丝翠", en: "Eilistraee", realm: "—", body: "她和亲族同住在这里，但有一部分神力还拴在深坑魔网那块弃土上。她的领地带强烈信仰特性，信别的黑暗精灵神的人在这里吃亏更大。" }
+      - { name: "伊莉丝翠", en: "Eilistraee", realm: "—", body: "她和亲族同住在这里，但有一部分神力还拴在深坑魔网那块弃土上。她的领地带强烈信仰特性，信别的卓尔神的人在这里吃亏更大。" }
       - { name: "艾勒万·伊勒瑟", en: "Erevan Ilesere", realm: "—", body: "领地挨着世界树的那条大根。" }
       - { name: "芬马瑞尔·梅斯塔林、夏瓦拉什", en: "Fenmarel Mestarine / Shevarash", realm: "孤狼", body: "崎岖高山上的荒林、空地和无声的溪谷。" }
       - { name: "哈娜莉·瑟兰妮尔", en: "Hanali Celanil", realm: "永金湖", body: "湖心一座水晶宫殿。" }
