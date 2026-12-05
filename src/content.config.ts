@@ -400,6 +400,7 @@ const godArt = defineCollection({
     portrait: z.string(), // R2 路径
     emblem: z.string(), // R2 路径
     symbol: z.string().optional(), // 圣徽的文字；1 版的神写在 hub.yaml 里，这里不重复
+    stats: z.array(statCard).default([]), // 数据卡，写法和生物库一样；有专页的神不在这里写
   }),
 });
 

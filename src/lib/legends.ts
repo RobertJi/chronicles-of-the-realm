@@ -10,7 +10,7 @@
  * 头像和圣徽的图另记在 src/content/legends/gods.yaml：一位神一条，id 是「神系/锚点」。
  * 费伦的神在 Notion 里没有圣徽的说法，圣徽的文字也写在那里。地理志里有专页的神用专页的图。
  */
-import { getCollection } from 'astro:content';
+import { getCollection, type CollectionEntry } from 'astro:content';
 import { getFaerun, getGazetteer } from './content';
 import { faerunHref, type Shelf } from './faerun';
 
@@ -169,8 +169,11 @@ export interface God {
   more: string; // 原文里剩下的话
   portrait?: string; // R2 路径
   emblem?: string; // R2 路径
+  cr: number | null;
+  stats: StatCard[]; // 数据卡：有专页的神用专页的，别的写在 gods.yaml
 }
-type Draft = Omit<God, 'href' | 'rankName' | 'portfolio' | 'alignment' | 'symbol' | 'more'> & { lordSymbol?: string };
+type StatCard = CollectionEntry<'abyssLords'>['data']['stats'][number];
+type Draft = Omit<God, 'href' | 'rankName' | 'portfolio' | 'alignment' | 'symbol' | 'more' | 'cr' | 'stats'> & { lordSymbol?: string; cr?: number | null; stats?: StatCard[] };
 
 const keyOf = (en: string) =>
   en
@@ -240,13 +243,13 @@ async function build(): Promise<God[]> {
   }
 
   // 二、1 版《神祇与半神》的神，写在各卷的 hub.yaml 里
-  const lords = new Map<string, { href: string; name: string; en: string; tagline: string; plane: string; planeHref: string; race: string; portrait: string; emblem: string; symbol: string }>();
+  const lords = new Map<string, { href: string; name: string; en: string; tagline: string; plane: string; planeHref: string; race: string; portrait: string; emblem: string; symbol: string; cr: number | null; stats: StatCard[] }>();
   for (const p of planes) {
     const slug = p.data.slug;
     if (!p.data.href) continue;
     const [hub] = await getCollection(slug as 'abyss');
     for (const l of await getCollection(`${slug}Lords` as 'abyssLords')) {
-      lords.set(keyOf(l.data.en), { href: `/${slug}/lords/${l.data.slug}/`, name: l.data.name, en: l.data.en, tagline: l.data.tagline, plane: p.data.name, planeHref: p.data.href, race: l.data.race, portrait: l.data.portrait, emblem: l.data.emblem, symbol: l.data.symbol });
+      lords.set(keyOf(l.data.en), { href: `/${slug}/lords/${l.data.slug}/`, name: l.data.name, en: l.data.en, tagline: l.data.tagline, plane: p.data.name, planeHref: p.data.href, race: l.data.race, portrait: l.data.portrait, emblem: l.data.emblem, symbol: l.data.symbol, cr: l.data.cr, stats: l.data.stats });
     }
     const section = hub?.data.extras?.find((x: { id: string }) => x.id === 'ddg1e');
     for (const it of section?.items ?? []) {
@@ -276,7 +279,7 @@ async function build(): Promise<God[]> {
   // 三、地理志里写了专页的神：已有的挂上链接，没有的归灰鹰神系
   const byKey = new Map([...gods.values()].map((g) => [g.key, g]));
   for (const [key, l] of lords) {
-    const art = { lord: l.href, portrait: l.portrait, emblem: l.emblem, lordSymbol: l.symbol };
+    const art = { lord: l.href, portrait: l.portrait, emblem: l.emblem, lordSymbol: l.symbol, cr: l.cr, stats: l.stats };
     const g = byKey.get(key);
     if (g) Object.assign(g, art);
     else if (l.race === '神祇')
@@ -294,6 +297,8 @@ async function build(): Promise<God[]> {
       symbol: parts.symbol || lordSymbol || a?.symbol || '',
       portrait: g.portrait ?? a?.portrait,
       emblem: g.emblem ?? a?.emblem,
+      cr: g.cr ?? null,
+      stats: g.stats ?? a?.stats ?? [],
       href: `/legends/pantheons/${g.pantheon}/${g.key}/`,
     };
   };

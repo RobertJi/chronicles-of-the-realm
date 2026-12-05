@@ -2,6 +2,7 @@
 /** 一位神的一页：头像和圣徽、神力、掌管、阵营，下面是他的住所 */
 import Base from '../../../../layouts/Base.astro';
 import GodFrame from '../../../../components/legends/GodFrame.astro';
+import StatCards from '../../../../components/abyss/StatCards.astro';
 import { getPantheons } from '../../../../lib/legends';
 import { createLinker } from '../../../../lib/lexicon.mjs';
 import '../../../../styles/abyss.css';
@@ -83,6 +84,14 @@ const frames: Record<string, string> = { '1 版': '1 版《神祇与半神》', 
         }
       </ul>
     </section>
+
+    {
+      g.stats.length > 0 && (
+        <div class="wrap lord-data">
+          <StatCards name={g.name} cr={g.cr} stats={g.stats} link={lk.text} freshLink={() => createLinker({ self: g.lord ?? g.href }).text} />
+        </div>
+      )
+    }
 
     <nav class="wrap pager" aria-label="翻页">
       {prev !== g ? <a href={prev.href}><span>上一位</span>{prev.name}</a> : <span />}
