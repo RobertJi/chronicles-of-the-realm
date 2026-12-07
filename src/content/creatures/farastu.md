@@ -7,7 +7,8 @@ family: 其他异界生物
 cr: 11.0
 role: 狱卒
 tagline: "最常见的一种狱魔，卡瑟利的看守。"
-palette: ["#2a2338", "#c7a4d8"]
+portrait: bestiary/farastu.webp
+palette: ["#282B2B", "#A79571"]
 source: "《邪魔宝典》3 版"
 facts:
   type: "中型异界生物（邪恶、跨位面）"

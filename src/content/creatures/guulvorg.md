@@ -7,7 +7,8 @@ family: 魔兽
 cr: 13.0
 role: 巨狼
 tagline: "大得吓人的狼样怪兽。"
-palette: ["#3a2c1c", "#d2a35a"]
+portrait: bestiary/guulvorg.webp
+palette: ["#927054", "#a7a7b3"]
 source: "《怪物图鉴Ⅴ》3.5 版"
 facts:
   type: "超大型魔兽"

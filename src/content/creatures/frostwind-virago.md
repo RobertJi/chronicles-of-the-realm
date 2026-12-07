@@ -7,7 +7,8 @@ family: 精类
 cr: 16.0
 role: 冰山上的
 tagline: "住在冰洞里的精类。"
-palette: ["#1f3a34", "#a8e0c0"]
+portrait: bestiary/frostwind-virago.webp
+palette: ["#BBCFDA", "#546A8D"]
 source: "《怪物图鉴Ⅴ》3.5 版"
 facts:
   type: "中型精类"

@@ -7,7 +7,8 @@ family: 精类
 cr: 6.0
 role: 水边的诱惑者
 tagline: "半人半羊的水边精类。"
-palette: ["#1f3a34", "#a8e0c0"]
+portrait: bestiary/glaistig.webp
+palette: ["#A7B497", "#C5BAC8"]
 source: "《怪物图鉴Ⅲ》3.5 版"
 facts:
   type: "中型精类"

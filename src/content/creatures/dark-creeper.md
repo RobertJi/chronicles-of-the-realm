@@ -7,7 +7,8 @@ family: 类人生物
 cr: 3
 role: 暗之子
 tagline: "矮小、苍白、长着蹄子的地底小贼。"
-palette: ["#33291f", "#c79a6b"]
+portrait: bestiary/dark-creeper.webp
+palette: ["#454D58", "#A69C8A"]
 stats:
   - source: "Notion 资料库"
     type: "小型类人生物"

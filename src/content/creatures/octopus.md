@@ -7,7 +7,8 @@ family: 动物
 cr: 1.0
 role: 水中伏击者
 tagline: "八条腕足的海中软体动物。"
-palette: ["#2f2a20", "#c4b08a"]
+portrait: bestiary/octopus.webp
+palette: ["#AC7864", "#8EB2AD"]
 source: "《怪物图鉴》3.5 版"
 link: false
 facts:

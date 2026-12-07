@@ -7,6 +7,7 @@ family: 无死生物
 cr: 10
 role: 法老
 tagline: "被普通木乃伊守着的那位贵人自己。"
+portrait: bestiary/mythic-mummy.webp
 palette: ["#1f2530", "#a9b6c9"]
 stats:
   - source: "Notion 资料库"

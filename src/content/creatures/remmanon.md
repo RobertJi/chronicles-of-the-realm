@@ -7,7 +7,8 @@ family: 巴特兹
 cr: 15.0
 role: 九狱的说客
 tagline: "替九狱做说客的魔鬼。"
-palette: ["#3a1a14", "#e08a4a"]
+portrait: bestiary/remmanon.webp
+palette: ["#98745d", "#8d879b"]
 source: "《怪物图鉴Ⅴ》3.5 版"
 facts:
   type: "中型异界生物（巴特兹、邪恶、跨位面、守序）"

@@ -7,7 +7,8 @@ family: 模板
 cr: 11.0
 role: 天界血脉
 tagline: "天界生物和凡间生物的后代。"
-palette: ["#252833", "#b9bfd6"]
+portrait: bestiary/half-celestial.webp
+palette: ["#98745d", "#8d879b"]
 source: "《怪物图鉴》3.5 版"
 link: false
 facts:

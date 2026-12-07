@@ -7,7 +7,8 @@ family: 元素
 cr: 18.0
 role: 土之邪元素的化身
 tagline: "三条腿的黑石巨物，是邪恶元素之力的化身。"
-palette: ["#24405a", "#a8d8f0"]
+portrait: bestiary/black-rock-triskelion.webp
+palette: ["#73757a", "#b49874"]
 source: "《怪物图鉴Ⅳ》3.5 版"
 facts:
   type: "大型元素（土、跨位面）"

@@ -7,6 +7,7 @@ family: 无死生物
 cr: 2
 role: 沉船亡卒
 tagline: "挂满藤壶、滴着海水的水手尸首。"
+portrait: bestiary/draugr.webp
 palette: ["#1f2530", "#a9b6c9"]
 stats:
   - source: "Notion 资料库"

@@ -7,7 +7,8 @@ family: 泥怪
 cr: 5.0
 role: 清道夫
 tagline: "黄褐色的大团软泥，专吃血肉。"
-palette: ["#26331f", "#b7c46a"]
+portrait: bestiary/ochre-jelly.webp
+palette: ["#526352", "#a99b85"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "大型泥怪"

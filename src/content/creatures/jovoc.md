@@ -7,7 +7,8 @@ family: 塔那厘
 cr: 5.0
 role: 以伤换伤
 tagline: "矮小的恶魔。"
-palette: ["#3a1418", "#d8684a"]
+portrait: bestiary/jovoc.webp
+palette: ["#98745d", "#8d879b"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:
   type: "小型异界生物（混乱、邪恶）"

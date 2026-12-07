@@ -7,6 +7,7 @@ family: 无死生物
 cr: 5
 role: 吸气僵尸
 tagline: "额头贴着黄纸符、一跳一跳的尸首，吸的是活人的阳气。"
+portrait: bestiary/jiang-shi.webp
 palette: ["#1f2530", "#a9b6c9"]
 stats:
   - source: "Notion 资料库"

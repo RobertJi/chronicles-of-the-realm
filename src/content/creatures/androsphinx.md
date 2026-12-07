@@ -7,7 +7,8 @@ family: 魔兽
 cr: 9.0
 role: 智者
 tagline: "人面狮身有翼，四种斯芬克斯里最强的一种。"
-palette: ["#3a2c1c", "#d2a35a"]
+portrait: bestiary/androsphinx.webp
+palette: ["#b98042", "#e1cfaa"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "大型魔兽"

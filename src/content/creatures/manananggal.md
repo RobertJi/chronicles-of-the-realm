@@ -7,6 +7,7 @@ family: 无死生物
 cr: 7
 role: 半身飞女
 tagline: "白天是个女人，夜里上半身长出蝠翼飞走。"
+portrait: bestiary/manananggal.webp
 palette: ["#1f2530", "#a9b6c9"]
 stats:
   - source: "Notion 资料库"

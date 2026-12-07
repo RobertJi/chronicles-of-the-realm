@@ -7,7 +7,8 @@ family: 模板
 cr: 5.0
 role: 人身兽体
 tagline: "上身是类人、下身是四足兽的合体。"
-palette: ["#252833", "#b9bfd6"]
+portrait: bestiary/tauric-creature.webp
+palette: ["#98745d", "#8d879b"]
 source: "《怪物图鉴Ⅱ》3 版"
 link: false
 facts:

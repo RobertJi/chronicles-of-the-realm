@@ -7,7 +7,8 @@ family: 魔兽
 cr: 22.0
 role: 天空霸主
 tagline: "羽毛颜色不停变幻的巨鸟。"
-palette: ["#3a2c1c", "#d2a35a"]
+portrait: bestiary/chaos-roc.webp
+palette: ["#63798d", "#c8a27c"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:
   type: "超巨型魔兽"

@@ -7,7 +7,8 @@ family: 类人生物
 cr: 0.5
 role: 树上的地精
 tagline: "住在林子里的野地精。"
-palette: ["#33291f", "#c79a6b"]
+portrait: bestiary/forestkith-goblin.webp
+palette: ["#454A43", "#A4B090"]
 source: "《怪物图鉴Ⅲ》3.5 版"
 facts:
   type: "小型类人生物（类地精）"

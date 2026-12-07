@@ -7,7 +7,8 @@ family: 异怪
 cr: 4.0
 role: 拆人的
 tagline: "拿活物做试验的怪物。"
-palette: ["#2b2440", "#9d8fc4"]
+portrait: bestiary/vivisector.webp
+palette: ["#547a9e", "#b69da8"]
 source: "《怪物图鉴Ⅴ》3.5 版"
 facts:
   type: "中型异怪"

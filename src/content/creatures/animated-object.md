@@ -7,7 +7,8 @@ family: 构装
 cr: 0.5
 role: 仆役
 tagline: "被法术弄活的桌椅、雕像、绳索和地毯。"
-palette: ["#2c2f36", "#c0a878"]
+portrait: bestiary/animated-object.webp
+palette: ["#986e43", "#a0b9b0"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "超小型到超巨型构装生物"

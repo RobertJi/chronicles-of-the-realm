@@ -7,7 +7,8 @@ family: 怪物类人
 cr: 2.0
 role: 蛇人的奴仆
 tagline: "长着人手的大蛇，多半给蛇人当奴隶。"
-palette: ["#2d2a33", "#b8a9c9"]
+portrait: bestiary/ophidian.webp
+palette: ["#8E9D59", "#A698AD"]
 source: "《邪魔宝典》3 版"
 facts:
   type: "中型怪物类人（爬虫类）"

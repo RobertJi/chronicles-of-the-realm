@@ -7,6 +7,7 @@ family: 无死生物
 cr: 7.0
 role: 三颗头的
 tagline: "长着三颗头骨的亡灵，会造别的无死生物。"
+portrait: bestiary/skull-lord.webp
 palette: ["#1f2530", "#a9b6c9"]
 source: "《怪物图鉴Ⅴ》3.5 版"
 link: false

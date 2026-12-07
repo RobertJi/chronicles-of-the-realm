@@ -7,7 +7,8 @@ family: 精类
 cr: 22.0
 role: 天上的猎队
 tagline: "在夜空里奔驰的猎队。"
-palette: ["#1f3a34", "#a8e0c0"]
+portrait: bestiary/wild-hunt.webp
+palette: ["#607C83", "#686381"]
 source: "《怪物图鉴Ⅴ》3.5 版"
 facts:
   type: "大型精类"

@@ -7,7 +7,8 @@ family: 植物
 cr: 3.0
 role: 伏击者
 tagline: "天生隐形的食肉蕈，会走路。"
-palette: ["#22351f", "#9cc27a"]
+portrait: bestiary/phantom-fungus.webp
+palette: ["#557b49", "#ba986b"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "中型植物"

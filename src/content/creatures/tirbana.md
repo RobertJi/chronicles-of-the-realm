@@ -7,7 +7,8 @@ family: 魔兽
 cr: 0.5
 role: 催眠的群居兽
 tagline: "成群过活的虫样魔兽，分好几种。"
-palette: ["#3a2c1c", "#d2a35a"]
+portrait: bestiary/tirbana.webp
+palette: ["#303e35", "#71a566"]
 source: "《怪物图鉴Ⅴ》3.5 版"
 facts:
   type: "超小型到中型魔兽"

@@ -7,6 +7,7 @@ family: 无死生物
 cr: 6
 role: 出窍食尸者
 tagline: "蝠翼的佝偻怪物，能把魂放出去替自己打猎。"
+portrait: bestiary/berbalang.webp
 palette: ["#1f2530", "#a9b6c9"]
 stats:
   - source: "Notion 资料库"

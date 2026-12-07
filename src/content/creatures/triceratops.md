@@ -7,7 +7,8 @@ family: 恐龙
 cr: 9
 role: 冲撞者
 tagline: "头上三只角、颈后一面骨盾的食草巨兽。"
-palette: ["#2f3a24", "#c9c06a"]
+portrait: bestiary/triceratops.webp
+palette: ["#927054", "#a7a7b3"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "超大型动物"

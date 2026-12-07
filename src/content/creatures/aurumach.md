@@ -7,7 +7,8 @@ family: 其他异界生物
 cr: 17
 role: 衡者之首
 tagline: "黎曼衡者里最强的一等，全族听它们的。"
-palette: ["#2a2338", "#c7a4d8"]
+portrait: bestiary/aurumach.webp
+palette: ["#B58A35", "#672E43"]
 stats:
   - source: "Notion 资料库"
     type: "大型异界生物"

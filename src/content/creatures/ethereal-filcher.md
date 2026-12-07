@@ -7,7 +7,8 @@ family: 异怪
 cr: 3.0
 role: 扒手
 tagline: "从以太位面探出手来偷东西的怪东西。"
-palette: ["#2b2440", "#9d8fc4"]
+portrait: bestiary/ethereal-filcher.webp
+palette: ["#c2b3b6", "#8fa4a0"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "中型异怪"

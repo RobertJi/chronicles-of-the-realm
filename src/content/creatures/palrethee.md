@@ -7,7 +7,8 @@ family: 塔那厘
 cr: 8.0
 role: 失意者
 tagline: "浑身裹着火的瘦高恶魔。"
-palette: ["#3a1418", "#d8684a"]
+portrait: bestiary/palrethee.webp
+palette: ["#b74628", "#e8a14b"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:
   type: "中型异界生物（混乱、邪恶、火）"

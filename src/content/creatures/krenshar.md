@@ -7,7 +7,8 @@ family: 魔兽
 cr: 1.0
 role: 群猎者
 tagline: "能把脸皮往后翻开、露出头骨的大猫。"
-palette: ["#3a2c1c", "#d2a35a"]
+portrait: bestiary/krenshar.webp
+palette: ["#927054", "#a7a7b3"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "中型魔兽"

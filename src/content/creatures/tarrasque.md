@@ -7,7 +7,8 @@ family: 魔兽
 cr: 20.0
 role: 灭世巨兽
 tagline: "世上只有一头的巨兽，醒来就把一方土地吃空。"
-palette: ["#3a2c1c", "#d2a35a"]
+portrait: bestiary/tarrasque.webp
+palette: ["#9b7a4f", "#747d87"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "超巨型魔兽"

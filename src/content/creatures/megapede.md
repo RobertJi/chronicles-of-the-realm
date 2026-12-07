@@ -7,7 +7,8 @@ family: 虫类
 cr: 20.0
 role: 沙海巨虫
 tagline: "沙漠里大得吓人的多足虫。"
-palette: ["#2a2620", "#b0a070"]
+portrait: bestiary/megapede.webp
+palette: ["#395962", "#9c6f95"]
 source: "《怪物图鉴Ⅱ》3 版"
 link: false
 facts:

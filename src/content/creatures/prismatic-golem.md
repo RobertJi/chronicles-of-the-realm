@@ -7,7 +7,8 @@ family: 构装
 cr: 18.0
 role: 一团彩光
 tagline: "一个由彩光聚成的球。"
-palette: ["#2c2f36", "#c0a878"]
+portrait: bestiary/prismatic-golem.webp
+palette: ["#b29bc6", "#8ebdae"]
 source: "《怪物图鉴Ⅲ》3.5 版"
 facts:
   type: "大型构装生物（跨位面、善良、虚体）"

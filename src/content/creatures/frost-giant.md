@@ -7,7 +7,8 @@ family: 巨人
 cr: 9.0
 role: 劫掠者
 tagline: "冰原上的巨人，不怕冷。"
-palette: ["#2e2a26", "#c9b79a"]
+portrait: bestiary/frost-giant.webp
+palette: ["#8BAEC4", "#C4BBA6"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "大型巨人（寒冷）"

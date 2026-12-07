@@ -7,7 +7,8 @@ family: 恐龙
 cr: 16.0
 role: 披甲的掠食者
 tagline: "背上长着骨板的巨型食肉恐龙。"
-palette: ["#2f3a24", "#c9c06a"]
+portrait: bestiary/battletitan.webp
+palette: ["#927054", "#a7a7b3"]
 source: "《怪物图鉴Ⅲ》3.5 版"
 facts:
   type: "超大型动物"

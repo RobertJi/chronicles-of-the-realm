@@ -7,7 +7,8 @@ family: 怪物类人
 cr: 4.0
 role: 沼泽里的
 tagline: "半人半蛇的沼泽怪物。"
-palette: ["#2d2a33", "#b8a9c9"]
+portrait: bestiary/nagatha.webp
+palette: ["#538D83", "#BAA77C"]
 source: "《怪物图鉴Ⅳ》3.5 版"
 facts:
   type: "中型怪物类人"

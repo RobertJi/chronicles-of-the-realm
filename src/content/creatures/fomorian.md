@@ -7,7 +7,8 @@ family: 巨人
 cr: 11.0
 role: 地底暴君
 tagline: "长相畸形的巨人，住在山里和地底。"
-palette: ["#2e2a26", "#c9b79a"]
+portrait: bestiary/fomorian.webp
+palette: ["#B4B3A7", "#8CA6A4"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:
   type: "超大型巨人"

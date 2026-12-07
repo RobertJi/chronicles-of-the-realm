@@ -7,7 +7,8 @@ family: 恐龙
 cr: 3
 role: 群猎者
 tagline: "两条腿奔跑的敏捷猎手，后脚各有一只镰刀样的大爪。"
-palette: ["#2f3a24", "#c9c06a"]
+portrait: bestiary/deinonychus.webp
+palette: ["#927054", "#a7a7b3"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "中型动物"

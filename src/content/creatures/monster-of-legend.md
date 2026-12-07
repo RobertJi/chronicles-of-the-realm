@@ -7,7 +7,8 @@ family: 模板
 cr: 6.0
 role: 受了加持的
 tagline: "被大力量加持过的怪物。"
-palette: ["#252833", "#b9bfd6"]
+portrait: bestiary/monster-of-legend.webp
+palette: ["#98745d", "#8d879b"]
 source: "《怪物图鉴Ⅱ》3 版"
 link: false
 facts:

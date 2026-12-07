@@ -7,7 +7,8 @@ family: 魔兽
 cr: 21.0
 role: 活的风暴
 tagline: "浮在云里的巨虫，身上走着电和音波。"
-palette: ["#3a2c1c", "#d2a35a"]
+portrait: bestiary/thunder-worm.webp
+palette: ["#67718a", "#c4c4df"]
 source: "《邪魔宝典》3 版"
 facts:
   type: "超巨型魔兽（虚体）"

@@ -7,7 +7,8 @@ family: 魔兽
 cr: 3
 role: 石化者
 tagline: "公鸡的头和身子，蝙蝠的翅膀，蜥蜴的尾巴。"
-palette: ["#3a2c1c", "#d2a35a"]
+portrait: bestiary/cockatrice.webp
+palette: ["#a64424", "#62704a"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "小型魔兽"

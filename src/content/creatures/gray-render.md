@@ -7,7 +7,8 @@ family: 魔兽
 cr: 8.0
 role: 守护者
 tagline: "六只小眼睛的灰色巨兽，力气大得出奇。"
-palette: ["#3a2c1c", "#d2a35a"]
+portrait: bestiary/gray-render.webp
+palette: ["#526352", "#a99b85"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "大型魔兽"

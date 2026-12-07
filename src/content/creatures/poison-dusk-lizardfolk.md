@@ -7,7 +7,8 @@ family: 类人生物
 cr: 1.0
 role: 小个子的蜥蜴人
 tagline: "矮小的蜥蜴人，会变色。"
-palette: ["#33291f", "#c79a6b"]
+portrait: bestiary/poison-dusk-lizardfolk.webp
+palette: ["#8F9A5E", "#A99AB2"]
 source: "《怪物图鉴Ⅲ》3.5 版"
 facts:
   type: "小型类人生物（爬虫类）"

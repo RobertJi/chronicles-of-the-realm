@@ -7,7 +7,8 @@ family: 魔兽
 cr: 2.0
 role: 催眠的
 tagline: "扮成好看的模样，把人哄睡了再吃。"
-palette: ["#3a2c1c", "#d2a35a"]
+portrait: bestiary/jackalwere.webp
+palette: ["#927054", "#a7a7b3"]
 source: "《邪魔宝典》3 版"
 facts:
   type: "小型或中型魔兽（变形生物）"

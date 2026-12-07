@@ -7,7 +7,8 @@ family: 魔兽
 cr: 28
 role: 兽群的头领
 tagline: "少见得多，也厉害得多，常领着一群寻常的西鲁什。"
-palette: ["#3a2c1c", "#d2a35a"]
+portrait: bestiary/three-headed-sirrush.webp
+palette: ["#53606d", "#b9c0c8"]
 source: "《传奇等级手册》"
 facts:
   type: "大型魔兽"

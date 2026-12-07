@@ -7,7 +7,8 @@ family: 其他异界生物
 cr: 1
 role: 异化者
 tagline: "闯进遥远国度的法师，回来时已经不是人了。"
-palette: ["#2a2338", "#c7a4d8"]
+portrait: bestiary/kaorti.webp
+palette: ["#687C42", "#C3B46C"]
 stats:
   - source: "Notion 资料库"
     type: "中型异界生物"

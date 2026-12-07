@@ -7,7 +7,8 @@ family: 模板
 cr: 4.0
 role: 换了肢体的人
 tagline: "拿魔像的肢体替换了自己肢体的人。"
-palette: ["#252833", "#b9bfd6"]
+portrait: bestiary/half-golem.webp
+palette: ["#98745d", "#8d879b"]
 source: "《怪物图鉴Ⅱ》3 版"
 link: false
 facts:

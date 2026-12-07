@@ -7,6 +7,7 @@ family: 无死生物
 cr: 8
 role: 腐肢集群
 tagline: "一大团自己往前爬的烂胳膊烂腿。"
+portrait: bestiary/all-consuming-hunger.webp
 palette: ["#1f2530", "#a9b6c9"]
 stats:
   - source: "Notion 资料库"

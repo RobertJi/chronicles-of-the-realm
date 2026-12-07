@@ -7,7 +7,8 @@ family: 巨人
 cr: 11.0
 role: 林中猎手
 tagline: "住在密林深处的巨人。"
-palette: ["#2e2a26", "#c9b79a"]
+portrait: bestiary/forest-giant.webp
+palette: ["#B39E5E", "#A1B49B"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:
   type: "超大型巨人"

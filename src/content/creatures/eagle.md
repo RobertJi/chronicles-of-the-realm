@@ -7,7 +7,8 @@ family: 动物
 cr: 0.5
 role: 空中猎手
 tagline: "高山上的猛禽。"
-palette: ["#2f2a20", "#c4b08a"]
+portrait: bestiary/eagle.webp
+palette: ["#745C40", "#B6AEC6"]
 source: "《怪物图鉴》3.5 版"
 link: false
 facts:

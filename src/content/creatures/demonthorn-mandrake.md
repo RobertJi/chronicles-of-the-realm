@@ -7,7 +7,8 @@ family: 植物
 cr: 5.0
 role: 下界的
 tagline: "下层位面长出来的食肉植物。"
-palette: ["#22351f", "#9cc27a"]
+portrait: bestiary/demonthorn-mandrake.webp
+palette: ["#557b49", "#ba986b"]
 source: "《怪物图鉴Ⅴ》3.5 版"
 facts:
   type: "大型植物（跨位面）"

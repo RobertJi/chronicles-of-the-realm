@@ -7,7 +7,8 @@ family: 巨人
 cr: 8.0
 role: 头领
 tagline: "会法术的食人魔亲戚。"
-palette: ["#2e2a26", "#c9b79a"]
+portrait: bestiary/ogre-mage.webp
+palette: ["#5D9C9A", "#885766"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "大型巨人"

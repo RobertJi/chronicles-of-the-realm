@@ -7,7 +7,8 @@ family: 史拉蟾
 cr: 25
 role: 蟾形的虚空
 tagline: "又活过一百年的白史拉蟾变成的。一团蟾蜍形状的黑，里面只有两只眼睛像两颗恶星。"
-palette: ["#2a2f1c", "#b8d070"]
+portrait: bestiary/black-slaad.webp
+palette: ["#98745d", "#8d879b"]
 source: "《传奇等级手册》"
 facts:
   type: "超大型异界生物（混乱）"

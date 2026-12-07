@@ -7,7 +7,8 @@ family: 塔那厘
 cr: 15.0
 role: 刺客
 tagline: "干瘦的恶魔刺客，和无死生物渊源很深。"
-palette: ["#3a1418", "#d8684a"]
+portrait: bestiary/nabassu.webp
+palette: ["#98745d", "#8d879b"]
 source: "《魔族法典Ⅰ》3.5 版"
 facts:
   type: "中型异界生物（混乱、邪恶、跨位面、塔那厘）"

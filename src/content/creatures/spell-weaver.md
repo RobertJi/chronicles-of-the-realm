@@ -7,7 +7,8 @@ family: 怪物类人
 cr: 10.0
 role: 神秘的施法者
 tagline: "多臂的瘦长种族，精于法术。"
-palette: ["#2d2a33", "#b8a9c9"]
+portrait: bestiary/spell-weaver.webp
+palette: ["#AAA7A4", "#8A769C"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:
   type: "中型怪物类人"

@@ -7,7 +7,8 @@ family: 动物
 cr: 2.0
 role: 绞杀者
 tagline: "靠缠绞杀死猎物的大蛇。"
-palette: ["#2f2a20", "#c4b08a"]
+portrait: bestiary/constrictor-snake.webp
+palette: ["#8C845D", "#9FBDB4"]
 source: "《怪物图鉴》3.5 版"
 link: false
 facts:

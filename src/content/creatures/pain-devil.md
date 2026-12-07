@@ -7,7 +7,8 @@ family: 巴特兹
 cr: 7.0
 role: 行刑者
 tagline: "又叫剧痛魔。九狱的拷问官。"
-palette: ["#3a1a14", "#e08a4a"]
+portrait: bestiary/pain-devil.webp
+palette: ["#98745d", "#8d879b"]
 source: "《魔族法典Ⅱ》3.5 版"
 facts:
   type: "中型异界生物（巴特兹、邪恶、跨位面、守序）"

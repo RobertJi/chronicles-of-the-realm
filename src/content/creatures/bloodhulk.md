@@ -7,6 +7,7 @@ family: 无死生物
 cr: 4.0
 role: 灌满血的尸体
 tagline: "被灌满了血、胀得变形的行尸。"
+portrait: bestiary/bloodhulk.webp
 palette: ["#1f2530", "#a9b6c9"]
 source: "《怪物图鉴Ⅳ》3.5 版"
 facts:

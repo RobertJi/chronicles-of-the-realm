@@ -7,7 +7,8 @@ family: 模板
 cr: 13.0
 role: 不死的施法者
 tagline: "靠秘法把自己变成无死生物的施法者。"
-palette: ["#252833", "#b9bfd6"]
+portrait: bestiary/lich.webp
+palette: ["#98745d", "#8d879b"]
 source: "《怪物图鉴》3.5 版"
 link: false
 facts:

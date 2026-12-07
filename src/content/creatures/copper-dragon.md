@@ -7,7 +7,8 @@ family: 龙
 cr: 3.0
 role: 爱说笑的
 tagline: "住在山丘里的金属龙，吐酸，也能吐一口叫人迟缓的气。"
-palette: ["#3b1d1a", "#e0b060"]
+portrait: bestiary/copper-dragon.webp
+palette: ["#B27754", "#B2A1BA"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "龙（土），体型随年龄增长"

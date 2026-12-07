@@ -7,7 +7,8 @@ family: 龙
 cr: 26.0
 role: 九狱的密使
 tagline: "替九狱在凡间办事的龙。"
-palette: ["#3b1d1a", "#e0b060"]
+portrait: bestiary/hellfire-wyrm.webp
+palette: ["#B75D36", "#6B7E8B"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:
   type: "超大型龙（火）"

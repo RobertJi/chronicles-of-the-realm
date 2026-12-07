@@ -7,7 +7,8 @@ family: 集群
 cr: 6.0
 role: 专咬施法者
 tagline: "一大群以魔法为食的小怪物。"
-palette: ["#27242c", "#a79fb8"]
+portrait: bestiary/mageripper-swarm.webp
+palette: ["#395962", "#9c6f95"]
 source: "《怪物图鉴Ⅳ》3.5 版"
 link: false
 facts:

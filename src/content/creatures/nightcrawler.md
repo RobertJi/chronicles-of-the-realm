@@ -7,6 +7,7 @@ family: 无死生物
 cr: 18.0
 role: 吞噬者
 tagline: "阴影位面来的漆黑巨虫。"
+portrait: bestiary/nightcrawler.webp
 palette: ["#1f2530", "#a9b6c9"]
 source: "《怪物图鉴》3.5 版"
 facts:

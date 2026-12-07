@@ -7,6 +7,7 @@ family: 无死生物
 cr: 16
 role: 战场聚合体
 tagline: "无数战死的兵和他们的刀甲滚成的一团。"
+portrait: bestiary/warsworn.webp
 palette: ["#1f2530", "#a9b6c9"]
 stats:
   - source: "Notion 资料库"

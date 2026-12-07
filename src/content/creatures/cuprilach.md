@@ -7,7 +7,8 @@ family: 其他异界生物
 cr: 12
 role: 刺客
 tagline: "黎曼衡者的密探和刺客。"
-palette: ["#2a2338", "#c7a4d8"]
+portrait: bestiary/cuprilach.webp
+palette: ["#A16B4B", "#504554"]
 stats:
   - source: "Notion 资料库"
     type: "中型异界生物"

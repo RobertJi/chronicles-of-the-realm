@@ -7,7 +7,8 @@ family: 集群
 cr: 6.0
 role: 会飞的花
 tagline: "一片看着像花圃的食肉花。"
-palette: ["#27242c", "#a79fb8"]
+portrait: bestiary/dread-blossom-swarm.webp
+palette: ["#395962", "#9c6f95"]
 source: "《怪物图鉴Ⅲ》3.5 版"
 link: false
 facts:

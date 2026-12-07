@@ -7,7 +7,8 @@ family: 其他魔鬼
 cr: 9.0
 role: 鬼婆的宠物
 tagline: "夜鬼婆拿魔鬼的残肢缝出来的东西。"
-palette: ["#3a1a14", "#e08a4a"]
+portrait: bestiary/stitched-devil.webp
+palette: ["#98745d", "#8d879b"]
 source: "《怪物图鉴Ⅴ》3.5 版"
 facts:
   type: "大型异界生物（邪恶、跨位面、守序）"

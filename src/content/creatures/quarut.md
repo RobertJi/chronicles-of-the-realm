@@ -7,7 +7,8 @@ family: 构装
 cr: 17.0
 role: 时空的守护者
 tagline: "护着时间和空间的必然者。"
-palette: ["#2c2f36", "#c0a878"]
+portrait: bestiary/quarut.webp
+palette: ["#b19a65", "#8badae"]
 source: "《邪魔宝典》3 版"
 facts:
   type: "中型构装（跨位面、守序）"

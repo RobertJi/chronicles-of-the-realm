@@ -7,7 +7,8 @@ family: 其他异界生物
 cr: 21
 role: 星辰之外的巨魔
 tagline: "样子是巨魔，来处在位面之外。它可以随时变成一团触手。"
-palette: ["#2a2338", "#c7a4d8"]
+portrait: bestiary/pseudonatural-troll.webp
+palette: ["#738570", "#A08C9E"]
 source: "《传奇等级手册》"
 facts:
   type: "大型异界生物（跨位面）"

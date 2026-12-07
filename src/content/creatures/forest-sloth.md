@@ -7,7 +7,8 @@ family: 野兽
 cr: 11.0
 role: 掠食者
 tagline: "热带林子里凶猛的大树懒。"
-palette: ["#33291f", "#c9a26b"]
+portrait: bestiary/forest-sloth.webp
+palette: ["#927054", "#a7a7b3"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:
   type: "大型野兽"

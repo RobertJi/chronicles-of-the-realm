@@ -7,7 +7,8 @@ family: 泥怪
 cr: 4.0
 role: 叫帮手的
 tagline: "能召来别的生物的泥怪。"
-palette: ["#26331f", "#b7c46a"]
+portrait: bestiary/summoning-ooze.webp
+palette: ["#927054", "#a7a7b3"]
 source: "《怪物图鉴Ⅲ》3.5 版"
 facts:
   type: "中型泥怪"

@@ -7,7 +7,8 @@ family: 虫类
 cr: 12.0
 role: 伏击者
 tagline: "头上两根带倒钩的长角能射出去。"
-palette: ["#2a2620", "#b0a070"]
+portrait: bestiary/bonespear.webp
+palette: ["#395962", "#9c6f95"]
 source: "《邪魔宝典》3 版"
 facts:
   type: "大型虫类（跨位面）"

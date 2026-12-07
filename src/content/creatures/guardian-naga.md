@@ -7,7 +7,8 @@ family: 异怪
 cr: 10.0
 role: 守护者
 tagline: "人面蛇身，心地善良。"
-palette: ["#2b2440", "#9d8fc4"]
+portrait: bestiary/guardian-naga.webp
+palette: ["#bd6956", "#a0b9a8"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "大型异怪"

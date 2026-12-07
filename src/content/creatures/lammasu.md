@@ -7,7 +7,8 @@ family: 魔兽
 cr: 8.0
 role: 守护者
 tagline: "人面，狮身，鹰翼。"
-palette: ["#3a2c1c", "#d2a35a"]
+portrait: bestiary/lammasu.webp
+palette: ["#a67842", "#a6b6a0"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "大型魔兽"

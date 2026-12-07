@@ -7,6 +7,7 @@ family: 无死生物
 cr: 13
 role: 饿殍巨人
 tagline: "大荒年饿死的人，骨头堆成的巨人。"
+portrait: bestiary/gashadokuro.webp
 palette: ["#1f2530", "#a9b6c9"]
 stats:
   - source: "Notion 资料库"

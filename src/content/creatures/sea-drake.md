@@ -7,7 +7,8 @@ family: 龙
 cr: 15.0
 role: 收过路费的
 tagline: "传说里海怪的样子：蛇身，带蹼的鳍，龙头。"
-palette: ["#3b1d1a", "#e0b060"]
+portrait: bestiary/sea-drake.webp
+palette: ["#487E81", "#D09D8C"]
 source: "《邪魔宝典》3 版"
 facts:
   type: "巨型龙（水生）"

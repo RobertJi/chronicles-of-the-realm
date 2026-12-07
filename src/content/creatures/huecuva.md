@@ -7,6 +7,7 @@ family: 无死生物
 cr: 2
 role: 背教牧师
 tagline: "亵渎了自己神明的牧师，白天看着还像个活人。"
+portrait: bestiary/huecuva.webp
 palette: ["#1f2530", "#a9b6c9"]
 stats:
   - source: "Notion 资料库"

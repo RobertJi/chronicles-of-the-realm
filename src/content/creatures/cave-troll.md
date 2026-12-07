@@ -7,7 +7,8 @@ family: 巨人
 cr: 8.0
 role: 洞里的
 tagline: "住在洞里的巨魔。"
-palette: ["#2e2a26", "#c9b79a"]
+portrait: bestiary/cave-troll.webp
+palette: ["#8E9DA3", "#AA8B61"]
 source: "《怪物图鉴Ⅲ》3.5 版"
 facts:
   type: "大型巨人"

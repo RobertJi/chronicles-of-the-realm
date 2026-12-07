@@ -7,7 +7,8 @@ family: 巨人
 cr: 7.0
 role: 蛮横的邻居
 tagline: "巨人里最矮、最蠢、最常见的一支。"
-palette: ["#2e2a26", "#c9b79a"]
+portrait: bestiary/hill-giant.webp
+palette: ["#9B8060", "#A2B6BC"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "大型巨人"

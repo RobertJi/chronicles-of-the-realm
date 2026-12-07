@@ -7,7 +7,8 @@ family: 龙
 cr: 10.0
 role: 沼泽里的
 tagline: "蛇和龙混出来的怪物。"
-palette: ["#3b1d1a", "#e0b060"]
+portrait: bestiary/ssvaklor.webp
+palette: ["#4E8658", "#C0B17D"]
 source: "《怪物图鉴Ⅲ》3.5 版"
 facts:
   type: "中型龙"

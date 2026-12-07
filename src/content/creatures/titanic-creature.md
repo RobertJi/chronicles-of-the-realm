@@ -7,7 +7,8 @@ family: 模板
 cr: 13.0
 role: 放大了的
 tagline: "大到巨型的寻常动物或虫类。"
-palette: ["#252833", "#b9bfd6"]
+portrait: bestiary/titanic-creature.webp
+palette: ["#98745d", "#8d879b"]
 source: "《怪物图鉴Ⅱ》3 版"
 link: false
 facts:

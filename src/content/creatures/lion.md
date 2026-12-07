@@ -7,7 +7,8 @@ family: 动物
 cr: 3.0
 role: 草原之王
 tagline: "成群过活的大猫。"
-palette: ["#2f2a20", "#c4b08a"]
+portrait: bestiary/lion.webp
+palette: ["#B69A60", "#A6B196"]
 source: "《怪物图鉴》3.5 版"
 link: false
 facts:

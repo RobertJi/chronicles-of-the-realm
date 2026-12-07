@@ -7,7 +7,8 @@ family: 异怪
 cr: 3.0
 role: 拖人下洞的
 tagline: "住在地洞里的小怪物，靠恐惧折磨人。"
-palette: ["#2b2440", "#9d8fc4"]
+portrait: bestiary/meenlock.webp
+palette: ["#8a8170", "#a3b3a5"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:
   type: "超小型异怪"

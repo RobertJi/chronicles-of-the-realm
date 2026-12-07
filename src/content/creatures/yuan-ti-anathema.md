@@ -7,7 +7,8 @@ family: 异怪
 cr: 18.0
 role: 活的神像
 tagline: "蛇人里最可憎的一种，被同族当成神的化身来拜。"
-palette: ["#2b2440", "#9d8fc4"]
+portrait: bestiary/yuan-ti-anathema.webp
+palette: ["#386c50", "#b79c9f"]
 source: "《邪魔宝典》3 版"
 facts:
   type: "超大型异怪"

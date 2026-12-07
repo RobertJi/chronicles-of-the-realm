@@ -7,7 +7,8 @@ family: 龙
 cr: 3.0
 role: 孤僻的
 tagline: "住在水边的宝石龙，孤僻，脾气怪。"
-palette: ["#3b1d1a", "#e0b060"]
+portrait: bestiary/topaz-dragon.webp
+palette: ["#C29542", "#8CA9B6"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:
   type: "龙，体型随年龄增长"

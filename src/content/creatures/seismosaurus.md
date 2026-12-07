@@ -7,7 +7,8 @@ family: 恐龙
 cr: 12.0
 role: 庞然大物
 tagline: "长颈长尾的巨型食草恐龙。"
-palette: ["#2f3a24", "#c9c06a"]
+portrait: bestiary/seismosaurus.webp
+palette: ["#526352", "#a99b85"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:
   type: "超巨型野兽"

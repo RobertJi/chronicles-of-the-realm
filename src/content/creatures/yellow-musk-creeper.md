@@ -7,7 +7,8 @@ family: 植物
 cr: 4.0
 role: 操纵者
 tagline: "一大株攀藤，开着好看的黄紫色花，喷出一股麝香。"
-palette: ["#22351f", "#9cc27a"]
+portrait: bestiary/yellow-musk-creeper.webp
+palette: ["#557b49", "#ba986b"]
 source: "《邪魔宝典》3 版"
 facts:
   type: "超大型植物"

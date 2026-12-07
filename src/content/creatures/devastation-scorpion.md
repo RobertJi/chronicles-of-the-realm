@@ -7,7 +7,8 @@ family: 虫类
 cr: 42
 role: 横行的猎手
 tagline: "跑得最快的一种，钳住了就连钳带蜇一起上。"
-palette: ["#2a2620", "#b0a070"]
+portrait: bestiary/devastation-scorpion.webp
+palette: ["#395962", "#9c6f95"]
 source: "《传奇等级手册》"
 facts:
   type: "超巨型虫类"

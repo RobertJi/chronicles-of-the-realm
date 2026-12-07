@@ -7,7 +7,8 @@ family: 其他异界生物
 cr: 1.0
 role: 以太的后裔
 tagline: "祖上有一位以太位面的原住种族。"
-palette: ["#2a2338", "#c7a4d8"]
+portrait: bestiary/shyft.webp
+palette: ["#A7A1B7", "#719C9B"]
 source: "《邪魔宝典》3 版"
 facts:
   type: "中型异界生物"

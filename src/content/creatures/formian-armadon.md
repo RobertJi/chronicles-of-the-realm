@@ -7,7 +7,8 @@ family: 弗米蚁
 cr: 8.0
 role: 突击兵
 tagline: "弗米蚁的冲锋部队，披着厚甲。"
-palette: ["#3a2a1f", "#d9a070"]
+portrait: bestiary/formian-armadon.webp
+palette: ["#98745d", "#8d879b"]
 source: "《邪魔宝典》3 版"
 facts:
   type: "大型异界生物（跨位面、守序）"

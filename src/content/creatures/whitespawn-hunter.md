@@ -7,7 +7,8 @@ family: 提亚玛特之裔
 cr: 4.0
 role: 雪原上的
 tagline: "带白龙血统的人形猎手。"
-palette: ["#3b1d1a", "#e0b060"]
+portrait: bestiary/whitespawn-hunter.webp
+palette: ["#b9d9ea", "#7c79ac"]
 source: "《怪物图鉴Ⅳ》3.5 版"
 facts:
   type: "中型怪物类人（寒冷、龙血）"

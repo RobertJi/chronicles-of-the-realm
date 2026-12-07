@@ -7,7 +7,8 @@ family: 异怪
 cr: 9
 role: 攻城兽
 tagline: "弄体怪法师造的东西，派去毁掉它们自己不敢进的地方。"
-palette: ["#2b2440", "#9d8fc4"]
+portrait: bestiary/rukanyr.webp
+palette: ["#4c5365", "#ab8d78"]
 stats:
   - source: "Notion 资料库"
     type: "大型异怪"

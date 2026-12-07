@@ -7,7 +7,8 @@ family: 其他异界生物
 cr: 5.0
 role: 靠美貌过活
 tagline: "浮在半空的人形生物。"
-palette: ["#2a2338", "#c7a4d8"]
+portrait: bestiary/visilight.webp
+palette: ["#35333D", "#D6CDBB"]
 source: "《怪物图鉴Ⅲ》3.5 版"
 facts:
   type: "中型异界生物（守序）"

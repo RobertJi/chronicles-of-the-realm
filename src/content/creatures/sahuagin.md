@@ -7,7 +7,8 @@ family: 怪物类人
 cr: 2.0
 role: 海中劫掠者
 tagline: "凶残的鱼形海族。"
-palette: ["#2d2a33", "#b8a9c9"]
+portrait: bestiary/sahuagin.webp
+palette: ["#527F6B", "#BE977F"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "中型怪物类人（水生）"

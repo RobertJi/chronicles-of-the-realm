@@ -7,7 +7,8 @@ family: 动物
 cr: 0.33
 role: 看门的
 tagline: "小个子的家犬和野犬。"
-palette: ["#2f2a20", "#c4b08a"]
+portrait: bestiary/dog.webp
+palette: ["#C1A17C", "#9CB29A"]
 source: "《怪物图鉴》3.5 版"
 link: false
 facts:

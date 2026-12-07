@@ -7,7 +7,8 @@ family: 异怪
 cr: 9
 role: 斥候
 tagline: "竹竿怪里最常见的一种，探路和追踪。"
-palette: ["#2b2440", "#9d8fc4"]
+portrait: bestiary/red-ethergaunt.webp
+palette: ["#b75242", "#6e9294"]
 stats:
   - source: "Notion 资料库"
     type: "中型异怪"

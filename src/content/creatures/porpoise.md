@@ -7,7 +7,8 @@ family: 动物
 cr: 0.5
 role: 海中伙伴
 tagline: "聪明的海中哺乳动物。"
-palette: ["#2f2a20", "#c4b08a"]
+portrait: bestiary/porpoise.webp
+palette: ["#7B929B", "#A9C7BC"]
 source: "《怪物图鉴》3.5 版"
 link: false
 facts:

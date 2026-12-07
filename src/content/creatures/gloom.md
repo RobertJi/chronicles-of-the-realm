@@ -7,7 +7,8 @@ family: 怪物类人
 cr: 25
 role: 没有声音的刺客
 tagline: "走到哪里都没有声音，看见它脸的人先吓瘫。"
-palette: ["#2d2a33", "#b8a9c9"]
+portrait: bestiary/gloom.webp
+palette: ["#343B46", "#9BAFB8"]
 source: "《传奇等级手册》"
 facts:
   type: "中型怪物类人"

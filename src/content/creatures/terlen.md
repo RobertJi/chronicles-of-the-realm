@@ -7,7 +7,8 @@ family: 魔兽
 cr: 2.0
 role: 三栖猎手
 tagline: "长着翅膀的大鲨鱼，天上、地上、水里都能猎食。"
-palette: ["#3a2c1c", "#d2a35a"]
+portrait: bestiary/terlen.webp
+palette: ["#6e899b", "#b2c3c4"]
 source: "《邪魔宝典》3 版"
 facts:
   type: "中型魔兽（跨位面）"

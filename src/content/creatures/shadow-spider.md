@@ -7,7 +7,8 @@ family: 魔兽
 cr: 12.0
 role: 地底巨蛛
 tagline: "地底的巨型蜘蛛。"
-palette: ["#3a2c1c", "#d2a35a"]
+portrait: bestiary/shadow-spider.webp
+palette: ["#3b3446", "#a8a1b5"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:
   type: "超大型魔兽"

@@ -7,7 +7,8 @@ family: 龙
 cr: 3.0
 role: 沙漠霸主
 tagline: "住在沙漠里的色彩龙，吐闪电。"
-palette: ["#3b1d1a", "#e0b060"]
+portrait: bestiary/blue-dragon.webp
+palette: ["#3F72AD", "#D3AC7D"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "龙（土），体型随年龄增长"

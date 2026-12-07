@@ -7,7 +7,8 @@ family: 尤格罗斯魔
 cr: 17.0
 role: 契约的经手人
 tagline: "会法术的尤格罗斯魔。"
-palette: ["#2d2233", "#b58ad0"]
+portrait: bestiary/arcanaloth.webp
+palette: ["#98745d", "#8d879b"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:
   type: "中型异界生物（邪恶）"

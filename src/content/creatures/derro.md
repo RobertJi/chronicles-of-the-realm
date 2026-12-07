@@ -7,7 +7,8 @@ family: 怪物类人
 cr: 3
 role: 疯子
 tagline: "地底的矮小种族，个个是疯子，自己不觉得。"
-palette: ["#2d2a33", "#b8a9c9"]
+portrait: bestiary/derro.webp
+palette: ["#C1BCAC", "#936D76"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "小型怪物类人"

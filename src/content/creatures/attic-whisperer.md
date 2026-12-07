@@ -7,6 +7,7 @@ family: 无死生物
 cr: 4
 role: 孤儿之影
 tagline: "旧玩具、破衣服和灰尘凑成的小孩。"
+portrait: bestiary/attic-whisperer.webp
 palette: ["#1f2530", "#a9b6c9"]
 stats:
   - source: "Notion 资料库"

@@ -7,7 +7,8 @@ family: 精类
 cr: 2.0
 role: 寻欢者
 tagline: "羊腿羊角的林中精类，爱酒，爱闹。"
-palette: ["#1f3a34", "#a8e0c0"]
+portrait: bestiary/satyr.webp
+palette: ["#9C7654", "#A6B890"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "中型精类"

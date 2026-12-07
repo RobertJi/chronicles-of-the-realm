@@ -7,7 +7,8 @@ family: 植物
 cr: 6.0
 role: 吞噬者
 tagline: "一大堆藤蔓和菌类，中间一张大嘴。"
-palette: ["#22351f", "#9cc27a"]
+portrait: bestiary/tendriculos.webp
+palette: ["#557b49", "#ba986b"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "超大型植物"

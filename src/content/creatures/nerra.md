@@ -7,7 +7,8 @@ family: 其他异界生物
 cr: 3.0
 role: 镜子后面的人
 tagline: "镜之位面的主人，分三种。"
-palette: ["#2a2338", "#c7a4d8"]
+portrait: bestiary/nerra.webp
+palette: ["#B7B9C3", "#D6AA93"]
 source: "《邪魔宝典》3 版"
 facts:
   type: "中型异界生物（跨位面）"

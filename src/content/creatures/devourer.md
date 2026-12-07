@@ -7,6 +7,7 @@ family: 无死生物
 cr: 11
 role: 囚魂者
 tagline: "高瘦的尸骸，胸腔里关着一个魂。"
+portrait: bestiary/devourer.webp
 palette: ["#1f2530", "#a9b6c9"]
 source: "《怪物图鉴》3.5 版"
 facts:

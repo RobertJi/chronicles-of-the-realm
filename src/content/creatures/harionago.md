@@ -7,6 +7,7 @@ family: 无死生物
 cr: 11
 role: 钩发女鬼
 tagline: "一头会动的黑发，发梢是钩子。"
+portrait: bestiary/harionago.webp
 palette: ["#1f2530", "#a9b6c9"]
 stats:
   - source: "Notion 资料库"

@@ -7,7 +7,8 @@ family: 动物
 cr: 6.0
 role: 兽中之王
 tagline: "寻常动物里强得不像话的个体。"
-palette: ["#2f2a20", "#c4b08a"]
+portrait: bestiary/legendary-animal.webp
+palette: ["#414B55", "#C0C7BF"]
 source: "《怪物图鉴Ⅱ》3 版"
 link: false
 facts:

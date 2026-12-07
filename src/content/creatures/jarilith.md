@@ -7,7 +7,8 @@ family: 塔那厘
 cr: 13.0
 role: 猎兽
 tagline: "豹形的大恶魔。"
-palette: ["#3a1418", "#d8684a"]
+portrait: bestiary/jarilith.webp
+palette: ["#98745d", "#8d879b"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:
   type: "大型异界生物（混乱、邪恶）"

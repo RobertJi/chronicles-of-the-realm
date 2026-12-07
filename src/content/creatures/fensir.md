@@ -7,7 +7,8 @@ family: 巨人
 cr: 5.0
 role: 山野怪人
 tagline: "约瑟园的巨人，大脑袋，大鼻子，戴黑兔皮帽。"
-palette: ["#2e2a26", "#c9b79a"]
+portrait: bestiary/fensir.webp
+palette: ["#A19070", "#A47B74"]
 source: "《邪魔宝典》3 版"
 facts:
   type: "大型巨人（跨位面）"

@@ -7,7 +7,8 @@ family: 异怪
 cr: 27
 role: 眼和嘴的球
 tagline: "二十尺的一团灰肉，浑身是眼睛和嘴，也许是呓语魔和眼魔共同的祖宗。"
-palette: ["#2b2440", "#9d8fc4"]
+portrait: bestiary/gibbering-orb.webp
+palette: ["#818187", "#b49e9f"]
 source: "《传奇等级手册》"
 facts:
   type: "超大型异怪"

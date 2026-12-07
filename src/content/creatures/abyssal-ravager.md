@@ -7,7 +7,8 @@ family: 其他恶魔
 cr: 5.0
 role: 猎犬
 tagline: "四足的低等恶魔，被当成猎犬使唤。"
-palette: ["#3a1418", "#d8684a"]
+portrait: bestiary/abyssal-ravager.webp
+palette: ["#98745d", "#8d879b"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:
   type: "大型异界生物（混乱、邪恶）"

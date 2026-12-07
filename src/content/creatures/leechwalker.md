@@ -7,7 +7,8 @@ family: 虫类
 cr: 10.0
 role: 吸血的
 tagline: "长满吸盘嘴的人形大虫。"
-palette: ["#2a2620", "#b0a070"]
+portrait: bestiary/leechwalker.webp
+palette: ["#526352", "#a99b85"]
 source: "《怪物图鉴Ⅱ》3 版"
 link: false
 facts:

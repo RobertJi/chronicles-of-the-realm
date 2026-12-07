@@ -7,6 +7,7 @@ family: 无死生物
 cr: 26
 role: 黑焰的影子
 tagline: "它碰到的活人身上烧起又冷又黑的火，烧死的人变成凛冬尸妖。"
+portrait: bestiary/shadow-of-the-void.webp
 palette: ["#1f2530", "#a9b6c9"]
 source: "《传奇等级手册》"
 facts:

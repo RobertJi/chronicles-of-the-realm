@@ -7,7 +7,8 @@ family: 巨人
 cr: 5.0
 role: 有纪律的食人魔
 tagline: "比寻常食人魔聪明、有组织的一支。"
-palette: ["#2e2a26", "#c9b79a"]
+portrait: bestiary/skullcrusher-ogre.webp
+palette: ["#98745d", "#8d879b"]
 source: "《怪物图鉴Ⅲ》3.5 版"
 facts:
   type: "大型巨人"

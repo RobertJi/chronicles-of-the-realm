@@ -7,7 +7,8 @@ family: 异怪
 cr: 7.0
 role: 靠声音掘洞
 tagline: "蝎子样的多足怪物。"
-palette: ["#2b2440", "#9d8fc4"]
+portrait: bestiary/stonesinger.webp
+palette: ["#44434d", "#b8aa91"]
 source: "《怪物图鉴Ⅲ》3.5 版"
 facts:
   type: "大型异怪（土）"

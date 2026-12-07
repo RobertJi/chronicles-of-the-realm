@@ -7,7 +7,8 @@ family: 类人生物
 cr: 4
 role: 暗之子首领
 tagline: "暗之子里个子高的那一种，带着矮的打仗。"
-palette: ["#33291f", "#c79a6b"]
+portrait: bestiary/dark-stalker.webp
+palette: ["#52505D", "#B59A76"]
 stats:
   - source: "Notion 资料库"
     type: "中型类人生物"

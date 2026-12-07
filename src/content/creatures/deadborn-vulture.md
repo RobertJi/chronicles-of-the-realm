@@ -7,7 +7,8 @@ family: 魔兽
 cr: 8.0
 role: 打不死的
 tagline: "被死灵法术养出来的大秃鹫。"
-palette: ["#3a2c1c", "#d2a35a"]
+portrait: bestiary/deadborn-vulture.webp
+palette: ["#927054", "#a7a7b3"]
 source: "《怪物图鉴Ⅴ》3.5 版"
 facts:
   type: "大型魔兽"

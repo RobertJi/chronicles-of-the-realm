@@ -7,7 +7,8 @@ family: 内层位面生灵
 cr: 3.0
 role: 信使
 tagline: "内层位面的有翼小精怪，爱恶作剧。"
-palette: ["#24405a", "#a8d8f0"]
+portrait: bestiary/mephit.webp
+palette: ["#98745d", "#8d879b"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "小型异界生物（跨位面，另加所属元素）"

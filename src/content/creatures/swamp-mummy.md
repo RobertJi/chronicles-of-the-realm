@@ -7,6 +7,7 @@ family: 无死生物
 cr: 4
 role: 沼中沉尸
 tagline: "被勒死沉了塘的，或者绞死后埋进泥炭里的。"
+portrait: bestiary/swamp-mummy.webp
 palette: ["#1f2530", "#a9b6c9"]
 stats:
   - source: "Notion 资料库"

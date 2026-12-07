@@ -7,7 +7,8 @@ family: 动物
 cr: 0.25
 role: 小猎手
 tagline: "家养的小猎手。"
-palette: ["#2f2a20", "#c4b08a"]
+portrait: bestiary/cat.webp
+palette: ["#B78654", "#9EAEB7"]
 source: "《怪物图鉴》3.5 版"
 link: false
 facts:

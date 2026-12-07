@@ -7,7 +7,8 @@ family: 其他异界生物
 cr: 15.0
 role: 窃取人生的
 tagline: "住在以太位面的变形怪，专偷别人的身份。"
-palette: ["#2a2338", "#c7a4d8"]
+portrait: bestiary/ethereal-doppelganger.webp
+palette: ["#7C8492", "#675368"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:
   type: "中型变形生物"

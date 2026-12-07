@@ -7,7 +7,8 @@ family: 动物
 cr: 0.17
 role: 驮兽
 tagline: "吃苦耐劳的驮兽。"
-palette: ["#2f2a20", "#c4b08a"]
+portrait: bestiary/donkey.webp
+palette: ["#979C9B", "#BFA679"]
 source: "《怪物图鉴》3.5 版"
 link: false
 facts:

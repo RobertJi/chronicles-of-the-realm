@@ -7,7 +7,8 @@ family: 魔兽
 cr: 6.0
 role: 带毒的飞虫
 tagline: "沼泽里的飞行小兽。"
-palette: ["#3a2c1c", "#d2a35a"]
+portrait: bestiary/quanlos.webp
+palette: ["#5c4b39", "#9aa994"]
 source: "《怪物图鉴Ⅳ》3.5 版"
 facts:
   type: "小型魔兽"

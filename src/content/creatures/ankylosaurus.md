@@ -7,7 +7,8 @@ family: 恐龙
 cr: 7.0
 role: 披甲的
 tagline: "一身骨甲、尾端一只骨锤的食草恐龙。"
-palette: ["#2f3a24", "#c9c06a"]
+portrait: bestiary/ankylosaurus.webp
+palette: ["#526352", "#a99b85"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:
   type: "超大型野兽"

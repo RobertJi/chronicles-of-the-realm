@@ -7,6 +7,7 @@ family: 无死生物
 cr: 6
 role: 复仇者
 tagline: "被害的人从坟里起来，只为找到凶手。"
+portrait: bestiary/revenant.webp
 palette: ["#1f2530", "#a9b6c9"]
 link: false
 stats:

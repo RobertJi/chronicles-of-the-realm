@@ -7,7 +7,8 @@ family: 魔兽
 cr: 17
 role: 噬魔战兽
 tagline: "一头专吃魔法的银鳞巨兽。"
-palette: ["#3a2c1c", "#d2a35a"]
+portrait: bestiary/disenchanter.webp
+palette: ["#927054", "#a7a7b3"]
 stats:
   - source: "Notion 资料库"
     type: "超大型魔兽"

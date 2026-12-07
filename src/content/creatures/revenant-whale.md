@@ -7,6 +7,7 @@ family: 无死生物
 cr: 17
 role: 怨海巨鲸
 tagline: "在愤怒和痛苦里熬了许多天才死的鲸。"
+portrait: bestiary/revenant-whale.webp
 palette: ["#1f2530", "#a9b6c9"]
 stats:
   - source: "Notion 资料库"

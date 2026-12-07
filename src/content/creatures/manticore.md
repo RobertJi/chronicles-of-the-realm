@@ -7,7 +7,8 @@ family: 魔兽
 cr: 5.0
 role: 掠食者
 tagline: "狮身，蝠翼，一条长满尖刺的尾巴。"
-palette: ["#3a2c1c", "#d2a35a"]
+portrait: bestiary/manticore.webp
+palette: ["#a47245", "#665965"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "大型魔兽"

@@ -7,7 +7,8 @@ family: 动物
 cr: 10
 role: 草丛里的王
 tagline: "扑上来的头一轮就能把所有的爪牙用上。"
-palette: ["#2f2a20", "#c4b08a"]
+portrait: bestiary/legendary-tiger.webp
+palette: ["#B57B48", "#82979B"]
 source: "《传奇等级手册》"
 link: false
 facts:

@@ -7,7 +7,8 @@ family: 魔兽
 cr: 15.0
 role: 毁灭者
 tagline: "四足的巨兽，所到之处一片狼藉。"
-palette: ["#3a2c1c", "#d2a35a"]
+portrait: bestiary/nightmare-beast.webp
+palette: ["#4b485c", "#a25652"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:
   type: "超大型魔兽"

@@ -7,7 +7,8 @@ family: 巨人
 cr: 4.0
 role: 小个子的巨魔
 tagline: "个头小、会用毒的巨魔。"
-palette: ["#2e2a26", "#c9b79a"]
+portrait: bestiary/forest-troll.webp
+palette: ["#657E57", "#AD8A76"]
 source: "《怪物图鉴Ⅲ》3.5 版"
 facts:
   type: "中型巨人"

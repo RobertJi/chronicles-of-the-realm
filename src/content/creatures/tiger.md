@@ -7,7 +7,8 @@ family: 动物
 cr: 4.0
 role: 独行猎手
 tagline: "独来独往的大猫。"
-palette: ["#2f2a20", "#c4b08a"]
+portrait: bestiary/tiger.webp
+palette: ["#C48D51", "#A5B391"]
 source: "《怪物图鉴》3.5 版"
 link: false
 facts:

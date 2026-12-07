@@ -7,7 +7,8 @@ family: 巴特兹
 cr: 11.0
 role: 刺客
 tagline: "又叫多盖魔。溜到敌后，冒充别人，办完事走人，没人知道它来过。"
-palette: ["#3a1a14", "#e08a4a"]
+portrait: bestiary/assassin-devil.webp
+palette: ["#98745d", "#8d879b"]
 source: "《魔族法典Ⅱ》3.5 版"
 facts:
   type: "中型异界生物（巴特兹、邪恶、跨位面、守序）"

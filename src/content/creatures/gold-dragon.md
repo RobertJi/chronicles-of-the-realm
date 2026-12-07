@@ -7,7 +7,8 @@ family: 龙
 cr: 5.0
 role: 正义的化身
 tagline: "金属龙里最强的一种，吐火，也能吐一口叫人虚弱的气。"
-palette: ["#3b1d1a", "#e0b060"]
+portrait: bestiary/gold-dragon.webp
+palette: ["#C39F4B", "#7F9F8F"]
 source: "《怪物图鉴》3.5 版"
 link: false
 facts:

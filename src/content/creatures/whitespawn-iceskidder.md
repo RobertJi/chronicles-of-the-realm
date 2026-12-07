@@ -7,7 +7,8 @@ family: 提亚玛特之裔
 cr: 6.0
 role: 冰上的
 tagline: "带白龙血统的大蜥蜴。"
-palette: ["#3b1d1a", "#e0b060"]
+portrait: bestiary/whitespawn-iceskidder.webp
+palette: ["#b9d9ea", "#7c79ac"]
 source: "《怪物图鉴Ⅳ》3.5 版"
 facts:
   type: "大型魔兽（寒冷、龙血）"

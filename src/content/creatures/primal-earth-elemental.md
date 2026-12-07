@@ -7,7 +7,8 @@ family: 元素
 cr: 35
 role: 会走的山
 tagline: "脚踩着地的时候，谁也别想推动它。"
-palette: ["#24405a", "#a8d8f0"]
+portrait: bestiary/primal-earth-elemental.webp
+palette: ["#73757a", "#b49874"]
 source: "《传奇等级手册》"
 facts:
   type: "超巨型元素（土、跨位面）"

@@ -7,7 +7,8 @@ family: 魔兽
 cr: 10.0
 role: 冰原巨犬
 tagline: "霜巨人养的巨犬。"
-palette: ["#3a2c1c", "#d2a35a"]
+portrait: bestiary/thrym-hound.webp
+palette: ["#838b97", "#c5d1df"]
 source: "《怪物图鉴Ⅴ》3.5 版"
 facts:
   type: "超大型魔兽"

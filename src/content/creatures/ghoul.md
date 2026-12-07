@@ -7,6 +7,7 @@ family: 无死生物
 cr: 1.0
 role: 食尸者
 tagline: "在坟地里刨尸体吃的活尸。"
+portrait: bestiary/ghoul.webp
 palette: ["#1f2530", "#a9b6c9"]
 source: "《怪物图鉴》3.5 版"
 facts:

@@ -7,7 +7,8 @@ family: 神孽
 cr: 57
 role: 百手之众
 tagline: "最古老的神孽。一百条手臂，五十颗头，每只手里一把巨剑。"
-palette: ["#2b1730", "#d9b45a"]
+portrait: bestiary/hecatoncheires.webp
+palette: ["#98745d", "#8d879b"]
 source: "《传奇等级手册》"
 facts:
   type: "超大型异界生物（混乱、邪恶、跨位面）"

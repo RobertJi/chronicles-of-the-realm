@@ -7,7 +7,8 @@ family: 魔兽
 cr: 8.0
 role: 停不下来的
 tagline: "一刻也停不下来的獠牙怪兽。"
-palette: ["#3a2c1c", "#d2a35a"]
+portrait: bestiary/tusk-terror.webp
+palette: ["#6f7350", "#aa695c"]
 source: "《怪物图鉴Ⅴ》3.5 版"
 facts:
   type: "中型魔兽"

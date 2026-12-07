@@ -7,6 +7,7 @@ family: 无死生物
 cr: 7
 role: 剥皮祭品
 tagline: "被牧师剥光了皮再弄活的尸体。"
+portrait: bestiary/quth-maren.webp
 palette: ["#1f2530", "#a9b6c9"]
 stats:
   - source: "Notion 资料库"

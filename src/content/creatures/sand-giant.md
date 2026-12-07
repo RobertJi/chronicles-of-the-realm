@@ -7,7 +7,8 @@ family: 巨人
 cr: 10.0
 role: 荒漠战士
 tagline: "住在沙漠里的巨人，讲纪律。"
-palette: ["#2e2a26", "#c9b79a"]
+portrait: bestiary/sand-giant.webp
+palette: ["#BA9870", "#7E82A2"]
 source: "《怪物图鉴Ⅲ》3.5 版"
 facts:
   type: "大型巨人（土、火）"

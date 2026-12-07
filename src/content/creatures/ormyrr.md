@@ -7,7 +7,8 @@ family: 怪物类人
 cr: 6.0
 role: 渴求魔法的
 tagline: "上身四条手臂、下身像大虫的水边种族。"
-palette: ["#2d2a33", "#b8a9c9"]
+portrait: bestiary/ormyrr.webp
+palette: ["#7394AA", "#BCAB84"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:
   type: "超大型怪物类人"

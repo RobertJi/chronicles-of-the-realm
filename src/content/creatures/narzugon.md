@@ -7,7 +7,8 @@ family: 巴特兹
 cr: 5.0
 role: 骑兵
 tagline: "巴特兹的精锐骑兵，一身带刺的全身甲，骑着梦魇。"
-palette: ["#3a1a14", "#e08a4a"]
+portrait: bestiary/narzugon.webp
+palette: ["#98745d", "#8d879b"]
 source: "《魔族法典Ⅱ》3.5 版"
 facts:
   type: "中型异界生物（巴特兹、邪恶、跨位面、守序）"

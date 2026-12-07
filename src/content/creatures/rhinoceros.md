@@ -7,7 +7,8 @@ family: 动物
 cr: 4.0
 role: 冲撞者
 tagline: "鼻上长角的厚皮巨兽。"
-palette: ["#2f2a20", "#c4b08a"]
+portrait: bestiary/rhinoceros.webp
+palette: ["#989388", "#B8A6BC"]
 source: "《怪物图鉴》3.5 版"
 link: false
 facts:

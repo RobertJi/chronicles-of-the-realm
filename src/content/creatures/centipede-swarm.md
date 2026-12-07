@@ -7,7 +7,8 @@ family: 集群
 cr: 4.0
 role: 满地涌动
 tagline: "一地涌动的蜈蚣。"
-palette: ["#27242c", "#a79fb8"]
+portrait: bestiary/centipede-swarm.webp
+palette: ["#395962", "#9c6f95"]
 source: "《怪物图鉴》3.5 版"
 link: false
 facts:

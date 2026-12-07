@@ -7,7 +7,8 @@ family: 异怪
 cr: 16.0
 role: 法术缠身的
 tagline: "巨大的怪物，会一大串法术。"
-palette: ["#2b2440", "#9d8fc4"]
+portrait: bestiary/moonbeast.webp
+palette: ["#9691a3", "#b7bec9"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:
   type: "超大型异怪"

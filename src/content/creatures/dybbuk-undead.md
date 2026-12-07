@@ -7,6 +7,7 @@ family: 无死生物
 cr: 15
 role: 操偶亡魂
 tagline: "咧嘴笑的幽灵，一双血红的手像在牵木偶。"
+portrait: bestiary/dybbuk-undead.webp
 palette: ["#1f2530", "#a9b6c9"]
 stats:
   - source: "Notion 资料库"

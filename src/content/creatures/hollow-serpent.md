@@ -7,6 +7,7 @@ family: 无死生物
 cr: 16
 role: 蛇蜕
 tagline: "一张自己会动的巨蛇皮，里面是空的。"
+portrait: bestiary/hollow-serpent.webp
 palette: ["#1f2530", "#a9b6c9"]
 stats:
   - source: "Notion 资料库"

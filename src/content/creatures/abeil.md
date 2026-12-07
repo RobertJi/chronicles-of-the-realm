@@ -7,7 +7,8 @@ family: 怪物类人
 cr: 2.0
 role: 蜂巢社会
 tagline: "半人半蜂的种族，过着蜂巢一样的日子。"
-palette: ["#2d2a33", "#b8a9c9"]
+portrait: bestiary/abeil.webp
+palette: ["#B89C4D", "#626149"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:
   type: "中型到大型怪物类人"

@@ -7,7 +7,8 @@ family: 构装
 cr: 7.0
 role: 剑客
 tagline: "样子像人的精巧傀儡，身手极快。"
-palette: ["#2c2f36", "#c0a878"]
+portrait: bestiary/nimblewright.webp
+palette: ["#8d6b4e", "#8eabc0"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:
   type: "中型构装生物"

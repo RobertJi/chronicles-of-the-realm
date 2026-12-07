@@ -7,7 +7,8 @@ family: 魔兽
 cr: 3.0
 role: 坐骑
 tagline: "长着一对羽翼的骏马。"
-palette: ["#3a2c1c", "#d2a35a"]
+portrait: bestiary/pegasus.webp
+palette: ["#e7e5de", "#a6c2b0"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "大型魔兽"

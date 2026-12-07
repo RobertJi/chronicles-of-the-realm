@@ -7,7 +7,8 @@ family: 集群
 cr: 8.0
 role: 夺舍者
 tagline: "下层位面来的毒蜂，整群共用一个心智。"
-palette: ["#27242c", "#a79fb8"]
+portrait: bestiary/hellwasp-swarm.webp
+palette: ["#395962", "#9c6f95"]
 source: "《怪物图鉴》3.5 版"
 link: false
 facts:

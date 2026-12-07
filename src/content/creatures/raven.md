@@ -7,7 +7,8 @@ family: 动物
 cr: 0.17
 role: 报信的
 tagline: "聪明的黑鸟。"
-palette: ["#2f2a20", "#c4b08a"]
+portrait: bestiary/raven.webp
+palette: ["#3D4653", "#C2B087"]
 source: "《怪物图鉴》3.5 版"
 link: false
 facts:

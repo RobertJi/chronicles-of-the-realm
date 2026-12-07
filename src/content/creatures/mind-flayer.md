@@ -7,7 +7,8 @@ family: 异怪
 cr: 8.0
 role: 灵能主宰
 tagline: "人形，章鱼一样的头，四条触须。"
-palette: ["#2b2440", "#9d8fc4"]
+portrait: bestiary/mind-flayer.webp
+palette: ["#907caa", "#63505d"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "中型异怪"

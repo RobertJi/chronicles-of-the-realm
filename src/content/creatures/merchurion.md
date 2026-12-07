@@ -7,7 +7,8 @@ family: 构装
 cr: 17.0
 role: 液态金属
 tagline: "水银一样的巨大活体构装。"
-palette: ["#2c2f36", "#c0a878"]
+portrait: bestiary/merchurion.webp
+palette: ["#a5b4c1", "#b79e98"]
 source: "《怪物图鉴Ⅴ》3.5 版"
 facts:
   type: "超大型构装生物（活体构装）"

@@ -7,7 +7,8 @@ family: 异怪
 cr: 13
 role: 学者官僚
 tagline: "竹竿怪里的学者、外交官和参谋。"
-palette: ["#2b2440", "#9d8fc4"]
+portrait: bestiary/white-ethergaunt.webp
+palette: ["#ddd7cd", "#876874"]
 stats:
   - source: "Notion 资料库"
     type: "中型异怪"

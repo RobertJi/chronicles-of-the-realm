@@ -7,7 +7,8 @@ family: 元素
 cr: 3.0
 role: 吸血的火
 tagline: "蝙蝠样的小火元素。"
-palette: ["#24405a", "#a8d8f0"]
+portrait: bestiary/fire-bat.webp
+palette: ["#b74628", "#e8a14b"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:
   type: "小型元素（火）"

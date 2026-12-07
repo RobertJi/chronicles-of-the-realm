@@ -7,7 +7,8 @@ family: 提亚玛特之裔
 cr: 10.0
 role: 巨人样的战士
 tagline: "带蓝龙血统的巨大战士。"
-palette: ["#3b1d1a", "#e0b060"]
+portrait: bestiary/bluespawn-godslayer.webp
+palette: ["#98745d", "#8d879b"]
 source: "《怪物图鉴Ⅳ》3.5 版"
 facts:
   type: "超大型怪物类人（龙血）"

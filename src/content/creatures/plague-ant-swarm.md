@@ -7,7 +7,8 @@ family: 集群
 cr: 5.0
 role: 满地涌动
 tagline: "四寸长的白身橙眼大蚂蚁。"
-palette: ["#27242c", "#a79fb8"]
+portrait: bestiary/plague-ant-swarm.webp
+palette: ["#395962", "#9c6f95"]
 source: "《邪魔宝典》3 版"
 link: false
 facts:

@@ -7,6 +7,7 @@ family: 无死生物
 cr: 6
 role: 蛛巢尸壳
 tagline: "一具巨蛛的空壳，里头住着上千只小蜘蛛。"
+portrait: bestiary/deathweb.webp
 palette: ["#1f2530", "#a9b6c9"]
 stats:
   - source: "Notion 资料库"

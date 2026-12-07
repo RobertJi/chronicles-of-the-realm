@@ -7,7 +7,8 @@ family: 集群
 cr: 3.0
 role: 遮天蔽日
 tagline: "遮天的蝗虫。"
-palette: ["#27242c", "#a79fb8"]
+portrait: bestiary/locust-swarm.webp
+palette: ["#395962", "#9c6f95"]
 source: "《怪物图鉴》3.5 版"
 link: false
 facts:

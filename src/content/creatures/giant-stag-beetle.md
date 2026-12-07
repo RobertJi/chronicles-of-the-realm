@@ -7,7 +7,8 @@ family: 虫类
 cr: 4.0
 role: 踩踏者
 tagline: "一对大颚像鹿角的巨甲虫。"
-palette: ["#2a2620", "#b0a070"]
+portrait: bestiary/giant-stag-beetle.webp
+palette: ["#395962", "#9c6f95"]
 source: "《怪物图鉴》3.5 版"
 link: false
 facts:

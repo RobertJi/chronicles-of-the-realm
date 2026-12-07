@@ -7,7 +7,8 @@ family: 巨人
 cr: 19.0
 role: 六肢的巨怪
 tagline: "六条肢体、一身厚皮的巨人。"
-palette: ["#2e2a26", "#c9b79a"]
+portrait: bestiary/geriviar.webp
+palette: ["#727B78", "#9C977F"]
 source: "《怪物图鉴Ⅲ》3.5 版"
 facts:
   type: "超大型巨人"

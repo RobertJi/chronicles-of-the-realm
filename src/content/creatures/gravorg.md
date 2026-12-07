@@ -7,7 +7,8 @@ family: 魔兽
 cr: 8.0
 role: 地底猎兽
 tagline: "能摆弄重力的地底猎兽。"
-palette: ["#3a2c1c", "#d2a35a"]
+portrait: bestiary/gravorg.webp
+palette: ["#777b80", "#c8c6b9"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:
   type: "大型魔兽"

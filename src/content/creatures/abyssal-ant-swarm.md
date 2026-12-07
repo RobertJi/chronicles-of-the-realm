@@ -7,7 +7,8 @@ family: 集群
 cr: 16.0
 role: 满地涌动
 tagline: "深渊来的蚁群，过处只剩下蚀了一半的残骸。"
-palette: ["#27242c", "#a79fb8"]
+portrait: bestiary/abyssal-ant-swarm.webp
+palette: ["#395962", "#9c6f95"]
 source: "《邪魔宝典》3 版"
 link: false
 facts:

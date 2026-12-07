@@ -7,6 +7,7 @@ family: 无死生物
 cr: 3
 role: 菌尸
 tagline: "被邪菌占了身子的虫尸。"
+portrait: bestiary/spore-zombie.webp
 palette: ["#1f2530", "#a9b6c9"]
 stats:
   - source: "Notion 资料库"

@@ -7,7 +7,8 @@ family: 精类
 cr: 7.0
 role: 守护者
 tagline: "守着一处清泉或林地的精类，美得叫人不敢直视。"
-palette: ["#1f3a34", "#a8e0c0"]
+portrait: bestiary/nymph.webp
+palette: ["#A3BE8D", "#D3AA99"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "中型精类"

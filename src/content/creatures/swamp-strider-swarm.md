@@ -7,7 +7,8 @@ family: 集群
 cr: 5.0
 role: 水面上的
 tagline: "一大群在水面上滑行的带刺小虫。"
-palette: ["#27242c", "#a79fb8"]
+portrait: bestiary/swamp-strider-swarm.webp
+palette: ["#526352", "#a99b85"]
 source: "《怪物图鉴Ⅲ》3.5 版"
 link: false
 facts:

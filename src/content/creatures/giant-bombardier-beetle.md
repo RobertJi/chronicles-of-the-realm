@@ -7,7 +7,8 @@ family: 虫类
 cr: 2.0
 role: 喷酸的
 tagline: "受惊就喷酸雾的大甲虫。"
-palette: ["#2a2620", "#b0a070"]
+portrait: bestiary/giant-bombardier-beetle.webp
+palette: ["#395962", "#9c6f95"]
 source: "《怪物图鉴》3.5 版"
 link: false
 facts:

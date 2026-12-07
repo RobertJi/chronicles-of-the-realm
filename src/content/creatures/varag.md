@@ -7,7 +7,8 @@ family: 类人生物
 cr: 1.0
 role: 四肢着地的猎手
 tagline: "像狼一样奔跑的类地精。"
-palette: ["#33291f", "#c79a6b"]
+portrait: bestiary/varag.webp
+palette: ["#8F7757", "#A8B59B"]
 source: "《怪物图鉴Ⅳ》3.5 版"
 facts:
   type: "中型类人生物（类地精）"

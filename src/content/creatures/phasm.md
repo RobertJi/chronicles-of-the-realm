@@ -7,7 +7,8 @@ family: 异怪
 cr: 7.0
 role: 旁观者
 tagline: "一团没有定形的东西，能变成任何模样。"
-palette: ["#2b2440", "#9d8fc4"]
+portrait: bestiary/phasm.webp
+palette: ["#b38ba7", "#8eb9a8"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "中型异怪（变形者）"

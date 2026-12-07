@@ -7,6 +7,7 @@ family: 无死生物
 cr: 19.0
 role: 会走的坟场
 tagline: "由坟地的土和尸体聚成的巨人。"
+portrait: bestiary/corpse-gatherer.webp
 palette: ["#1f2530", "#a9b6c9"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:

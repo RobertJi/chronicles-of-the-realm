@@ -7,7 +7,8 @@ family: 模板
 cr: 5.0
 role: 驯来打仗的
 tagline: "专门驯来打仗的野兽。"
-palette: ["#252833", "#b9bfd6"]
+portrait: bestiary/warbeast.webp
+palette: ["#98745d", "#8d879b"]
 source: "《怪物图鉴Ⅱ》3 版"
 link: false
 facts:

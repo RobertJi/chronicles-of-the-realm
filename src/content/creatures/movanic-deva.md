@@ -7,7 +7,8 @@ family: 天使
 cr: 9.0
 role: 步卒
 tagline: "数目最多、也最弱的使徒，对抗邪恶大军的步兵。"
-palette: ["#33456b", "#e3cf94"]
+portrait: bestiary/movanic-deva.webp
+palette: ["#98745d", "#8d879b"]
 source: "《邪魔宝典》3 版"
 facts:
   type: "中型异界生物（跨位面、善良）"

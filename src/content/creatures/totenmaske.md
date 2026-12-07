@@ -7,6 +7,7 @@ family: 无死生物
 cr: 7
 role: 窃面者
 tagline: "只剩一张大嘴的细长怪物，偷人的记忆和脸。"
+portrait: bestiary/totenmaske.webp
 palette: ["#1f2530", "#a9b6c9"]
 stats:
   - source: "Notion 资料库"

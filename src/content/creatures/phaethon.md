@@ -7,7 +7,8 @@ family: 神孽
 cr: 34
 role: 活的岩浆
 tagline: "火神的后代，一大摊有心智的岩浆，在地底烧出路来。"
-palette: ["#2b1730", "#d9b45a"]
+portrait: bestiary/phaethon.webp
+palette: ["#b74628", "#e8a14b"]
 source: "《传奇等级手册》"
 facts:
   type: "巨型异界生物（邪恶、跨位面、火）"

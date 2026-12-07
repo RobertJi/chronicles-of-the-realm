@@ -7,6 +7,7 @@ family: 无死生物
 cr: 7.0
 role: 怨灵
 tagline: "看着还像生前模样的虚体亡灵，恨一切活物。"
+portrait: bestiary/spectre.webp
 palette: ["#1f2530", "#a9b6c9"]
 source: "《怪物图鉴》3.5 版"
 facts:

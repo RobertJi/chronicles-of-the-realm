@@ -7,7 +7,8 @@ family: 塔那厘
 cr: 8.0
 role: 扔火的
 tagline: "臃肿的大恶魔，肚子里烧着灵魂的火。"
-palette: ["#3a1418", "#d8684a"]
+portrait: bestiary/solamith.webp
+palette: ["#b74628", "#e8a14b"]
 source: "《怪物图鉴Ⅴ》3.5 版"
 facts:
   type: "大型异界生物（混乱、邪恶、跨位面、塔那厘）"

@@ -7,7 +7,8 @@ family: 异怪
 cr: 2.0
 role: 奴仆
 tagline: "底栖魔鱼养出来的鱼形奴仆。"
-palette: ["#2b2440", "#9d8fc4"]
+portrait: bestiary/skum.webp
+palette: ["#6f9684", "#b7a78c"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "中型异怪（水生）"

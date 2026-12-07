@@ -7,7 +7,8 @@ family: 天使
 cr: 12.0
 role: 守望者
 tagline: "替上界盯着以太位面和各元素位面的使徒。"
-palette: ["#33456b", "#e3cf94"]
+portrait: bestiary/monadic-deva.webp
+palette: ["#8276ad", "#b6cbd5"]
 source: "《邪魔宝典》3 版"
 facts:
   type: "中型异界生物（跨位面、善良）"

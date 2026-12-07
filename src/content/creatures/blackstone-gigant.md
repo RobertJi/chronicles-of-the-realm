@@ -7,7 +7,8 @@ family: 构装
 cr: 18.0
 role: 圣地守卫
 tagline: "强大的牧师造的巨像，守圣地，也当护卫。"
-palette: ["#2c2f36", "#c0a878"]
+portrait: bestiary/blackstone-gigant.webp
+palette: ["#46434b", "#bfb09b"]
 source: "《邪魔宝典》3 版"
 facts:
   type: "巨型构装"

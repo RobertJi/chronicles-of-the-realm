@@ -7,7 +7,8 @@ family: 魔兽
 cr: 7
 role: 掠食者
 tagline: "狮身，背生龙翼，长着狮、羊、龙三个头。"
-palette: ["#3a2c1c", "#d2a35a"]
+portrait: bestiary/chimera.webp
+palette: ["#927054", "#a7a7b3"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "大型魔兽"

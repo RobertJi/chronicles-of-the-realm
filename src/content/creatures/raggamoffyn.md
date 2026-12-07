@@ -7,7 +7,8 @@ family: 构装
 cr: 1.0
 role: 裹人的
 tagline: "由破布、废铁和碎片聚成的活物。"
-palette: ["#2c2f36", "#c0a878"]
+portrait: bestiary/raggamoffyn.webp
+palette: ["#a18a87", "#8996a9"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:
   type: "小型到大型构装生物"

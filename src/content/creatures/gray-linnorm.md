@@ -7,7 +7,8 @@ family: 龙
 cr: 20.0
 role: 远古凶龙
 tagline: "没有翅膀的原始巨龙，林诺龙里最小的一种。"
-palette: ["#3b1d1a", "#e0b060"]
+portrait: bestiary/gray-linnorm.webp
+palette: ["#78848A", "#AE8E85"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:
   type: "超大型龙"

@@ -7,7 +7,8 @@ family: 巴特兹
 cr: 12.0
 role: 钻进肉里的
 tagline: "远看是一团血雾，近看是成千上万个长着麻雀翅膀的红皮小人。"
-palette: ["#3a1a14", "#e08a4a"]
+portrait: bestiary/ayperobos-swarm.webp
+palette: ["#98745d", "#8d879b"]
 source: "《魔族法典Ⅱ》3.5 版"
 link: false
 facts:

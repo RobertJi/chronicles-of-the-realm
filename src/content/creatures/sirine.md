@@ -7,7 +7,8 @@ family: 精类
 cr: 5.0
 role: 水边的歌者
 tagline: "住在水边的美貌精类。"
-palette: ["#1f3a34", "#a8e0c0"]
+portrait: bestiary/sirine.webp
+palette: ["#789CA6", "#D4A59A"]
 source: "《怪物图鉴Ⅱ》3 版"
 link: false
 facts:

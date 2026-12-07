@@ -7,7 +7,8 @@ family: 泥怪
 cr: 19.0
 role: 吞并者
 tagline: "一大团烂肉样的泥怪。"
-palette: ["#26331f", "#b7c46a"]
+portrait: bestiary/flesh-jelly.webp
+palette: ["#526352", "#a99b85"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:
   type: "巨型泥怪"

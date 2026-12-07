@@ -7,7 +7,8 @@ family: 魔兽
 cr: 2
 role: 群猎者
 tagline: "会瞬间挪位的聪明猎犬。"
-palette: ["#3a2c1c", "#d2a35a"]
+portrait: bestiary/blink-dog.webp
+palette: ["#b87835", "#b795e0"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "中型魔兽"

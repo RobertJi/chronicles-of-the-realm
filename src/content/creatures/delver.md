@@ -7,7 +7,8 @@ family: 异怪
 cr: 9
 role: 掘洞者
 tagline: "地底深处一路啃着岩石前进的大家伙。"
-palette: ["#2b2440", "#9d8fc4"]
+portrait: bestiary/delver.webp
+palette: ["#947559", "#b7b19f"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "超大型异怪"

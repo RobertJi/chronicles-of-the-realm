@@ -7,7 +7,8 @@ family: 其他异界生物
 cr: 2.0
 role: 守海者
 tagline: "住在深海的人形种族。"
-palette: ["#2a2338", "#c7a4d8"]
+portrait: bestiary/triton.webp
+palette: ["#7FA8B6", "#CD8C7C"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "中型异界生物（本土、水）"

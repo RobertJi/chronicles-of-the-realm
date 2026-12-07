@@ -7,7 +7,8 @@ family: 魔兽
 cr: 16.0
 role: 天上的巨物
 tagline: "在高空滑翔的巨型鳐鱼。"
-palette: ["#3a2c1c", "#d2a35a"]
+portrait: bestiary/cloud-ray.webp
+palette: ["#526352", "#a99b85"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:
   type: "超巨型魔兽"

@@ -7,7 +7,8 @@ family: 精类
 cr: 28
 role: 上古遗民
 tagline: "像又高又瘦的白化精灵，眼睛是两个黑洞。礼数不周，在他们面前常常要命。"
-palette: ["#1f3a34", "#a8e0c0"]
+portrait: bestiary/leshay.webp
+palette: ["#D3CFD4", "#6E607F"]
 source: "《传奇等级手册》"
 facts:
   type: "中型精类"

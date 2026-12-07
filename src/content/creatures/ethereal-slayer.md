@@ -7,7 +7,8 @@ family: 其他异界生物
 cr: 12.0
 role: 位面间的猎手
 tagline: "以太位面的猎手，专等穿越位面的旅人。"
-palette: ["#2a2338", "#c7a4d8"]
+portrait: bestiary/ethereal-slayer.webp
+palette: ["#8F7489", "#5D3C4B"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:
   type: "中型异界生物（混乱、邪恶）"

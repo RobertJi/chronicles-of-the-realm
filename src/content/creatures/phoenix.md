@@ -7,7 +7,8 @@ family: 魔兽
 cr: 24.0
 role: 不死鸟
 tagline: "浴火的神鸟。"
-palette: ["#3a2c1c", "#d2a35a"]
+portrait: bestiary/phoenix.webp
+palette: ["#b74628", "#e8a14b"]
 source: "《怪物图鉴Ⅱ》3 版"
 link: false
 facts:

@@ -7,7 +7,8 @@ family: 精类
 cr: 4.0
 role: 恶作剧的
 tagline: "天生隐形的有翼小精类。"
-palette: ["#1f3a34", "#a8e0c0"]
+portrait: bestiary/pixie.webp
+palette: ["#8CA66B", "#BBA9C7"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "小型精类"

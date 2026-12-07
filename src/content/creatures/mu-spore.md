@@ -7,7 +7,8 @@ family: 植物
 cr: 21
 role: 暗处的巨菌
 tagline: "暗里看是黑的，见了光才看出是鲜红的。碰它一下就被粘住。"
-palette: ["#22351f", "#9cc27a"]
+portrait: bestiary/mu-spore.webp
+palette: ["#557b49", "#ba986b"]
 source: "《传奇等级手册》"
 facts:
   type: "超巨型植物"

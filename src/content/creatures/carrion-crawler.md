@@ -7,7 +7,8 @@ family: 异怪
 cr: 4
 role: 食腐者
 tagline: "地底的大肉虫，吃腐肉，也吃新鲜的。"
-palette: ["#2b2440", "#9d8fc4"]
+portrait: bestiary/carrion-crawler.webp
+palette: ["#a5ae73", "#786c51"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "大型异怪"

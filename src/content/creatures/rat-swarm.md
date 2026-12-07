@@ -7,7 +7,8 @@ family: 集群
 cr: 2.0
 role: 满地涌动
 tagline: "几百只老鼠聚成的一股。"
-palette: ["#27242c", "#a79fb8"]
+portrait: bestiary/rat-swarm.webp
+palette: ["#395962", "#9c6f95"]
 source: "《怪物图鉴》3.5 版"
 link: false
 facts:

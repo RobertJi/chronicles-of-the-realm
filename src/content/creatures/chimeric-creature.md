@@ -7,7 +7,8 @@ family: 模板
 cr: 9.0
 role: 多出两个头
 tagline: "多长出两个头的生物。"
-palette: ["#252833", "#b9bfd6"]
+portrait: bestiary/chimeric-creature.webp
+palette: ["#98745d", "#8d879b"]
 source: "《怪物图鉴Ⅱ》3 版"
 link: false
 facts:

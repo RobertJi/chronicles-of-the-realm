@@ -7,7 +7,8 @@ family: 动物
 cr: 0.5
 role: 掘洞的
 tagline: "矮壮的掘洞小兽。"
-palette: ["#2f2a20", "#c4b08a"]
+portrait: bestiary/badger.webp
+palette: ["#777B7D", "#A18E99"]
 source: "《怪物图鉴》3.5 版"
 link: false
 facts:

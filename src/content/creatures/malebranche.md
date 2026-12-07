@@ -7,7 +7,8 @@ family: 巴特兹
 cr: 9.0
 role: 打手
 tagline: "高大有角的魔鬼，九狱里的打手。"
-palette: ["#3a1a14", "#e08a4a"]
+portrait: bestiary/malebranche.webp
+palette: ["#98745d", "#8d879b"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:
   type: "超大型异界生物（邪恶、守序）"

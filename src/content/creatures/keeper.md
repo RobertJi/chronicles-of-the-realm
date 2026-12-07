@@ -7,7 +7,8 @@ family: 其他异界生物
 cr: 7.0
 role: 探子
 tagline: "乍看像人类或半精灵，来历不明。"
-palette: ["#2a2338", "#c7a4d8"]
+portrait: bestiary/keeper.webp
+palette: ["#4D4653", "#C0B5A7"]
 source: "《邪魔宝典》3 版"
 facts:
   type: "中型异界生物（跨位面）"

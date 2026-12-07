@@ -7,6 +7,7 @@ family: 无死生物
 cr: 25
 role: 半神的木乃伊
 tagline: "半神的干尸，神力还没有散尽，动起来快得不像一具尸体。"
+portrait: bestiary/hunefer.webp
 palette: ["#1f2530", "#a9b6c9"]
 source: "《传奇等级手册》"
 facts:

@@ -7,7 +7,8 @@ family: 构装
 cr: 12.0
 role: 追究毁约者
 tagline: "机械境造出来的执法者，专追毁约的人。"
-palette: ["#2c2f36", "#c0a878"]
+portrait: bestiary/kolyarut.webp
+palette: ["#969d9f", "#856974"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "中型构装生物（跨位面、守序）"

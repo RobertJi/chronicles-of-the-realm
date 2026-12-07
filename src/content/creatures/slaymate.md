@@ -7,6 +7,7 @@ family: 无死生物
 cr: 2
 role: 弃儿亡魂
 tagline: "被爹娘丢下不管、活活死掉的孩子。"
+portrait: bestiary/slaymate.webp
 palette: ["#1f2530", "#a9b6c9"]
 stats:
   - source: "Notion 资料库"

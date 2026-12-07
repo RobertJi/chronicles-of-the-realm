@@ -7,7 +7,8 @@ family: 动物
 cr: 9
 role: 山林之主
 tagline: "一头熊里的熊，爪子落下来就不撒手。"
-palette: ["#2f2a20", "#c4b08a"]
+portrait: bestiary/legendary-bear.webp
+palette: ["#655D4B", "#A3AF98"]
 source: "《传奇等级手册》"
 link: false
 facts:

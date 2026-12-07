@@ -7,7 +7,8 @@ family: 其他异界生物
 cr: 7
 role: 无定形
 tagline: "混沌海来的活物，没有固定的样子。"
-palette: ["#2a2338", "#c7a4d8"]
+portrait: bestiary/chaos-beast.webp
+palette: ["#9F7B41", "#77495C"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "中型异界生物（混乱、跨位面）"

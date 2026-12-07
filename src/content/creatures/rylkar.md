@@ -7,7 +7,8 @@ family: 魔兽
 cr: 3.0
 role: 地底的鼠怪
 tagline: "地底的鼠样怪物，分好几种。"
-palette: ["#3a2c1c", "#d2a35a"]
+portrait: bestiary/rylkar.webp
+palette: ["#d6c8c4", "#87676b"]
 source: "《怪物图鉴Ⅴ》3.5 版"
 facts:
   type: "超小型到超大型魔兽"

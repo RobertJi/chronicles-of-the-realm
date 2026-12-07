@@ -7,7 +7,8 @@ family: 其他异界生物
 cr: 3.0
 role: 由痛苦生出来的
 tagline: "由受刑者的痛苦化成的东西。"
-palette: ["#2a2338", "#c7a4d8"]
+portrait: bestiary/wrackspawn.webp
+palette: ["#514446", "#B2A18A"]
 source: "《怪物图鉴Ⅳ》3.5 版"
 facts:
   type: "中型异界生物（混乱、邪恶、跨位面）"

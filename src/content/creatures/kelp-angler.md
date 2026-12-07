@@ -7,7 +7,8 @@ family: 植物
 cr: 9.0
 role: 海中伏击者
 tagline: "像一大团海藻，躲在浅滩、珊瑚和海藻林里等猎物。"
-palette: ["#22351f", "#9cc27a"]
+portrait: bestiary/kelp-angler.webp
+palette: ["#557b49", "#ba986b"]
 source: "《邪魔宝典》3 版"
 facts:
   type: "大型植物（水生）"

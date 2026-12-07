@@ -7,7 +7,8 @@ family: 类人生物
 cr: 0.5
 role: 千面人
 tagline: "变形怪和人的后代，能随意改换相貌。"
-palette: ["#33291f", "#c79a6b"]
+portrait: bestiary/changeling.webp
+palette: ["#B6B5B2", "#817388"]
 source: "《怪物图鉴Ⅲ》3.5 版"
 link: false
 facts:

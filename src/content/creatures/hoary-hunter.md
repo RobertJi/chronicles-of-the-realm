@@ -7,7 +7,8 @@ family: 精类
 cr: 25
 role: 午夜的白骑士
 tagline: "一身上下全是白的。被它的剑杀死的人不流血，整个人进了剑柄上的钻石。"
-palette: ["#1f3a34", "#a8e0c0"]
+portrait: bestiary/hoary-hunter.webp
+palette: ["#D5D7D4", "#605B72"]
 source: "《传奇等级手册》"
 facts:
   type: "中型精类（寒冷）"

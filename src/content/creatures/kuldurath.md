@@ -7,7 +7,8 @@ family: 魔兽
 cr: 8.0
 role: 坐骑
 tagline: "黑铁衡者常骑的巨兽。"
-palette: ["#3a2c1c", "#d2a35a"]
+portrait: bestiary/kuldurath.webp
+palette: ["#927054", "#a7a7b3"]
 source: "《邪魔宝典》3 版"
 facts:
   type: "大型魔兽（跨位面）"

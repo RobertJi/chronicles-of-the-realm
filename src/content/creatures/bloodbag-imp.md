@@ -7,7 +7,8 @@ family: 巴特兹
 cr: 3.0
 role: 战地血袋
 tagline: "九狱里替魔鬼补血的小东西。"
-palette: ["#3a1a14", "#e08a4a"]
+portrait: bestiary/bloodbag-imp.webp
+palette: ["#98745d", "#8d879b"]
 source: "《邪魔宝典》3 版"
 facts:
   type: "超小型异界生物（邪恶、跨位面、守序）"

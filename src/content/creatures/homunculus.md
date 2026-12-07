@@ -7,7 +7,8 @@ family: 构装
 cr: 1.0
 role: 耳目
 tagline: "法师用自己的血造出来的有翼小人。"
-palette: ["#2c2f36", "#c0a878"]
+portrait: bestiary/homunculus.webp
+palette: ["#7c8d67", "#b18b93"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "超小型构装生物"

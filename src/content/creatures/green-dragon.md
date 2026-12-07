@@ -7,7 +7,8 @@ family: 龙
 cr: 3.0
 role: 林中暴君
 tagline: "住在森林里的色彩龙，吐腐蚀性的毒气。"
-palette: ["#3b1d1a", "#e0b060"]
+portrait: bestiary/green-dragon.webp
+palette: ["#44744D", "#B7AD72"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "龙（气），体型随年龄增长"

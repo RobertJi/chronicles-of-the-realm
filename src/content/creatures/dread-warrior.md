@@ -7,6 +7,7 @@ family: 无死生物
 cr: 3
 role: 不死战士
 tagline: "趁战士刚死就做成的无死兵，还留着一点脑子。"
+portrait: bestiary/dread-warrior.webp
 palette: ["#1f2530", "#a9b6c9"]
 stats:
   - source: "Notion 资料库"

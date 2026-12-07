@@ -7,7 +7,8 @@ family: 动物
 cr: 0.12
 role: 害兽
 tagline: "到处都有的老鼠。"
-palette: ["#2f2a20", "#c4b08a"]
+portrait: bestiary/rat.webp
+palette: ["#958875", "#9AA8AF"]
 source: "《怪物图鉴》3.5 版"
 link: false
 facts:

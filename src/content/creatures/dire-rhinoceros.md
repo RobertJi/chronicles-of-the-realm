@@ -7,7 +7,8 @@ family: 恐兽
 cr: 9.0
 role: 冲撞者
 tagline: "披着长毛的巨犀，鼻子上一根角能长到十尺。"
-palette: ["#352a22", "#c8a27c"]
+portrait: bestiary/dire-rhinoceros.webp
+palette: ["#b9d9ea", "#7c79ac"]
 source: "《邪魔宝典》3 版"
 link: false
 facts:

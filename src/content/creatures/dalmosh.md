@@ -7,7 +7,8 @@ family: 其他恶魔
 cr: 17.0
 role: 吞不饱的
 tagline: "独一无二的巨型恶魔，一张大嘴永远吃不饱。"
-palette: ["#3a1418", "#d8684a"]
+portrait: bestiary/dalmosh.webp
+palette: ["#98745d", "#8d879b"]
 source: "《怪物图鉴Ⅴ》3.5 版"
 facts:
   type: "巨型异界生物（混乱、邪恶、跨位面）"

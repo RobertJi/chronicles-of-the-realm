@@ -7,7 +7,8 @@ family: 元素
 cr: 35
 role: 掀船的浪
 tagline: "它离不开自己冒出来的那片水，船从它面前过就是另一回事了。"
-palette: ["#24405a", "#a8d8f0"]
+portrait: bestiary/primal-water-elemental.webp
+palette: ["#247f87", "#c7dde2"]
 source: "《传奇等级手册》"
 facts:
   type: "超巨型元素（水、跨位面）"

@@ -7,7 +7,8 @@ family: 泥怪
 cr: 2.0
 role: 成了精的法术
 tagline: "魔法失控的地方，法术自己活了过来。"
-palette: ["#26331f", "#b7c46a"]
+portrait: bestiary/living-spell.webp
+palette: ["#927054", "#a7a7b3"]
 source: "《怪物图鉴Ⅲ》3.5 版"
 facts:
   type: "泥怪，模板"

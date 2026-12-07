@@ -7,7 +7,8 @@ family: 巨人
 cr: 8.0
 role: 身上钉着刀
 tagline: "浑身钉满刀刃和铁片的巨魔。"
-palette: ["#2e2a26", "#c9b79a"]
+portrait: bestiary/bladerager-troll.webp
+palette: ["#738575", "#9A7B70"]
 source: "《怪物图鉴Ⅴ》3.5 版"
 facts:
   type: "大型巨人"

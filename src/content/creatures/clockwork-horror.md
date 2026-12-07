@@ -7,7 +7,8 @@ family: 构装
 cr: 4.0
 role: 掠金属的虫群
 tagline: "蜘蛛样的小机器，成群搜刮金属，拿去造更多的同类。"
-palette: ["#2c2f36", "#c0a878"]
+portrait: bestiary/clockwork-horror.webp
+palette: ["#b79a4c", "#a6a0bf"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:
   type: "小型构装生物"

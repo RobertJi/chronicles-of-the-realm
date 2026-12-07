@@ -7,7 +7,8 @@ family: 魔兽
 cr: 5.0
 role: 夜里的嚎叫
 tagline: "样子丑恶的四足猎兽。"
-palette: ["#3a2c1c", "#d2a35a"]
+portrait: bestiary/feral-yowler.webp
+palette: ["#29232c", "#bec4cb"]
 source: "《怪物图鉴Ⅲ》3.5 版"
 facts:
   type: "中型魔兽"

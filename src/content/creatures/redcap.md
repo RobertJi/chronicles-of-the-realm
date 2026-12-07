@@ -7,7 +7,8 @@ family: 精类
 cr: 2.0
 role: 拿血染帽子
 tagline: "凶残的小个子精类。"
-palette: ["#1f3a34", "#a8e0c0"]
+portrait: bestiary/redcap.webp
+palette: ["#A4524A", "#7F8267"]
 source: "《怪物图鉴Ⅲ》3.5 版"
 facts:
   type: "小型精类"

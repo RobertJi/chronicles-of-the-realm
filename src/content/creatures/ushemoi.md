@@ -7,7 +7,8 @@ family: 怪物类人
 cr: 1.0
 role: 会变的林中族
 tagline: "一生里要变几次样子的林中种族。"
-palette: ["#2d2a33", "#b8a9c9"]
+portrait: bestiary/ushemoi.webp
+palette: ["#8A8E8B", "#657CA8"]
 source: "《怪物图鉴Ⅴ》3.5 版"
 facts:
   type: "中型到大型怪物类人"

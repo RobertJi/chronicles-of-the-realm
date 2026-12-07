@@ -7,7 +7,8 @@ family: 异怪
 cr: 29
 role: 没有本相的东西
 tagline: "它同时长着两三种生物的样子，没有哪一样留得过一分钟。"
-palette: ["#2b2440", "#9d8fc4"]
+portrait: bestiary/hagunemnon.webp
+palette: ["#9c8a63", "#8a7f9f"]
 source: "《传奇等级手册》"
 facts:
   type: "大型异怪（变形生物）"

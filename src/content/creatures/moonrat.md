@@ -7,7 +7,8 @@ family: 魔兽
 cr: 0.25
 role: 月光下变聪明
 tagline: "平时和普通老鼠没两样，月光越亮它越聪明。"
-palette: ["#3a2c1c", "#d2a35a"]
+portrait: bestiary/moonrat.webp
+palette: ["#827160", "#adb9c9"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:
   type: "超小型魔兽"

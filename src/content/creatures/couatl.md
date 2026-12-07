@@ -7,7 +7,8 @@ family: 其他异界生物
 cr: 10
 role: 守护者
 tagline: "长着彩色羽翼的大蛇，聪明而仁慈。"
-palette: ["#2a2338", "#c7a4d8"]
+portrait: bestiary/couatl.webp
+palette: ["#3C947E", "#DC805C"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "大型异界生物（本土）"

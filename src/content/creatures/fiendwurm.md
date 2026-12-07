@@ -7,7 +7,8 @@ family: 魔兽
 cr: 28.0
 role: 活的深渊之门
 tagline: "体内连着无底深渊的巨型蠕虫。"
-palette: ["#3a2c1c", "#d2a35a"]
+portrait: bestiary/fiendwurm.webp
+palette: ["#927054", "#a7a7b3"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:
   type: "巨型魔兽"

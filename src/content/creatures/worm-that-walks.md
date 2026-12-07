@@ -7,7 +7,8 @@ family: 异怪
 cr: 26
 role: 虫聚之身
 tagline: "几百条蠕虫凑成的人形，里面是一个死掉的邪恶法师。"
-palette: ["#2b2440", "#9d8fc4"]
+portrait: bestiary/worm-that-walks.webp
+palette: ["#8d6f54", "#647a6a"]
 stats:
   - source: "Notion 资料库"
     edition: "3 版"

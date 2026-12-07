@@ -7,6 +7,7 @@ family: 无死生物
 cr: 15
 role: 瘟疫巢穴
 tagline: "一身烂疮的巨尸，疮里住着血妖蝗虫。"
+portrait: bestiary/hullathoin.webp
 palette: ["#1f2530", "#a9b6c9"]
 stats:
   - source: "Notion 资料库"

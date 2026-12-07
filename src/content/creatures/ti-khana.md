@@ -7,7 +7,8 @@ family: 模板
 cr: 5.0
 role: 蛇人的造物
 tagline: "蛇人拿爬虫类的野兽做实验、杂交出来的灵能混种。"
-palette: ["#252833", "#b9bfd6"]
+portrait: bestiary/ti-khana.webp
+palette: ["#98745d", "#8d879b"]
 source: "《邪魔宝典》3 版"
 link: false
 facts:

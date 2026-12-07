@@ -7,6 +7,7 @@ family: 无死生物
 cr: 8.0
 role: 杀戮者
 tagline: "没赎罪就死掉的杀人凶手，尸骨里盘着一条长舌。"
+portrait: bestiary/mohrg.webp
 palette: ["#1f2530", "#a9b6c9"]
 source: "《怪物图鉴》3.5 版"
 facts:

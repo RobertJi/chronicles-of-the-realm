@@ -7,7 +7,8 @@ family: 精类
 cr: 8.0
 role: 吹笛的
 tagline: "没有嘴的精类，靠一管笛子说话和伤人。"
-palette: ["#1f3a34", "#a8e0c0"]
+portrait: bestiary/banshrae.webp
+palette: ["#9C9469", "#766079"]
 source: "《怪物图鉴Ⅴ》3.5 版"
 facts:
   type: "中型精类"

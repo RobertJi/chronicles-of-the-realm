@@ -7,7 +7,8 @@ family: 其他异界生物
 cr: 5.0
 role: 散播瘟疫的
 tagline: "有翼的邪恶异界生物，用带病的箭射人。"
-palette: ["#2a2338", "#c7a4d8"]
+portrait: bestiary/marrash.webp
+palette: ["#9B805E", "#536E80"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:
   type: "中型异界生物（邪恶、守序）"

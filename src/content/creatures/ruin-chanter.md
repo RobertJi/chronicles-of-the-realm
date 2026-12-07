@@ -7,7 +7,8 @@ family: 精类
 cr: 14.0
 role: 守着废墟
 tagline: "住在废墟里的精类。"
-palette: ["#1f3a34", "#a8e0c0"]
+portrait: bestiary/ruin-chanter.webp
+palette: ["#A49E8A", "#B9A2A0"]
 source: "《怪物图鉴Ⅴ》3.5 版"
 facts:
   type: "中型精类（气、土）"

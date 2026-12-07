@@ -7,7 +7,8 @@ family: 植物
 cr: 5.0
 role: 林子的报复
 tagline: "一大团藤叶聚成的人形。"
-palette: ["#22351f", "#9cc27a"]
+portrait: bestiary/verdant-reaver.webp
+palette: ["#557b49", "#ba986b"]
 source: "《怪物图鉴Ⅴ》3.5 版"
 facts:
   type: "大型植物"

@@ -7,7 +7,8 @@ family: 巴特兹
 cr: 7.0
 role: 守关者
 tagline: "矮胖有翼的魔鬼，守着九狱的关口。"
-palette: ["#3a1a14", "#e08a4a"]
+portrait: bestiary/amnizu.webp
+palette: ["#98745d", "#8d879b"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:
   type: "中型异界生物（邪恶、守序）"

@@ -7,7 +7,8 @@ family: 塔那厘
 cr: 9.0
 role: 冒名者
 tagline: "吃尸体的恶魔，吃了谁就能变成谁。"
-palette: ["#3a1418", "#d8684a"]
+portrait: bestiary/maurezhi.webp
+palette: ["#98745d", "#8d879b"]
 source: "《邪魔宝典》3 版"
 facts:
   type: "中型异界生物（混乱、邪恶、跨位面）"

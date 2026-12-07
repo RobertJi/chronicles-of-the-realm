@@ -7,6 +7,7 @@ family: 无死生物
 cr: 3
 role: 残存施法者
 tagline: "对魔法饿得躺不住的施法者遗骸。"
+portrait: bestiary/deathlock.webp
 palette: ["#1f2530", "#a9b6c9"]
 stats:
   - source: "Notion 资料库"

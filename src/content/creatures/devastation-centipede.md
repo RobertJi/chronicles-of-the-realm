@@ -7,7 +7,8 @@ family: 虫类
 cr: 39
 role: 过境的饥荒
 tagline: "跑得很快，一路把大型以下的东西吃干净。"
-palette: ["#2a2620", "#b0a070"]
+portrait: bestiary/devastation-centipede.webp
+palette: ["#395962", "#9c6f95"]
 source: "《传奇等级手册》"
 facts:
   type: "超巨型虫类"

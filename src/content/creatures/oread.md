@@ -7,7 +7,8 @@ family: 精类
 cr: 7.0
 role: 山的守护者
 tagline: "和一座山绑在一起的精类。"
-palette: ["#1f3a34", "#a8e0c0"]
+portrait: bestiary/oread.webp
+palette: ["#AC8E86", "#A5B7AC"]
 source: "《邪魔宝典》3 版"
 facts:
   type: "中型精类（土）"

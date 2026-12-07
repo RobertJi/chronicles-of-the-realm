@@ -7,7 +7,8 @@ family: 神孽
 cr: 22
 role: 失控的造物
 tagline: "锻造之神画错的图纸，一件一件打出来以后自己活了。"
-palette: ["#2b1730", "#d9b45a"]
+portrait: bestiary/anaxim.webp
+palette: ["#98745d", "#8d879b"]
 source: "《传奇等级手册》"
 facts:
   type: "中型构装生物（跨位面、守序）"

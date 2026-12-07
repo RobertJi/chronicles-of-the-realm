@@ -7,7 +7,8 @@ family: 动物
 cr: 7.0
 role: 庞然大物
 tagline: "陆上最大的走兽。"
-palette: ["#2f2a20", "#c4b08a"]
+portrait: bestiary/elephant.webp
+palette: ["#8D8A7C", "#9BB9B5"]
 source: "《怪物图鉴》3.5 版"
 link: false
 facts:

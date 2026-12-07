@@ -7,7 +7,8 @@ family: 巨人
 cr: 8.0
 role: 各通一种元素
 tagline: "精通元素法术的巨人。"
-palette: ["#2e2a26", "#c9b79a"]
+portrait: bestiary/elemental-magus.webp
+palette: ["#8E826B", "#A47266"]
 source: "《怪物图鉴Ⅴ》3.5 版"
 facts:
   type: "大型巨人（各带一种元素）"

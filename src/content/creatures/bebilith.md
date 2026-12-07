@@ -7,7 +7,8 @@ family: 其他恶魔
 cr: 10
 role: 猎魔者
 tagline: "深渊里专门捕食别的恶魔的巨蛛。"
-palette: ["#3a1418", "#d8684a"]
+portrait: bestiary/bebilith.webp
+palette: ["#98745d", "#8d879b"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "超大型异界生物（混乱、邪恶、跨位面）"

@@ -7,7 +7,8 @@ family: 精类
 cr: 0.5
 role: 精类的后裔
 tagline: "祖上有一位半精类、一位人类或巨人的后代。"
-palette: ["#1f3a34", "#a8e0c0"]
+portrait: bestiary/feytouched.webp
+palette: ["#91B09C", "#C68D7B"]
 source: "《邪魔宝典》3 版"
 facts:
   type: "中型精类"

@@ -7,7 +7,8 @@ family: 弗米蚁
 cr: 11.0
 role: 监察
 tagline: "长着两副眼睛的弗米蚁，比督工弱一些。"
-palette: ["#3a2a1f", "#d9a070"]
+portrait: bestiary/formian-observer.webp
+palette: ["#98745d", "#8d879b"]
 source: "《邪魔宝典》3 版"
 facts:
   type: "中型异界生物（跨位面、守序）"

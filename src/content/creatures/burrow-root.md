@@ -7,7 +7,8 @@ family: 植物
 cr: 8.0
 role: 地下的
 tagline: "在地下钻行的食肉植物。"
-palette: ["#22351f", "#9cc27a"]
+portrait: bestiary/burrow-root.webp
+palette: ["#557b49", "#ba986b"]
 source: "《怪物图鉴Ⅴ》3.5 版"
 facts:
   type: "大型植物"

@@ -7,7 +7,8 @@ family: 泥怪
 cr: 4.0
 role: 坟地里的
 tagline: "从坟地里渗出来的泥怪。"
-palette: ["#26331f", "#b7c46a"]
+portrait: bestiary/graveyard-sludge.webp
+palette: ["#927054", "#a7a7b3"]
 source: "《怪物图鉴Ⅴ》3.5 版"
 facts:
   type: "大型泥怪"

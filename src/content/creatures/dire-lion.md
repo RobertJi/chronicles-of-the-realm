@@ -7,7 +7,8 @@ family: 恐兽
 cr: 5
 role: 巨兽
 tagline: "比寻常狮子大出一圈的草原猎手。"
-palette: ["#352a22", "#c8a27c"]
+portrait: bestiary/dire-lion.webp
+palette: ["#927054", "#a7a7b3"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "大型动物"

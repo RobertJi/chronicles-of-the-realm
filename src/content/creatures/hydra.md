@@ -7,7 +7,8 @@ family: 魔兽
 cr: 4.0
 role: 沼泽霸主
 tagline: "沼泽里的多头巨蛇，头从五个到十二个不等。"
-palette: ["#3a2c1c", "#d2a35a"]
+portrait: bestiary/hydra.webp
+palette: ["#526352", "#a99b85"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "超大型魔兽"

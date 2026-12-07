@@ -7,6 +7,7 @@ family: 无死生物
 cr: 3.0
 role: 潜伏者
 tagline: "活过来的影子。"
+portrait: bestiary/shadow.webp
 palette: ["#1f2530", "#a9b6c9"]
 source: "《怪物图鉴》3.5 版"
 facts:

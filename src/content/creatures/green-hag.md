@@ -7,7 +7,8 @@ family: 怪物类人
 cr: 5.0
 role: 鬼婆
 tagline: "住在沼泽和密林里的鬼婆。"
-palette: ["#2d2a33", "#b8a9c9"]
+portrait: bestiary/green-hag.webp
+palette: ["#7F9569", "#B9A28E"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "中型怪物类人"

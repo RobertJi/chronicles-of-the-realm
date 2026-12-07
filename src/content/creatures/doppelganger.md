@@ -7,7 +7,8 @@ family: 怪物类人
 cr: 3.0
 role: 冒名者
 tagline: "能变成任何人模样的灰皮人形。"
-palette: ["#2d2a33", "#b8a9c9"]
+portrait: bestiary/doppelganger.webp
+palette: ["#96968A", "#B6927C"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "中型怪物类人（变形者）"

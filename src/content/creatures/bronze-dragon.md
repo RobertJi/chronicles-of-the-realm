@@ -7,7 +7,8 @@ family: 龙
 cr: 3.0
 role: 海岸守望者
 tagline: "住在水边的金属龙，吐闪电，也能吐一口叫人退避的气。"
-palette: ["#3b1d1a", "#e0b060"]
+portrait: bestiary/bronze-dragon.webp
+palette: ["#777F54", "#A9C1C2"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "龙（水），体型随年龄增长"

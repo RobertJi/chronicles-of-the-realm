@@ -7,7 +7,8 @@ family: 其他异界生物
 cr: 13.0
 role: 监工
 tagline: "狱魔里的中层，管着成队的法拉斯图。"
-palette: ["#2a2338", "#c7a4d8"]
+portrait: bestiary/kelubar.webp
+palette: ["#758757", "#625A73"]
 source: "《邪魔宝典》3 版"
 facts:
   type: "中型异界生物（邪恶、跨位面）"

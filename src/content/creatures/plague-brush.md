@@ -7,7 +7,8 @@ family: 植物
 cr: 17.0
 role: 滚动的灾祸
 tagline: "一大团滚动的枯枝。"
-palette: ["#22351f", "#9cc27a"]
+portrait: bestiary/plague-brush.webp
+palette: ["#557b49", "#ba986b"]
 source: "《怪物图鉴Ⅲ》3.5 版"
 facts:
   type: "超巨型植物（跨位面）"

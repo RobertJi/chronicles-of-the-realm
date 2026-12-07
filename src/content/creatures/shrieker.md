@@ -7,7 +7,8 @@ family: 植物
 cr: 1.0
 role: 哨兵
 tagline: "一受惊动就尖叫的大蘑菇。"
-palette: ["#22351f", "#9cc27a"]
+portrait: bestiary/shrieker.webp
+palette: ["#557b49", "#ba986b"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "中型植物"

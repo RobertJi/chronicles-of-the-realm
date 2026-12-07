@@ -7,7 +7,8 @@ family: 魔兽
 cr: 3.0
 role: 空中盟友
 tagline: "会说话的大鹰，翼展有三四个人宽。"
-palette: ["#3a2c1c", "#d2a35a"]
+portrait: bestiary/giant-eagle.webp
+palette: ["#63798d", "#c8a27c"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "大型魔兽"

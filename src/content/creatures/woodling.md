@@ -7,7 +7,8 @@ family: 模板
 cr: 4.0
 role: 半是树
 tagline: "身上长出树皮和枝叶的生物。"
-palette: ["#252833", "#b9bfd6"]
+portrait: bestiary/woodling.webp
+palette: ["#98745d", "#8d879b"]
 source: "《怪物图鉴Ⅲ》3.5 版"
 link: false
 facts:

@@ -7,6 +7,7 @@ family: 无死生物
 cr: 16
 role: 绞架亡魂
 tagline: "拖着刺链的吊死鬼。"
+portrait: bestiary/gallowdead.webp
 palette: ["#1f2530", "#a9b6c9"]
 stats:
   - source: "Notion 资料库"

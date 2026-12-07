@@ -7,7 +7,8 @@ family: 怪物类人
 cr: 4.0
 role: 鬼婆
 tagline: "住在海里的鬼婆，丑得叫人看一眼就腿软。"
-palette: ["#2d2a33", "#b8a9c9"]
+portrait: bestiary/sea-hag.webp
+palette: ["#899D92", "#A07F85"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "中型怪物类人（水生）"

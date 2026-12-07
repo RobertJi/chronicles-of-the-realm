@@ -7,7 +7,8 @@ family: 模板
 cr: 7.0
 role: 死了还在打仗的
 tagline: "把一辈子交给了战争的佣兵，死后爬起来接着打。"
-palette: ["#252833", "#b9bfd6"]
+portrait: bestiary/swordwraith.webp
+palette: ["#98745d", "#8d879b"]
 source: "《邪魔宝典》3 版"
 link: false
 facts:

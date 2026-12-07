@@ -7,6 +7,7 @@ family: 无死生物
 cr: 4
 role: 受咒歌者
 tagline: "生前用歌声挑起祸事的人，死后还在游荡。"
+portrait: bestiary/phantom-harper.webp
 palette: ["#1f2530", "#a9b6c9"]
 stats:
   - source: "Notion 资料库"

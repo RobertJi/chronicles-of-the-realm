@@ -7,7 +7,8 @@ family: 元素
 cr: 13.0
 role: 焚生者
 tagline: "气、火、恶意各占一份的元素，里面是一个恶魔的魂。"
-palette: ["#24405a", "#a8d8f0"]
+portrait: bestiary/living-holocaust.webp
+palette: ["#b74628", "#e8a14b"]
 source: "《邪魔宝典》3 版"
 facts:
   type: "小型元素（气、跨位面、火）"

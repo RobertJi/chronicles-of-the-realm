@@ -7,6 +7,7 @@ family: 无死生物
 cr: 3.0
 role: 食尸者
 tagline: "更强的食尸鬼，身上的恶臭叫人作呕。"
+portrait: bestiary/ghast.webp
 palette: ["#1f2530", "#a9b6c9"]
 source: "《怪物图鉴》3.5 版"
 facts:

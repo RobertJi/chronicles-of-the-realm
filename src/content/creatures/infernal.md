@@ -7,7 +7,8 @@ family: 神孽
 cr: 26
 role: 神与邪魔之子
 tagline: "神和邪魔生下的东西。父母是魔鬼的守序，是恶魔的混乱。"
-palette: ["#2b1730", "#d9b45a"]
+portrait: bestiary/infernal.webp
+palette: ["#98745d", "#8d879b"]
 source: "《传奇等级手册》"
 facts:
   type: "大型异界生物（邪恶，混乱或守序）"

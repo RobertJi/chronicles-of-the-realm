@@ -7,7 +7,8 @@ family: 精类
 cr: 2.0
 role: 城里的精类
 tagline: "浑身木刺的精类，住在城里的角落。"
-palette: ["#1f3a34", "#a8e0c0"]
+portrait: bestiary/splinterwaif.webp
+palette: ["#827D66", "#BCA39B"]
 source: "《怪物图鉴Ⅲ》3.5 版"
 facts:
   type: "中型精类"

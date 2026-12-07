@@ -7,7 +7,8 @@ family: 类人生物
 cr: 0.5
 role: 劫掠者
 tagline: "好战的类人生物，獠牙外露。"
-palette: ["#33291f", "#c79a6b"]
+portrait: bestiary/orc.webp
+palette: ["#78856B", "#996F5D"]
 source: "《怪物图鉴》3.5 版"
 link: false
 facts:

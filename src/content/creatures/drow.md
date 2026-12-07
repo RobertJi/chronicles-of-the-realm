@@ -7,7 +7,8 @@ family: 类人生物
 cr: null
 role: 黑暗精灵
 tagline: "黑皮肤、浅头发的地底精灵，美，而且要命。"
-palette: ["#2a2a3a", "#b8b0d0"]
+portrait: bestiary/drow.webp
+palette: ["#464350", "#A9A1BC"]
 source: "Notion 资料库"
 stats: []
 ---

@@ -7,7 +7,8 @@ family: 魔兽
 cr: 1.0
 role: 纵火的
 tagline: "浑身发烫的老鼠，爱往火堆里钻。"
-palette: ["#3a2c1c", "#d2a35a"]
+portrait: bestiary/ash-rat.webp
+palette: ["#b74628", "#e8a14b"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:
   type: "小型魔兽（火）"

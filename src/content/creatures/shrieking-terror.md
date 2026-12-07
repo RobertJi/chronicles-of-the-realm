@@ -7,7 +7,8 @@ family: 异怪
 cr: 10.0
 role: 多头的飞怪
 tagline: "长着几颗头的飞行怪物。"
-palette: ["#2b2440", "#9d8fc4"]
+portrait: bestiary/shrieking-terror.webp
+palette: ["#87748f", "#b4b19a"]
 source: "《怪物图鉴Ⅲ》3.5 版"
 facts:
   type: "中型到大型异怪（跨位面）"

@@ -7,7 +7,8 @@ family: 元素
 cr: 6.0
 role: 烂泥成形
 tagline: "恶魔领主朱庇莱克斯身上掉下来的烂泥。"
-palette: ["#24405a", "#a8d8f0"]
+portrait: bestiary/spawn-of-juiblex.webp
+palette: ["#98745d", "#8d879b"]
 source: "《怪物图鉴Ⅴ》3.5 版"
 facts:
   type: "大型到巨型元素（跨位面、水）"

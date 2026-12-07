@@ -7,6 +7,7 @@ family: 无死生物
 cr: 3
 role: 兽之亡魂
 tagline: "死去的动物留下的魂，守着它挂念的那个人。"
+portrait: bestiary/ghost-brute.webp
 palette: ["#1f2530", "#a9b6c9"]
 stats:
   - source: "Notion 资料库"

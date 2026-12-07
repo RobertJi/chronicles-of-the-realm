@@ -7,7 +7,8 @@ family: 怪物类人
 cr: 3.0
 role: 密探
 tagline: "看着和人差不多的蛇人。"
-palette: ["#2d2a33", "#b8a9c9"]
+portrait: bestiary/yuan-ti-pureblood.webp
+palette: ["#A18464", "#9DB5A2"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "中型怪物类人"

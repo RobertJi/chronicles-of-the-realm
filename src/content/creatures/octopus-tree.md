@@ -7,7 +7,8 @@ family: 植物
 cr: 12.0
 role: 海上伏击者
 tagline: "长在海面上的树，八条触手，一张嘴。"
-palette: ["#22351f", "#9cc27a"]
+portrait: bestiary/octopus-tree.webp
+palette: ["#557b49", "#ba986b"]
 source: "《邪魔宝典》3 版"
 facts:
   type: "超大型植物"

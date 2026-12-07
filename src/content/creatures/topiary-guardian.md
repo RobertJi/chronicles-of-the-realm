@@ -7,7 +7,8 @@ family: 植物
 cr: 3.0
 role: 修剪成形的灌木
 tagline: "修剪成动物模样的灌木，会动。"
-palette: ["#22351f", "#9cc27a"]
+portrait: bestiary/topiary-guardian.webp
+palette: ["#557b49", "#ba986b"]
 source: "《怪物图鉴Ⅲ》3.5 版"
 facts:
   type: "中型到超大型植物"

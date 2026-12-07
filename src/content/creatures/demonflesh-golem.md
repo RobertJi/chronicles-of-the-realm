@@ -7,7 +7,8 @@ family: 构装
 cr: 18.0
 role: 缝合怪
 tagline: "拿恶魔的肢体拼成的魔像。"
-palette: ["#2c2f36", "#c0a878"]
+portrait: bestiary/demonflesh-golem.webp
+palette: ["#8e795d", "#9e8caa"]
 source: "《邪魔宝典》3 版"
 facts:
   type: "超大型构装（跨位面）"

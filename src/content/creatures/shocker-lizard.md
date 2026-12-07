@@ -7,7 +7,8 @@ family: 魔兽
 cr: 2.0
 role: 群居者
 tagline: "会放电的小蜥蜴。"
-palette: ["#3a2c1c", "#d2a35a"]
+portrait: bestiary/shocker-lizard.webp
+palette: ["#3c8daf", "#d4b85e"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "小型魔兽"

@@ -7,7 +7,8 @@ family: 异怪
 cr: 6.0
 role: 养尸的
 tagline: "浑身长瘤的无毛猿样怪物。"
-palette: ["#2b2440", "#9d8fc4"]
+portrait: bestiary/rot-reaver.webp
+palette: ["#9fa76a", "#9a90aa"]
 source: "《怪物图鉴Ⅲ》3.5 版"
 facts:
   type: "中型异怪"

@@ -7,7 +7,8 @@ family: 巨人
 cr: 15.0
 role: 求知的
 tagline: "痴迷魔法的巨人。"
-palette: ["#2e2a26", "#c9b79a"]
+portrait: bestiary/eldritch-giant.webp
+palette: ["#A39AB7", "#7D927B"]
 source: "《怪物图鉴Ⅲ》3.5 版"
 facts:
   type: "超大型巨人"

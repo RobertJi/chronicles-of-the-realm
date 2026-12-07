@@ -7,7 +7,8 @@ family: 其他异界生物
 cr: 15.0
 role: 死灵法师
 tagline: "白虎头的罗刹，精于死灵法术。"
-palette: ["#2a2338", "#c7a4d8"]
+portrait: bestiary/akchazar-rakshasa.webp
+palette: ["#d5d4cf", "#796381"]
 source: "《怪物图鉴Ⅲ》3.5 版"
 facts:
   type: "中型异界生物（本土）"

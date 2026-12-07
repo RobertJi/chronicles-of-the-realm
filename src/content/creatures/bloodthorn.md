@@ -7,7 +7,8 @@ family: 植物
 cr: 3.0
 role: 吸血的
 tagline: "干枯的黑藤，结着鲜红的浆果，香气引人走近。"
-palette: ["#22351f", "#9cc27a"]
+portrait: bestiary/bloodthorn.webp
+palette: ["#557b49", "#ba986b"]
 source: "《邪魔宝典》3 版"
 facts:
   type: "大型植物（跨位面）"

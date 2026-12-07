@@ -7,6 +7,7 @@ family: 无死生物
 cr: 10
 role: 不死枪手
 tagline: "仇没报完就死了的火枪手。"
+portrait: bestiary/pale-stranger.webp
 palette: ["#1f2530", "#a9b6c9"]
 stats:
   - source: "Notion 资料库"

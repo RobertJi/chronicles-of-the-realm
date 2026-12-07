@@ -7,6 +7,7 @@ family: 无死生物
 cr: 4
 role: 不死卫士
 tagline: "裹着绿火飞来飞去的施法者头骨。"
+portrait: bestiary/flameskull.webp
 palette: ["#1f2530", "#a9b6c9"]
 stats:
   - source: "Notion 资料库"

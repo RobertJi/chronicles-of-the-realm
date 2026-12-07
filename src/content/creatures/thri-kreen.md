@@ -7,7 +7,8 @@ family: 怪物类人
 cr: 1.0
 role: 荒漠猎手
 tagline: "四条手臂的螳螂样种族。"
-palette: ["#2d2a33", "#b8a9c9"]
+portrait: bestiary/thri-kreen.webp
+palette: ["#B7A16A", "#97ADBB"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:
   type: "中型怪物类人"

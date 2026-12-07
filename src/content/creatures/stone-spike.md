@@ -7,7 +7,8 @@ family: 元素
 cr: 2.0
 role: 矮人的帮手
 tagline: "一根会动的石头样元素生物。"
-palette: ["#24405a", "#a8d8f0"]
+portrait: bestiary/stone-spike.webp
+palette: ["#73757a", "#b49874"]
 source: "《怪物图鉴Ⅱ》3 版"
 link: false
 facts:

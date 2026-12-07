@@ -7,7 +7,8 @@ family: 恐兽
 cr: 2
 role: 巨兽
 tagline: "大个子的獾，掘洞极快。"
-palette: ["#352a22", "#c8a27c"]
+portrait: bestiary/dire-badger.webp
+palette: ["#927054", "#a7a7b3"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "中型动物"

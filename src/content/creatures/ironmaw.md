@@ -7,7 +7,8 @@ family: 植物
 cr: 13.0
 role: 伏击者
 tagline: "看着像一棵橡树，周围没有别的活物敢来。"
-palette: ["#22351f", "#9cc27a"]
+portrait: bestiary/ironmaw.webp
+palette: ["#526352", "#a99b85"]
 source: "《邪魔宝典》3 版"
 facts:
   type: "超大型植物（跨位面）"

@@ -7,7 +7,8 @@ family: 魔兽
 cr: 23
 role: 狼的祖宗
 tagline: "天下的狼和狗都是从它这一支退化下来的。"
-palette: ["#3a2c1c", "#d2a35a"]
+portrait: bestiary/brachyurus.webp
+palette: ["#927054", "#a7a7b3"]
 source: "《传奇等级手册》"
 facts:
   type: "大型魔兽"

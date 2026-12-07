@@ -7,7 +7,8 @@ family: 怪物类人
 cr: 3.0
 role: 荒漠行商
 tagline: "披着甲壳的小个子荒漠种族。"
-palette: ["#2d2a33", "#b8a9c9"]
+portrait: bestiary/armand.webp
+palette: ["#AE936D", "#8CACAA"]
 source: "《怪物图鉴Ⅲ》3.5 版"
 facts:
   type: "小型怪物类人"

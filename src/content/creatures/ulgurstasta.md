@@ -7,6 +7,7 @@ family: 无死生物
 cr: 11.0
 role: 骷髅工厂
 tagline: "一条淡黄色的巨蛆，把人吞下去，吐出骷髅来。"
+portrait: bestiary/ulgurstasta.webp
 palette: ["#1f2530", "#a9b6c9"]
 source: "《邪魔宝典》3 版"
 facts:

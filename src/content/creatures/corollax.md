@@ -7,7 +7,8 @@ family: 魔兽
 cr: 0.5
 role: 林中小鸟
 tagline: "热带林子里颜色鲜艳的小鸟。"
-palette: ["#3a2c1c", "#d2a35a"]
+portrait: bestiary/corollax.webp
+palette: ["#63798d", "#c8a27c"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:
   type: "超小型魔兽"

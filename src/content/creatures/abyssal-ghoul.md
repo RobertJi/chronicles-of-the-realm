@@ -7,6 +7,7 @@ family: 无死生物
 cr: 10.0
 role: 吸智者
 tagline: "带着邪魔血统的食尸鬼，比寻常的难缠得多。"
+portrait: bestiary/abyssal-ghoul.webp
 palette: ["#1f2530", "#a9b6c9"]
 source: "《邪魔宝典》3 版"
 facts:

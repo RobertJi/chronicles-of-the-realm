@@ -7,7 +7,8 @@ family: 构装
 cr: 11.0
 role: 一肚子药水
 tagline: "身子里灌满炼金药剂的魔像。"
-palette: ["#2c2f36", "#c0a878"]
+portrait: bestiary/alchemical-golem.webp
+palette: ["#b0a06a", "#8e9bb3"]
 source: "《怪物图鉴Ⅲ》3.5 版"
 facts:
   type: "大型构装生物"

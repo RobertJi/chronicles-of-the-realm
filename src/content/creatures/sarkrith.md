@@ -7,7 +7,8 @@ family: 怪物类人
 cr: 13.0
 role: 憎恨魔法的
 tagline: "壮硕的有鳞类人，恨魔法，恨一切沾了魔法的人。"
-palette: ["#2d2a33", "#b8a9c9"]
+portrait: bestiary/sarkrith.webp
+palette: ["#6D775B", "#A9888C"]
 source: "《邪魔宝典》3 版"
 facts:
   type: "大型怪物类人"

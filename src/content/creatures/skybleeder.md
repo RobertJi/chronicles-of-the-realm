@@ -7,7 +7,8 @@ family: 异怪
 cr: 12
 role: 飞行坐骑
 tagline: "弄体怪的坐骑，飞过的地方下酸雨。"
-palette: ["#2b2440", "#9d8fc4"]
+portrait: bestiary/skybleeder.webp
+palette: ["#c9c49c", "#9caec1"]
 stats:
   - source: "Notion 资料库"
     type: "超大型异怪"

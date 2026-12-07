@@ -7,7 +7,8 @@ family: 其他异界生物
 cr: 15.0
 role: 噬魔者
 tagline: "浮在空中的一团水银，哪里魔法多往哪里去。"
-palette: ["#2a2338", "#c7a4d8"]
+portrait: bestiary/aoa.webp
+palette: ["#b3c5ce", "#a78ba9"]
 source: "《邪魔宝典》3 版"
 facts:
   type: "中型到超大型异界生物（跨位面）"

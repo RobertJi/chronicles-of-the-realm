@@ -7,6 +7,7 @@ family: 无死生物
 cr: 15
 role: 覆舟巨影
 tagline: "一船淹死的人，怨气合成的海上巨怪。"
+portrait: bestiary/sea-bonze.webp
 palette: ["#1f2530", "#a9b6c9"]
 stats:
   - source: "Notion 资料库"

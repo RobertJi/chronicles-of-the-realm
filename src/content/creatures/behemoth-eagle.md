@@ -7,7 +7,8 @@ family: 其他异界生物
 cr: 18
 role: 天外猛禽
 tagline: "主物质界之外来的鹰，站着二十尺高，翼展八十尺。"
-palette: ["#2a2338", "#c7a4d8"]
+portrait: bestiary/behemoth-eagle.webp
+palette: ["#554331", "#B5C8D0"]
 source: "《传奇等级手册》"
 facts:
   type: "超巨型异界生物（跨位面）"

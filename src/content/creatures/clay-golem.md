@@ -7,7 +7,8 @@ family: 构装
 cr: 10.0
 role: 守卫
 tagline: "用黏土塑成的魔像。"
-palette: ["#2c2f36", "#c0a878"]
+portrait: bestiary/clay-golem.webp
+palette: ["#b68058", "#9ca9b2"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "大型构装生物"

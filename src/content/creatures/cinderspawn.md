@@ -7,6 +7,7 @@ family: 无死生物
 cr: 6
 role: 熄灭之火
 tagline: "火元素烧干以后剩下的东西，恨一切有体温的。"
+portrait: bestiary/cinderspawn.webp
 palette: ["#1f2530", "#a9b6c9"]
 stats:
   - source: "Notion 资料库"

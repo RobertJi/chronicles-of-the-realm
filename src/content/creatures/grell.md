@@ -7,7 +7,8 @@ family: 异怪
 cr: 3.0
 role: 浮空的猎手
 tagline: "一颗浮在空中的大脑，底下一张喙和一把触手。"
-palette: ["#2b2440", "#9d8fc4"]
+portrait: bestiary/grell.webp
+palette: ["#bf9c9f", "#9eafbd"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:
   type: "中型异怪"

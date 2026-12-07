@@ -7,6 +7,7 @@ family: 无死生物
 cr: 23
 role: 裹着冰的骷髅
 tagline: "骷髅外面裹一层冰当肉，头骨上烧着一圈黑火。"
+portrait: bestiary/winterwight.webp
 palette: ["#1f2530", "#a9b6c9"]
 source: "《传奇等级手册》"
 facts:

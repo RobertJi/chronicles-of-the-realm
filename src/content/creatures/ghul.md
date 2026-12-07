@@ -7,6 +7,7 @@ family: 无死生物
 cr: 5
 role: 堕落巨灵
 tagline: "受了诅咒的小巨灵，在坟场找新埋的尸首吃。"
+portrait: bestiary/ghul.webp
 palette: ["#1f2530", "#a9b6c9"]
 stats:
   - source: "Notion 资料库"

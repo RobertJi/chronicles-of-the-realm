@@ -7,7 +7,8 @@ family: 异怪
 cr: 3.0
 role: 食铁者
 tagline: "专吃金属的地底怪物。"
-palette: ["#2b2440", "#9d8fc4"]
+portrait: bestiary/rust-monster.webp
+palette: ["#ad6e3f", "#a4b5c1"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "中型异怪"

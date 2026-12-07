@@ -7,7 +7,8 @@ family: 魔兽
 cr: 16.0
 role: 背着一窝虫
 tagline: "背壳里养着成群幼虫的巨型甲虫。"
-palette: ["#3a2c1c", "#d2a35a"]
+portrait: bestiary/brood-keeper.webp
+palette: ["#395962", "#9c6f95"]
 source: "《怪物图鉴Ⅲ》3.5 版"
 facts:
   type: "超大型魔兽"

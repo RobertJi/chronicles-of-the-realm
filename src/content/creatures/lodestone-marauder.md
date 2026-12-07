@@ -7,7 +7,8 @@ family: 异怪
 cr: 9.0
 role: 吃铁的
 tagline: "带磁性的大怪物，以金属为食。"
-palette: ["#2b2440", "#9d8fc4"]
+portrait: bestiary/lodestone-marauder.webp
+palette: ["#946044", "#839aa9"]
 source: "《怪物图鉴Ⅳ》3.5 版"
 facts:
   type: "大型异怪"

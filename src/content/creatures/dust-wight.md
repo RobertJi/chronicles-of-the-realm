@@ -7,6 +7,7 @@ family: 无死生物
 cr: 7.0
 role: 把人化成灰
 tagline: "由怨气和尘土聚成的亡灵。"
+portrait: bestiary/dust-wight.webp
 palette: ["#1f2530", "#a9b6c9"]
 source: "《怪物图鉴Ⅲ》3.5 版"
 facts:

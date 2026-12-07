@@ -7,7 +7,8 @@ family: 巨人
 cr: 12.0
 role: 沙漠游牧民
 tagline: "住在沙漠里的巨人，不怕热。"
-palette: ["#2e2a26", "#c9b79a"]
+portrait: bestiary/sun-giant.webp
+palette: ["#98745d", "#8d879b"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:
   type: "超大型巨人（火）"

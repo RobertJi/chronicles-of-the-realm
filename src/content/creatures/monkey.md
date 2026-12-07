@@ -7,7 +7,8 @@ family: 动物
 cr: 0.17
 role: 小机灵
 tagline: "树上的小猴子。"
-palette: ["#2f2a20", "#c4b08a"]
+portrait: bestiary/monkey.webp
+palette: ["#8E7C60", "#8BAA8F"]
 source: "《怪物图鉴》3.5 版"
 link: false
 facts:

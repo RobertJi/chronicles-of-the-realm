@@ -7,7 +7,8 @@ family: 构装
 cr: 2.0
 role: 听令的铠甲
 tagline: "法师造的披甲守卫。"
-palette: ["#2c2f36", "#c0a878"]
+portrait: bestiary/dread-guard.webp
+palette: ["#58666c", "#aa9678"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:
   type: "中型构装生物"

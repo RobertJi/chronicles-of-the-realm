@@ -7,7 +7,8 @@ family: 异怪
 cr: 7.0
 role: 吃魔法的造物
 tagline: "泽恩造出来的小怪物，以魔法为食。"
-palette: ["#2b2440", "#9d8fc4"]
+portrait: bestiary/zern-arcanovore.webp
+palette: ["#a7a0b7", "#9cae94"]
 source: "《怪物图鉴Ⅳ》3.5 版"
 facts:
   type: "小型异怪"

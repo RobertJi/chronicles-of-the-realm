@@ -7,7 +7,8 @@ family: 怪物类人
 cr: 17.0
 role: 统领虫类
 tagline: "高大的虫样人形，能号令虫类。"
-palette: ["#2d2a33", "#b8a9c9"]
+portrait: bestiary/vermin-lord.webp
+palette: ["#5C5942", "#A5A16B"]
 source: "《怪物图鉴Ⅲ》3.5 版"
 facts:
   type: "大型怪物类人"

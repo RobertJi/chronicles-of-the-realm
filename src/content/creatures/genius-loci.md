@@ -7,7 +7,8 @@ family: 泥怪
 cr: 30
 role: 活的一片地
 tagline: "一片太久没人动过的地方，慢慢真的有了脾气。"
-palette: ["#26331f", "#b7c46a"]
+portrait: bestiary/genius-loci.webp
+palette: ["#927054", "#a7a7b3"]
 source: "《传奇等级手册》"
 facts:
   type: "超巨型泥怪"

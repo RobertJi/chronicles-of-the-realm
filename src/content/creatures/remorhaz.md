@@ -7,7 +7,8 @@ family: 魔兽
 cr: 7.0
 role: 冰原猎手
 tagline: "冰原上的多足巨虫，背上烫得能化掉兵器。"
-palette: ["#3a2c1c", "#d2a35a"]
+portrait: bestiary/remorhaz.webp
+palette: ["#5f9fc8", "#d05c39"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "超大型魔兽"

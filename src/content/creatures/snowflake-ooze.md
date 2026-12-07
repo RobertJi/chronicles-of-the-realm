@@ -7,7 +7,8 @@ family: 泥怪
 cr: 5.0
 role: 装成雪堆
 tagline: "看着像一堆雪的泥怪。"
-palette: ["#26331f", "#b7c46a"]
+portrait: bestiary/snowflake-ooze.webp
+palette: ["#b9d9ea", "#7c79ac"]
 source: "《怪物图鉴Ⅲ》3.5 版"
 facts:
   type: "中型泥怪（寒冷）"

@@ -7,6 +7,7 @@ family: 无死生物
 cr: 16.0
 role: 附体的
 tagline: "一条小蛇形状的亡灵。"
+portrait: bestiary/jahi.webp
 palette: ["#1f2530", "#a9b6c9"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:

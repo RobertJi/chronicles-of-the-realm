@@ -7,6 +7,7 @@ family: 无死生物
 cr: 0
 role: 无心哨兵
 tagline: "一颗飘在半空等人经过的头。"
+portrait: bestiary/flying-head.webp
 palette: ["#1f2530", "#a9b6c9"]
 stats:
   - source: "Notion 资料库"

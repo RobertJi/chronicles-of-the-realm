@@ -7,7 +7,8 @@ family: 野兽
 cr: 12.0
 role: 见铁就疯
 tagline: "见了金属就发狂的凶兽。"
-palette: ["#33291f", "#c9a26b"]
+portrait: bestiary/rampager.webp
+palette: ["#927054", "#a7a7b3"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:
   type: "大型野兽"

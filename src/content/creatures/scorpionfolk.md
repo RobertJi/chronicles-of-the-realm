@@ -7,7 +7,8 @@ family: 怪物类人
 cr: 7.0
 role: 荒漠战士
 tagline: "上身是人、下身是蝎子的荒漠种族。"
-palette: ["#2d2a33", "#b8a9c9"]
+portrait: bestiary/scorpionfolk.webp
+palette: ["#A67D4A", "#B3A0BF"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:
   type: "大型怪物类人"

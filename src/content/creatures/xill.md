@@ -7,7 +7,8 @@ family: 其他异界生物
 cr: 6.0
 role: 寄生者
 tagline: "以太位面来的四臂生物。"
-palette: ["#2a2338", "#c7a4d8"]
+portrait: bestiary/xill.webp
+palette: ["#AE5A48", "#8CA5A1"]
 source: "《怪物图鉴》3.5 版"
 link: false
 facts:

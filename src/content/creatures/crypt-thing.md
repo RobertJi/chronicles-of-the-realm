@@ -7,6 +7,7 @@ family: 无死生物
 cr: 5
 role: 墓穴看守
 tagline: "把闯进来的人一个个传送到别处去。"
+portrait: bestiary/crypt-thing.webp
 palette: ["#1f2530", "#a9b6c9"]
 stats:
   - source: "Notion 资料库"

@@ -7,7 +7,8 @@ family: 尤格罗斯魔
 cr: 3.0
 role: 小卒
 tagline: "六条腿的虫形尤格罗斯魔。"
-palette: ["#2d2233", "#b58ad0"]
+portrait: bestiary/skeroloth.webp
+palette: ["#98745d", "#8d879b"]
 source: "《邪魔宝典》3 版"
 facts:
   type: "小型异界生物（邪恶、跨位面）"

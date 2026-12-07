@@ -7,6 +7,7 @@ family: 无死生物
 cr: 2
 role: 有智骷髅
 tagline: "还记得怎么打仗的骷髅。"
+portrait: bestiary/skeletal-champion.webp
 palette: ["#1f2530", "#a9b6c9"]
 stats:
   - source: "Notion 资料库"

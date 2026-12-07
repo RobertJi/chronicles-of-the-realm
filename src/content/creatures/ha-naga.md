@@ -7,7 +7,8 @@ family: 异怪
 cr: 22
 role: 亡国之蛇
 tagline: "毁掉一个文明，再把它的珍宝堆在废墟正中当窝。"
-palette: ["#2b2440", "#9d8fc4"]
+portrait: bestiary/ha-naga.webp
+palette: ["#8d7655", "#6b546e"]
 source: "《传奇等级手册》"
 facts:
   type: "超巨型异怪"

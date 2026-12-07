@@ -7,7 +7,8 @@ family: 模板
 cr: 4.0
 role: 身上缝着法术的
 tagline: "身上被缝进了法术的无死生物。"
-palette: ["#252833", "#b9bfd6"]
+portrait: bestiary/spellstitched-creature.webp
+palette: ["#98745d", "#8d879b"]
 source: "《怪物图鉴Ⅱ》3 版"
 link: false
 facts:

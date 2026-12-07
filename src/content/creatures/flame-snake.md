@@ -7,7 +7,8 @@ family: 魔兽
 cr: 7.0
 role: 火里的蛇
 tagline: "浑身发热的蛇，分小、次、大三等。"
-palette: ["#3a2c1c", "#d2a35a"]
+portrait: bestiary/flame-snake.webp
+palette: ["#b74628", "#e8a14b"]
 source: "《邪魔宝典》3 版"
 facts:
   type: "小型到超大型魔兽（火）"

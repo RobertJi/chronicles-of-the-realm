@@ -7,7 +7,8 @@ family: 其他恶魔
 cr: 2.0
 role: 炮灰
 tagline: "一张大嘴长着腿的低等恶魔。"
-palette: ["#3a1418", "#d8684a"]
+portrait: bestiary/abyssal-maw.webp
+palette: ["#98745d", "#8d879b"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:
   type: "中型异界生物（混乱、邪恶）"

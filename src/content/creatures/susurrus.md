@@ -7,7 +7,8 @@ family: 异怪
 cr: 7.0
 role: 会响的
 tagline: "浑身是孔、没有头的人形生物。"
-palette: ["#2b2440", "#9d8fc4"]
+portrait: bestiary/susurrus.webp
+palette: ["#a6b5ae", "#76687c"]
 source: "《怪物图鉴Ⅲ》3.5 版"
 facts:
   type: "大型异怪"

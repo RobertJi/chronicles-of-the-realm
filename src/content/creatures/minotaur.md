@@ -7,7 +7,8 @@ family: 怪物类人
 cr: 4.0
 role: 迷宫守卫
 tagline: "牛头人身的大个子，拿一把巨斧。"
-palette: ["#2d2a33", "#b8a9c9"]
+portrait: bestiary/minotaur.webp
+palette: ["#8B5D42", "#8DA7A6"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "大型怪物类人"

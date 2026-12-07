@@ -7,7 +7,8 @@ family: 类人生物
 cr: 1.0
 role: 沼泽部族
 tagline: "沼泽里的爬虫类人，过着部落的日子。"
-palette: ["#33291f", "#c79a6b"]
+portrait: bestiary/lizardfolk.webp
+palette: ["#7F925D", "#A2BAC6"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "中型类人生物（爬虫类）"

@@ -7,6 +7,7 @@ family: 无死生物
 cr: 7
 role: 收魂者
 tagline: "魔族用嗜杀的将官的魂造出来，送回人间收人头。"
+portrait: bestiary/headless-horseman.webp
 palette: ["#1f2530", "#a9b6c9"]
 stats:
   - source: "Notion 资料库"

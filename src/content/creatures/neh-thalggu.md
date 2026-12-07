@@ -7,7 +7,8 @@ family: 异怪
 cr: 26
 role: 收脑子的
 tagline: "也叫集脑怪。它把收来的脑子存在眼睛后面的肉瘤里，一个脑子一级法力。"
-palette: ["#2b2440", "#9d8fc4"]
+portrait: bestiary/neh-thalggu.webp
+palette: ["#c2a368", "#9a9fba"]
 source: "《传奇等级手册》"
 facts:
   type: "超大型异怪（跨位面、虚体）"

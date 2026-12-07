@@ -7,7 +7,8 @@ family: 魔兽
 cr: 12.0
 role: 深海之主
 tagline: "深海里的巨型乌贼，聪明而歹毒。"
-palette: ["#3a2c1c", "#d2a35a"]
+portrait: bestiary/kraken.webp
+palette: ["#247f87", "#c7dde2"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "巨型魔兽（水生）"

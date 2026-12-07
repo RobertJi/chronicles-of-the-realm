@@ -7,7 +7,8 @@ family: 其他异界生物
 cr: 5.0
 role: 变形者
 tagline: "能变成人的邪魔猎犬，一共三种。"
-palette: ["#2a2338", "#c7a4d8"]
+portrait: bestiary/canomorph.webp
+palette: ["#AD512F", "#4E533E"]
 source: "《邪魔宝典》3 版"
 facts:
   type: "中型异界生物（邪恶、跨位面、变形生物）"

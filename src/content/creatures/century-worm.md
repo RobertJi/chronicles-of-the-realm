@@ -7,7 +7,8 @@ family: 虫类
 cr: 19.0
 role: 吞噬者
 tagline: "七节半透明的肉身顶着一颗狰狞的头。"
-palette: ["#2a2620", "#b0a070"]
+portrait: bestiary/century-worm.webp
+palette: ["#395962", "#9c6f95"]
 source: "《邪魔宝典》3 版"
 facts:
   type: "巨型虫类"

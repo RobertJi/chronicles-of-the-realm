@@ -7,7 +7,8 @@ family: 构装
 cr: 5.0
 role: 守卫
 tagline: "用彩色玻璃拼成的扁平魔像。"
-palette: ["#2c2f36", "#c0a878"]
+portrait: bestiary/stained-glass-golem.webp
+palette: ["#6c79ac", "#b36d71"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:
   type: "中型构装生物"

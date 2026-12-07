@@ -7,7 +7,8 @@ family: 植物
 cr: 1.0
 role: 臭的
 tagline: "会走动的大蘑菇，奇臭。"
-palette: ["#22351f", "#9cc27a"]
+portrait: bestiary/fetid-fungus.webp
+palette: ["#557b49", "#ba986b"]
 source: "《怪物图鉴Ⅴ》3.5 版"
 facts:
   type: "中型植物"

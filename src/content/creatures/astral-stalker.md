@@ -7,7 +7,8 @@ family: 其他异界生物
 cr: 12.0
 role: 受雇的猎手
 tagline: "星界来的猎手，以追猎为业。"
-palette: ["#2a2338", "#c7a4d8"]
+portrait: bestiary/astral-stalker.webp
+palette: ["#405c4c", "#ad9d85"]
 source: "《怪物图鉴Ⅲ》3.5 版"
 facts:
   type: "中型异界生物（跨位面）"

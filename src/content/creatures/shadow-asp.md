@@ -7,7 +7,8 @@ family: 魔兽
 cr: 1.0
 role: 守墓的
 tagline: "守王陵的小毒蛇。"
-palette: ["#3a2c1c", "#d2a35a"]
+portrait: bestiary/shadow-asp.webp
+palette: ["#39343f", "#baad98"]
 source: "《邪魔宝典》3 版"
 facts:
   type: "超小型魔兽"

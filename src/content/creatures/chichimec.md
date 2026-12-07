@@ -7,7 +7,8 @@ family: 神孽
 cr: 21
 role: 一团翅膀
 tagline: "天空之神不要的孩子，一团乱扑的翅膀拖着一条长尾。"
-palette: ["#2b1730", "#d9b45a"]
+portrait: bestiary/chichimec.webp
+palette: ["#98745d", "#8d879b"]
 source: "《传奇等级手册》"
 facts:
   type: "中型异界生物（气、邪恶、跨位面）"

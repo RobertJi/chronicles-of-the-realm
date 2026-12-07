@@ -7,7 +7,8 @@ family: 异怪
 cr: 3.0
 role: 追踪者
 tagline: "样子像无毛大狼的怪物。"
-palette: ["#2b2440", "#9d8fc4"]
+portrait: bestiary/runehound.webp
+palette: ["#b6a0a6", "#9daf9d"]
 source: "《怪物图鉴Ⅲ》3.5 版"
 facts:
   type: "中型异怪"

@@ -7,7 +7,8 @@ family: 史拉蟾
 cr: 21
 role: 百年的死亡史拉蟾
 tagline: "活过一百年的死亡史拉蟾闭关一年以上，出来就是这个：白得像雪，暗处也像在发光。"
-palette: ["#2a2f1c", "#b8d070"]
+portrait: bestiary/white-slaad.webp
+palette: ["#98745d", "#8d879b"]
 source: "《传奇等级手册》"
 facts:
   type: "大型异界生物（混乱）"

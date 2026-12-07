@@ -7,7 +7,8 @@ family: 模板
 cr: 9.0
 role: 巨魔的血脉
 tagline: "巨魔和别的生物的后代。"
-palette: ["#252833", "#b9bfd6"]
+portrait: bestiary/half-troll.webp
+palette: ["#98745d", "#8d879b"]
 source: "《邪魔宝典》3 版"
 link: false
 facts:

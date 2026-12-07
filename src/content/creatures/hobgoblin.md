@@ -7,7 +7,8 @@ family: 类人生物
 cr: 0.5
 role: 士兵
 tagline: "类地精里最守纪律的一支。"
-palette: ["#33291f", "#c79a6b"]
+portrait: bestiary/hobgoblin.webp
+palette: ["#A86C48", "#626F84"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "中型类人生物（类地精）"

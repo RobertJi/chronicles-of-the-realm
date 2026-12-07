@@ -7,7 +7,8 @@ family: 精类
 cr: 3.0
 role: 守林人
 tagline: "和一棵橡树同生共死的林中女子。"
-palette: ["#1f3a34", "#a8e0c0"]
+portrait: bestiary/dryad.webp
+palette: ["#9C7455", "#8FAC77"]
 source: "《怪物图鉴》3.5 版"
 link: false
 facts:

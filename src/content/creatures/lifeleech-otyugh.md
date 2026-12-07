@@ -7,7 +7,8 @@ family: 异怪
 cr: 8.0
 role: 偷治疗的
 tagline: "奥提格的一种。"
-palette: ["#2b2440", "#9d8fc4"]
+portrait: bestiary/lifeleech-otyugh.webp
+palette: ["#7d8063", "#a395b7"]
 source: "《怪物图鉴Ⅲ》3.5 版"
 facts:
   type: "大型异怪"

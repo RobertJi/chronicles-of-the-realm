@@ -7,6 +7,7 @@ family: 无死生物
 cr: 9
 role: 不死猎手
 tagline: "沉迷杀戮的猎人，死了还在找值得一猎的对手。"
+portrait: bestiary/baykok.webp
 palette: ["#1f2530", "#a9b6c9"]
 stats:
   - source: "Notion 资料库"

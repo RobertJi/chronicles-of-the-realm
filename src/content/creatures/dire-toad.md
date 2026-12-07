@@ -7,7 +7,8 @@ family: 恐兽
 cr: 3.0
 role: 巨兽
 tagline: "大个子的蟾蜍。"
-palette: ["#352a22", "#c8a27c"]
+portrait: bestiary/dire-toad.webp
+palette: ["#927054", "#a7a7b3"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:
   type: "中型动物"

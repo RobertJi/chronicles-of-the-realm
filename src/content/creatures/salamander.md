@@ -7,7 +7,8 @@ family: 内层位面生灵
 cr: 3.0
 role: 铁匠与战士
 tagline: "上身是人，下身是蛇，通体灼热。"
-palette: ["#24405a", "#a8d8f0"]
+portrait: bestiary/salamander.webp
+palette: ["#b74628", "#e8a14b"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "小型到大型异界生物（跨位面、火）"

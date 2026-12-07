@@ -7,6 +7,7 @@ family: 无死生物
 cr: 3
 role: 缝合造物
 tagline: "用好几种无死生物的零件缝出来的一个。"
+portrait: bestiary/necrocraft.webp
 palette: ["#1f2530", "#a9b6c9"]
 stats:
   - source: "Notion 资料库"

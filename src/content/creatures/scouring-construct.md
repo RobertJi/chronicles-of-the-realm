@@ -7,7 +7,8 @@ family: 构装
 cr: 18.0
 role: 古老的战争机器
 tagline: "远古留下来的巨大机关。"
-palette: ["#2c2f36", "#c0a878"]
+portrait: bestiary/scouring-construct.webp
+palette: ["#786e56", "#a6a38b"]
 source: "《怪物图鉴Ⅴ》3.5 版"
 facts:
   type: "超大型构装生物"

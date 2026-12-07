@@ -7,7 +7,8 @@ family: 其他异界生物
 cr: 2.0
 role: 传染者
 tagline: "一颗长着蝠翼的丑头。"
-palette: ["#2a2338", "#c7a4d8"]
+portrait: bestiary/vargouille.webp
+palette: ["#83667E", "#9FAE9C"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "小型异界生物（邪恶、跨位面）"

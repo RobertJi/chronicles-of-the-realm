@@ -7,7 +7,8 @@ family: 其他异界生物
 cr: 10
 role: 宝库守卫
 tagline: "九狱里看守宝库的象头怪物。"
-palette: ["#2a2338", "#c7a4d8"]
+portrait: bestiary/maelephant.webp
+palette: ["#6C818D", "#A87562"]
 stats:
   - source: "Notion 资料库"
     type: "大型异界生物"

@@ -7,7 +7,8 @@ family: 类人生物
 cr: 2.0
 role: 躲在暗处的
 tagline: "能把自己隐进任何背景的人。"
-palette: ["#33291f", "#c79a6b"]
+portrait: bestiary/skulk.webp
+palette: ["#9D9B8F", "#B1AA9A"]
 source: "《邪魔宝典》3 版"
 facts:
   type: "中型类人生物（潜隐人）"

@@ -7,7 +7,8 @@ family: 塔那厘
 cr: 11.0
 role: 深渊的狱卒
 tagline: "面目丑恶的巨型恶魔，做看守和打手。"
-palette: ["#3a1418", "#d8684a"]
+portrait: bestiary/kastighur.webp
+palette: ["#98745d", "#8d879b"]
 source: "《怪物图鉴Ⅳ》3.5 版"
 facts:
   type: "超大型异界生物（混乱、跨位面、邪恶、塔那厘）"

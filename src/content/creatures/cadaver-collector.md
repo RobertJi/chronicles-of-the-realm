@@ -7,7 +7,8 @@ family: 构装
 cr: 12.0
 role: 战场拾荒者
 tagline: "在战场上收尸的石铁巨人。"
-palette: ["#2c2f36", "#c0a878"]
+portrait: bestiary/cadaver-collector.webp
+palette: ["#77838c", "#9d8066"]
 source: "《怪物图鉴Ⅲ》3.5 版"
 facts:
   type: "大型构装生物"

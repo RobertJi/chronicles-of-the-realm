@@ -7,6 +7,7 @@ family: 无死生物
 cr: 23
 role: 冰封之骸
 tagline: "裹在冰雪里的骷髅，头上绕着黑火。"
+portrait: bestiary/winter-wight.webp
 palette: ["#1f2530", "#a9b6c9"]
 stats:
   - source: "Notion 资料库"

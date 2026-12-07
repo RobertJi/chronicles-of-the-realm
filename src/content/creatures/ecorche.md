@@ -7,6 +7,7 @@ family: 无死生物
 cr: 16
 role: 剥皮者
 tagline: "没有皮的壮汉，专剥别人的皮来穿。"
+portrait: bestiary/ecorche.webp
 palette: ["#1f2530", "#a9b6c9"]
 stats:
   - source: "Notion 资料库"

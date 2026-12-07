@@ -7,7 +7,8 @@ family: 其他异界生物
 cr: 9.0
 role: 下界的
 tagline: "下层位面来的怪物。"
-palette: ["#2a2338", "#c7a4d8"]
+portrait: bestiary/vaporighu.webp
+palette: ["#79715D", "#9D7989"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:
   type: "中型异界生物（邪恶）"

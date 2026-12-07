@@ -7,7 +7,8 @@ family: 动物
 cr: 0.33
 role: 猎鸟
 tagline: "小型的猛禽。"
-palette: ["#2f2a20", "#c4b08a"]
+portrait: bestiary/hawk.webp
+palette: ["#9C7354", "#B5BFA2"]
 source: "《怪物图鉴》3.5 版"
 link: false
 facts:

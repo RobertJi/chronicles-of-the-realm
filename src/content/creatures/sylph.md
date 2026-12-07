@@ -7,7 +7,8 @@ family: 其他异界生物
 cr: 5.0
 role: 云间的小人
 tagline: "住在高山云间的有翼小人。"
-palette: ["#2a2338", "#c7a4d8"]
+portrait: bestiary/sylph.webp
+palette: ["#9DBED1", "#D5AB97"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:
   type: "小型异界生物（气）"

@@ -7,6 +7,7 @@ family: 无死生物
 cr: 5.0
 role: 守墓者
 tagline: "裹着布条的古尸，守着陵墓。"
+portrait: bestiary/mummy.webp
 palette: ["#1f2530", "#a9b6c9"]
 source: "《怪物图鉴》3.5 版"
 facts:

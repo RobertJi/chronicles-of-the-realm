@@ -7,7 +7,8 @@ family: 模板
 cr: 7.0
 role: 未了之事
 tagline: "死后放不下一件事、留在人间的魂。"
-palette: ["#252833", "#b9bfd6"]
+portrait: bestiary/ghost.webp
+palette: ["#8276ad", "#b6cbd5"]
 source: "《怪物图鉴》3.5 版"
 link: false
 facts:

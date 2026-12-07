@@ -7,7 +7,8 @@ family: 魔兽
 cr: 3.0
 role: 坐骑
 tagline: "狗的头和身子，前腿的位置是一对羽翼。"
-palette: ["#3a2c1c", "#d2a35a"]
+portrait: bestiary/senmurv.webp
+palette: ["#b67643", "#9cb29a"]
 source: "《邪魔宝典》3 版"
 facts:
   type: "大型魔兽"

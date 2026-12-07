@@ -7,7 +7,8 @@ family: 怪物类人
 cr: 6.0
 role: 水下的操纵者
 tagline: "半人半鱼的水族，下身分成几条尾巴。"
-palette: ["#2d2a33", "#b8a9c9"]
+portrait: bestiary/kopru.webp
+palette: ["#638F9C", "#BD9471"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:
   type: "中型怪物类人（水生）"

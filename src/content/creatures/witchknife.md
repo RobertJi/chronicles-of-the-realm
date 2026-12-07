@@ -7,7 +7,8 @@ family: 怪物类人
 cr: 4.0
 role: 荒漠的猎手
 tagline: "住在荒漠里的种族，使一种祖传的短刃。"
-palette: ["#2d2a33", "#b8a9c9"]
+portrait: bestiary/witchknife.webp
+palette: ["#AC7450", "#A0A992"]
 source: "《怪物图鉴Ⅲ》3.5 版"
 facts:
   type: "中型怪物类人"

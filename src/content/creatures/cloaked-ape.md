@@ -7,7 +7,8 @@ family: 魔兽
 cr: 2.0
 role: 滑翔者
 tagline: "腋下长着皮膜、能在树间滑翔的猿。"
-palette: ["#3a2c1c", "#d2a35a"]
+portrait: bestiary/cloaked-ape.webp
+palette: ["#927054", "#a7a7b3"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:
   type: "中型魔兽"

@@ -7,7 +7,8 @@ family: 虫类
 cr: 6.0
 role: 学舌的
 tagline: "人一样大的蜘蛛，会学猎物的声音。"
-palette: ["#2a2620", "#b0a070"]
+portrait: bestiary/chelicera.webp
+palette: ["#395962", "#9c6f95"]
 source: "《怪物图鉴Ⅲ》3.5 版"
 link: false
 facts:

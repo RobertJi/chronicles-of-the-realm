@@ -7,7 +7,8 @@ family: 集群
 cr: 2.0
 role: 蜇人的
 tagline: "脾气暴躁的一大群黄蜂。"
-palette: ["#27242c", "#a79fb8"]
+portrait: bestiary/wasp-swarm.webp
+palette: ["#395962", "#9c6f95"]
 source: "《邪魔宝典》3 版"
 link: false
 facts:

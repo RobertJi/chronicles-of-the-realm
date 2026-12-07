@@ -7,7 +7,8 @@ family: 怪物类人
 cr: 1.0
 role: 地底蛮族
 tagline: "没有眼睛的地底蛮人，靠嗅和听辨物。"
-palette: ["#2d2a33", "#b8a9c9"]
+portrait: bestiary/grimlock.webp
+palette: ["#8E8D80", "#8DAEAD"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "中型怪物类人"

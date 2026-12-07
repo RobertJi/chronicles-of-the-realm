@@ -7,7 +7,8 @@ family: 动物
 cr: 0.5
 role: 群居者
 tagline: "成群过活的大猴子，犬齿很长。"
-palette: ["#2f2a20", "#c4b08a"]
+portrait: bestiary/baboon.webp
+palette: ["#8F8A73", "#C59A7D"]
 source: "《怪物图鉴》3.5 版"
 link: false
 facts:

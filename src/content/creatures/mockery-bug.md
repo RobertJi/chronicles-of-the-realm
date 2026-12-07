@@ -7,7 +7,8 @@ family: 魔兽
 cr: 9.0
 role: 扮成人
 tagline: "能扮成受害者模样的大虫。"
-palette: ["#3a2c1c", "#d2a35a"]
+portrait: bestiary/mockery-bug.webp
+palette: ["#667582", "#cebc7d"]
 source: "《怪物图鉴Ⅴ》3.5 版"
 facts:
   type: "中型到大型魔兽"

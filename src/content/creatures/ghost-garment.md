@@ -7,6 +7,7 @@ family: 无死生物
 cr: 1
 role: 索命旧衣
 tagline: "一套自己会扑上来的空衣服。"
+portrait: bestiary/ghost-garment.webp
 palette: ["#1f2530", "#a9b6c9"]
 stats:
   - source: "Notion 资料库"

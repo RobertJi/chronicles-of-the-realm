@@ -7,7 +7,8 @@ family: 异怪
 cr: 9.0
 role: 地底绞杀者
 tagline: "没通过罗丝考验的卓尔变成的东西。"
-palette: ["#2b2440", "#9d8fc4"]
+portrait: bestiary/chwidencha.webp
+palette: ["#514346", "#b0a0b4"]
 source: "《邪魔宝典》3 版"
 facts:
   type: "大型异怪"

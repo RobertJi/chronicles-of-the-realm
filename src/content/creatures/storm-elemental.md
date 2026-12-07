@@ -7,7 +7,8 @@ family: 元素
 cr: 2.0
 role: 雷云成形
 tagline: "由雷云聚成的元素生物。"
-palette: ["#24405a", "#a8d8f0"]
+portrait: bestiary/storm-elemental.webp
+palette: ["#98745d", "#8d879b"]
 source: "《怪物图鉴Ⅲ》3.5 版"
 facts:
   type: "小型到超大型元素（气、跨位面）"

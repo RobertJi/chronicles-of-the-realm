@@ -7,7 +7,8 @@ family: 其他恶魔
 cr: 14.0
 role: 吸血的
 tagline: "恶魔里的吸血鬼。"
-palette: ["#3a1418", "#d8684a"]
+portrait: bestiary/blood-fiend.webp
+palette: ["#98745d", "#8d879b"]
 source: "《邪魔宝典》3 版"
 facts:
   type: "大型无死生物（跨位面）"

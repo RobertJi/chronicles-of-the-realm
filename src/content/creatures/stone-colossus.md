@@ -7,7 +7,8 @@ family: 构装
 cr: 24
 role: 七十尺的石像
 tagline: "七十尺高，二十五万磅重，常被雕成造它的那个人的样子。"
-palette: ["#2c2f36", "#c0a878"]
+portrait: bestiary/stone-colossus.webp
+palette: ["#b9aa8e", "#7e96ac"]
 source: "《传奇等级手册》"
 facts:
   type: "超巨型构装生物"

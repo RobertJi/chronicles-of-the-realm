@@ -7,7 +7,8 @@ family: 巨人
 cr: 18.0
 role: 刺客
 tagline: "巨人里少有的精细角色。"
-palette: ["#2e2a26", "#c9b79a"]
+portrait: bestiary/shadow-giant.webp
+palette: ["#525A65", "#8F4F59"]
 source: "《邪魔宝典》3 版"
 facts:
   type: "超大型巨人"

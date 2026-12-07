@@ -7,7 +7,8 @@ family: 模板
 cr: 6.0
 role: 饥饿的风
 tagline: "冻原和寒林里饿着的自然精魂。"
-palette: ["#252833", "#b9bfd6"]
+portrait: bestiary/wendigo.webp
+palette: ["#b9d9ea", "#7c79ac"]
 source: "《邪魔宝典》3 版"
 link: false
 facts:

@@ -7,7 +7,8 @@ family: 动物
 cr: 0.1
 role: 夜行者
 tagline: "夜里出来捕虫的小飞兽。"
-palette: ["#2f2a20", "#c4b08a"]
+portrait: bestiary/bat.webp
+palette: ["#8D735F", "#AEBECE"]
 source: "《怪物图鉴》3.5 版"
 link: false
 facts:

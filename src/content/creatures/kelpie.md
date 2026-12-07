@@ -7,7 +7,8 @@ family: 精类
 cr: 10.0
 role: 溺人的
 tagline: "嗜血的邪恶精类，住在河湖里，把人拖下水淹死。"
-palette: ["#1f3a34", "#a8e0c0"]
+portrait: bestiary/kelpie.webp
+palette: ["#4E6658", "#B8C4BA"]
 source: "《邪魔宝典》3 版"
 facts:
   type: "大型精类（水生）"

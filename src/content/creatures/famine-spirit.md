@@ -7,6 +7,7 @@ family: 无死生物
 cr: 19.0
 role: 吃不饱的
 tagline: "饿死的人化成的亡灵，永远吃不饱。"
+portrait: bestiary/famine-spirit.webp
 palette: ["#1f2530", "#a9b6c9"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:

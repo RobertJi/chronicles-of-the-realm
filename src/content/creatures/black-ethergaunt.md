@@ -7,7 +7,8 @@ family: 异怪
 cr: 17
 role: 最高种姓
 tagline: "以太位面上那个种族的顶端，哲人和学者。"
-palette: ["#2b2440", "#9d8fc4"]
+portrait: bestiary/black-ethergaunt.webp
+palette: ["#444149", "#bfb7bd"]
 stats:
   - source: "Notion 资料库"
     type: "中型异怪"

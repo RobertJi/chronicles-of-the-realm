@@ -7,7 +7,8 @@ family: 魔兽
 cr: 24
 role: 三头黑猞猁
 tagline: "肩高三十尺的三头黑猞猁，尾巴是一条带毒刺的触手。"
-palette: ["#3a2c1c", "#d2a35a"]
+portrait: bestiary/tayellah.webp
+palette: ["#393439", "#c5ac4d"]
 source: "《传奇等级手册》"
 facts:
   type: "巨型魔兽"

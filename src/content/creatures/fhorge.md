@@ -7,7 +7,8 @@ family: 动物
 cr: 9.0
 role: 掠食者
 tagline: "外域的猛兽，恐猪的表亲，更壮，更凶。"
-palette: ["#2f2a20", "#c4b08a"]
+portrait: bestiary/fhorge.webp
+palette: ["#805B48", "#8796A4"]
 source: "《邪魔宝典》3 版"
 link: false
 facts:

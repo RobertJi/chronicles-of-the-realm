@@ -7,7 +7,8 @@ family: 其他异界生物
 cr: 9.0
 role: 魂贩子
 tagline: "灰色荒野来的鬼婆，买卖凡人的灵魂。"
-palette: ["#2a2338", "#c7a4d8"]
+portrait: bestiary/night-hag.webp
+palette: ["#615271", "#9A8755"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "中型异界生物（邪恶、跨位面）"

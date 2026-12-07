@@ -7,7 +7,8 @@ family: 巨人
 cr: 6.0
 role: 守夜人
 tagline: "两个头的巨人，一手一根大棒。"
-palette: ["#2e2a26", "#c9b79a"]
+portrait: bestiary/ettin.webp
+palette: ["#9B8062", "#A79DB8"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "大型巨人"

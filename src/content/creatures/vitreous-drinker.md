@@ -7,6 +7,7 @@ family: 无死生物
 cr: 11.0
 role: 偷眼睛的
 tagline: "靠吸食眼睛过活的亡灵。"
+portrait: bestiary/vitreous-drinker.webp
 palette: ["#1f2530", "#a9b6c9"]
 source: "《怪物图鉴Ⅳ》3.5 版"
 facts:

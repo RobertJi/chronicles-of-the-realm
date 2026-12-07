@@ -7,7 +7,8 @@ family: 其他恶魔
 cr: 4.0
 role: 成群的打手
 tagline: "只知道杀的低等恶魔。"
-palette: ["#3a1418", "#d8684a"]
+portrait: bestiary/carnage-demon.webp
+palette: ["#98745d", "#8d879b"]
 source: "《怪物图鉴Ⅴ》3.5 版"
 facts:
   type: "中型异界生物（混乱、邪恶、跨位面）"

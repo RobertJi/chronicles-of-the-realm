@@ -7,7 +7,8 @@ family: 恐兽
 cr: 4
 role: 巨兽
 tagline: "大个子的狼獾，贪吃，好斗。"
-palette: ["#352a22", "#c8a27c"]
+portrait: bestiary/dire-wolverine.webp
+palette: ["#b9d9ea", "#7c79ac"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "大型动物"

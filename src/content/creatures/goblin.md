@@ -7,7 +7,8 @@ family: 类人生物
 cr: 0.33
 role: 喽啰
 tagline: "矮小、胆小、数量多的类地精。"
-palette: ["#33291f", "#c79a6b"]
+portrait: bestiary/goblin.webp
+palette: ["#A1A15A", "#996D60"]
 source: "《怪物图鉴》3.5 版"
 link: false
 facts:

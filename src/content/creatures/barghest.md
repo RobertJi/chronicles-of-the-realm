@@ -7,7 +7,8 @@ family: 其他异界生物
 cr: 4
 role: 食魂者
 tagline: "焦热地狱来的狼形邪物，能变成地精或狼。"
-palette: ["#2a2338", "#c7a4d8"]
+portrait: bestiary/barghest.webp
+palette: ["#273346", "#B7A25A"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "中型异界生物（邪恶、跨位面、守序、变形者）"

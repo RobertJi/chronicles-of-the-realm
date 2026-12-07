@@ -7,7 +7,8 @@ family: 魔兽
 cr: 0.5
 role: 空中猎手
 tagline: "以猎杀为乐的猛禽，吃饱了也照样成群扑人。"
-palette: ["#3a2c1c", "#d2a35a"]
+portrait: bestiary/blood-hawk.webp
+palette: ["#63798d", "#c8a27c"]
 source: "《邪魔宝典》3 版"
 facts:
   type: "小型魔兽"

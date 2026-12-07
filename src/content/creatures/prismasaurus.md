@@ -7,7 +7,8 @@ family: 魔兽
 cr: 28
 role: 背着彩虹的巨蜥
 tagline: "背上一道水晶鳞的脊，把光折成一片要命的彩虹。"
-palette: ["#3a2c1c", "#d2a35a"]
+portrait: bestiary/prismasaurus.webp
+palette: ["#8b7354", "#a5c5ce"]
 source: "《传奇等级手册》"
 facts:
   type: "超大型魔兽"

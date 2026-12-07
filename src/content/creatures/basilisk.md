@@ -7,6 +7,7 @@ family: 魔兽
 cr: 5
 role: 石化者
 tagline: "八条腿的爬虫，和它对上眼的会变成石头。"
+portrait: bestiary/basilisk.webp
 palette: ["#3a2c1c", "#d2a35a"]
 source: "《怪物图鉴》3.5 版"
 facts:

@@ -7,7 +7,8 @@ family: 恐龙
 cr: 3.0
 role: 水中猎手
 tagline: "长颈的海生爬行动物。"
-palette: ["#2f3a24", "#c9c06a"]
+portrait: bestiary/cryptoclidus.webp
+palette: ["#927054", "#a7a7b3"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:
   type: "大型野兽（水生）"

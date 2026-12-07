@@ -7,6 +7,7 @@ family: 无死生物
 cr: 2
 role: 地缚怨魂
 tagline: "看不见的东西在屋里乱扔碗碟。"
+portrait: bestiary/poltergeist.webp
 palette: ["#1f2530", "#a9b6c9"]
 stats:
   - source: "Notion 资料库"

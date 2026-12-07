@@ -7,6 +7,7 @@ family: 无死生物
 cr: 6.0
 role: 偷脸的
 tagline: "没有脸的亡灵。"
+portrait: bestiary/defacer.webp
 palette: ["#1f2530", "#a9b6c9"]
 source: "《怪物图鉴Ⅳ》3.5 版"
 facts:

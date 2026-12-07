@@ -7,6 +7,7 @@ family: 无死生物
 cr: 26
 role: 白焰的影子
 tagline: "它碰到的活人身上烧起白热的火，烧死的人变成熔岩尸妖。"
+portrait: bestiary/shape-of-fire.webp
 palette: ["#1f2530", "#a9b6c9"]
 source: "《传奇等级手册》"
 facts:

@@ -7,7 +7,8 @@ family: 其他异界生物
 cr: 30
 role: 太古先祖
 tagline: "泰坦的祖辈，几千年才露一次面。"
-palette: ["#2a2338", "#c7a4d8"]
+portrait: bestiary/titan-elder.webp
+palette: ["#737891", "#B5AAA0"]
 stats:
   - source: "Notion 资料库"
     edition: "3 版"

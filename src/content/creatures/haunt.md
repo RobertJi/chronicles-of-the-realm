@@ -7,6 +7,7 @@ family: 无死生物
 cr: 4.0
 role: 守着一个地方
 tagline: "缠着一处地方不走的亡灵。"
+portrait: bestiary/haunt.webp
 palette: ["#1f2530", "#a9b6c9"]
 source: "《怪物图鉴Ⅴ》3.5 版"
 facts:

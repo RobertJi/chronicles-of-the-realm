@@ -7,6 +7,7 @@ family: 无死生物
 cr: 14.0
 role: 尸骨堆成的
 tagline: "由尸骨堆成的庞然大物。"
+portrait: bestiary/necronaut.webp
 palette: ["#1f2530", "#a9b6c9"]
 source: "《怪物图鉴Ⅲ》3.5 版"
 facts:

@@ -7,7 +7,8 @@ family: 构装
 cr: 27
 role: 死灵术的顶点
 tagline: "一大堆烂肉缝成的人形，里面住着一个管事的鬼魂。"
-palette: ["#2c2f36", "#c0a878"]
+portrait: bestiary/flesh-colossus.webp
+palette: ["#8f8b83", "#9aabbe"]
 source: "《传奇等级手册》"
 facts:
   type: "超巨型构装生物"

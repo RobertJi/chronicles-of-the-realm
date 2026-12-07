@@ -7,7 +7,8 @@ family: 集群
 cr: 5.0
 role: 成群的鬼
 tagline: "一群死去的小动物的鬼魂。"
-palette: ["#27242c", "#a79fb8"]
+portrait: bestiary/ephemeral-swarm.webp
+palette: ["#395962", "#9c6f95"]
 source: "《怪物图鉴Ⅲ》3.5 版"
 link: false
 facts:

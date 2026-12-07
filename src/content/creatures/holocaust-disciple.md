@@ -7,7 +7,8 @@ family: 元素
 cr: 15.0
 role: 火之邪元素的化身
 tagline: "一团人形的烈火，是邪恶元素之力的化身。"
-palette: ["#24405a", "#a8d8f0"]
+portrait: bestiary/holocaust-disciple.webp
+palette: ["#b74628", "#e8a14b"]
 source: "《怪物图鉴Ⅳ》3.5 版"
 facts:
   type: "大型元素（跨位面、火）"

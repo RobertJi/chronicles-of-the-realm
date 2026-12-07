@@ -7,7 +7,8 @@ family: 模板
 cr: 7.0
 role: 夜之贵族
 tagline: "靠吸血维持的不死者。"
-palette: ["#252833", "#b9bfd6"]
+portrait: bestiary/vampire.webp
+palette: ["#98745d", "#8d879b"]
 source: "《怪物图鉴》3.5 版"
 link: false
 facts:

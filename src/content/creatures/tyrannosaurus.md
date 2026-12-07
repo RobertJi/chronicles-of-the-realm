@@ -7,7 +7,8 @@ family: 恐龙
 cr: 8
 role: 顶级掠食者
 tagline: "两条后腿站立的巨型食肉兽，一张大嘴。"
-palette: ["#2f3a24", "#c9c06a"]
+portrait: bestiary/tyrannosaurus.webp
+palette: ["#927054", "#a7a7b3"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "超大型动物"

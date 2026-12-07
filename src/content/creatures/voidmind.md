@@ -7,7 +7,8 @@ family: 模板
 cr: 2.0
 role: 夺心魔的傀儡
 tagline: "被夺心魔掏空了脑子、改成傀儡的生物。"
-palette: ["#252833", "#b9bfd6"]
+portrait: bestiary/voidmind.webp
+palette: ["#98745d", "#8d879b"]
 source: "《怪物图鉴Ⅲ》3.5 版"
 link: false
 facts:

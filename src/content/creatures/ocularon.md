@@ -7,7 +7,8 @@ family: 异怪
 cr: 12.0
 role: 偷眼睛的
 tagline: "多疑的怪物，会夺走对手的视力。"
-palette: ["#2b2440", "#9d8fc4"]
+portrait: bestiary/ocularon.webp
+palette: ["#b0b77c", "#7d6581"]
 source: "《邪魔宝典》3 版"
 facts:
   type: "大型异怪"

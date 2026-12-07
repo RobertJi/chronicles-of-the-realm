@@ -7,7 +7,8 @@ family: 怪物类人
 cr: 2.0
 role: 山地部族
 tagline: "半人半羊的种族。"
-palette: ["#2d2a33", "#b8a9c9"]
+portrait: bestiary/goatfolk.webp
+palette: ["#A38C66", "#A96D65"]
 source: "《怪物图鉴Ⅲ》3.5 版"
 link: false
 facts:

@@ -7,6 +7,7 @@ family: 无死生物
 cr: 5
 role: 离体之首
 tagline: "夜里头从身子上脱下来，拖着内脏飞出去吸血。"
+portrait: bestiary/penanggalen.webp
 palette: ["#1f2530", "#a9b6c9"]
 stats:
   - source: "Notion 资料库"

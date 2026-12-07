@@ -7,7 +7,8 @@ family: 构装
 cr: 21
 role: 跑得动的魔像
 tagline: "十八尺高，一万二千磅，动作轻快得不像这么大的东西。"
-palette: ["#2c2f36", "#c0a878"]
+portrait: bestiary/mithral-golem.webp
+palette: ["#c0c5d4", "#6c9294"]
 source: "《传奇等级手册》"
 facts:
   type: "超大型构装生物"

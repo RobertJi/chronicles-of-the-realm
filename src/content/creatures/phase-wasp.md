@@ -7,7 +7,8 @@ family: 魔兽
 cr: 2.0
 role: 看得见隐形的
 tagline: "看得见隐形和以太的小黄蜂。"
-palette: ["#3a2c1c", "#d2a35a"]
+portrait: bestiary/phase-wasp.webp
+palette: ["#514b39", "#cdb459"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:
   type: "超小型魔兽"

@@ -7,7 +7,8 @@ family: 构装
 cr: 8.0
 role: 保镖
 tagline: "认一枚护符为主的构装保镖。"
-palette: ["#2c2f36", "#c0a878"]
+portrait: bestiary/shield-guardian.webp
+palette: ["#8b805e", "#a3a4bb"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "大型构装生物"

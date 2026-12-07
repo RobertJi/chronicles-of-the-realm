@@ -7,7 +7,8 @@ family: 其他恶魔
 cr: 10.0
 role: 虫样的
 tagline: "虫样的恶魔，带着剧毒。"
-palette: ["#3a1418", "#d8684a"]
+portrait: bestiary/adaru.webp
+palette: ["#98745d", "#8d879b"]
 source: "《怪物图鉴Ⅴ》3.5 版"
 facts:
   type: "中型异界生物（混乱、邪恶、跨位面、塔那厘）"

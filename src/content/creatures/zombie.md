@@ -7,7 +7,8 @@ family: 模板
 cr: 0.5
 role: 听命的尸体
 tagline: "被法术驱动的尸体。"
-palette: ["#252833", "#b9bfd6"]
+portrait: bestiary/zombie.webp
+palette: ["#98745d", "#8d879b"]
 source: "《怪物图鉴》3.5 版"
 link: false
 facts:

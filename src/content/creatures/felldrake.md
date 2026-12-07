@@ -7,7 +7,8 @@ family: 龙
 cr: 1.0
 role: 忠心的护卫
 tagline: "为做护卫而育出来的小型龙类。"
-palette: ["#3b1d1a", "#e0b060"]
+portrait: bestiary/felldrake.webp
+palette: ["#6A8C5A", "#C98547"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:
   type: "小型到中型龙"

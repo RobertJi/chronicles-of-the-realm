@@ -7,6 +7,7 @@ family: 无死生物
 cr: 6
 role: 吸血蚊群
 tagline: "一团渴血的死蚊子。"
+portrait: bestiary/bloodmote-cloud.webp
 palette: ["#1f2530", "#a9b6c9"]
 stats:
   - source: "Notion 资料库"

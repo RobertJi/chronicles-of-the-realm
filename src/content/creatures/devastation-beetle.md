@@ -7,7 +7,8 @@ family: 虫类
 cr: 50
 role: 酸雾里的巨虫
 tagline: "四种里最大的。刚出土的时候饿得见什么吃什么。"
-palette: ["#2a2620", "#b0a070"]
+portrait: bestiary/devastation-beetle.webp
+palette: ["#395962", "#9c6f95"]
 source: "《传奇等级手册》"
 facts:
   type: "超巨型虫类"

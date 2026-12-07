@@ -7,7 +7,8 @@ family: 泥怪
 cr: 6.0
 role: 水里的黏液
 tagline: "住在水里的三种泥怪。"
-palette: ["#26331f", "#b7c46a"]
+portrait: bestiary/aquatic-ooze.webp
+palette: ["#247f87", "#c7dde2"]
 source: "《邪魔宝典》3 版"
 facts:
   type: "中型到超大型泥怪（水生）"

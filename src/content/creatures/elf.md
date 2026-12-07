@@ -7,7 +7,8 @@ family: 类人生物
 cr: 0.5
 role: 弓手与法师
 tagline: "长寿的林中种族，爱自由，爱艺术，精于弓和魔法。"
-palette: ["#33291f", "#c79a6b"]
+portrait: bestiary/elf.webp
+palette: ["#9A7858", "#A8B78D"]
 source: "《怪物图鉴》3.5 版"
 link: false
 facts:

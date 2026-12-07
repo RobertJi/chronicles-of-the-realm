@@ -7,7 +7,8 @@ family: 巨人
 cr: 11.0
 role: 云端贵族
 tagline: "住在高山顶和云上城堡里的巨人。"
-palette: ["#2e2a26", "#c9b79a"]
+portrait: bestiary/cloud-giant.webp
+palette: ["#B8C8D6", "#B29EBF"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "超大型巨人（气）"

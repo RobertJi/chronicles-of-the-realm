@@ -7,7 +7,8 @@ family: 怪物类人
 cr: 2.0
 role: 草原牧民
 tagline: "象头人身的草原种族。"
-palette: ["#2d2a33", "#b8a9c9"]
+portrait: bestiary/loxo.webp
+palette: ["#7E99A7", "#B8A16D"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:
   type: "大型怪物类人"

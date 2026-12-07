@@ -7,7 +7,8 @@ family: 泥怪
 cr: 7.0
 role: 邪祭的产物
 tagline: "邪恶仪式里的血化成的燃烧泥怪。"
-palette: ["#26331f", "#b7c46a"]
+portrait: bestiary/bloodfire-ooze.webp
+palette: ["#b74628", "#e8a14b"]
 source: "《怪物图鉴Ⅳ》3.5 版"
 facts:
   type: "超大型泥怪（火）"

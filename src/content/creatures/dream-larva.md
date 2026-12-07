@@ -7,7 +7,8 @@ family: 神孽
 cr: 31
 role: 成真的梦魇
 tagline: "梦之神的孽种。头一眼看见它的人，看见的是自己最怕的东西。"
-palette: ["#2b1730", "#d9b45a"]
+portrait: bestiary/dream-larva.webp
+palette: ["#98745d", "#8d879b"]
 source: "《传奇等级手册》"
 facts:
   type: "大型异界生物（混乱、邪恶、跨位面）"

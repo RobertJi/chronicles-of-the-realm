@@ -7,7 +7,8 @@ family: 构装
 cr: 10.0
 role: 追猎者
 tagline: "黄铜铸的魔像，为一件差事而造。"
-palette: ["#2c2f36", "#c0a878"]
+portrait: bestiary/brass-golem.webp
+palette: ["#b59649", "#a0a6c3"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:
   type: "大型构装生物"

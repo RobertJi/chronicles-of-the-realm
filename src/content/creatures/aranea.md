@@ -7,7 +7,8 @@ family: 魔兽
 cr: 4
 role: 术士
 tagline: "会变成人形、会施法的聪明大蜘蛛。"
-palette: ["#3a2c1c", "#d2a35a"]
+portrait: bestiary/aranea.webp
+palette: ["#927054", "#a7a7b3"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "中型魔兽（变形者）"

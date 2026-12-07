@@ -7,7 +7,8 @@ family: 其他异界生物
 cr: 1.0
 role: 阿刻戎的住民
 tagline: "阿刻戎来的人形种族，浑身长着金属一样的尖刺。"
-palette: ["#2a2338", "#c7a4d8"]
+portrait: bestiary/bladeling.webp
+palette: ["#899297", "#754638"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:
   type: "中型异界生物（守序）"

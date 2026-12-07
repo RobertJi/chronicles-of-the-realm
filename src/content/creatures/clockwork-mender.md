@@ -7,7 +7,8 @@ family: 构装
 cr: 0.5
 role: 机械境的小工
 tagline: "机械境的小飞行机器，专管修理。"
-palette: ["#2c2f36", "#c0a878"]
+portrait: bestiary/clockwork-mender.webp
+palette: ["#b5b6b2", "#7e998b"]
 source: "《怪物图鉴Ⅳ》3.5 版"
 facts:
   type: "超小型构装生物（跨位面、守序）"

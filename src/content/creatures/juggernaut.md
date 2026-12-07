@@ -7,7 +7,8 @@ family: 构装
 cr: 11.0
 role: 滚动的堡垒
 tagline: "自己会动的巨型石头战车。"
-palette: ["#2c2f36", "#c0a878"]
+portrait: bestiary/juggernaut.webp
+palette: ["#ae9470", "#8f9eae"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:
   type: "超大型构装生物"

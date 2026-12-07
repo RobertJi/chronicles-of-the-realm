@@ -7,7 +7,8 @@ family: 怪物类人
 cr: 12.0
 role: 造出来的兵
 tagline: "为打仗培育出来的巨魔。"
-palette: ["#2d2a33", "#b8a9c9"]
+portrait: bestiary/war-troll.webp
+palette: ["#7B8B77", "#646F86"]
 source: "《怪物图鉴Ⅲ》3.5 版"
 facts:
   type: "大型怪物类人"

@@ -7,7 +7,8 @@ family: 精类
 cr: 5.0
 role: 偷走快乐
 tagline: "没有实体的精类，靠吸别人的情感过活。"
-palette: ["#1f3a34", "#a8e0c0"]
+portrait: bestiary/joystealer.webp
+palette: ["#B0A4BA", "#70879C"]
 source: "《怪物图鉴Ⅳ》3.5 版"
 facts:
   type: "中型精类（虚体）"

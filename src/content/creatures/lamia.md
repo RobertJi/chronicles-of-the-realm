@@ -7,7 +7,8 @@ family: 魔兽
 cr: 6.0
 role: 诱骗者
 tagline: "上身是人，下身是四足的兽。"
-palette: ["#3a2c1c", "#d2a35a"]
+portrait: bestiary/lamia.webp
+palette: ["#927054", "#a7a7b3"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "大型魔兽"

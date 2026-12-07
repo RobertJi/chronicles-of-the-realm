@@ -7,7 +7,8 @@ family: 魔兽
 cr: 8.0
 role: 看得见以太的
 tagline: "看得见以太位面的大猎犬。"
-palette: ["#3a2c1c", "#d2a35a"]
+portrait: bestiary/nethersight-mastiff.webp
+palette: ["#34363c", "#a8cae6"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:
   type: "大型魔兽"

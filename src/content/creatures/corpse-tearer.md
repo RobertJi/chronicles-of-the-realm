@@ -7,7 +7,8 @@ family: 龙
 cr: 28.0
 role: 远古凶龙
 tagline: "林诺龙里最强的一种，和死亡的力量连在一起。"
-palette: ["#3b1d1a", "#e0b060"]
+portrait: bestiary/corpse-tearer.webp
+palette: ["#667153", "#8C8070"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:
   type: "巨型龙"

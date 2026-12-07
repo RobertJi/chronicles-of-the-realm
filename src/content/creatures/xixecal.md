@@ -7,7 +7,8 @@ family: 神孽
 cr: 36
 role: 行走的冰川
 tagline: "邪恶、寒冰和混乱之神的孩子，一座一百多尺高的冰川，裹在暴风雪里走。"
-palette: ["#2b1730", "#d9b45a"]
+portrait: bestiary/xixecal.webp
+palette: ["#b9d9ea", "#7c79ac"]
 source: "《传奇等级手册》"
 facts:
   type: "超巨型异界生物（混乱、寒冷、邪恶、跨位面）"

@@ -7,7 +7,8 @@ family: 动物
 cr: 4.0
 role: 冰原猎手
 tagline: "冰原上的白熊，善泳。"
-palette: ["#2f2a20", "#c4b08a"]
+portrait: bestiary/polar-bear.webp
+palette: ["#D5D6C9", "#6B9FA8"]
 source: "《怪物图鉴》3.5 版"
 link: false
 facts:

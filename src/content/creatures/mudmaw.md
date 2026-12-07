@@ -7,7 +7,8 @@ family: 魔兽
 cr: 7.0
 role: 沼泽伏击者
 tagline: "伏在泥水里的大嘴怪兽。"
-palette: ["#3a2c1c", "#d2a35a"]
+portrait: bestiary/mudmaw.webp
+palette: ["#53644a", "#a28a6f"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:
   type: "大型魔兽"

@@ -7,6 +7,7 @@ family: 无死生物
 cr: 8
 role: 地中灾厄
 tagline: "从土里爬出来的骷髅，泥土替它长了筋肉。"
+portrait: bestiary/guecubu-undead.webp
 palette: ["#1f2530", "#a9b6c9"]
 stats:
   - source: "Notion 资料库"

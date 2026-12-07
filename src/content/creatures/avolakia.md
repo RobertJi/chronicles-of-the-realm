@@ -7,7 +7,8 @@ family: 异怪
 cr: 10.0
 role: 幕后的
 tagline: "像蠕虫、章鱼和虫子拼在一起的怪物，聪明，善于伪装。"
-palette: ["#2b2440", "#9d8fc4"]
+portrait: bestiary/avolakia.webp
+palette: ["#b9b8a6", "#7b8d9c"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:
   type: "大型异怪"

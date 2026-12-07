@@ -7,6 +7,7 @@ family: 无死生物
 cr: 3
 role: 断神者
 tagline: "专门掐断神术施法者和神明之间那根线。"
+portrait: bestiary/quell.webp
 palette: ["#1f2530", "#a9b6c9"]
 stats:
   - source: "Notion 资料库"

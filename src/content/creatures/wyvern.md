@@ -7,7 +7,8 @@ family: 龙
 cr: 6.0
 role: 空中猎手
 tagline: "两条腿的龙类远亲，尾尖一根毒刺。"
-palette: ["#3b1d1a", "#e0b060"]
+portrait: bestiary/wyvern.webp
+palette: ["#8E7256", "#A6B19C"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "大型龙"

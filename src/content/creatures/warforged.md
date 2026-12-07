@@ -7,7 +7,8 @@ family: 构装
 cr: 0.5
 role: 造出来的兵
 tagline: "为打仗造出来的活体构装。"
-palette: ["#2c2f36", "#c0a878"]
+portrait: bestiary/warforged.webp
+palette: ["#86704e", "#718b7f"]
 source: "《怪物图鉴Ⅲ》3.5 版"
 facts:
   type: "中型构装生物（活体构装）"

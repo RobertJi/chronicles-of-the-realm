@@ -7,7 +7,8 @@ family: 模板
 cr: null
 role: 一族之最
 tagline: "一个种族里最强的那一个，样样比同类高出一大截。"
-palette: ["#252833", "#b9bfd6"]
+portrait: bestiary/paragon-creature.webp
+palette: ["#98745d", "#8d879b"]
 source: "《传奇等级手册》"
 link: false
 facts:

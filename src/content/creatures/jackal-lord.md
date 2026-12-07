@@ -7,7 +7,8 @@ family: 怪物类人
 cr: 8.0
 role: 幕后操纵者
 tagline: "侍奉阴暗神祇的神秘生物，专门把正经的组织换成自己的傀儡。"
-palette: ["#2d2a33", "#b8a9c9"]
+portrait: bestiary/jackal-lord.webp
+palette: ["#69513E", "#956571"]
 source: "《邪魔宝典》3 版"
 facts:
   type: "中型怪物类人"

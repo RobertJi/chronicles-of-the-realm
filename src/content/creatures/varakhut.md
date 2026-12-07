@@ -7,7 +7,8 @@ family: 构装
 cr: 18.0
 role: 诸神的守护者
 tagline: "护着神的必然者。"
-palette: ["#2c2f36", "#c0a878"]
+portrait: bestiary/varakhut.webp
+palette: ["#a18e57", "#929bb9"]
 source: "《邪魔宝典》3 版"
 facts:
   type: "大型构装（跨位面、守序）"

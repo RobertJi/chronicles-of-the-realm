@@ -7,7 +7,8 @@ family: 异怪
 cr: 27
 role: 界外来客
 tagline: "来自一个尺度和方向都不作数的地方。"
-palette: ["#2b2440", "#9d8fc4"]
+portrait: bestiary/uvuudaum.webp
+palette: ["#93839f", "#a3b7a8"]
 stats:
   - source: "Notion 资料库"
     edition: "3 版"

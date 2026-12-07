@@ -7,6 +7,7 @@ family: 无死生物
 cr: 8
 role: 雪中怨灵
 tagline: "冻死在雪里、没人收葬的女子。"
+portrait: bestiary/yuki-onna.webp
 palette: ["#1f2530", "#a9b6c9"]
 stats:
   - source: "Notion 资料库"

@@ -7,7 +7,8 @@ family: 集群
 cr: 8
 role: 噬命虫群
 tagline: "从深渊放出来的蝗群，吃肉，也吃命。"
-palette: ["#27242c", "#a79fb8"]
+portrait: bestiary/bloodfiend-locust-swarm.webp
+palette: ["#395962", "#9c6f95"]
 stats:
   - source: "Notion 资料库"
     type: "超微型虫类（集群）"

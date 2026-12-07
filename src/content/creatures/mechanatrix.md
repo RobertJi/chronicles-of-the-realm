@@ -7,7 +7,8 @@ family: 其他异界生物
 cr: 0.5
 role: 机械境的后裔
 tagline: "祖上有一位机械境的发条生物。"
-palette: ["#2a2338", "#c7a4d8"]
+portrait: bestiary/mechanatrix.webp
+palette: ["#B47B56", "#667798"]
 source: "《邪魔宝典》3 版"
 facts:
   type: "中型异界生物"

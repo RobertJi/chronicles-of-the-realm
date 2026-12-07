@@ -7,6 +7,7 @@ family: 无死生物
 cr: 4
 role: 唤兽尸
 tagline: "不说话的干尸，一声唿哨把人和野兽都招过来。"
+portrait: bestiary/zuvembie.webp
 palette: ["#1f2530", "#a9b6c9"]
 stats:
   - source: "Notion 资料库"

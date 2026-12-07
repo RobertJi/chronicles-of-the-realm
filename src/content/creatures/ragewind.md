@@ -7,6 +7,7 @@ family: 无死生物
 cr: 19.0
 role: 剑刃旋风
 tagline: "一股裹着兵器的旋风亡灵。"
+portrait: bestiary/ragewind.webp
 palette: ["#1f2530", "#a9b6c9"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:

@@ -7,7 +7,8 @@ family: 魔兽
 cr: 2.0
 role: 发光的甲虫
 tagline: "背壳像宝石的甲虫。"
-palette: ["#3a2c1c", "#d2a35a"]
+portrait: bestiary/gem-scarab.webp
+palette: ["#007c68", "#733c8f"]
 source: "《怪物图鉴Ⅴ》3.5 版"
 facts:
   type: "小型魔兽"

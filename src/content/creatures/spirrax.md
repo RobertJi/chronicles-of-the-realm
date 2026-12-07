@@ -7,7 +7,8 @@ family: 异怪
 cr: 18.0
 role: 吃生机的
 tagline: "巨大的外来怪物。"
-palette: ["#2b2440", "#9d8fc4"]
+portrait: bestiary/spirrax.webp
+palette: ["#c1b4a0", "#54799e"]
 source: "《怪物图鉴Ⅴ》3.5 版"
 facts:
   type: "巨型异怪（跨位面）"

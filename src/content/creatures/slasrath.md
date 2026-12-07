@@ -7,7 +7,8 @@ family: 异怪
 cr: 7.0
 role: 飞行的刀
 tagline: "灰色荒野的飞虫，两片翼从头长到尾，边缘像剃刀。"
-palette: ["#2b2440", "#9d8fc4"]
+portrait: bestiary/slasrath.webp
+palette: ["#45404d", "#b19c95"]
 source: "《邪魔宝典》3 版"
 facts:
   type: "大型异怪（跨位面）"

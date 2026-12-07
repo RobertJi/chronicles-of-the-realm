@@ -7,7 +7,8 @@ family: 精类
 cr: 3.0
 role: 会变大的
 tagline: "侏儒的邪恶远亲，能随意把自己变大。"
-palette: ["#1f3a34", "#a8e0c0"]
+portrait: bestiary/spriggan.webp
+palette: ["#9C835A", "#9E90A7"]
 source: "《邪魔宝典》3 版"
 facts:
   type: "小型精类（变大后是大型）"

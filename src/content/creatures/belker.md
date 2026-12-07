@@ -7,7 +7,8 @@ family: 内层位面生灵
 cr: 6
 role: 独居者
 tagline: "气元素位面上一团成了形的烟。"
-palette: ["#24405a", "#a8d8f0"]
+portrait: bestiary/belker.webp
+palette: ["#98745d", "#8d879b"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "大型元素（气、跨位面）"

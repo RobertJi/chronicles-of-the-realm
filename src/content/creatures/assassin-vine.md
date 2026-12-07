@@ -7,7 +7,8 @@ family: 植物
 cr: 3
 role: 绞杀者
 tagline: "会绞死路过的活物、拿尸体当肥料的藤蔓。"
-palette: ["#22351f", "#9cc27a"]
+portrait: bestiary/assassin-vine.webp
+palette: ["#557b49", "#ba986b"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "大型植物"

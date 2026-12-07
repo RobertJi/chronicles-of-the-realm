@@ -7,7 +7,8 @@ family: 动物
 cr: 6.0
 role: 海中猎手
 tagline: "身上有条纹的海中大兽。"
-palette: ["#2f2a20", "#c4b08a"]
+portrait: bestiary/sea-tiger.webp
+palette: ["#708B9E", "#B2C8C0"]
 source: "《怪物图鉴Ⅲ》3.5 版"
 link: false
 facts:

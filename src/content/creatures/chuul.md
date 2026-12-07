@@ -7,7 +7,8 @@ family: 异怪
 cr: 7
 role: 伏击者
 tagline: "半像虾半像虫的甲壳怪，守在水边。"
-palette: ["#2b2440", "#9d8fc4"]
+portrait: bestiary/chuul.webp
+palette: ["#a75d3c", "#81b3ad"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "大型异怪（水生）"

@@ -7,7 +7,8 @@ family: 怪物类人
 cr: 7.0
 role: 带火的蛇人
 tagline: "带着火的力量的蛇人。"
-palette: ["#2d2a33", "#b8a9c9"]
+portrait: bestiary/yuan-ti-ignan.webp
+palette: ["#AC5D48", "#737F8A"]
 source: "《怪物图鉴Ⅳ》3.5 版"
 facts:
   type: "大型怪物类人（火）"

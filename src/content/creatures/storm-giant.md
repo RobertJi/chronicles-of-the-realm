@@ -7,7 +7,8 @@ family: 巨人
 cr: 13.0
 role: 风暴之主
 tagline: "巨人里最高大的一支，住在山巅和海底。"
-palette: ["#2e2a26", "#c9b79a"]
+portrait: bestiary/storm-giant.webp
+palette: ["#247f87", "#c7dde2"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "超大型巨人"

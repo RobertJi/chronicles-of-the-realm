@@ -7,7 +7,8 @@ family: 构装
 cr: 5.0
 role: 收魂的
 tagline: "造来杀人取魂的构装。"
-palette: ["#2c2f36", "#c0a878"]
+portrait: bestiary/shardsoul-slayer.webp
+palette: ["#6b8baf", "#b49a99"]
 source: "《怪物图鉴Ⅴ》3.5 版"
 facts:
   type: "中型构装生物"

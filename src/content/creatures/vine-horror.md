@@ -7,7 +7,8 @@ family: 植物
 cr: 4.0
 role: 沼泽伏击者
 tagline: "有心智的一团藻，能聚成大致人形。"
-palette: ["#22351f", "#9cc27a"]
+portrait: bestiary/vine-horror.webp
+palette: ["#526352", "#a99b85"]
 source: "《邪魔宝典》3 版"
 facts:
   type: "中型植物（水生）"

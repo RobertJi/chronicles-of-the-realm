@@ -7,7 +7,8 @@ family: 魔兽
 cr: 17.0
 role: 伏击者
 tagline: "身子庞大，却很会藏。"
-palette: ["#3a2c1c", "#d2a35a"]
+portrait: bestiary/lucent-worm.webp
+palette: ["#cbbfc8", "#685a55"]
 source: "《邪魔宝典》3 版"
 facts:
   type: "巨型魔兽"

@@ -7,7 +7,8 @@ family: 其他恶魔
 cr: 9.0
 role: 逼人发疯的
 tagline: "没有实体的恶魔，在人耳边低语。"
-palette: ["#3a1418", "#d8684a"]
+portrait: bestiary/whisper-demon.webp
+palette: ["#98745d", "#8d879b"]
 source: "《怪物图鉴Ⅳ》3.5 版"
 facts:
   type: "中型异界生物（混乱、邪恶、跨位面、虚体）"

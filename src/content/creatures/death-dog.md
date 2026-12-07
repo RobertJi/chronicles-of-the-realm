@@ -7,7 +7,8 @@ family: 魔兽
 cr: 2.0
 role: 群猎者
 tagline: "两个头的猎犬，咬一口会染病。"
-palette: ["#3a2c1c", "#d2a35a"]
+portrait: bestiary/death-dog.webp
+palette: ["#927054", "#a7a7b3"]
 source: "《邪魔宝典》3 版"
 facts:
   type: "中型魔兽"

@@ -7,7 +7,8 @@ family: 魔兽
 cr: 2.0
 role: 吸血织网
 tagline: "拿猎物的血织网的小蜘蛛。"
-palette: ["#3a2c1c", "#d2a35a"]
+portrait: bestiary/bloodsilk-spider.webp
+palette: ["#395962", "#9c6f95"]
 source: "《怪物图鉴Ⅳ》3.5 版"
 facts:
   type: "小型魔兽"

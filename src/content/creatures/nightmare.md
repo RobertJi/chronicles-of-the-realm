@@ -7,7 +7,8 @@ family: 其他异界生物
 cr: 5.0
 role: 坐骑
 tagline: "蹄下生火、鬃毛是火焰的黑马。"
-palette: ["#2a2338", "#c7a4d8"]
+portrait: bestiary/nightmare.webp
+palette: ["#30343A", "#DF7455"]
 source: "《怪物图鉴》3.5 版"
 link: false
 facts:

@@ -7,6 +7,7 @@ family: 无死生物
 cr: 6.0
 role: 吸骨髓的
 tagline: "肩上多长两条触手的干瘦亡灵。"
+portrait: bestiary/bonedrinker.webp
 palette: ["#1f2530", "#a9b6c9"]
 source: "《怪物图鉴Ⅲ》3.5 版"
 facts:

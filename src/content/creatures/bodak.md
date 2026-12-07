@@ -7,6 +7,7 @@ family: 无死生物
 cr: 8
 role: 死亡凝视
 tagline: "被纯粹的邪恶碰过而死的人留下的躯壳。"
+portrait: bestiary/bodak.webp
 palette: ["#1f2530", "#a9b6c9"]
 source: "《怪物图鉴》3.5 版"
 facts:

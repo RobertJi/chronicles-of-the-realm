@@ -7,7 +7,8 @@ family: 龙
 cr: 3.0
 role: 沼泽暴君
 tagline: "住在沼泽里的色彩龙，吐酸。"
-palette: ["#3b1d1a", "#e0b060"]
+portrait: bestiary/black-dragon.webp
+palette: ["#37413C", "#9BA982"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "龙（水），体型随年龄增长"

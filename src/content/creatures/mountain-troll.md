@@ -7,7 +7,8 @@ family: 巨人
 cr: 10.0
 role: 最大的巨魔
 tagline: "个头最大的巨魔。"
-palette: ["#2e2a26", "#c9b79a"]
+portrait: bestiary/mountain-troll.webp
+palette: ["#807B67", "#A1B6C5"]
 source: "《怪物图鉴Ⅲ》3.5 版"
 facts:
   type: "超大型巨人"

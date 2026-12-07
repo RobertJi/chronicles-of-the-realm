@@ -7,7 +7,8 @@ family: 魔兽
 cr: 5.0
 role: 爱闹的
 tagline: "热带林子里的大猿样魔兽，动作快得出奇。"
-palette: ["#3a2c1c", "#d2a35a"]
+portrait: bestiary/gambol.webp
+palette: ["#927054", "#a7a7b3"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:
   type: "大型魔兽"

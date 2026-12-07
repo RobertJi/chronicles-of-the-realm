@@ -7,7 +7,8 @@ family: 其他异界生物
 cr: 5
 role: 位面行商
 tagline: "十二尺高，蓝皮肤，一身大袍子，从一个位面卖到另一个位面。"
-palette: ["#2a2338", "#c7a4d8"]
+portrait: bestiary/mercane.webp
+palette: ["#5477B1", "#8D637C"]
 source: "《传奇等级手册》"
 facts:
   type: "大型异界生物"

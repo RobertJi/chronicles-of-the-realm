@@ -7,7 +7,8 @@ family: 异怪
 cr: 24
 role: 虫群化身
 tagline: "甲虫、蝎子这些毒虫的神明化身。"
-palette: ["#2b2440", "#9d8fc4"]
+portrait: bestiary/vermiurge.webp
+palette: ["#5a4c65", "#b8a17b"]
 stats:
   - source: "Notion 资料库"
     edition: "3 版"

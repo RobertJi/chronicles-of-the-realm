@@ -7,7 +7,8 @@ family: 动物
 cr: 0.17
 role: 小爬虫
 tagline: "寻常的小蜥蜴。"
-palette: ["#2f2a20", "#c4b08a"]
+portrait: bestiary/lizard.webp
+palette: ["#8CA365", "#C9A693"]
 source: "《怪物图鉴》3.5 版"
 link: false
 facts:

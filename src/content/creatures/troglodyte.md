@@ -7,7 +7,8 @@ family: 类人生物
 cr: 1.0
 role: 地底蛮族
 tagline: "地底的爬虫类人，一身恶臭。"
-palette: ["#33291f", "#c79a6b"]
+portrait: bestiary/troglodyte.webp
+palette: ["#7F8F71", "#A5BAC4"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "中型类人生物（爬虫类）"

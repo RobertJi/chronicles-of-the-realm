@@ -7,7 +7,8 @@ family: 龙
 cr: 48
 role: 好客的传奇龙
 tagline: "比力场龙还强，脾气却正相反：张扬，随和，喜欢客人上门。"
-palette: ["#3b1d1a", "#e0b060"]
+portrait: bestiary/prismatic-dragon.webp
+palette: ["#B591C0", "#8BBCC0"]
 source: "《传奇等级手册》"
 facts:
   type: "龙，雏龙已是超大型"

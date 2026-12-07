@@ -7,7 +7,8 @@ family: 魔兽
 cr: 2.0
 role: 坐骑
 tagline: "鹰的前半身，马的后半身。"
-palette: ["#3a2c1c", "#d2a35a"]
+portrait: bestiary/hippogriff.webp
+palette: ["#927054", "#a7a7b3"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "大型魔兽"

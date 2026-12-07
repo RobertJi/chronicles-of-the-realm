@@ -7,7 +7,8 @@ family: 魔兽
 cr: 9
 role: 踏空的雪马
 tagline: "白霜猎手的坐骑，喷出来的气是一团团霜雾，蓝眼睛发着冷光。"
-palette: ["#3a2c1c", "#d2a35a"]
+portrait: bestiary/hoary-steed.webp
+palette: ["#b9d9ea", "#7c79ac"]
 source: "《传奇等级手册》"
 facts:
   type: "大型魔兽（寒冷）"

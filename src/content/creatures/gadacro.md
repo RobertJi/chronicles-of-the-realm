@@ -7,7 +7,8 @@ family: 塔那厘
 cr: 3.0
 role: 啄眼的
 tagline: "有翼的小恶魔。"
-palette: ["#3a1418", "#d8684a"]
+portrait: bestiary/gadacro.webp
+palette: ["#98745d", "#8d879b"]
 source: "《怪物图鉴Ⅴ》3.5 版"
 facts:
   type: "小型异界生物（混乱、邪恶、跨位面、塔那厘）"

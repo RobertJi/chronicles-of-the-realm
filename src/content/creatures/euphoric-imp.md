@@ -7,7 +7,8 @@ family: 巴特兹
 cr: 3.0
 role: 卖幻觉的
 tagline: "身上渗出致幻黏液的小魔鬼。"
-palette: ["#3a1a14", "#e08a4a"]
+portrait: bestiary/euphoric-imp.webp
+palette: ["#98745d", "#8d879b"]
 source: "《邪魔宝典》3 版"
 facts:
   type: "超小型异界生物（邪恶、跨位面、守序）"

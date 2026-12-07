@@ -7,6 +7,7 @@ family: 无死生物
 cr: 29
 role: 巫妖残骸
 tagline: "巫妖朽到最后剩下的那颗头骨。"
+portrait: bestiary/demilich.webp
 palette: ["#1f2530", "#a9b6c9"]
 stats:
   - source: "《传奇等级手册》"

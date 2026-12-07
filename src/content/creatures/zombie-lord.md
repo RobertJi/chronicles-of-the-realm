@@ -7,6 +7,7 @@ family: 无死生物
 cr: 3
 role: 活尸头领
 tagline: "还留着脑子的丧尸，恨一切没烂的活人。"
+portrait: bestiary/zombie-lord.webp
 palette: ["#1f2530", "#a9b6c9"]
 stats:
   - source: "Notion 资料库"

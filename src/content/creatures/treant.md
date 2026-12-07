@@ -7,7 +7,8 @@ family: 植物
 cr: 8.0
 role: 森林守护者
 tagline: "会走路、会说话的古树。"
-palette: ["#22351f", "#9cc27a"]
+portrait: bestiary/treant.webp
+palette: ["#557b49", "#ba986b"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "超大型植物"

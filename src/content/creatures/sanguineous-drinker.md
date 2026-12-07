@@ -7,6 +7,7 @@ family: 无死生物
 cr: 5.0
 role: 战场上的
 tagline: "靠血过活的亡灵。"
+portrait: bestiary/sanguineous-drinker.webp
 palette: ["#1f2530", "#a9b6c9"]
 source: "《怪物图鉴Ⅴ》3.5 版"
 facts:

@@ -7,7 +7,8 @@ family: 模板
 cr: 11.0
 role: 蛛后的恩赐
 tagline: "受了蛛后加持的生物。"
-palette: ["#252833", "#b9bfd6"]
+portrait: bestiary/lolth-touched.webp
+palette: ["#98745d", "#8d879b"]
 source: "《怪物图鉴Ⅳ》3.5 版"
 link: false
 facts:

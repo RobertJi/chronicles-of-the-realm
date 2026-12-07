@@ -7,7 +7,8 @@ family: 泥怪
 cr: 16.0
 role: 混沌的一摊
 tagline: "一大团不稳定的原质。"
-palette: ["#26331f", "#b7c46a"]
+portrait: bestiary/teratomorph.webp
+palette: ["#927054", "#a7a7b3"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:
   type: "巨型泥怪"

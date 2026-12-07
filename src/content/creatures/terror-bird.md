@@ -7,7 +7,8 @@ family: 动物
 cr: 4.0
 role: 掠食者
 tagline: "不会飞的大型猛禽，又猎又捡，精得很。"
-palette: ["#2f2a20", "#c4b08a"]
+portrait: bestiary/terror-bird.webp
+palette: ["#9F8156", "#A4B191"]
 source: "《邪魔宝典》3 版"
 link: false
 facts:

@@ -7,7 +7,8 @@ family: 其他恶魔
 cr: 9.0
 role: 吸魂者
 tagline: "有翼的恶魔，目光能抽走人的生命力。"
-palette: ["#3a1418", "#d8684a"]
+portrait: bestiary/zovvut.webp
+palette: ["#98745d", "#8d879b"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:
   type: "中型异界生物（混乱、邪恶）"

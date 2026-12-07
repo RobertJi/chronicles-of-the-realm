@@ -7,7 +7,8 @@ family: 类人生物
 cr: 1.0
 role: 修士
 tagline: "住在混沌海的克己种族。"
-palette: ["#33291f", "#c79a6b"]
+portrait: bestiary/githzerai.webp
+palette: ["#A8A06D", "#B38366"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "中型类人生物（跨位面）"

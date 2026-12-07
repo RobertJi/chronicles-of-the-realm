@@ -7,7 +7,8 @@ family: 构装
 cr: 11.0
 role: 无声的守卫
 tagline: "用阴影位面的金属造的魔像。"
-palette: ["#2c2f36", "#c0a878"]
+portrait: bestiary/shadesteel-golem.webp
+palette: ["#353c48", "#a6adb8"]
 source: "《怪物图鉴Ⅲ》3.5 版"
 facts:
   type: "中型构装生物（跨位面）"

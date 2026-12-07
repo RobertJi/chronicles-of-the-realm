@@ -7,7 +7,8 @@ family: 恐龙
 cr: 8.0
 role: 空中巨物
 tagline: "翼展极宽的飞行爬行动物。"
-palette: ["#2f3a24", "#c9c06a"]
+portrait: bestiary/quetzalcoatlus.webp
+palette: ["#927054", "#a7a7b3"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:
   type: "超大型野兽"

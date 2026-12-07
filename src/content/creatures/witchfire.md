@@ -7,6 +7,7 @@ family: 无死生物
 cr: 9
 role: 火中女巫
 tagline: "裹在绿火里飘着的女巫亡魂。"
+portrait: bestiary/witchfire.webp
 palette: ["#1f2530", "#a9b6c9"]
 stats:
   - source: "Notion 资料库"

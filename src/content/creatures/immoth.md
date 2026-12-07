@@ -7,7 +7,8 @@ family: 元素
 cr: 9.0
 role: 求知的冰灵
 tagline: "冰雪做的元素生物，痴迷于收集文字和知识。"
-palette: ["#24405a", "#a8d8f0"]
+portrait: bestiary/immoth.webp
+palette: ["#b9d9ea", "#7c79ac"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:
   type: "大型元素（气、寒冷、水）"

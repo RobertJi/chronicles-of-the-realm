@@ -7,7 +7,8 @@ family: 精类
 cr: 18.0
 role: 海的守护者
 tagline: "在海面上行走的巨大精类。"
-palette: ["#1f3a34", "#a8e0c0"]
+portrait: bestiary/ocean-strider.webp
+palette: ["#3E535A", "#9EBEC3"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:
   type: "超大型精类（水生）"

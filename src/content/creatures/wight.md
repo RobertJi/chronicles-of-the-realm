@@ -7,6 +7,7 @@ family: 无死生物
 cr: 3.0
 role: 古墓住客
 tagline: "古墓里爬出来的尸骸，恨活人。"
+portrait: bestiary/wight.webp
 palette: ["#1f2530", "#a9b6c9"]
 source: "《怪物图鉴》3.5 版"
 facts:

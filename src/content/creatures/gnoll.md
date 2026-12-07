@@ -7,7 +7,8 @@ family: 类人生物
 cr: 1.0
 role: 劫掠者
 tagline: "鬣狗头的高个子类人生物。"
-palette: ["#33291f", "#c79a6b"]
+portrait: bestiary/gnoll.webp
+palette: ["#9C8B63", "#AEB08A"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "中型类人生物（豺狼人）"

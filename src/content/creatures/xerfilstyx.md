@@ -7,7 +7,8 @@ family: 巴特兹
 cr: 15.0
 role: 偷记忆的
 tagline: "上半身是魔鬼，下半身是一条蛞蝓，住在冥河深处。"
-palette: ["#3a1a14", "#e08a4a"]
+portrait: bestiary/xerfilstyx.webp
+palette: ["#98745d", "#8d879b"]
 source: "《魔族法典Ⅱ》3.5 版"
 facts:
   type: "大型异界生物（巴特兹、邪恶、跨位面、守序）"

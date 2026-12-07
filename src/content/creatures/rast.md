@@ -7,7 +7,8 @@ family: 内层位面生灵
 cr: 5.0
 role: 群猎者
 tagline: "火元素位面来的飞兽，长着一大把带爪的腿。"
-palette: ["#24405a", "#a8d8f0"]
+portrait: bestiary/rast.webp
+palette: ["#b74628", "#e8a14b"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "中型异界生物（跨位面、火）"

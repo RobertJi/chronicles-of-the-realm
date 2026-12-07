@@ -7,7 +7,8 @@ family: 尤格罗斯魔
 cr: 9.0
 role: 军士
 tagline: "尤格罗斯魔军队里的军士和监工，对底下的兵说一不二。"
-palette: ["#2d2233", "#b58ad0"]
+portrait: bestiary/piscoloth.webp
+palette: ["#98745d", "#8d879b"]
 source: "《邪魔宝典》3 版"
 facts:
   type: "中型异界生物（邪恶、跨位面）"

@@ -7,7 +7,8 @@ family: 集群
 cr: 8.0
 role: 会飞的铁屑
 tagline: "一团打着旋的碎金属。"
-palette: ["#27242c", "#a79fb8"]
+portrait: bestiary/shredstorm.webp
+palette: ["#395962", "#9c6f95"]
 source: "《怪物图鉴Ⅲ》3.5 版"
 link: false
 facts:

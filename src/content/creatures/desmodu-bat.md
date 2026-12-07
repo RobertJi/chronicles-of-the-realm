@@ -7,7 +7,8 @@ family: 动物
 cr: 3.0
 role: 蝠人的帮手
 tagline: "蝠人养的三种大蝙蝠。"
-palette: ["#2f2a20", "#c4b08a"]
+portrait: bestiary/desmodu-bat.webp
+palette: ["#52565E", "#8D778B"]
 source: "《怪物图鉴Ⅱ》3 版"
 link: false
 facts:

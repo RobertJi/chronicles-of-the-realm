@@ -7,7 +7,8 @@ family: 集群
 cr: 23
 role: 吃空天地的黑云
 tagline: "几万只虫合成的一团，直径一百多尺，一里外听得见它的轰鸣。"
-palette: ["#27242c", "#a79fb8"]
+portrait: bestiary/ruin-swarm.webp
+palette: ["#395962", "#9c6f95"]
 source: "《传奇等级手册》"
 link: false
 facts:

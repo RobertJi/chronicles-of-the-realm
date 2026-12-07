@@ -7,6 +7,7 @@ family: 无死生物
 cr: 10
 role: 王陵之主
 tagline: "裹着亚麻的祭司王，带着邪神的神术。"
+portrait: bestiary/mummy-lord.webp
 palette: ["#1f2530", "#a9b6c9"]
 stats:
   - source: "Notion 资料库"

@@ -7,7 +7,8 @@ family: 异怪
 cr: 6.0
 role: 水中伏击者
 tagline: "热带淡水里的怪物，尾巴尖上长着一只手。"
-palette: ["#2b2440", "#9d8fc4"]
+portrait: bestiary/ahuizotl.webp
+palette: ["#3c3e38", "#a5bba7"]
 source: "《邪魔宝典》3 版"
 facts:
   type: "大型异怪（水生）"

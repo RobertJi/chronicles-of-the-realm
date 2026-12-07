@@ -7,7 +7,8 @@ family: 其他恶魔
 cr: 6.0
 role: 鬼婆的宠物
 tagline: "一群叽叽喳喳的圆滚滚的小恶魔，咧着嘴，拍着一对没用的小翅膀。"
-palette: ["#3a1418", "#d8684a"]
+portrait: bestiary/broodswarm.webp
+palette: ["#98745d", "#8d879b"]
 source: "《魔族法典Ⅰ》3.5 版"
 link: false
 facts:

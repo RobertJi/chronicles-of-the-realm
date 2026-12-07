@@ -7,7 +7,8 @@ family: 其他异界生物
 cr: 9
 role: 步卒
 tagline: "黎曼衡者里数不清的兵。"
-palette: ["#2a2338", "#c7a4d8"]
+portrait: bestiary/ferrumach.webp
+palette: ["#626C70", "#985E58"]
 stats:
   - source: "Notion 资料库"
     type: "中型异界生物"

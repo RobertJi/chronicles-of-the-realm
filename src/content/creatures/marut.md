@@ -7,7 +7,8 @@ family: 构装
 cr: 15.0
 role: 追究逃死者
 tagline: "机械境造出来的执法者，专追骗过死亡的人。"
-palette: ["#2c2f36", "#c0a878"]
+portrait: bestiary/marut.webp
+palette: ["#514a40", "#b19a52"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "大型构装生物（跨位面、守序）"

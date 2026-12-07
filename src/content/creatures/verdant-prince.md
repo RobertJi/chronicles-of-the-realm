@@ -7,7 +7,8 @@ family: 精类
 cr: 11.0
 role: 爱立约的
 tagline: "高傲的精类贵族。"
-palette: ["#1f3a34", "#a8e0c0"]
+portrait: bestiary/verdant-prince.webp
+palette: ["#76915F", "#B49667"]
 source: "《怪物图鉴Ⅳ》3.5 版"
 facts:
   type: "中型精类"

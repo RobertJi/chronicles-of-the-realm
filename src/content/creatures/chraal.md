@@ -7,7 +7,8 @@ family: 元素
 cr: 6.0
 role: 冰做的打手
 tagline: "冰做的高大元素生物。"
-palette: ["#24405a", "#a8d8f0"]
+portrait: bestiary/chraal.webp
+palette: ["#b9d9ea", "#7c79ac"]
 source: "《怪物图鉴Ⅲ》3.5 版"
 facts:
   type: "大型元素（跨位面、寒冷）"

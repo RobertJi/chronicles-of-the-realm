@@ -7,7 +7,8 @@ family: 魔兽
 cr: 12.0
 role: 吞噬者
 tagline: "地底的巨型蠕虫，能把人整个吞下去。"
-palette: ["#3a2c1c", "#d2a35a"]
+portrait: bestiary/purple-worm.webp
+palette: ["#724c87", "#a48b76"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "巨型魔兽"

@@ -7,7 +7,8 @@ family: 动物
 cr: 1.0
 role: 坐骑
 tagline: "最常见的坐骑和役畜。"
-palette: ["#2f2a20", "#c4b08a"]
+portrait: bestiary/horse.webp
+palette: ["#A4734D", "#95AD92"]
 source: "《怪物图鉴》3.5 版"
 link: false
 facts:

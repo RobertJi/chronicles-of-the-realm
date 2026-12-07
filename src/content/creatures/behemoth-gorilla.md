@@ -7,7 +7,8 @@ family: 其他异界生物
 cr: 19
 role: 天外巨猿
 tagline: "主物质界之外来的大猩猩，两爪抓住就往两边撕。"
-palette: ["#2a2338", "#c7a4d8"]
+portrait: bestiary/behemoth-gorilla.webp
+palette: ["#373A39", "#62734E"]
 source: "《传奇等级手册》"
 facts:
   type: "超大型异界生物（跨位面）"

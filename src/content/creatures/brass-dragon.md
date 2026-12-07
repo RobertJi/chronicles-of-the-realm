@@ -7,7 +7,8 @@ family: 龙
 cr: 3.0
 role: 健谈者
 tagline: "住在沙漠里的金属龙，吐火，也能吐一口催眠的气。"
-palette: ["#3b1d1a", "#e0b060"]
+portrait: bestiary/brass-dragon.webp
+palette: ["#B18A4B", "#C28D89"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "龙（火），体型随年龄增长"

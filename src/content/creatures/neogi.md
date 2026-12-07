@@ -7,7 +7,8 @@ family: 异怪
 cr: 0.25
 role: 奴隶贩子
 tagline: "蜘蛛身子、长脖子的奴隶贩子。"
-palette: ["#2b2440", "#9d8fc4"]
+portrait: bestiary/neogi.webp
+palette: ["#705344", "#a2b6c2"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:
   type: "超小型到超大型异怪"

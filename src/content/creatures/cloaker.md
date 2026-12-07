@@ -7,7 +7,8 @@ family: 异怪
 cr: 5
 role: 伏击者
 tagline: "挂在墙上像一件黑斗篷的地底生物。"
-palette: ["#2b2440", "#9d8fc4"]
+portrait: bestiary/cloaker.webp
+palette: ["#39383c", "#a3a1a4"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "大型异怪"

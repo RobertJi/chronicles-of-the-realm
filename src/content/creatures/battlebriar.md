@@ -7,7 +7,8 @@ family: 植物
 cr: 15.0
 role: 活的攻城器
 tagline: "由藤蔓和棘刺长成的巨兽。"
-palette: ["#22351f", "#9cc27a"]
+portrait: bestiary/battlebriar.webp
+palette: ["#557b49", "#ba986b"]
 source: "《怪物图鉴Ⅲ》3.5 版"
 facts:
   type: "超大型植物"

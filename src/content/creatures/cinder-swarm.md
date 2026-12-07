@@ -7,7 +7,8 @@ family: 集群
 cr: 13.0
 role: 会走的火
 tagline: "一大片会自己移动的火星。"
-palette: ["#27242c", "#a79fb8"]
+portrait: bestiary/cinder-swarm.webp
+palette: ["#b74628", "#e8a14b"]
 source: "《怪物图鉴Ⅲ》3.5 版"
 link: false
 facts:

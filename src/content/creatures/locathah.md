@@ -7,7 +7,8 @@ family: 类人生物
 cr: 0.5
 role: 水中游牧民
 tagline: "暖水里的鱼形类人，成群迁徙。"
-palette: ["#33291f", "#c79a6b"]
+portrait: bestiary/locathah.webp
+palette: ["#B6A16B", "#A0C7BC"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "中型类人生物（水生）"

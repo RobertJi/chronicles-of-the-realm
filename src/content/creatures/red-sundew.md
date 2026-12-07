@@ -7,7 +7,8 @@ family: 植物
 cr: 13.0
 role: 黏人的
 tagline: "会走动的巨型食肉植物，一身黏酸。"
-palette: ["#22351f", "#9cc27a"]
+portrait: bestiary/red-sundew.webp
+palette: ["#557b49", "#ba986b"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:
   type: "超大型植物"

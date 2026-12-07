@@ -7,6 +7,7 @@ family: 无死生物
 cr: 20
 role: 猎头者
 tagline: "一颗砍下来的巨人头，自己长大了，还到处收集别人的头。"
+portrait: bestiary/crawling-head.webp
 palette: ["#1f2530", "#a9b6c9"]
 stats:
   - source: "Notion 资料库"

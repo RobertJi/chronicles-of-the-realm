@@ -7,7 +7,8 @@ family: 构装
 cr: 12.0
 role: 矮人的战争机器
 tagline: "六条腿、带着刀刃的石头机器。"
-palette: ["#2c2f36", "#c0a878"]
+portrait: bestiary/slaughterstone-eviscerator.webp
+palette: ["#626f7e", "#b9a07c"]
 source: "《怪物图鉴Ⅲ》3.5 版"
 facts:
   type: "大型构装生物（土）"

@@ -7,7 +7,8 @@ family: 魔兽
 cr: 7.0
 role: 冰洞猎手
 tagline: "六条腿的蜥蜴，身周冷得冻人。"
-palette: ["#3a2c1c", "#d2a35a"]
+portrait: bestiary/frost-salamander.webp
+palette: ["#b9d9ea", "#7c79ac"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:
   type: "中型魔兽（寒冷）"

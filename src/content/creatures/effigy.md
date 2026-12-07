@@ -7,6 +7,7 @@ family: 无死生物
 cr: 17.0
 role: 夺舍者
 tagline: "一团火焰样的亡灵，贪恋活人的生命。"
+portrait: bestiary/effigy.webp
 palette: ["#1f2530", "#a9b6c9"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:

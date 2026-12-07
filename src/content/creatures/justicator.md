@@ -7,7 +7,8 @@ family: 其他异界生物
 cr: 13.0
 role: 法的执行人
 tagline: "披着全身甲的执法者，只认法条。"
-palette: ["#2a2338", "#c7a4d8"]
+portrait: bestiary/justicator.webp
+palette: ["#ADB6BD", "#765247"]
 source: "《怪物图鉴Ⅲ》3.5 版"
 facts:
   type: "大型异界生物（守序）"

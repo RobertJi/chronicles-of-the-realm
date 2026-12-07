@@ -7,6 +7,7 @@ family: 无死生物
 cr: 1
 role: 瓶中收藏
 tagline: "死灵师泡在防腐液里的畸形胎儿。"
+portrait: bestiary/pickled-punk.webp
 palette: ["#1f2530", "#a9b6c9"]
 stats:
   - source: "Notion 资料库"

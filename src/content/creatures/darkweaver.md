@@ -7,7 +7,8 @@ family: 异怪
 cr: 10.0
 role: 暗影伏击者
 tagline: "阴影位面来的猎手，用触须把人拖进暗处。"
-palette: ["#2b2440", "#9d8fc4"]
+portrait: bestiary/darkweaver.webp
+palette: ["#67616f", "#c0bacb"]
 source: "《邪魔宝典》3 版"
 facts:
   type: "中型异怪（跨位面）"

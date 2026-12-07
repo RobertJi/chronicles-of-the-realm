@@ -7,7 +7,8 @@ family: 构装
 cr: 33
 role: 会走的保险库
 tagline: "传奇法师造来存东西的一间活屋子，没有门，只认主人。"
-palette: ["#2c2f36", "#c0a878"]
+portrait: bestiary/living-vault.webp
+palette: ["#a6afb9", "#786b84"]
 source: "《传奇等级手册》"
 facts:
   type: "超巨型构装生物"

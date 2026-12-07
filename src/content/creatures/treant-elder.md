@@ -7,7 +7,8 @@ family: 植物
 cr: 25
 role: 森林之主
 tagline: "许多棵活过来的树长成的一个巨人。"
-palette: ["#22351f", "#9cc27a"]
+portrait: bestiary/treant-elder.webp
+palette: ["#557b49", "#ba986b"]
 stats:
   - source: "Notion 资料库"
     edition: "3 版"

@@ -7,7 +7,8 @@ family: 虫类
 cr: 3.0
 role: 猎手
 tagline: "马一样大的黄蜂。"
-palette: ["#2a2620", "#b0a070"]
+portrait: bestiary/giant-wasp.webp
+palette: ["#395962", "#9c6f95"]
 source: "《怪物图鉴》3.5 版"
 link: false
 facts:

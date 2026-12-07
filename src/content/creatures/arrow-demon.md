@@ -7,7 +7,8 @@ family: 塔那厘
 cr: 7.0
 role: 弓手
 tagline: "四条手臂、同时开两张弓的恶魔。"
-palette: ["#3a1418", "#d8684a"]
+portrait: bestiary/arrow-demon.webp
+palette: ["#98745d", "#8d879b"]
 source: "《怪物图鉴Ⅲ》3.5 版"
 facts:
   type: "中型异界生物（混乱、邪恶、跨位面、塔那厘）"

@@ -7,7 +7,8 @@ family: 异怪
 cr: 6.0
 role: 引路的
 tagline: "沼泽夜里飘着的一团光。"
-palette: ["#2b2440", "#9d8fc4"]
+portrait: bestiary/will-o-wisp.webp
+palette: ["#a8dbe4", "#695244"]
 source: "《怪物图鉴》3.5 版"
 link: false
 facts:

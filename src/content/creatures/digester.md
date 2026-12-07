@@ -7,7 +7,8 @@ family: 魔兽
 cr: 6
 role: 猎手
 tagline: "两条腿跑得飞快的猎食兽，额头能喷酸。"
-palette: ["#3a2c1c", "#d2a35a"]
+portrait: bestiary/digester.webp
+palette: ["#496c83", "#b58a54"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "中型魔兽"

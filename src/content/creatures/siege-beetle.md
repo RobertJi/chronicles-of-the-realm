@@ -7,7 +7,8 @@ family: 虫类
 cr: 16.0
 role: 活的攻城器
 tagline: "阿刻戎战场上的巨型甲虫。"
-palette: ["#2a2620", "#b0a070"]
+portrait: bestiary/siege-beetle.webp
+palette: ["#395962", "#9c6f95"]
 source: "《怪物图鉴Ⅴ》3.5 版"
 link: false
 facts:

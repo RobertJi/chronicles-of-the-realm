@@ -7,7 +7,8 @@ family: 怪物类人
 cr: 6.0
 role: 鬼婆
 tagline: "鬼婆里个头最大的，铁一样的爪。"
-palette: ["#2d2a33", "#b8a9c9"]
+portrait: bestiary/annis.webp
+palette: ["#556875", "#9E9275"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "大型怪物类人"

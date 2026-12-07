@@ -7,7 +7,8 @@ family: 异怪
 cr: 22
 role: 织茧者
 tagline: "一只大得离谱的蟑螂，靠别的生物的命活着。"
-palette: ["#2b2440", "#9d8fc4"]
+portrait: bestiary/thorciasid.webp
+palette: ["#734d36", "#a3b9ac"]
 stats:
   - source: "Notion 资料库"
     edition: "3 版"

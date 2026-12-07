@@ -7,7 +7,8 @@ family: 怪物类人
 cr: 11.0
 role: 换皮的
 tagline: "高大的地底种族，能蜕皮换一副样子。"
-palette: ["#2d2a33", "#b8a9c9"]
+portrait: bestiary/skindancer.webp
+palette: ["#649CA2", "#B4A3BA"]
 source: "《怪物图鉴Ⅲ》3.5 版"
 facts:
   type: "大型怪物类人"

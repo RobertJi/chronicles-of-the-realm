@@ -7,7 +7,8 @@ family: 集群
 cr: 10.0
 role: 守墓的
 tagline: "地下墓穴深处成千上万的甲虫，吃肉吃得飞快。"
-palette: ["#27242c", "#a79fb8"]
+portrait: bestiary/scarab-beetle-swarm.webp
+palette: ["#395962", "#9c6f95"]
 source: "《邪魔宝典》3 版"
 link: false
 facts:

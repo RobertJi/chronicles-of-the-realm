@@ -7,7 +7,8 @@ family: 怪物类人
 cr: 4.0
 role: 诱捕者
 tagline: "女人的上身，鸟的翅膀和爪。"
-palette: ["#2d2a33", "#b8a9c9"]
+portrait: bestiary/harpy.webp
+palette: ["#8F604B", "#A3BCC6"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "中型怪物类人"

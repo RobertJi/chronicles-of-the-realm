@@ -7,7 +7,8 @@ family: 虫类
 cr: 0.33
 role: 发光的
 tagline: "身上有发光腺体的大甲虫。"
-palette: ["#2a2620", "#b0a070"]
+portrait: bestiary/giant-fire-beetle.webp
+palette: ["#b74628", "#e8a14b"]
 source: "《怪物图鉴》3.5 版"
 link: false
 facts:

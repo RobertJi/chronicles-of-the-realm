@@ -7,7 +7,8 @@ family: 构装
 cr: 33
 role: 会走的铁山
 tagline: "最大的一种巨像，一巴掌下来多半要按巨量伤害算生死。"
-palette: ["#2c2f36", "#c0a878"]
+portrait: bestiary/iron-colossus.webp
+palette: ["#736659", "#a5afbd"]
 source: "《传奇等级手册》"
 facts:
   type: "超巨型构装生物"

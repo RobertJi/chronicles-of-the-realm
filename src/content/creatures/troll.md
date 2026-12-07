@@ -7,7 +7,8 @@ family: 巨人
 cr: 5.0
 role: 打不死的
 tagline: "瘦长的巨人，砍掉的手脚会再长出来。"
-palette: ["#2e2a26", "#c9b79a"]
+portrait: bestiary/troll.webp
+palette: ["#b9d9ea", "#7c79ac"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "大型巨人"

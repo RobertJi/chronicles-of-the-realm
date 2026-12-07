@@ -7,7 +7,8 @@ family: 恐兽
 cr: 10.0
 role: 巨兽
 tagline: "比寻常的象大出许多的巨象。"
-palette: ["#352a22", "#c8a27c"]
+portrait: bestiary/dire-elephant.webp
+palette: ["#927054", "#a7a7b3"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:
   type: "巨型动物"

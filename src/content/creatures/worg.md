@@ -7,7 +7,8 @@ family: 魔兽
 cr: 2.0
 role: 坐骑与帮凶
 tagline: "会说话的恶狼。"
-palette: ["#3a2c1c", "#d2a35a"]
+portrait: bestiary/worg.webp
+palette: ["#3b2924", "#b77636"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "中型魔兽"

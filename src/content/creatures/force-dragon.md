@@ -7,7 +7,8 @@ family: 龙
 cr: 31
 role: 孤高的传奇龙
 tagline: "傲慢，离群，看得起的只有棱彩龙和几位神。"
-palette: ["#3b1d1a", "#e0b060"]
+portrait: bestiary/force-dragon.webp
+palette: ["#B5C8D4", "#565779"]
 source: "《传奇等级手册》"
 facts:
   type: "龙（力场），雏龙已是超大型"

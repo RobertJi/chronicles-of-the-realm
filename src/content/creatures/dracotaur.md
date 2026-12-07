@@ -7,7 +7,8 @@ family: 龙
 cr: 3.0
 role: 沼泽部族
 tagline: "上身像人、下身像龙的种族。"
-palette: ["#3b1d1a", "#e0b060"]
+portrait: bestiary/dracotaur.webp
+palette: ["#72764D", "#A36E71"]
 source: "《怪物图鉴Ⅲ》3.5 版"
 facts:
   type: "大型龙"

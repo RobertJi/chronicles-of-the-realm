@@ -7,6 +7,7 @@ family: 无死生物
 cr: 10
 role: 古血吸血鬼
 tagline: "长着鼠牙的憔悴吸血鬼。"
+portrait: bestiary/nosferatu.webp
 palette: ["#1f2530", "#a9b6c9"]
 stats:
   - source: "Notion 资料库"

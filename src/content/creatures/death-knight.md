@@ -7,7 +7,8 @@ family: 模板
 cr: 13.0
 role: 堕落的骑士
 tagline: "死后被邪恶的力量唤起的骑士。"
-palette: ["#252833", "#b9bfd6"]
+portrait: bestiary/death-knight.webp
+palette: ["#98745d", "#8d879b"]
 source: "《怪物图鉴Ⅱ》3 版"
 link: false
 facts:

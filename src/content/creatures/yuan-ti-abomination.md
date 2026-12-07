@@ -7,7 +7,8 @@ family: 怪物类人
 cr: 7.0
 role: 统治者
 tagline: "几乎全是蛇形的蛇人，族里的统治者。"
-palette: ["#2d2a33", "#b8a9c9"]
+portrait: bestiary/yuan-ti-abomination.webp
+palette: ["#478065", "#B39375"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "大型怪物类人"

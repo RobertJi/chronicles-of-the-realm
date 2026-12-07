@@ -7,7 +7,8 @@ family: 类人生物
 cr: 0.33
 role: 混血的
 tagline: "许多种族一代代混出来的后代，样子各不相同。"
-palette: ["#33291f", "#c79a6b"]
+portrait: bestiary/mongrelfolk.webp
+palette: ["#8A8D75", "#B19895"]
 source: "《邪魔宝典》3 版"
 facts:
   type: "中型类人生物（杂种人）"

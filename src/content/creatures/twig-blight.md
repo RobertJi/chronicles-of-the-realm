@@ -7,7 +7,8 @@ family: 植物
 cr: 0.33
 role: 成群的
 tagline: "一小丛会走的枯枝。"
-palette: ["#22351f", "#9cc27a"]
+portrait: bestiary/twig-blight.webp
+palette: ["#557b49", "#ba986b"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:
   type: "小型植物"

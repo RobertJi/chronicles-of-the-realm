@@ -7,7 +7,8 @@ family: 怪物类人
 cr: 5.0
 role: 沙里的战士
 tagline: "住在沙漠里的人形种族，能化成一阵沙。"
-palette: ["#2d2a33", "#b8a9c9"]
+portrait: bestiary/harssaf.webp
+palette: ["#A5674C", "#C0ABBD"]
 source: "《怪物图鉴Ⅲ》3.5 版"
 facts:
   type: "中型怪物类人（火）"

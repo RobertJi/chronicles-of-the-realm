@@ -7,6 +7,7 @@ family: 无死生物
 cr: 7
 role: 针咽亡魂
 tagline: "喉咙细得像针，怎么吃也不饱。"
+portrait: bestiary/gaki.webp
 palette: ["#1f2530", "#a9b6c9"]
 link: false
 stats:

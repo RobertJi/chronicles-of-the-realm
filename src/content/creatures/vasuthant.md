@@ -7,6 +7,7 @@ family: 无死生物
 cr: 2.0
 role: 一团黑暗
 tagline: "一团吞光的黑暗。"
+portrait: bestiary/vasuthant.webp
 palette: ["#1f2530", "#a9b6c9"]
 source: "《怪物图鉴Ⅲ》3.5 版"
 facts:

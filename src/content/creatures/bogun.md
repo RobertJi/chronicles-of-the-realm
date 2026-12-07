@@ -7,7 +7,8 @@ family: 构装
 cr: 1.0
 role: 德鲁伊的耳目
 tagline: "德鲁伊用枯枝败叶造出来的小仆从。"
-palette: ["#2c2f36", "#c0a878"]
+portrait: bestiary/bogun.webp
+palette: ["#9a794d", "#a9a0b6"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:
   type: "超小型构装生物"

@@ -7,7 +7,8 @@ family: 异怪
 cr: 3.0
 role: 伏击者
 tagline: "蠕虫的身子，一张钩喙，四条触手。"
-palette: ["#2b2440", "#9d8fc4"]
+portrait: bestiary/grick.webp
+palette: ["#73806a", "#b29c79"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "中型异怪"

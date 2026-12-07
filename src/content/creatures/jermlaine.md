@@ -7,7 +7,8 @@ family: 精类
 cr: 0.5
 role: 地底的小贼
 tagline: "地底的小人，成群设绊子、偷东西。"
-palette: ["#1f3a34", "#a8e0c0"]
+portrait: bestiary/jermlaine.webp
+palette: ["#8D8F82", "#A19B86"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:
   type: "超小型精类"

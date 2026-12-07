@@ -7,7 +7,8 @@ family: 魔兽
 cr: 10
 role: 传道者
 tagline: "人面有翼的公牛，拉玛苏的近亲。"
-palette: ["#3a2c1c", "#d2a35a"]
+portrait: bestiary/shedu.webp
+palette: ["#774c37", "#aabac7"]
 stats:
   - source: "Notion 资料库"
     type: "大型魔兽"

@@ -7,6 +7,7 @@ family: 无死生物
 cr: 1
 role: 食腐群居者
 tagline: "四脚着地跑的活尸，一身带病的脓疱。"
+portrait: bestiary/festrog.webp
 palette: ["#1f2530", "#a9b6c9"]
 stats:
   - source: "Notion 资料库"

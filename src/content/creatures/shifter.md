@@ -7,7 +7,8 @@ family: 类人生物
 cr: 0.5
 role: 半个兽化人
 tagline: "祖上有兽化人血统的种族。"
-palette: ["#33291f", "#c79a6b"]
+portrait: bestiary/shifter.webp
+palette: ["#917A55", "#A99BB0"]
 source: "《怪物图鉴Ⅲ》3.5 版"
 link: false
 facts:

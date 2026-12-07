@@ -7,6 +7,7 @@ family: 魔兽
 cr: 8
 role: 掠食者
 tagline: "十二条腿的长蛇形巨兽，口吐闪电。"
+portrait: bestiary/behir.webp
 palette: ["#3a2c1c", "#d2a35a"]
 source: "《怪物图鉴》3.5 版"
 facts:

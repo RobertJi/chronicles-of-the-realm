@@ -7,7 +7,8 @@ family: 动物
 cr: 5.0
 role: 海中巨物
 tagline: "海里最大的动物。"
-palette: ["#2f2a20", "#c4b08a"]
+portrait: bestiary/whale.webp
+palette: ["#627E9B", "#ADC5D3"]
 source: "《怪物图鉴》3.5 版"
 link: false
 facts:

@@ -7,7 +7,8 @@ family: 类人生物
 cr: 0.5
 role: 旅人
 tagline: "小个子，手脚灵，运气好，四海为家。"
-palette: ["#33291f", "#c79a6b"]
+portrait: bestiary/halfling.webp
+palette: ["#B5995B", "#7F8DAA"]
 source: "《怪物图鉴》3.5 版"
 link: false
 facts:

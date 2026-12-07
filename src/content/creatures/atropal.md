@@ -7,7 +7,8 @@ family: 神孽
 cr: 30
 role: 死胎之神
 tagline: "没能出生的小神，自己站起来成了无死生物。"
-palette: ["#2b1730", "#d9b45a"]
+portrait: bestiary/atropal.webp
+palette: ["#98745d", "#8d879b"]
 source: "《传奇等级手册》"
 facts:
   type: "大型无死生物（邪恶、跨位面、守序）"

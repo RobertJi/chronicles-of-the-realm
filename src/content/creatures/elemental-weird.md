@@ -7,7 +7,8 @@ family: 元素
 cr: 12.0
 role: 预言者
 tagline: "守着一池纯净元素的元素生物，能预见未来。"
-palette: ["#24405a", "#a8d8f0"]
+portrait: bestiary/elemental-weird.webp
+palette: ["#98745d", "#8d879b"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:
   type: "大型元素（气、土、火、水各一种）"

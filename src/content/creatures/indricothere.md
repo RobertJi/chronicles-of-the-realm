@@ -7,7 +7,8 @@ family: 动物
 cr: 9.0
 role: 巨兽
 tagline: "只吃草的庞然大物，脾气难料。"
-palette: ["#2f2a20", "#c4b08a"]
+portrait: bestiary/indricothere.webp
+palette: ["#9B9181", "#B9BC8A"]
 source: "《邪魔宝典》3 版"
 link: false
 facts:

@@ -7,7 +7,8 @@ family: 魔兽
 cr: 1.0
 role: 群猎者
 tagline: "深渊荒原上成群的走禽，一齐尖叫能把人震懵。"
-palette: ["#3a2c1c", "#d2a35a"]
+portrait: bestiary/abrian.webp
+palette: ["#63798d", "#c8a27c"]
 source: "《邪魔宝典》3 版"
 facts:
   type: "中型魔兽（跨位面）"

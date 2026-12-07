@@ -7,6 +7,7 @@ family: 无死生物
 cr: 11.0
 role: 吸血的雾
 tagline: "沼泽里一团人形的雾，吸饱了血就变成红色。"
+portrait: bestiary/crimson-death.webp
 palette: ["#1f2530", "#a9b6c9"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:

@@ -7,7 +7,8 @@ family: 魔兽
 cr: 5.0
 role: 坐骑
 tagline: "马一样大的飞虫，专猎大蜘蛛。"
-palette: ["#3a2c1c", "#d2a35a"]
+portrait: bestiary/spider-eater.webp
+palette: ["#8c5a3f", "#a18aa7"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "大型魔兽"

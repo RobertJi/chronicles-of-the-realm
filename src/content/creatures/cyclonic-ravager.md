@@ -7,7 +7,8 @@ family: 元素
 cr: 15.0
 role: 气之邪元素的化身
 tagline: "一股有形的恶风，是邪恶元素之力的化身。"
-palette: ["#24405a", "#a8d8f0"]
+portrait: bestiary/cyclonic-ravager.webp
+palette: ["#98745d", "#8d879b"]
 source: "《怪物图鉴Ⅳ》3.5 版"
 facts:
   type: "大型元素（气、跨位面）"

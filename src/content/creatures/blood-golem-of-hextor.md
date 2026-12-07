@@ -7,7 +7,8 @@ family: 构装
 cr: 8.0
 role: 教会的兵器
 tagline: "用祭品凝结的血造的魔像。"
-palette: ["#2c2f36", "#c0a878"]
+portrait: bestiary/blood-golem-of-hextor.webp
+palette: ["#793c43", "#70777e"]
 source: "《邪魔宝典》3 版"
 facts:
   type: "大型构装"

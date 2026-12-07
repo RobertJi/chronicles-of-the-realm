@@ -7,7 +7,8 @@ family: 类人生物
 cr: 0.5
 role: 匠人与幻术师
 tagline: "爱玩笑、爱宝石、手很巧的小个子种族。"
-palette: ["#33291f", "#c79a6b"]
+portrait: bestiary/gnome.webp
+palette: ["#AD7958", "#93B2AA"]
 source: "《怪物图鉴》3.5 版"
 link: false
 facts:

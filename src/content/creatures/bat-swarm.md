@@ -7,7 +7,8 @@ family: 集群
 cr: 2.0
 role: 扑面而来
 tagline: "成千只蝙蝠聚成的一团。"
-palette: ["#27242c", "#a79fb8"]
+portrait: bestiary/bat-swarm.webp
+palette: ["#395962", "#9c6f95"]
 source: "《怪物图鉴》3.5 版"
 link: false
 facts:

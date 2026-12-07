@@ -7,7 +7,8 @@ family: 变形生物
 cr: 2.0
 role: 善变的猎手
 tagline: "样子像大猫的变形生物。"
-palette: ["#2d2a33", "#b8a9c9"]
+portrait: bestiary/grimalkin.webp
+palette: ["#98745d", "#8d879b"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:
   type: "中型变形生物"

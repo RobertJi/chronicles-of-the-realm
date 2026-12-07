@@ -7,6 +7,7 @@ family: 无死生物
 cr: 8.0
 role: 带着水来的
 tagline: "淹死的人化成的行尸。"
+portrait: bestiary/drowned.webp
 palette: ["#1f2530", "#a9b6c9"]
 source: "《怪物图鉴Ⅲ》3.5 版"
 facts:

@@ -7,7 +7,8 @@ family: 动物
 cr: 0.25
 role: 小猎手
 tagline: "细长的小猎兽。"
-palette: ["#2f2a20", "#c4b08a"]
+portrait: bestiary/weasel.webp
+palette: ["#A87B54", "#AEBB9B"]
 source: "《怪物图鉴》3.5 版"
 link: false
 facts:

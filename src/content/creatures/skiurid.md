@@ -7,7 +7,8 @@ family: 魔兽
 cr: 0.5
 role: 阴影位面的小兽
 tagline: "阴影位面来的松鼠样小兽。"
-palette: ["#3a2c1c", "#d2a35a"]
+portrait: bestiary/skiurid.webp
+palette: ["#3c3547", "#b4a8c6"]
 source: "《怪物图鉴Ⅳ》3.5 版"
 facts:
   type: "超小型魔兽（跨位面）"

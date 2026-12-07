@@ -7,7 +7,8 @@ family: 龙
 cr: 14.0
 role: 空中猎手
 tagline: "浑身发光的龙形猛兽，盘踞在沙漠和热带草原的上空。"
-palette: ["#3b1d1a", "#e0b060"]
+portrait: bestiary/sunwyrm.webp
+palette: ["#E3C971", "#8EA9C4"]
 source: "《邪魔宝典》3 版"
 facts:
   type: "大型龙"

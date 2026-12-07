@@ -7,7 +7,8 @@ family: 元素
 cr: 35
 role: 烧干河水的火
 tagline: "小的火元素过不了水，它被水挡住的时候会试着把水烧干。"
-palette: ["#24405a", "#a8d8f0"]
+portrait: bestiary/primal-fire-elemental.webp
+palette: ["#b74628", "#e8a14b"]
 source: "《传奇等级手册》"
 facts:
   type: "超巨型元素（火、跨位面）"

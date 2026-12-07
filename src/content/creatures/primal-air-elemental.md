@@ -7,7 +7,8 @@ family: 元素
 cr: 35
 role: 一整场风暴
 tagline: "离开气元素位面的时候，它就是一整场风暴。"
-palette: ["#24405a", "#a8d8f0"]
+portrait: bestiary/primal-air-elemental.webp
+palette: ["#98745d", "#8d879b"]
 source: "《传奇等级手册》"
 facts:
   type: "超巨型元素（气、跨位面）"

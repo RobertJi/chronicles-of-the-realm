@@ -7,7 +7,8 @@ family: 虫类
 cr: 41
 role: 结网的天灾
 tagline: "一根丝吊得住它自己外加一只巨型生物。"
-palette: ["#2a2620", "#b0a070"]
+portrait: bestiary/devastation-spider.webp
+palette: ["#395962", "#9c6f95"]
 source: "《传奇等级手册》"
 facts:
   type: "超巨型虫类"

@@ -7,7 +7,8 @@ family: 内层位面生灵
 cr: 2.0
 role: 钻洞的
 tagline: "一条烧得通红的岩石蠕虫。"
-palette: ["#24405a", "#a8d8f0"]
+portrait: bestiary/thoqqua.webp
+palette: ["#b74628", "#e8a14b"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "中型元素（土、跨位面、火）"

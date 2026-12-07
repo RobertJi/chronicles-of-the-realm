@@ -7,7 +7,8 @@ family: 虫类
 cr: 10.0
 role: 震耳的
 tagline: "会发出震耳声响的大甲虫。"
-palette: ["#2a2620", "#b0a070"]
+portrait: bestiary/knell-beetle.webp
+palette: ["#395962", "#9c6f95"]
 source: "《怪物图鉴Ⅲ》3.5 版"
 link: false
 facts:

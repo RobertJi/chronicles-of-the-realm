@@ -7,7 +7,8 @@ family: 植物
 cr: 2.0
 role: 林中的
 tagline: "浑身长刺的人形植物。"
-palette: ["#22351f", "#9cc27a"]
+portrait: bestiary/needlefolk.webp
+palette: ["#557b49", "#ba986b"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:
   type: "中型植物"

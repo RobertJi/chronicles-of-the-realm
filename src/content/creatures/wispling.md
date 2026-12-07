@@ -7,7 +7,8 @@ family: 其他异界生物
 cr: 0.5
 role: 恶魔的后裔
 tagline: "半身人和恶魔的后代。"
-palette: ["#2a2338", "#c7a4d8"]
+portrait: bestiary/wispling.webp
+palette: ["#B55837", "#6B536D"]
 source: "《邪魔宝典》3 版"
 facts:
   type: "小型异界生物"

@@ -7,7 +7,8 @@ family: 提亚玛特之裔
 cr: 5.0
 role: 龙后的信徒
 tagline: "带绿龙血统的人形战士，狂热。"
-palette: ["#3b1d1a", "#e0b060"]
+portrait: bestiary/greenspawn-zealot.webp
+palette: ["#98745d", "#8d879b"]
 source: "《怪物图鉴Ⅴ》3.5 版"
 facts:
   type: "中型怪物类人（龙血）"

@@ -7,7 +7,8 @@ family: 集群
 cr: 8.0
 role: 晃眼的
 tagline: "一大群发光的小精类。"
-palette: ["#27242c", "#a79fb8"]
+portrait: bestiary/shimmerling-swarm.webp
+palette: ["#395962", "#9c6f95"]
 source: "《怪物图鉴Ⅲ》3.5 版"
 link: false
 facts:

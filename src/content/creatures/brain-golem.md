@@ -7,7 +7,8 @@ family: 构装
 cr: 10.0
 role: 夺心魔的造物
 tagline: "用脑组织造的魔像。"
-palette: ["#2c2f36", "#c0a878"]
+portrait: bestiary/brain-golem.webp
+palette: ["#c3adae", "#6f9292"]
 source: "《邪魔宝典》3 版"
 facts:
   type: "大型构装"

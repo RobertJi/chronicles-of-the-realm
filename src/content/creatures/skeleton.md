@@ -7,7 +7,8 @@ family: 模板
 cr: 0.33
 role: 听命的骨架
 tagline: "被法术驱动的白骨。"
-palette: ["#252833", "#b9bfd6"]
+portrait: bestiary/skeleton.webp
+palette: ["#98745d", "#8d879b"]
 source: "《怪物图鉴》3.5 版"
 link: false
 facts:

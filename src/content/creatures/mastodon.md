@@ -7,7 +7,8 @@ family: 动物
 cr: 9.0
 role: 远古巨象
 tagline: "长牙的远古巨象。"
-palette: ["#2f2a20", "#c4b08a"]
+portrait: bestiary/mastodon.webp
+palette: ["#76563F", "#ABBFC9"]
 source: "《怪物图鉴Ⅲ》3.5 版"
 link: false
 facts:

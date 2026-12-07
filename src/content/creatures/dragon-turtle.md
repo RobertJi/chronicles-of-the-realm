@@ -7,7 +7,8 @@ family: 龙
 cr: 9.0
 role: 海上霸主
 tagline: "背着小岛一样的甲壳的海龙。"
-palette: ["#3b1d1a", "#e0b060"]
+portrait: bestiary/dragon-turtle.webp
+palette: ["#4B7770", "#A5B5AE"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "超大型龙（水生）"

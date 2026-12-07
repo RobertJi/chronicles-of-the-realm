@@ -7,7 +7,8 @@ family: 巨人
 cr: 7.0
 role: 晶体做的
 tagline: "身子是晶体的巨魔。"
-palette: ["#2e2a26", "#c9b79a"]
+portrait: bestiary/crystalline-troll.webp
+palette: ["#B8CAD2", "#758C82"]
 source: "《怪物图鉴Ⅲ》3.5 版"
 facts:
   type: "大型巨人"

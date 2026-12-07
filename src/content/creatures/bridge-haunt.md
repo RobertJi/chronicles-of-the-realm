@@ -7,6 +7,7 @@ family: 无死生物
 cr: 7
 role: 桥上亡魂
 tagline: "守着自己死的那座桥，引活人照样再死一遍。"
+portrait: bestiary/bridge-haunt.webp
 palette: ["#1f2530", "#a9b6c9"]
 stats:
   - source: "Notion 资料库"

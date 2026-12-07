@@ -7,7 +7,8 @@ family: 龙
 cr: 1.0
 role: 小伙伴
 tagline: "猫一样大的小龙，尾尖有一根毒刺。"
-palette: ["#3b1d1a", "#e0b060"]
+portrait: bestiary/pseudodragon.webp
+palette: ["#A76349", "#B7ABA0"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "超小型龙"

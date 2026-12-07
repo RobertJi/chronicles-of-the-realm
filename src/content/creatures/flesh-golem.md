@@ -7,7 +7,8 @@ family: 构装
 cr: 7.0
 role: 守卫
 tagline: "用几具尸体的肢体缝起来的魔像。"
-palette: ["#2c2f36", "#c0a878"]
+portrait: bestiary/flesh-golem.webp
+palette: ["#b2a58c", "#82717e"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "大型构装生物"

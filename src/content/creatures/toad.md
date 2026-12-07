@@ -7,7 +7,8 @@ family: 动物
 cr: 0.1
 role: 小东西
 tagline: "寻常的蟾蜍。"
-palette: ["#2f2a20", "#c4b08a"]
+portrait: bestiary/toad.webp
+palette: ["#958D65", "#B2A9BF"]
 source: "《怪物图鉴》3.5 版"
 link: false
 facts:

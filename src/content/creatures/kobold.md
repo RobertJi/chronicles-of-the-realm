@@ -7,7 +7,8 @@ family: 类人生物
 cr: 0.25
 role: 设陷阱的
 tagline: "矮小的爬虫类人，自认是龙的远亲。"
-palette: ["#33291f", "#c79a6b"]
+portrait: bestiary/kobold.webp
+palette: ["#A66B4B", "#9DAD98"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "小型类人生物（爬虫类）"

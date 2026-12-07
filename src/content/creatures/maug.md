@@ -7,7 +7,8 @@ family: 构装
 cr: 3.0
 role: 佣兵
 tagline: "阿刻戎来的石头兵，各个位面的战场上都雇得到。"
-palette: ["#2c2f36", "#c0a878"]
+portrait: bestiary/maug.webp
+palette: ["#8a829a", "#b3a17f"]
 source: "《邪魔宝典》3 版"
 facts:
   type: "大型构装（跨位面）"

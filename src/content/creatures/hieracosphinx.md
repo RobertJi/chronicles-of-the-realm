@@ -7,7 +7,8 @@ family: 魔兽
 cr: 5.0
 role: 掠食者
 tagline: "鹰头的斯芬克斯，四种里最凶的。"
-palette: ["#3a2c1c", "#d2a35a"]
+portrait: bestiary/hieracosphinx.webp
+palette: ["#905237", "#c3a072"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "大型魔兽"

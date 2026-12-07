@@ -7,7 +7,8 @@ family: 异怪
 cr: 4.0
 role: 伪装者
 tagline: "能变成箱子、门、石桌的怪物。"
-palette: ["#2b2440", "#9d8fc4"]
+portrait: bestiary/mimic.webp
+palette: ["#95623d", "#a5a4a2"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "大型异怪（变形者）"

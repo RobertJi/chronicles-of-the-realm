@@ -7,7 +7,8 @@ family: 其他异界生物
 cr: 16.0
 role: 典狱长
 tagline: "狱魔的头领。"
-palette: ["#2a2338", "#c7a4d8"]
+portrait: bestiary/shator.webp
+palette: ["#8C806D", "#695344"]
 source: "《邪魔宝典》3 版"
 facts:
   type: "大型异界生物（邪恶、跨位面）"

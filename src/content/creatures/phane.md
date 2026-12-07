@@ -7,7 +7,8 @@ family: 神孽
 cr: 25
 role: 时间里的迷失者
 tagline: "时间和命运之神的孽种，一团看不透的影子，两点翠绿的眼睛。"
-palette: ["#2b1730", "#d9b45a"]
+portrait: bestiary/phane.webp
+palette: ["#98745d", "#8d879b"]
 source: "《传奇等级手册》"
 facts:
   type: "大型异界生物（混乱、邪恶、跨位面、虚体）"

@@ -7,7 +7,8 @@ family: 巨人
 cr: 8.0
 role: 隐居者
 tagline: "灰皮肤的巨人，住在深山的洞里。"
-palette: ["#2e2a26", "#c9b79a"]
+portrait: bestiary/stone-giant.webp
+palette: ["#73757a", "#b49874"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "大型巨人（土）"

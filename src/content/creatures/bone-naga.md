@@ -7,6 +7,7 @@ family: 无死生物
 cr: 11.0
 role: 被奴役的
 tagline: "被同类用仪式变成无死生物的纳迦，只剩一副蛇骨。"
+portrait: bestiary/bone-naga.webp
 palette: ["#1f2530", "#a9b6c9"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:

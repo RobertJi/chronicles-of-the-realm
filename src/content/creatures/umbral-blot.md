@@ -7,7 +7,8 @@ family: 构装
 cr: 32
 role: 湮灭之球
 tagline: "一团打着旋的真空，碰到什么什么就没了。"
-palette: ["#2c2f36", "#c0a878"]
+portrait: bestiary/umbral-blot.webp
+palette: ["#22212b", "#bbb0c6"]
 stats:
   - source: "Notion 资料库"
     edition: "3 版"

@@ -7,7 +7,8 @@ family: 植物
 cr: 12.0
 role: 叫人绝望的树
 tagline: "长在邪地上的黑树。"
-palette: ["#22351f", "#9cc27a"]
+portrait: bestiary/night-twist.webp
+palette: ["#526352", "#a99b85"]
 source: "《怪物图鉴Ⅲ》3.5 版"
 facts:
   type: "大型植物"

@@ -7,7 +7,8 @@ family: 史拉蟾
 cr: 6.0
 role: 怕死的
 tagline: "没底气、胆子小的一种史拉蟾。"
-palette: ["#2a2f1c", "#b8d070"]
+portrait: bestiary/mud-slaad.webp
+palette: ["#526352", "#a99b85"]
 source: "《邪魔宝典》3 版"
 facts:
   type: "中型异界生物（混乱、跨位面）"

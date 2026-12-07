@@ -7,7 +7,8 @@ family: 构装
 cr: 25
 role: 碾过去的魔像
 tagline: "什么法术都对它没用，它只管从人身上踩过去。"
-palette: ["#2c2f36", "#c0a878"]
+portrait: bestiary/adamantine-golem.webp
+palette: ["#414956", "#b5a18a"]
 source: "《传奇等级手册》"
 facts:
   type: "超大型构装生物"

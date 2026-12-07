@@ -7,7 +7,8 @@ family: 异怪
 cr: 7.0
 role: 沼泽伏击者
 tagline: "沼泽里的一大团触手，聪明，歹毒。"
-palette: ["#2b2440", "#9d8fc4"]
+portrait: bestiary/darktentacles.webp
+palette: ["#414c40", "#a29377"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:
   type: "大型异怪"

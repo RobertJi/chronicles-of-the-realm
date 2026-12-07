@@ -7,7 +7,8 @@ family: 类人生物
 cr: 0.5
 role: 匠人与战士
 tagline: "山里的矮壮种族，善采矿，善打铁，记仇。"
-palette: ["#33291f", "#c79a6b"]
+portrait: bestiary/dwarf.webp
+palette: ["#A47B56", "#7D94A8"]
 source: "《怪物图鉴》3.5 版"
 link: false
 facts:

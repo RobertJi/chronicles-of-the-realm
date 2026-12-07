@@ -7,7 +7,8 @@ family: 精类
 cr: 2.0
 role: 暗处的
 tagline: "长着蛾翼的黑暗精类。"
-palette: ["#1f3a34", "#a8e0c0"]
+portrait: bestiary/shaedling.webp
+palette: ["#3B3B46", "#B88960"]
 source: "《怪物图鉴Ⅴ》3.5 版"
 facts:
   type: "中型精类"

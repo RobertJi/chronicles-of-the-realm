@@ -7,7 +7,8 @@ family: 魔兽
 cr: 7.0
 role: 忠心的守卫
 tagline: "又像熊又像狼的大兽，聪明，护主。"
-palette: ["#3a2c1c", "#d2a35a"]
+portrait: bestiary/bearhound.webp
+palette: ["#663c26", "#d4bea0"]
 source: "《怪物图鉴Ⅲ》3.5 版"
 facts:
   type: "大型魔兽"

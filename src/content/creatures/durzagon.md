@@ -7,7 +7,8 @@ family: 其他异界生物
 cr: 4.0
 role: 魔裔灰矮人
 tagline: "灰矮人和魔鬼的后代。"
-palette: ["#2a2338", "#c7a4d8"]
+portrait: bestiary/durzagon.webp
+palette: ["#A66643", "#5C6863"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:
   type: "中型异界生物（邪恶、守序）"

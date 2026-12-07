@@ -7,7 +7,8 @@ family: 异怪
 cr: 5.0
 role: 变了样的夺心魔
 tagline: "信了一个叫图恩的东西的夺心魔，和它们的造物。"
-palette: ["#2b2440", "#9d8fc4"]
+portrait: bestiary/thoon.webp
+palette: ["#8b849d", "#ad8b58"]
 source: "《怪物图鉴Ⅴ》3.5 版"
 facts:
   type: "中型到大型，异怪、构装和怪物类人"

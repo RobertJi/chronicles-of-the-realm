@@ -7,7 +7,8 @@ family: 类人生物
 cr: 1.0
 role: 星界掠袭者
 tagline: "住在星界的好战种族。"
-palette: ["#33291f", "#c79a6b"]
+portrait: bestiary/githyanki.webp
+palette: ["#B09854", "#835C70"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "中型类人生物（跨位面）"

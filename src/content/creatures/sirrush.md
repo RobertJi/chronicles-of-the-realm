@@ -7,7 +7,8 @@ family: 魔兽
 cr: 24
 role: 猎龙的兽
 tagline: "披着龙鳞的大猫，成群猎龙。"
-palette: ["#3a2c1c", "#d2a35a"]
+portrait: bestiary/sirrush.webp
+palette: ["#626a72", "#b1aba0"]
 source: "《传奇等级手册》"
 facts:
   type: "大型魔兽"

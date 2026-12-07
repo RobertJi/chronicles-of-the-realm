@@ -7,7 +7,8 @@ family: 魔兽
 cr: 10.0
 role: 深渊蝙蝠
 tagline: "深渊里蝙蝠样的恶物，狡猾，护地盘。"
-palette: ["#3a2c1c", "#d2a35a"]
+portrait: bestiary/varrangoin.webp
+palette: ["#4b454f", "#9f8e9e"]
 source: "《邪魔宝典》3 版"
 facts:
   type: "中型魔兽（跨位面）"

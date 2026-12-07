@@ -7,7 +7,8 @@ family: 怪物类人
 cr: 3.0
 role: 小偷
 tagline: "手脚细长的小个子，爱偷亮东西。"
-palette: ["#2d2a33", "#b8a9c9"]
+portrait: bestiary/boggle.webp
+palette: ["#586D89", "#B4A995"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:
   type: "小型怪物类人"

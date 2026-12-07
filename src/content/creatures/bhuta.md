@@ -7,6 +7,7 @@ family: 无死生物
 cr: 11
 role: 林野怨魂
 tagline: "在野外横死的人留下的怒气，带着一群野兽报仇。"
+portrait: bestiary/bhuta.webp
 palette: ["#1f2530", "#a9b6c9"]
 stats:
   - source: "Notion 资料库"

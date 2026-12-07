@@ -7,7 +7,8 @@ family: 异怪
 cr: 5.0
 role: 隧道里的催眠者
 tagline: "住在海底隧道里的怪鱼。"
-palette: ["#2b2440", "#9d8fc4"]
+portrait: bestiary/morkoth.webp
+palette: ["#3d5260", "#95bdc2"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:
   type: "中型异怪（水生）"

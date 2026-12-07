@@ -7,7 +7,8 @@ family: 模板
 cr: 2.0
 role: 月下变身
 tagline: "能变成野兽，或者半人半兽的人。"
-palette: ["#252833", "#b9bfd6"]
+portrait: bestiary/lycanthrope.webp
+palette: ["#98745d", "#8d879b"]
 source: "《怪物图鉴》3.5 版"
 link: false
 facts:

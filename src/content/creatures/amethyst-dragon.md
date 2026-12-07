@@ -7,7 +7,8 @@ family: 龙
 cr: 3.0
 role: 调停者
 tagline: "宝石龙里最强的一种，冷静，讲理。"
-palette: ["#3b1d1a", "#e0b060"]
+portrait: bestiary/amethyst-dragon.webp
+palette: ["#8058A1", "#C3AECF"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:
   type: "龙，体型随年龄增长"

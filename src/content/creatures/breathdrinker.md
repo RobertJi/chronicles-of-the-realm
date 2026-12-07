@@ -7,7 +7,8 @@ family: 元素
 cr: 7.0
 role: 窃息者
 tagline: "一团雾气样的元素生物，专偷活物的呼吸。"
-palette: ["#24405a", "#a8d8f0"]
+portrait: bestiary/breathdrinker.webp
+palette: ["#98745d", "#8d879b"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:
   type: "中型元素（气、邪恶）"

@@ -7,6 +7,7 @@ family: 无死生物
 cr: 17.0
 role: 索命哭声
 tagline: "满怀怨恨的女子的亡灵。"
+portrait: bestiary/banshee.webp
 palette: ["#1f2530", "#a9b6c9"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:

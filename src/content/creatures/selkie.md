@@ -7,7 +7,8 @@ family: 类人生物
 cr: 1.0
 role: 变形者
 tagline: "上了岸是人，下了海是海豹。"
-palette: ["#33291f", "#c79a6b"]
+portrait: bestiary/selkie.webp
+palette: ["#9FADB9", "#99886C"]
 source: "《邪魔宝典》3 版"
 facts:
   type: "中型类人生物（水生、变形生物）"

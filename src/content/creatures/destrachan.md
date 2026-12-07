@@ -7,7 +7,8 @@ family: 异怪
 cr: 8
 role: 猎手
 tagline: "没有眼睛的地底猎手，靠声音看路，也靠声音杀人。"
-palette: ["#2b2440", "#9d8fc4"]
+portrait: bestiary/destrachan.webp
+palette: ["#976444", "#9badb9"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "大型异怪"

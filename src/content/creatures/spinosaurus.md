@@ -7,7 +7,8 @@ family: 恐龙
 cr: 13.0
 role: 顶级掠食者
 tagline: "背上一面帆的巨型食肉恐龙。"
-palette: ["#2f3a24", "#c9c06a"]
+portrait: bestiary/spinosaurus.webp
+palette: ["#526352", "#a99b85"]
 source: "《怪物图鉴Ⅱ》3 版"
 facts:
   type: "巨型野兽"

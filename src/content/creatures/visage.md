@@ -7,6 +7,7 @@ family: 无死生物
 cr: 9
 role: 身份窃贼
 tagline: "奥库斯拿恶魔的魂捏的东西，杀了谁就变成谁。"
+portrait: bestiary/visage.webp
 palette: ["#1f2530", "#a9b6c9"]
 stats:
   - source: "Notion 资料库"

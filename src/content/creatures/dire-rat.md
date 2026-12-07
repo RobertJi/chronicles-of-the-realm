@@ -7,7 +7,8 @@ family: 恐兽
 cr: 0.33
 role: 害兽
 tagline: "狗一样大的老鼠，下水道和地城里都有。"
-palette: ["#352a22", "#c8a27c"]
+portrait: bestiary/dire-rat.webp
+palette: ["#927054", "#a7a7b3"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "小型动物"

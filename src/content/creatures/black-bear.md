@@ -7,7 +7,8 @@ family: 动物
 cr: 2.0
 role: 杂食者
 tagline: "林子里常见的熊，什么都吃。"
-palette: ["#2f2a20", "#c4b08a"]
+portrait: bestiary/black-bear.webp
+palette: ["#353B3C", "#C8B57E"]
 source: "《怪物图鉴》3.5 版"
 link: false
 facts:

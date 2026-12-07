@@ -7,7 +7,8 @@ family: 异怪
 cr: 5.0
 role: 吞噬者
 tagline: "一摊长满眼睛和嘴的肉。"
-palette: ["#2b2440", "#9d8fc4"]
+portrait: bestiary/gibbering-mouther.webp
+palette: ["#b59a8f", "#6f8079"]
 source: "《怪物图鉴》3.5 版"
 facts:
   type: "中型异怪"
