@@ -105,7 +105,21 @@ export const PANTHEONS: Pantheon[] = [
     name: '灰鹰神系',
     en: 'Gods of Greyhawk',
     group: '各个世界的神',
-    lede: '灰鹰世界的神，3 版核心规则书用的就是这一套。地理志里写了专页的几位在后面，其余的照 3 版《神祇与半神》。',
+    lede: '灰鹰世界的神，3 版核心规则书用的就是这一套。地理志里写了专页的几位在后面，其余的照 3 版《神祇与半神》和《灰鹰活世界地名志》；地名志没写住所，这些神的页上就不列住所。',
+  },
+  {
+    id: 'krynn',
+    name: '克莱恩神系',
+    en: 'Gods of Krynn',
+    group: '各个世界的神',
+    lede: '龙枪世界克莱恩的神，分光明、平衡、黑暗三路，加上三位月神。凡人之年代结束时，帕拉丁成了凡人，塔克西斯死了；其余十九位照《龙枪战役设定》。',
+  },
+  {
+    id: 'netherese',
+    name: '耐色瑞尔神系',
+    en: 'The Netherese Pantheon',
+    group: '各个世界的神',
+    lede: '耐色瑞尔帝国时代的神，照 2 版《耐色瑞尔：魔法帝国》。帝国覆灭后，他们有的死了，有的沉寂，有的换了名字。耶各和莎尔至今还在，写在费伦神系里。',
   },
   { id: 'elven', name: '精灵神系', en: 'The Seldarine', group: '各族的神', lede: '精灵的神。' },
   { id: 'dwarven', name: '矮人神系', en: 'The Morndinsamman', group: '各族的神', lede: '矮人的神，灰矮人的两位也算在这里。' },
@@ -172,9 +186,11 @@ export interface God {
   emblem?: string; // R2 路径
   cr: number | null;
   stats: StatCard[]; // 数据卡：有专页的神用专页的，别的写在 gods.yaml
+  lore: { title: string; body: string }[]; // 长文，写在 gods.yaml
+  loreSource?: string;
 }
 type StatCard = CollectionEntry<'abyssLords'>['data']['stats'][number];
-type Draft = Omit<God, 'href' | 'rankName' | 'portfolio' | 'alignment' | 'symbol' | 'more' | 'cr' | 'stats'> & { lordSymbol?: string; cr?: number | null; stats?: StatCard[]; plain?: boolean };
+type Draft = Omit<God, 'href' | 'rankName' | 'portfolio' | 'alignment' | 'symbol' | 'more' | 'cr' | 'stats' | 'lore' | 'loreSource'> & { lordSymbol?: string; cr?: number | null; stats?: StatCard[]; plain?: boolean };
 
 const keyOf = (en: string) =>
   en
@@ -297,7 +313,7 @@ async function build(): Promise<God[]> {
     if (taken.has(a.id)) throw new Error(`gods.yaml：「${a.id}」站里别处已经有了，不要再写 god`);
     const [pantheon, key] = a.id.split('/');
     if (!PANTHEONS.some((x) => x.id === pantheon)) throw new Error(`gods.yaml：「${a.id}」的神系没有在 src/lib/legends.ts 登记`);
-    gods.set(`${pantheon}:${key}`, { key, name: n.name, aka: [], en: n.en, pantheon, text: n.text, rank: rankOf(n.text), homes: [{ frame: '3 版', plane: n.plane, href: n.href, note: n.note }] });
+    gods.set(`${pantheon}:${key}`, { key, name: n.name, aka: [], en: n.en, pantheon, text: n.text, rank: rankOf(n.text), homes: n.plane ? [{ frame: n.frame, plane: n.plane, href: n.href, note: n.note }] : [] });
   }
   const finish = ({ lordSymbol, plain, ...g }: Draft): God => {
     const a = art.get(`${g.pantheon}/${g.key}`);
@@ -310,6 +326,8 @@ async function build(): Promise<God[]> {
       emblem: g.emblem ?? a?.emblem,
       cr: g.cr ?? null,
       stats: g.stats ?? a?.stats ?? [],
+      lore: a?.lore ?? [],
+      loreSource: a?.loreSource,
       href: `/legends/pantheons/${g.pantheon}/${g.key}/`,
     };
   };

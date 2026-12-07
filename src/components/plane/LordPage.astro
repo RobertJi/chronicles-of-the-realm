@@ -8,7 +8,9 @@ import { emblemArt } from '../../lib/abyss-art';
 import { PLANES, type Plane } from '../../lib/planes';
 import { SECTIONS, sectionOfKind } from '../../lib/cosmos';
 import { createLinker } from '../../lib/lexicon.mjs';
+import Sidebars from '../sidebar/Sidebars.astro';
 import '../../styles/abyss.css';
+import '../../styles/sidebar.css';
 
 
 const { plane, entry, prev, next, realms } = Astro.props;
@@ -32,6 +34,7 @@ const body = entry.rendered?.html;
     <div class="wrap lord-hero">
       <div class="lord-portrait">
         <LordArch slug={d.slug} image={d.portrait} palette={d.palette} alt={`${d.name}立绘`} caption loading="eager" />
+        <Sidebars at={`${plane}/lords/${d.slug}`} />
       </div>
       <div class="lord-text">
         <p class="epithet">{d.epithet}</p>

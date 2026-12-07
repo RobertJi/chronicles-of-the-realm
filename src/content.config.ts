@@ -445,12 +445,16 @@ const godArt = defineCollection({
         name: z.string(),
         en: z.string(),
         text: z.string(), // 「中等神，魔法之神。阵营绝对中立，圣徽是五芒星里的眼睛。」
-        plane: z.string(), // 书里的住所
+        plane: z.string().default(''), // 书里的住所；书里没写就空着，神页不显示住所
         href: z.string().default(''), // 地理志里有这一卷就写网址
         note: z.string().optional(),
+        frame: z.string().default('3 版'), // 住所的出处，见神页的 frames
       })
       .optional(),
     stats: z.array(statCard).default([]), // 数据卡，写法和生物库一样；有专页的神不在这里写
+    /** 神的长文：教义、教会、神殿、化身等，一节一条，body 分段写 */
+    lore: z.array(z.object({ title: z.string(), body: z.string() })).default([]),
+    loreSource: z.string().optional(),
   }),
 });
 

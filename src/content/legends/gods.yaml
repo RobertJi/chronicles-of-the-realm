@@ -1903,6 +1903,14 @@
   portrait: gods/faerunian/jergal.webp
   emblem: gods/faerunian/emblems/jergal.webp
   symbol: "卷轴上一个没有下颌的骷髅和一支羽毛笔"
+  lore:
+    - title: "耐色瑞尔的时候"
+      body: "那时他是灰色荒野的大神，万物终结之主，管死亡、死者、坟墓和不死生物，负责记下每个亡魂的去处、维持死界的秩序。他喜怒不形于色，声音空洞如废墓里的低语，被画成一具枯瘦的木乃伊，淡黄的眼，昆虫般的下颚。他和阿曼纳塔交情深，和提喀勉强合作。"
+    - title: "那时的教义"
+      body: "人一出生，就注定有一处永恒的安息地；活着就是去找到它。权势和欢乐、软弱和痛苦一样短暂，只有死亡是绝对的。为混乱的生命找秩序，做好迎接死亡的准备。不死不是解脱，只是少数被选中侍奉他的人的义务。"
+    - title: "那时的教会"
+      body: "祭司被称作末日公证者，日复一日地维护记载亡者和灵魂归宿的卷轴，也受雇保管税册、记录生死、整理贵族家谱、处理尸体。付不起体面葬礼的人，死后会被当作僵尸劳工用上一阵抵债。最古老的神殿在塞汶顿，人称末日穹庐，高阶祭司是一具强大的古木乃伊。"
+  loreSource: "2 版《耐色瑞尔：魔法帝国》（Netheril: Empire of Magic，1996），中文载于「最深的地下城」"
 - id: faerunian/kelemvor
   portrait: gods/faerunian/kelemvor.webp
   emblem: gods/faerunian/emblems/kelemvor.webp
@@ -1967,6 +1975,12 @@
   portrait: gods/faerunian/shar.webp
   emblem: gods/faerunian/emblems/shar.webp
   symbol: "深紫色镶边的黑圆盘"
+  lore:
+    - title: "耐色瑞尔的时候"
+      body: "那时她已是灰色荒野的大神，管黑暗、夜晚、憎恨、失落、遗忘、噩梦、谎言、秘密、背叛和谋杀，住在失却之殿。她被画成紫睛黑眸的高大女子，或紫黑肤色、乌发飘逸的美人。她爱策划阴谋、摆布别人，常拉着摩安多和柯萨入伙。她恨阿曼纳塔的光和教条；和苏伦的仗从时间破晓时就开始了，谁也不指望宽恕。"
+    - title: "那时的教会"
+      body: "教会由一个个地下小组组成，每组一名牧师带几个信徒，彼此多不相识，也不穿统一的服装。信徒互称夜之兄弟、夜之姊妹。教义要他们只对忠于自己的人吐露秘密，不信任何成功的希望或许诺，尽力熄灭月光。"
+  loreSource: "2 版《耐色瑞尔：魔法帝国》（Netheril: Empire of Magic，1996），中文载于「最深的地下城」"
 - id: faerunian/sharess
   portrait: gods/faerunian/sharess.webp
   emblem: gods/faerunian/emblems/sharess.webp
@@ -3706,3 +3720,1312 @@
         - ["自动动作", "动物共感、攀爬、方向感、跳跃、野外知识，难度在 20 以下的，她可以当自由动作做，一轮最多五次。"]
         - ["造物", "能造任何和野外行路、野外求生、登山有关的物品，市价不超过三万金币。"]
       note: "照录《神祇与半神》。这本书是 3 版的，数据块里没有接触和措手不及的防御等级，没有基本攻击加值，也没有挑战等级，这里不补。神力的译名是这里定的。"
+- id: krynn/paladine
+  portrait: gods/krynn/paladine.webp
+  emblem: gods/krynn/emblems/paladine.webp
+  god:
+    name: "帕拉丁"
+    en: "Paladine"
+    text: "大神，秩序、守护和希望的神。阵营守序善良，圣徽是银色三角。人称白金龙、光明之父、修玛的神。"
+    plane: "创生穹顶"
+    href: "/gazetteer/dragonlance/"
+    frame: "龙枪"
+    note: "已成凡人，不再是神"
+  lore:
+    - title: "如今"
+      body: "光明诸神的首领，最高神的孩子，塔克西斯和吉立安的兄弟。凡人之年代结束时，他和塔克西斯一同被剥夺神格，他接受了，成了凡人。\n《龙枪战役设定》写成时，他已不在诸神之列，书里只说他「作为神的时候」怎么想：万物要被教着去爱秩序和规矩，然后才能和平地活下去。善良诸神都认同这一点。"
+    - title: "亲疏"
+      body: "米沙凯是他的妻子，奇力·乔里思、哈巴库克和索林那瑞是他们的孩子。马哲理是他最亲近的朋友和顾问。他守着灵魂之门，他的星座不在天上的时候，就有人能偷偷溜过去。"
+  loreSource: "《龙枪战役设定》（Dragonlance Campaign Setting，2003）第四章，中文载于「最深的地下城」；结局见《龙枪》凡人之年代"
+- id: krynn/takhisis
+  portrait: gods/krynn/takhisis.webp
+  emblem: gods/krynn/emblems/takhisis.webp
+  god:
+    name: "塔克西斯"
+    en: "Takhisis"
+    text: "大神，黑暗、野心和统治的神。阵营守序邪恶，圣徽是五头龙。人称黑暗之后、众色与无色之后、五头龙。"
+    plane: "无底深渊（克莱恩）"
+    href: "/gazetteer/dragonlance/"
+    frame: "龙枪"
+    note: "已死"
+  lore:
+    - title: "如今"
+      body: "黑暗诸神的首领。她认为万物都该向她低头，由她决定什么最好，宇宙才会有序；别的邪恶诸神大体同意，只是各有各的打算。\n她偷走世界、自称唯一真神，事败后被贬为凡人，死在凡间。《龙枪战役设定》写成时她已经死了。"
+    - title: "亲疏"
+      body: "沙苟纳斯是她的配偶，两人早就疏远。赛波音和努塔瑞是他们的孩子。奇魔须第一个投到她麾下。修玛用龙枪把她和她的龙封回深渊，深渊因此成了她的牢。"
+  loreSource: "《龙枪战役设定》（Dragonlance Campaign Setting，2003）第四章，中文载于「最深的地下城」；结局见《龙枪》凡人之年代"
+- id: krynn/branchala
+  portrait: gods/krynn/branchala.webp
+  emblem: gods/krynn/emblems/branchala.webp
+  god:
+    name: "布兰查拉"
+    en: "Branchala"
+    text: "中等神，音乐、诗歌和吟游诗人的神。阵营混乱善良，圣徽是吟游诗人的竖琴，或一支银笛。人称吟游诗人之王、生命之歌、歌唱大师。"
+    plane: "创生穹顶"
+    href: "/gazetteer/dragonlance/"
+    frame: "龙枪"
+  lore:
+    - title: "教会"
+      body: "牧师把音乐和艺术带到各地，教人体会语言和艺术的好处。从婚礼、葬礼到春日的舞会和出征，几乎每个节庆都少不了他们，在精灵和坎德人当中尤其如此。\n教会很松散：引导祭司教会年轻牧师信条和祷告，之后就放他们去四处漂泊，从一个村子唱到下一个。他们不留财物，演出的收入大多拿去接济穷人。"
+    - title: "教义"
+      body: "让神圣的音乐引着你在生命之舞里迈步。艺术为艺术本身而存在。台下是国王还是乞丐，都拿出全部本事。尊敬自然，它是生命之源。每天用一个好故事收尾。拿你的天分去帮需要帮助的人。"
+  loreSource: "《龙枪战役设定》（Dragonlance Campaign Setting，2003）第四章，中文载于「最深的地下城」"
+- id: krynn/habbakuk
+  portrait: gods/krynn/habbakuk.webp
+  emblem: gods/krynn/emblems/habbakuk.webp
+  god:
+    name: "哈巴库克"
+    en: "Habbakuk"
+    text: "中等神，动物、水和热情的神。阵营中立善良，圣徽是蓝色凤凰。人称渔者之王、蓝凤凰、海洋之主。"
+    plane: "创生穹顶"
+    href: "/gazetteer/dragonlance/"
+    frame: "龙枪"
+  lore:
+    - title: "教会"
+      body: "神职分两路。牧师住在村镇里，帮人打渔、狩猎、看护牲畜，也会些简单的治疗；德鲁伊住在深林里，守着自己的地盘，对心怀恶意的闯入者出手很快。别的教会常把德鲁伊看成野人。\n每个牧师一生要有一次离开亲友，只带身上的衣服和一根手杖到各地修行，直到替神完成一件事，或者得到神的征兆。最重要的节日是五月十三的海洋之宴，临海的人向渔者之王献船献礼，求他挡住赛波音的风浪。"
+    - title: "教义"
+      body: "和自然和睦相处，尊敬一切有生命的东西。善待动物，它们是诸神给世界的礼物。掠夺大地的人就是敌人。为你守护的土地和生灵，随时准备一战。"
+  loreSource: "《龙枪战役设定》（Dragonlance Campaign Setting，2003）第四章，中文载于「最深的地下城」"
+- id: krynn/kiri-jolith
+  portrait: gods/krynn/kiri-jolith.webp
+  emblem: gods/krynn/emblems/kiri-jolith.webp
+  god:
+    name: "奇力·乔里思"
+    en: "Kiri-Jolith"
+    text: "中等神，荣誉、勇气和正义的战争的神。阵营守序善良，圣徽是一支野牛角，或一把带角的战斧。人称正义之剑、帝王、刀锋奇力。"
+    plane: "创生穹顶"
+    href: "/gazetteer/dragonlance/"
+    frame: "龙枪"
+  lore:
+    - title: "教会"
+      body: "帕拉丁和米沙凯的长子，哈巴库克的双胞胎兄弟。索兰尼亚骑士团敬他，圣剑骑士团尤其如此。\n教会像军队一样，人人清楚自己的位置。牧师天天操练，随时准备和邪恶开战，很多人同时是圣剑骑士。每季开头的狩猎日，牧师去帮人改正错事、救助有难的人。"
+    - title: "教义"
+      body: "行善本身就是回报。荣誉和勇气就是生命。怯懦该受斥责。为正当的目的而战，邪恶没除尽之前不退。"
+  loreSource: "《龙枪战役设定》（Dragonlance Campaign Setting，2003）第四章，中文载于「最深的地下城」"
+- id: krynn/majere
+  portrait: gods/krynn/majere.webp
+  emblem: gods/krynn/emblems/majere.webp
+  god:
+    name: "马哲理"
+    en: "Majere"
+    text: "中等神，纪律、忠诚和冥思的神。阵营守序善良，圣徽是铜蜘蛛、一朵玫瑰或螳螂。人称心灵之主、玫瑰上的螳螂、传梦者。"
+    plane: "创生穹顶"
+    href: "/gazetteer/dragonlance/"
+    frame: "龙枪"
+  lore:
+    - title: "教会"
+      body: "信众不多，但克莱恩最出色的神学家和老师都是他的人，别的善良教会也受他的教义影响。\n牧师发誓守贫、服从、贞洁，靠自律和冥想向善，不少人练武来同时管住身心。他们在修道院受训，各地修道院由高等修道士或女修道士主持，轮流向马哲理的先知禀报。螳螂之夜从午后起到次日正午，大家斋戒、唱圣歌、冥想。"
+    - title: "亲疏"
+      body: "他最懂最高神的心思，是帕拉丁最亲近的朋友和顾问。亦为林主张中立，他主张和最高神的意志合一，两人隐隐相对。他最恨奇魔须。"
+    - title: "教义"
+      body: "战胜心里的恶，才找得到神圣。管住难驯的激情，从中看清自己的长短。别追求名声这类会朽的东西。对上服从，对下温和而严格。拿言行而不是武力去引人向善。尽量仁慈，该硬时也不必心软。只要不背弃神，你的一生就不白过。"
+  loreSource: "《龙枪战役设定》（Dragonlance Campaign Setting，2003）第四章，中文载于「最深的地下城」"
+- id: krynn/mishakal
+  portrait: gods/krynn/mishakal.webp
+  emblem: gods/krynn/emblems/mishakal.webp
+  god:
+    name: "米沙凯"
+    en: "Mishakal"
+    text: "大神，治疗、仁慈、丰收和美的神。阵营中立善良，圣徽是蓝色的无穷符号（∞）。人称治愈者、光明使者、蓝色女士。"
+    plane: "创生穹顶"
+    href: "/gazetteer/dragonlance/"
+    frame: "龙枪"
+  lore:
+    - title: "教会"
+      body: "帕拉丁的妻子和顾问，三个孩子是奇力·乔里思、哈巴库克和索林那瑞。她温和，但不软弱，真惹怒了她很可怕。\n牧师必须治疗来求医的人，不论阵营。有人收象征性的费用，对邪恶的病人收得很重，但不许拒绝付不起钱的人。教会首领是神选先知，每一代只有一位，由代表安塞隆各地的牧师议会辅佐；多数牧师在自己选的一片地方巡回行医。他们也主持接生、给新生儿祝福、把父母取的名字报给神。"
+    - title: "教义"
+      body: "治疗求医的人，哪怕他是你的敌人。驱除疾病，斩断腐朽，把光带给活在黑暗和无知里的人。只为自卫和保护身陷危难的人动武。敬重已逝的人，但你的职责在还活着的人身上。"
+  loreSource: "《龙枪战役设定》（Dragonlance Campaign Setting，2003）第四章，中文载于「最深的地下城」"
+- id: krynn/solinari
+  portrait: gods/krynn/solinari.webp
+  emblem: gods/krynn/emblems/solinari.webp
+  god:
+    name: "索林那瑞"
+    en: "Solinari"
+    text: "中等神，白魔法的神。阵营守序善良，圣徽是白色的圆或球。人称神之眼、白色之眼、灯塔。"
+    plane: "创生穹顶"
+    href: "/gazetteer/dragonlance/"
+    frame: "龙枪"
+  lore:
+    - title: "白袍法师会"
+      body: "他没有牧师，是白袍高等法师的主神。他教导魔法是天赋，要拿来造福所有人。白袍法师常和米沙凯、帕拉丁的牧师结伴冒险，到处找失落的图书馆和魔法物品。\n银月每三十六天到一次最高位，那几天白袍的力量最强。三月连成一线的眼之夜，是所有法师的圣日。"
+    - title: "亲疏"
+      body: "帕拉丁和米沙凯的儿子，努林塔瑞和努塔瑞是他的堂亲。他的信徒和努塔瑞的信徒目标相反，但魔法本身受威胁时，三方会联手。"
+    - title: "教义"
+      body: "献身魔法，让它在世上更强、更广。拿魔法造福众生。探求一切知识。把有天分的人领进魔法的门。保护魔法不受想毁掉它的人破坏。"
+  loreSource: "《龙枪战役设定》（Dragonlance Campaign Setting，2003）第四章，中文载于「最深的地下城」"
+- id: krynn/chislev
+  portrait: gods/krynn/chislev.webp
+  emblem: gods/krynn/emblems/chislev.webp
+  god:
+    name: "奇思洛夫"
+    en: "Chislev"
+    text: "中等神，自然、野性和兽类的神。阵营绝对中立，圣徽是一根带棕、黄、绿三色的羽毛。人称兽神、野性之神。"
+    plane: "隐蔽之谷"
+    href: "/gazetteer/dragonlance/"
+    frame: "龙枪"
+  lore:
+    - title: "教会"
+      body: "她就是自然本身，传说四季随她的心绪变：悲伤成秋，绝望成冬，希望成春，欢喜成夏。\n教会主要是深居林中的德鲁伊，也有少数神职住在农村。德鲁伊巡视各自守护的地方，小到一个池塘，大到一片森林，早上祈祷、治伤、盯偷猎的人，下午照看草木。掘耕之日他们进村给庄稼祝福，这是少数几天必须离开自己地盘的日子。"
+    - title: "亲疏"
+      body: "她和亦为林深爱对方，没有孩子，草木鸟兽就是她的孩子。全圣之战时她帮着击败了海洋女神，从此和赛波音结仇。她和哈巴库克结盟，和西那瑞只是口头上不和，鄙视魔吉安的信徒。"
+    - title: "教义"
+      body: "自然无始无终。不惜代价守住自然的平衡。自然要保护和养育，不能奴役和掠夺。技术和发展有它们的位置，但都排在自然之后。"
+  loreSource: "《龙枪战役设定》（Dragonlance Campaign Setting，2003）第四章，中文载于「最深的地下城」"
+- id: krynn/gilean
+  portrait: gods/krynn/gilean.webp
+  emblem: gods/krynn/emblems/gilean.webp
+  god:
+    name: "吉立安"
+    en: "Gilean"
+    text: "大神，平衡、知识、学习和自由的神。阵营绝对中立，圣徽是一本打开的书。人称灵魂之门、贤者、虚空。"
+    plane: "隐蔽之谷"
+    href: "/gazetteer/dragonlance/"
+    frame: "龙枪"
+  lore:
+    - title: "教会"
+      body: "中立诸神的首领，帕拉丁和塔克西斯的兄弟，保管着记下最高神创世经过的托布尔之书。他多半只是旁观，造物的秩序被打乱才插手，即便那时也维护凡人自己选路的权利。\n神职多是抄写员、图书管理员、史家和大学里的老师。他们认为一切知识都神圣，从没有人毁过一本书。每年由神职定下一个书之月，这个月只做抄录、整理、教学的事，不收工钱，只收食物、清水和柴火。"
+    - title: "亲疏"
+      body: "他的星座在善恶之间，常当双方的调人。努林塔瑞是他唯一的孩子，从他的思想里一出生就已长成。别的中立诸神是他从天外天召来的。"
+    - title: "教义"
+      body: "去找知识，知识不会来找你。冷静、深思，把所知的都分享出去。知识在善恶之外，别做黑暗的奴隶，也别对光明感恩戴德。情绪会蒙住学问。尽量记录下来。对眼前的事视而不见，是做学问的人最大的敌人。"
+  loreSource: "《龙枪战役设定》（Dragonlance Campaign Setting，2003）第四章，中文载于「最深的地下城」"
+- id: krynn/lunitari
+  portrait: gods/krynn/lunitari.webp
+  emblem: gods/krynn/emblems/lunitari.webp
+  god:
+    name: "努林塔瑞"
+    en: "Lunitari"
+    text: "中等神，中立魔法的神。阵营绝对中立，圣徽是红色的圆或球。人称带面纱的少女、幻术少女、夜之烛。"
+    plane: "隐蔽之谷"
+    href: "/gazetteer/dragonlance/"
+    frame: "龙枪"
+  lore:
+    - title: "红袍法师会"
+      body: "她没有牧师，是红袍高等法师的主神。红袍人数比白袍、黑袍都多，他们把魔法带到世上，守住善恶魔法之间的平衡。\n红月每二十八天到一次最高位，红袍的力量随它盈亏。眼之夜对所有高等法师都最神圣。"
+    - title: "亲疏"
+      body: "吉立安的女儿，从他的思想里出生。她活泼爱玩，常拿幻术取乐，一直在两个堂兄弟之间调停，谁威胁魔法的存在就反对谁。"
+    - title: "教义"
+      body: "献身魔法，让它在世上更强、更广。守住善恶魔法的平衡，提倡中立的魔法。把有天分的人领进魔法的门。"
+  loreSource: "《龙枪战役设定》（Dragonlance Campaign Setting，2003）第四章，中文载于「最深的地下城」"
+- id: krynn/reorx
+  portrait: gods/krynn/reorx.webp
+  emblem: gods/krynn/emblems/reorx.webp
+  god:
+    name: "李奥克斯"
+    en: "Reorx"
+    text: "大神，创造、工匠和锻造，也管赌运的神。阵营绝对中立，圣徽是锻造锤。人称锻造之神、武器大师、砧之神。"
+    plane: "隐蔽之谷"
+    href: "/gazetteer/dragonlance/"
+    frame: "龙枪"
+  lore:
+    - title: "教会"
+      body: "矮人奉他为最高神，侏儒也自称他的选民，其实他对两族一样喜爱。\n矮人教会等级严整，领袖称星之主。部落里的牧师叫锻造者，地位和首领差不多，给新生儿取名、主持成年礼，也打造族里最好的兵器，平时不离锻炉，出门也背着便携的炉子。侏儒的牧师和西瑞安的教士合作，供应发明要用的金属。\n每个牧师一生要亲手做一件极出色的器物献给他，往往要花好几年。山丘矮人的哈恩克格节是盛宴，侏儒也在这天展示一年的发明。"
+    - title: "教义"
+      body: "创造里有美。最好的事莫过于打造长久的东西，过程和结果一样要紧。能干活时别虚度。老办法靠得住，但创新才是生死攸关的事。做什么都要精通，敬重同行，享受成果。"
+  loreSource: "《龙枪战役设定》（Dragonlance Campaign Setting，2003）第四章，中文载于「最深的地下城」"
+- id: krynn/shinare
+  portrait: gods/krynn/shinare.webp
+  emblem: gods/krynn/emblems/shinare.webp
+  god:
+    name: "西那瑞"
+    en: "Shinare"
+    text: "中等神，财富、商业和旅行的神。阵营守序中立，圣徽是狮鹫的翅膀。人称生翼的胜利之神、银器大师、平衡的天平。"
+    plane: "隐蔽之谷"
+    href: "/gazetteer/dragonlance/"
+    frame: "龙枪"
+  lore:
+    - title: "教会"
+      body: "商人、雇佣兵、买卖人信她，矮人尊她为工业和财富之主。牧师勤勉，积攒财富和名声，但不能贪，贪就走上了西都凯的路。他们不许拖欠税款，也不许欺瞒。\n很多牧师四处走，给起步的商人出主意、出本钱，兑换钱币、调解纠纷；安塞隆几乎每个行会背后都有她的牧师。聆听之日，牧师听人讲生意计划，挑有利可图的出资；西瑞安月一到五日是金色之周，斋戒、盘点、定来年的计划，最后一天大宴宾客。"
+    - title: "亲疏"
+      body: "配偶是西瑞安，她务实，他是梦想家，感情不太稳，但一起让世界兴旺。她和李奥克斯志趣相投。死敌是西都凯，他的贪婪让所有生意人背了骂名。"
+    - title: "教义"
+      body: "工商业是致富之路，勤劳必有回报。贪婪会毁掉已有的成果。生意要公平诚信，欺骗是毁灭之路；但别怕竞争，竞争是财富的来源。"
+  loreSource: "《龙枪战役设定》（Dragonlance Campaign Setting，2003）第四章，中文载于「最深的地下城」"
+- id: krynn/sirrion
+  portrait: gods/krynn/sirrion.webp
+  emblem: gods/krynn/emblems/sirrion.webp
+  god:
+    name: "西瑞安"
+    en: "Sirrion"
+    text: "中等神，火、创造和激情的神。阵营混乱中立，圣徽是多彩的火焰。人称火焰大师、流淌的火焰、炼金术士。"
+    plane: "隐蔽之谷"
+    href: "/gazetteer/dragonlance/"
+    frame: "龙枪"
+  lore:
+    - title: "教会"
+      body: "他管从太阳到烛光的一切火，也管炼金，因为炼金就是借火让物变形。他放山火清掉老树好让新苗长；狂暴失控的火归沙苟纳斯。\n他不太在意凡人信徒，只收爱火之美的人，不收只想要力量的人。牧师家里或神殿里要点一盏长明灯，每天清早对火祈祷，还要把心里的火塑成新的样子；下午照看工坊、酒馆这些公共场所的火，晚上有时生一堆篝火，让火焰跳舞变色逗孩子。他们也是救火的人。季节交替的几天是唯一能让火熄的日子。恋人常给他的牧师送礼，求爱火不灭。"
+    - title: "教义"
+      body: "火是生命，也是死亡。火最诚实，从不偏私。火是带来变化的器具。教人别怕火，教会他们火能做的好事。绝不让火失控。找出别人和自己心里的火。"
+  loreSource: "《龙枪战役设定》（Dragonlance Campaign Setting，2003）第四章，中文载于「最深的地下城」"
+- id: krynn/zivilyn
+  portrait: gods/krynn/zivilyn.webp
+  emblem: gods/krynn/emblems/zivilyn.webp
+  god:
+    name: "亦为林"
+    en: "Zivilyn"
+    text: "中等神，智慧、远见和预言的神。阵营绝对中立，圣徽是一棵绿与金色的巨树。人称生命之树、世界之树、智者。"
+    plane: "隐蔽之谷"
+    href: "/gazetteer/dragonlance/"
+    frame: "龙枪"
+  lore:
+    - title: "教会"
+      body: "他被称作生命之树，枝条伸进每一处时空，过去未来都在。他冷静自信，从不发怒，是诸神里最有智慧的一位。\n他教导智慧本身就是力量，高于善恶；智慧随年龄增长，所以越老的牧师地位越高。高等牧师也叫星之主，由他亲自指定。神职多做顾问、哲人和外交官，在没有帕拉丁牧师的地方，他们就当法官的顾问。反思之日正午后，牧师各自独处，冥想到天黑。"
+    - title: "亲疏"
+      body: "奇思洛夫是他的配偶，两人一起守着克莱恩的平衡。他是吉立安最亲近的顾问。他不赞成沙苟纳斯和塔克西斯的仇恨，也不赞成奇力·乔里思尚武，但不把任何神当敌人。"
+    - title: "教义"
+      body: "智慧永恒。先想清楚一切后果再动手。别忘了自己在宇宙里的位置。去找解释，不只找事实，知识会错，智慧不会。在争斗里保持中立，给求和的人出主意。智慧学不来也借不来，只知道平衡。"
+  loreSource: "《龙枪战役设定》（Dragonlance Campaign Setting，2003）第四章，中文载于「最深的地下城」"
+- id: krynn/chemosh
+  portrait: gods/krynn/chemosh.webp
+  emblem: gods/krynn/emblems/chemosh.webp
+  god:
+    name: "奇魔须"
+    en: "Chemosh"
+    text: "中等神，死亡、亡灵和谋杀的神。阵营中立邪恶，圣徽是黄色头骨。人称死亡之君、生命之祸、深渊的卓恩。"
+    plane: "无底深渊（克莱恩）"
+    href: "/gazetteer/dragonlance/"
+    frame: "龙枪"
+  lore:
+    - title: "教会"
+      body: "第一个投到黑暗之后麾下的神，造出并统治不死生物。他许凡人永生，再把他们的尸体唤起、灵魂困住，变成他的奴仆。他对凡人的教导是精心编的谎言，信徒、甚至有的神职守的教义，都不必是他真正的想法。\n信徒大多在暗处活动，拿不死的假话拉人入教，教会没有中央等级。许多牧师一个职位一坐好几代，死后变成巫妖之类，照样掌权。秋分时有秘密仪式；入教的人在夜里被献给他，发誓效忠，换一个「不归尘土」的许诺。"
+    - title: "亲疏"
+      body: "他的牧师常和塔克西斯的人合作。他特别恨马哲理。"
+    - title: "教义"
+      body: "这是他对外宣讲的说法：世界生于混沌，没有目的。凡人没有灵魂，肉身就是一切，死亡是通往虚无的门。善良诸神用来世的说法欺骗信徒。只有效忠奇魔须，才换得来真正无尽的生命。"
+  loreSource: "《龙枪战役设定》（Dragonlance Campaign Setting，2003）第四章，中文载于「最深的地下城」"
+- id: krynn/hiddukel
+  portrait: gods/krynn/hiddukel.webp
+  emblem: gods/krynn/emblems/hiddukel.webp
+  god:
+    name: "西都凯"
+    en: "Hiddukel"
+    text: "中等神，不义之财、偷盗和谎言的神。阵营混乱邪恶，圣徽是损坏的商用天平。人称谎言王子、背叛者、裂缝西塔克斯。"
+    plane: "无底深渊（克莱恩）"
+    href: "/gazetteer/dragonlance/"
+    frame: "龙枪"
+  lore:
+    - title: "教会"
+      body: "诸神里只有他跟塔克西斯讨价还价还能占上风。他常扮成奉承又笨拙的商人，和他做交易的人得到想要的东西，最后发现那只带来灾祸。\n肯做他神职的人很少，多半是被他骗过、耍过才入了教。牧师白天是体面人，夜里组织不法勾当；大城里有许多他们的藏身处。教会只是名义上的，除了首领夜之主，人人只为自己，还时刻想着篡夜之主的位。卖灵之日，每个牧师要向他呈上一本账，记着自己腐化或毁掉的灵魂，交不出账的要受神怒。"
+    - title: "亲疏"
+      body: "西那瑞是他的敌人，他悬赏杀她牧师、毁她神殿的信徒。他也反对李奥克斯，可心里怯懦，不敢去惹暴躁的矮人之神。"
+    - title: "教义"
+      body: "贪婪推动世界。说不爱钱是谎话。不管有什么挡路，都要弄到钱。找到一个人最深的欲望，就找到了打开他灵魂的钥匙。"
+  loreSource: "《龙枪战役设定》（Dragonlance Campaign Setting，2003）第四章，中文载于「最深的地下城」"
+- id: krynn/morgion
+  portrait: gods/krynn/morgion.webp
+  emblem: gods/krynn/emblems/morgion.webp
+  god:
+    name: "魔吉安"
+    en: "Morgion"
+    text: "中等神，疾病、密谋和苦难的神。阵营中立邪恶，圣徽是露出两只红眼的兜帽。人称黑色之风、瘟疫、恶疾山羊王。"
+    plane: "无底深渊（克莱恩）"
+    href: "/gazetteer/dragonlance/"
+    frame: "龙枪"
+  lore:
+    - title: "住所"
+      body: "他住在克莱恩深渊边缘的一座青铜高塔里，从不出塔，计划连替他办事的人也不知道。塔边围着许多病中的灵魂。他是个正在腐烂的人形，不男不女，长着山羊头。连别的邪神也不愿和他为伍。"
+    - title: "教会"
+      body: "他的教会全是奴隶。他等一个人病重，再给他一个选择：终身为奴，换病情缓解。答应的人被「治好」，然后被派去传播疾病，给他拉来更多信徒。\n教徒三人以内成一小队，从大城到牛头人的海岛都有，必须秘密行事，被发现就没命，最怕米沙凯的牧师。他们家里常有小炼金室，专做模仿疾病的毒药；首领夜之主能调出猩红热瘟疫那样的毒。为了保密，教会没有节日。"
+    - title: "教义"
+      body: "疾病生恐惧，恐惧就是力量。散播恐惧，就有回报。"
+  loreSource: "《龙枪战役设定》（Dragonlance Campaign Setting，2003）第四章，中文载于「最深的地下城」"
+- id: krynn/nuitari
+  portrait: gods/krynn/nuitari.webp
+  emblem: gods/krynn/emblems/nuitari.webp
+  god:
+    name: "努塔瑞"
+    en: "Nuitari"
+    text: "中等神，黑魔法的神。阵营守序邪恶，圣徽是黑色的圆或球。人称吞噬之暗、夜之剥夺者、黑手。"
+    plane: "无底深渊（克莱恩）"
+    href: "/gazetteer/dragonlance/"
+    frame: "龙枪"
+  lore:
+    - title: "黑袍法师会"
+      body: "他没有牧师，是黑袍高等法师的主神。他教导魔法是秘密，它的力量人人觊觎；想靠魔法得势的人常被他劝走，他许诺信他比信谨慎的堂亲们来得更快更强。\n黑月每八天到一次最高位。不信他的人看黑月只是星空里的一个洞，他的信徒看它比银月红月都亮。"
+    - title: "亲疏"
+      body: "沙苟纳斯和塔克西斯的儿子，赛波音的双胞胎兄弟。他讨厌父亲，因为沙苟纳斯厌恶魔法；也不信任母亲，怕她把他的信徒拉走。魔法受威胁时，他和堂亲们照样联手。"
+    - title: "教义"
+      body: "为魔法效力，就是为我效力。魔法就是力量，把这个秘密守好。"
+  loreSource: "《龙枪战役设定》（Dragonlance Campaign Setting，2003）第四章，中文载于「最深的地下城」"
+- id: krynn/sargonnas
+  portrait: gods/krynn/sargonnas.webp
+  emblem: gods/krynn/emblems/sargonnas.webp
+  god:
+    name: "沙苟纳斯"
+    en: "Sargonnas"
+    text: "大神，复仇、征服、力量和狂怒的神。阵营守序邪恶，圣徽是红色的秃鹫。人称沙加斯、阿尔贡、火之使者。"
+    plane: "无底深渊（克莱恩）"
+    href: "/gazetteer/dragonlance/"
+    frame: "龙枪"
+  lore:
+    - title: "教会"
+      body: "他好沉思，喜欢独来独往；有时被迫和别的黑暗神结盟，但不觉得欠他们什么。善良诸神里他只勉强敬重奇力·乔里思。\n牛头人最爱他，称他沙加斯，相信他是牛头人的模样，代表靠身体挣来、靠荣誉守住的力量；他们看不起别族的信徒，常不承认那些人信的就是沙加斯。别族信徒多把他当复仇之神，神职常是受了冤屈、想用非法手段报复的人，赏金猎人也多信他。\n阿尔贡月头一天最神圣，那天牛头人推翻了奴役他们的矮人，成了他眷顾的种族。"
+    - title: "亲疏"
+      body: "塔克西斯的配偶，她死前两人已经疏远；赛波音和努塔瑞是他们的孩子。"
+    - title: "教义"
+      body: "向对你不公的人讨回来。弱者在社会里没有位置。力气就是权力，靠力量夺权，靠荣誉守权。忠于对你忠的人，毁掉背叛你的人。别心软，仁慈让你和你的敌人一起蒙羞。"
+  loreSource: "《龙枪战役设定》（Dragonlance Campaign Setting，2003）第四章，中文载于「最深的地下城」"
+- id: krynn/zeboim
+  portrait: gods/krynn/zeboim.webp
+  emblem: gods/krynn/emblems/zeboim.webp
+  god:
+    name: "赛波音"
+    en: "Zeboim"
+    text: "中等神，海洋、风暴和嫉妒的神。阵营混乱邪恶，圣徽是龟背纹。人称海洋之后、恐怖之海、大旋涡。"
+    plane: "无底深渊（克莱恩）"
+    href: "/gazetteer/dragonlance/"
+    frame: "龙枪"
+  lore:
+    - title: "教会"
+      body: "陆上的人不大知道她，海上的人都敬畏她。她喜怒无常，一怒就掀起惊涛沉船，献对了祭品又会平息。\n神职大多做的是勒索，以求好天气为名向水手和船主收税。在陆上的每天清早下海游一趟以求法术，在船上的日落时祈祷；船上很欢迎他们，因为能领着水手献祭。圣日大多是诺德玛和血海一带雷暴、龙卷最猛的日子。"
+    - title: "亲疏"
+      body: "她不太理别的神，只和哈巴库克势不两立，传说拍岸不停的浪就是两人永不止息的战争。对父亲沙苟纳斯时冷时热，有时求他的牛头人水手相助，有时把他的信徒淹死在海里。她小心不和母亲塔克西斯起冲突，但儿子艾瑞阿肯死后，她开始怀疑母亲在混沌之战里的许诺。奇思洛夫曾帮着击败她，两人结了仇。"
+    - title: "教义"
+      body: "人们景仰也畏惧狂暴。没有海洋之后的意思，没有水手能保住性命，所以信她、多献祭。最终大海会吞没一切，陆地都要臣服于她。"
+  loreSource: "《龙枪战役设定》（Dragonlance Campaign Setting，2003）第四章，中文载于「最深的地下城」"
+- id: greyhawk/al-akbar
+  portrait: gods/greyhawk/al-akbar.webp
+  emblem: gods/greyhawk/emblems/al-akbar.webp
+  god:
+    name: "阿尔阿科巴"
+    en: "Al'Akbar"
+    text: "半神，守护、虔诚、尊严和职责的神。阵营守序善良，圣徽是圣杯和星形护符。人称高尚牧师、正义恢复者。"
+  lore:
+    - title: "来历"
+      body: "律令毁灭之后，巴克鲁尼什的诸神召他领族人回到正道，赐他圣杯和星形护符，这两件神器至今带着他的名字。他后来晋升为神，在神系里只算地位很低的半神。"
+    - title: "教义"
+      body: "正直的人既坚定又仁慈。听长辈的劝，顺从他们的指引。他的教义塑造了巴克鲁尼什的礼俗，古巴克鲁尼什语也靠它传成诗歌和学问的语言。"
+    - title: "教会"
+      body: "信仰分两支：高尚信仰尊神圣哈里发，牧师称夸缔，长于辩论和学问；真实信仰服从大法官，牧师称毛拉，讲实干和服从。两边的牧师都做大臣、法官、教师和医者，也有人四处走，寻访失落的圣杯与护符。黎明和黄昏祷告。"
+  loreSource: "《灰鹰活世界地名志》（Living Greyhawk Gazetteer，2000）诸神一章，中文载于「最深的地下城」"
+- id: greyhawk/allitur
+  portrait: gods/greyhawk/allitur.webp
+  emblem: gods/greyhawk/emblems/allitur.webp
+  god:
+    name: "艾历图尔"
+    en: "Allitur"
+    text: "小神，道德和礼节的神。阵营守序善良，圣徽是一双紧握的手。"
+  lore:
+    - title: "来历"
+      body: "古老的法兰神，通常被当作拉奥最小的弟弟。他擅长交涉，和本神系、别的神系都处得好，也因此在法兰人以外出了名。他骑一匹永不知累的马，名叫克夫。"
+    - title: "教义"
+      body: "懂得并尊重自己的传统，不然社会会衰败。法兰人的习俗大多能追到他的教导；需要公正审讯、外交会谈的场合，人们都要念他的名字。"
+    - title: "教会"
+      body: "牧师替人断案、在部落和国家间传话、替平民抄写律法，向孩子和外人讲正统的规矩。他们也惩罚罪犯和背约的人，信徒办事时要听牧师的。"
+  loreSource: "《灰鹰活世界地名志》（Living Greyhawk Gazetteer，2000）诸神一章，中文载于「最深的地下城」"
+- id: greyhawk/atroa
+  portrait: gods/greyhawk/atroa.webp
+  emblem: gods/greyhawk/emblems/atroa.webp
+  god:
+    name: "阿居雅"
+    en: "Atroa"
+    text: "小神，春天、东风和复苏的神。阵营中立善良，圣徽是一颗心，里面封着风。人称悲哀少女。"
+  lore:
+    - title: "来历"
+      body: "奥尔迪安的五位风与农神之一，普朗坎的女儿。她是个白皙美丽的女子，肩上停着一只鹰。她爱过康娄，却因为姐姐莎提亚被他抛下。她的投石索「暴风」能打到最远的敌人，玻璃球「瑞丁之破晓」能融化看得见的坚冰。"
+    - title: "教义"
+      body: "东风一吹，世界从沉睡里醒来。春天是修旧物、埋旧怨、丢旧成见的时候；敞开心，才享得到春天的好。"
+    - title: "教会"
+      body: "牧师乐观，喜欢新东西，很少在一地住满一年。他们宽厚，乐于化敌为友，既爱回到老朋友身边，也爱去没去过的地方。"
+  loreSource: "《灰鹰活世界地名志》（Living Greyhawk Gazetteer，2000）诸神一章，中文载于「最深的地下城」"
+- id: greyhawk/beltar
+  portrait: gods/greyhawk/beltar.webp
+  emblem: gods/greyhawk/emblems/beltar.webp
+  god:
+    name: "贝塔"
+    en: "Beltar"
+    text: "小神，怨恨、洞穴和陷阱的神。阵营混乱邪恶，圣徽是一副正要咬合的利齿。"
+  lore:
+    - title: "来历"
+      body: "苏国神系里外来的女神，形如鬼婆，也化作眼魔、红龙或六臂蛇魔现身。她原本管采矿和大地，被其他神排挤，后来只剩非人类的奴隶拜她。她几乎恨一切，连别的神也恨；据说嫁过好几次，最后把丈夫和孩子都吃了。"
+    - title: "教义"
+      body: "为了追敌和财宝去挖洞、去探洞。遇到难处不要怕，去恨挡路的家伙。她要信徒结成军队，和红龙、眼魔、恶魔这类强者结盟，向仇敌开战。"
+    - title: "教会"
+      body: "牧师要在部落里当头领，无能的就被赶到外族去传教或找新仇人。仪式多在洞穴或低地献祭。死去的牧师一年内会化成不死生物从坟里回来，帮自己的部落。"
+  loreSource: "《灰鹰活世界地名志》（Living Greyhawk Gazetteer，2000）诸神一章，中文载于「最深的地下城」"
+- id: greyhawk/beory
+  portrait: gods/greyhawk/beory.webp
+  emblem: gods/greyhawk/emblems/beory.webp
+  god:
+    name: "贝欧瑞"
+    en: "Beory"
+    text: "大神，奥斯、自然和降雨的神。阵营绝对中立，圣徽是刻着圆环的绿色圆盘，或一尊丰满的女像。人称奥斯之母。"
+  lore:
+    - title: "来历"
+      body: "人们多认为她就是奥斯这个世界的意志。她只关心整个世界的存续和繁荣，别的几乎不管，对自己的牧师也冷淡。名字是法兰人起的，如今整个法兰尼斯都知道。"
+    - title: "教义"
+      body: "奥斯是一切生命的来源。地上、水里、地下，生灵都在生长和死亡的循环里，也都是她的一部分。大灾大难是她的痛；个人做什么她不管，除非威胁到奥斯。"
+    - title: "教会"
+      body: "牧师爱沉思，常和德鲁伊一起做事，聚在一起时听最年长最有智慧的人。他们想事情慢，动手却直截了当，到处行走去感受奥斯，在它受苦的地方替它减痛。"
+  loreSource: "《灰鹰活世界地名志》（Living Greyhawk Gazetteer，2000）诸神一章，中文载于「最深的地下城」"
+- id: greyhawk/berei
+  portrait: gods/greyhawk/berei.webp
+  emblem: gods/greyhawk/emblems/berei.webp
+  god:
+    name: "别雅瑞"
+    en: "Berei"
+    text: "小神，家庭、家园和农耕的神。阵营中立善良，圣徽是一捆麦秆。人称炉灶之母。"
+  lore:
+    - title: "来历"
+      body: "她也许本是贝欧瑞信仰里一位封了神的人，是生养万物的土壤、家宅地基的磐石。她是个棕色皮肤、背脊结实的和蔼妇人，只和贝欧瑞有来往。"
+    - title: "教义"
+      body: "家庭是人与人之间最结实的纽带；社会是更大的家，别家有难要帮。丰年添丁是大福，也是化解两家旧怨的机会。照看好每一株作物，来年的生命从那里重新开始。"
+    - title: "教会"
+      body: "牧师多留在家里，做家人的顾问和护卫，给农人出主意、修复贫瘠的地。也有人带着家人四处播种、找奇特的作物、在村落间传消息。"
+  loreSource: "《灰鹰活世界地名志》（Living Greyhawk Gazetteer，2000）诸神一章，中文载于「最深的地下城」"
+- id: greyhawk/bleredd
+  portrait: gods/greyhawk/bleredd.webp
+  emblem: gods/greyhawk/emblems/bleredd.webp
+  god:
+    name: "布莱尔德"
+    en: "Bleredd"
+    text: "小神，金属、采矿和铁匠的神。阵营绝对中立，圣徽是一匹铁骡。人称铁骡。"
+  lore:
+    - title: "来历"
+      body: "他教奥尔迪安人炼铁，崇拜传遍法兰尼斯。他话少，最爱待在作坊里打铁，给家人打了不少兵器，妻子欧拉的也是他打的。他的铁锤「狂怒」据说是第一把人造轰雷锤的样本。"
+    - title: "教义"
+      body: "大地的礼物等你去拿。打出一套完美的甲、一把无瑕的兵器，是每个铁匠的心愿。采矿打铁不是弱者干的事，身体和意志都得硬。有天分的人都该教；藏着好法子不外传的人要受罚。"
+    - title: "教会"
+      body: "牧师钻洞找好矿，为了做东西的乐趣打铁，四处寻陨铁、秘银、精金的来路，也四处收徒弟、改良炼铁的手艺。"
+  loreSource: "《灰鹰活世界地名志》（Living Greyhawk Gazetteer，2000）诸神一章，中文载于「最深的地下城」"
+- id: greyhawk/bralm
+  portrait: gods/greyhawk/bralm.webp
+  emblem: gods/greyhawk/emblems/bralm.webp
+  god:
+    name: "布朗"
+    en: "Bralm"
+    text: "小神，昆虫和勤劳的神。阵营绝对中立，圣徽是一群昆虫前的巨黄蜂。人称飞行女王、巢穴女神、劳苦女士。"
+  lore:
+    - title: "来历"
+      body: "苏国神系的女神，是个暗金发的中年妇人，有时背生虫翅。她看人只看本事，不看年资身份，所以和谁都客气，却没有知交。她讨厌泰德里昂的我行我素，匹里麻斯和居尔莉也躲着她。"
+    - title: "教义"
+      body: "人人在社会里有自己的位置，即使不懂它要紧在哪，也要把本分做精。服从懂得多、地位高的人。好好干活，安于自己的活。穴居的虫就是这样，有的为了别的成员牺牲自己。"
+    - title: "教会"
+      body: "牧师在要大量人手的活里当监工：带兵、管农场、管矿、管奴隶。他们出面防虫害，但不屑亲手干。黎明和黄昏祷告。"
+  loreSource: "《灰鹰活世界地名志》（Living Greyhawk Gazetteer，2000）诸神一章，中文载于「最深的地下城」"
+- id: greyhawk/celestian
+  portrait: gods/greyhawk/celestian.webp
+  emblem: gods/greyhawk/emblems/celestian.webp
+  god:
+    name: "塞莱斯汀"
+    en: "Celestian"
+    text: "中等神，星辰、太空和漫游者的神。阵营绝对中立，圣徽是一件镶七种宝石的首饰。人称远游者。"
+  lore:
+    - title: "来历"
+      body: "仁慈的奥尔迪安神，法兰恩的兄弟，也是他唯一的盟友。他选了远方的星辰和太空，而不是奥斯。他是个通身漆黑的中年男子，总戴着镶红宝石、风信子石、黄玉、祖母绿、蓝宝石、紫水晶和钻石的首饰。奥斯上热心拜他的人少，星夜里的奇异生灵倒有不少信他。"
+    - title: "教义"
+      body: "远方的星辰启示人去远行，也像旅人一样在异乡相遇。星辰不朽，愿为旅途指路，细心研究就能看出它们的秘密。"
+    - title: "教会"
+      body: "牧师按学识和力量分七级，只以数字相称，每一级的圣徽换一种宝石。多数是学者、天文学家和位面探险家，也有水手；许多人去屏障峰的圣地朝圣。邪恶种族里向善的人偏爱他，他们的眼睛受不了日光，就在星光里找希望。"
+  loreSource: "《灰鹰活世界地名志》（Living Greyhawk Gazetteer，2000）诸神一章，中文载于「最深的地下城」"
+- id: greyhawk/cyndor
+  portrait: gods/greyhawk/cyndor.webp
+  emblem: gods/greyhawk/emblems/cyndor.webp
+  god:
+    name: "森岛"
+    en: "Cyndor"
+    text: "小神，时间、永恒和延续的神。阵营守序中立，圣徽是黑白两半的圆形沙漏。人称永恒守护者、不可限量者。"
+  lore:
+    - title: "来历"
+      body: "奥尔迪安神，有三件职责：思量时空怎样改变宇宙；在《永恒之书》里记下奥斯每个生灵的所作所为；阻止强者为私利扭动时间之流。他是个高大无面的男子形象，四肢平板有力，意思是时间不可知也不可违。他和伊斯塔斯、和旧日的上司兰多有时意见不合。"
+    - title: "教义"
+      body: "时间像水，从遗忘的过去流到现在，再流向远方的将来；前事引出后事，后果比起因长久得多。不必为一生的选择发愁，一切早已注定，而命运又取决于你的选择。"
+    - title: "教会"
+      body: "牧师聚在时间长河里要紧的或受损的地点，研究古老的学问，推算历史和未来，多做顾问和预言者。他们拆穿骗人的算命先生，和前途有趣的人结伴同行。"
+  loreSource: "《灰鹰活世界地名志》（Living Greyhawk Gazetteer，2000）诸神一章，中文载于「最深的地下城」"
+- id: greyhawk/dalt
+  portrait: gods/greyhawk/dalt.webp
+  emblem: gods/greyhawk/emblems/dalt.webp
+  god:
+    name: "岛特"
+    en: "Dalt"
+    text: "小神，门户、围墙、锁和钥匙的神。阵营混乱善良，圣徽是锁住的门，里面一把骷髅头钥匙。"
+  lore:
+    - title: "来历"
+      body: "他为了救出兄弟瓦图，被遗忘了许多年，如今重新被当作神，主要是东南的苏人拜他。为了找帮手，他和法兰尼斯许多神打过交道，只不理泰尔区。他现身为白发凌乱、眼神锐利的老人，或一个红发的贼。"
+    - title: "教义"
+      body: "换着角度面对阻碍，直到找出办法。他一面做更好的贼，一面想着怎样更好地防贼。人们用他的名字给堡垒、牢房、宝箱和新房子祈福。"
+    - title: "教会"
+      body: "教派里既有爱上锁的，也有爱开锁的，彼此懂得对方。牧师在作坊里做锁和陷阱，再设法破解自己的作品；把手艺教给木匠、泥瓦匠、锁匠，也挑心术正的人教开锁。他们守护财宝不落进自私的人手里，也把财物从不配的人手里解放出来。"
+  loreSource: "《灰鹰活世界地名志》（Living Greyhawk Gazetteer，2000）诸神一章，中文载于「最深的地下城」"
+- id: greyhawk/delleb
+  portrait: gods/greyhawk/delleb.webp
+  emblem: gods/greyhawk/emblems/delleb.webp
+  god:
+    name: "戴莱堡"
+    en: "Delleb"
+    text: "小神，理智、智力和学习的神。阵营守序善良，圣徽是一本巨大的白书。人称学者、抄写员。"
+  lore:
+    - title: "来历"
+      body: "奥尔迪安神，是个衣着讲究的灰发抄写员，带着一本巨大的白书。他宁可辩论也不愿打仗，但也曾拿凤凰羽毛笔当飞镖挡开年少凶险的赫克斯特。他对一切有用、有趣的知识都感兴趣，却不喜欢小说和啰嗦的文字。"
+    - title: "教义"
+      body: "积累知识就是存在的目的。别人那里学不到的，书里也许有；书里也没有，真正好学的人就自己做试验。别让情绪蒙住判断。无知的人该受教育。"
+    - title: "教会"
+      body: "牧师向陌生人打听、细读古书、学失传的语言，找被遗忘的有用知识，再拿去帮人，比如替农人设计更好的炉子、替城市设计更好的桥。他们自己也许不会造，但知道怎么设计。"
+  loreSource: "《灰鹰活世界地名志》（Living Greyhawk Gazetteer，2000）诸神一章，中文载于「最深的地下城」"
+- id: greyhawk/fortubo
+  portrait: gods/greyhawk/fortubo.webp
+  emblem: gods/greyhawk/emblems/fortubo.webp
+  god:
+    name: "浮托勃"
+    en: "Fortubo"
+    text: "小神，岩石、金属、高山和守护的神。阵营守序善良，圣徽是头部发光的铁锤。"
+  lore:
+    - title: "来历"
+      body: "他本是苏国的神，发现苏人是邪恶迪洛矮人的成因后，转而去帮矮人。他和矮人诸神交好，除了兄弟吉斯卡，别的神都尽量回避。他像个长胡子、有点矮人样的苏人男子；战锤「高比」掷出去会自己飞回手里，据说是摩拉丁送的。"
+    - title: "教义"
+      body: "专心做自己的事，除了保护族群，别让别的事和关系打扰你。感受你和石头的血缘，开采不要超过族群所需。偷盗、谋杀和邪恶比任何镣铐都更束缚矮人。"
+    - title: "教会"
+      body: "牧师男女都收，尤其欢迎已婚的夫妻，据说他们的孩子生来眼光敏锐、能吃苦。牧师连最小的防御细节也顾到，有人失职就顶上去；他们搜捕兽人和地精，认为它们乱挖会伤大地。任何铁锤都能当圣徽。"
+  loreSource: "《灰鹰活世界地名志》（Living Greyhawk Gazetteer，2000）诸神一章，中文载于「最深的地下城」"
+- id: greyhawk/geshtai
+  portrait: gods/greyhawk/geshtai.webp
+  emblem: gods/greyhawk/emblems/geshtai.webp
+  god:
+    name: "婕斯泰"
+    en: "Geshtai"
+    text: "小神，湖、河、井和溪的神。阵营绝对中立，圣徽是一道水龙卷。人称绿洲之女。"
+  lore:
+    - title: "来历"
+      body: "她是站在水池里的年轻巴克鲁尼什女子，常拿着一只陶水壶，宠物鱼古姆斯替她召来水中生灵。游牧民、旅人和农人敬她，她脾气温和，耐心照顾人。她不喜欢火神和散播疾病毒物的神，尤其是匹里麻斯。"
+    - title: "教义"
+      body: "宁静是好的状态，只有暴力能长久打破它；打破时力量会反回来抵消自己，就像丢进湖里的石头终被水吞没。水和宁静一样难找又要命，比黄金重要，口渴的人没法靠钱活下去。"
+    - title: "教会"
+      body: "牧师守护要紧的水源，让人人能用，不被一伙人占了或毁了。他们在炎热之地巡逻，把迷路的人领到水边；有人沿河而行，研究整条流域；他们追查用魔法毁水、往水里投毒的人。"
+  loreSource: "《灰鹰活世界地名志》（Living Greyhawk Gazetteer，2000）诸神一章，中文载于「最深的地下城」"
+- id: greyhawk/incabulos
+  portrait: gods/greyhawk/incabulos.webp
+  emblem: gods/greyhawk/emblems/incabulos.webp
+  god:
+    name: "英凯布居罗斯"
+    en: "Incabulos"
+    text: "大神，瘟疫、疾病、饥荒、梦魇、干旱和灾祸的神。阵营中立邪恶，圣徽是附身之眼的图像。人称黑骑士。"
+  lore:
+    - title: "来历"
+      body: "凡人、恶魔乃至诸神都怕他。他身形不定，骷髅般的手，梦魇般的脸，穿一件橙绿条纹的黑袍，骑着梦魇，身边有鬼婆。看他眼睛的人会被噩梦般的困意攫住，他的巨杖一碰就让伤口渗血、肌肉枯萎。"
+    - title: "教义"
+      body: "世上的痛苦是他的面包和肉。疾病、饥荒和种种诅咒给他力量。有人以为祈祷能赶走或安抚他，其实只是把逃不掉的事拖后。梦是他的战场，他夺人的身体，也向人的心发动战争。"
+    - title: "教会"
+      body: "牧师诡秘又多疑，怕被善恶两边伤害，只在绝望的年代才露面，煽动受苦的人。强的用恐吓逼弱的守密。他们折磨人、散播疾病和灾难，为了找新的可感染之地、躲追杀、寻怪病而四处走。"
+  loreSource: "《灰鹰活世界地名志》（Living Greyhawk Gazetteer，2000）诸神一章，中文载于「最深的地下城」"
+- id: greyhawk/istus
+  portrait: gods/greyhawk/istus.webp
+  emblem: gods/greyhawk/emblems/istus.webp
+  god:
+    name: "伊斯塔斯"
+    en: "Istus"
+    text: "大神，命运、定数、预言、未来和诚实的神。阵营绝对中立，圣徽是金纺锤。人称命运女士、万色返空。"
+  lore:
+    - title: "来历"
+      body: "巴克鲁尼什最强大的神。她可以是任何年纪、任何身量的巴克鲁尼什妇人，但总拿着纺命运之线的金纺锤。她远离其他所有的神，连本神系的也不例外，只关心宇宙和众生的命运；偶尔陪着她的是一团像云的生物，据说是时间位面来的王子。"
+    - title: "教义"
+      body: "每个人都被看不见的线和别人连着，不停地牵扯。一生的选择能稍稍改变拉力，在小处改命，但有些命网的拉力强到逃不掉。敏锐的人能慢慢读懂这些线，看出未来。接受自己的命，是对自己最大的贡献；不忠于自己在世上角色的人，会招来毁灭。"
+    - title: "教会"
+      body: "牧师看过太多命运的结局：平民死于恶疾、暴君当道、病孩痊愈、暴君横死。所以多数人或愤世，或极度自持；也有亲切的人，相信命运会回报他们。他们常被请去给名流算命。"
+  loreSource: "《灰鹰活世界地名志》（Living Greyhawk Gazetteer，2000）诸神一章，中文载于「最深的地下城」"
+- id: greyhawk/iuz
+  portrait: gods/greyhawk/iuz.webp
+  emblem: gods/greyhawk/emblems/iuz.webp
+  god:
+    name: "伊乌兹"
+    en: "Iuz"
+    text: "半神，谎言、痛苦、压迫和邪恶的神。阵营混乱邪恶，圣徽是一个咧嘴笑的骷髅。人称邪恶者、老者。"
+  lore:
+    - title: "来历"
+      body: "据说是恶魔领主格拉兹特和大法师伊格维尔伏的半魔之子。他在奥斯上现身为满脸皱纹的老人，或恶魔般的怪物，有许多地狱盟友，也冒充别的神欺骗凡人来扩张领土。灰鹰战争里他败了，仍是平衡的大患。他恨萨奇克、维克那、圣库伯斯特，也恨灰鹰城。"
+    - title: "教义"
+      body: "弱者要被剥削、折磨，夺走希望。强者要时刻提防下属背叛。痛苦就是力量，施加痛苦就是有力量的证明。踩碎在你之下的人。必须服从伊乌兹，敢反抗的人会知道什么叫彻底的痛苦。"
+    - title: "教会"
+      body: "他只容得下狂信和绝对服从。牧师比谁更残忍，拿战利品显摆地位，抓过独角兽和圣武士。他们造邪恶的法术和魔法物品，到处作恶、搜捕他的敌人。他直接统治骨骸之心：高低两级参谋，各六人，有牧师也有法师。"
+  loreSource: "《灰鹰活世界地名志》（Living Greyhawk Gazetteer，2000）诸神一章，中文载于「最深的地下城」"
+- id: greyhawk/jascar
+  portrait: gods/greyhawk/jascar.webp
+  emblem: gods/greyhawk/emblems/jascar.webp
+  god:
+    name: "吉斯卡"
+    en: "Jascar"
+    text: "小神，丘陵和高山的神。阵营中立善良，圣徽是积雪的山顶。"
+  lore:
+    - title: "来历"
+      body: "浮托勃的兄弟，贝塔的死敌。他黑须，穿发亮的镀银胸甲，不太像拜他的苏人，兽人和地精一见他的脸就害怕。他有时化成高头骏马或飞马，那是他和贝塔交战时用过的形态；他的锤子是一切不死生物的克星。除了浮托勃和费尔康，他很少和别的神说话。"
+    - title: "教义"
+      body: "打击兽人、地精这类邪恶种族，不要留情；也要恨那些把美丽山丘弄丑的人。守护丘陵和高山不被邪恶劫掠，就会找到他埋在地下、留给好人的宝藏。"
+    - title: "教会"
+      body: "牧师常领着跨国、甚至深入地下的圣战，去剿邪恶种族。他们勘探贵金属，教矿工安全挖隧道、少伤环境。他们一根筋，常和人疏远，但遇到危难时，整座神殿一呼就到。"
+  loreSource: "《灰鹰活世界地名志》（Living Greyhawk Gazetteer，2000）诸神一章，中文载于「最深的地下城」"
+- id: greyhawk/joramy
+  portrait: gods/greyhawk/joramy.webp
+  emblem: gods/greyhawk/emblems/joramy.webp
+  god:
+    name: "居尔莉"
+    en: "Joramy"
+    text: "小神，火焰、火山、怒火和争吵的神。阵营绝对中立，圣徽是一座火山。人称泼妇。"
+  lore:
+    - title: "来历"
+      body: "脾气火爆，本心大体向善。她是个说不清模样的女子，头发是火，举着一只拳头。她为生气而生气，失了理智就凭感情判断。她和同样好斗的非邪恶神处得来，看不起戴莱堡、拉奥这类冷静的神，也看不起和她闹翻的情人扎尔达。"
+    - title: "教义"
+      body: "火的舞动和熔岩的翻卷是世上最美的东西，那是火和大地在争论。让你的激情和它们一起燃烧，有机会说服人信你所信，就绝不放手。不捍卫心里的真，是背叛自己。对立的想法是挑战，要用同样的热情回应。"
+    - title: "教会"
+      body: "牧师是好的领袖和改革者，肯为理想死，也能鼓动别人这样做。许多人给好斗的小国做外交官，用激烈的言辞替国家壮声势。他们冒险是为了找新的争论对象和新的目标。"
+  loreSource: "《灰鹰活世界地名志》（Living Greyhawk Gazetteer，2000）诸神一章，中文载于「最深的地下城」"
+- id: greyhawk/kurell
+  portrait: gods/greyhawk/kurell.webp
+  emblem: gods/greyhawk/emblems/kurell.webp
+  god:
+    name: "康娄"
+    en: "Kurell"
+    text: "小神，嫉妒、复仇和偷盗的神。阵营混乱中立，圣徽是握着一枚破硬币的手。人称痛苦之手、轻蔑之心、复仇流氓。"
+  lore:
+    - title: "来历"
+      body: "奥尔迪安神。阿居雅爱过他，他却丢下她去追兄弟兹尔图斯的爱人莎提亚，结果两位女神和兄弟的好感一起丢了。如今嫉妒让他孤零零的，其实只要他开口，别人会原谅他。现在只有居尔莉、罗尔刹和泰德里昂这几个火爆乖僻的神跟他来往。他是盗贼的守护神。"
+    - title: "教义"
+      body: "想要什么就拿，偷窃这门手艺本身就有乐趣。有仇必报，报了仇损失才轻。不配拥有财物的人该被看不起。时机一到就拿走属于你的东西，不然你会永远被痛苦和贫穷捆着。"
+    - title: "教会"
+      body: "牧师以自我为中心，不热心传教，除非马上有好处。他们以身作则，不引经据典。许多人本身就是贼，都在谋划向仇人报复；他们出门是为了找值得偷的东西、躲追捕，或忘掉过去。"
+  loreSource: "《灰鹰活世界地名志》（Living Greyhawk Gazetteer，2000）诸神一章，中文载于「最深的地下城」"
+- id: greyhawk/lendor
+  portrait: gods/greyhawk/lendor.webp
+  emblem: gods/greyhawk/emblems/lendor.webp
+  god:
+    name: "兰多"
+    en: "Lendor"
+    text: "中等神，时间、单调、耐心和学问的神。阵营守序中立，圣徽是新月前的一弯月牙，四周十四颗星。人称时间王子、沉闷之主。"
+  lore:
+    - title: "来历"
+      body: "苏国神系的首领和源头，是个须发花白、嗓音沙哑的老人。他不理尘世琐事，只关心更大的问题，自认比别的神都强，尤其比自己的孩子强，因为他能放逐他们、废掉他们的魔法。据说宇宙之初，是他的炽焰巨剑「阿夫特格」一挥，时间才开始流动。"
+    - title: "教义"
+      body: "时间无限，看似紧急的事只是更大事件的一小段。要懂宇宙，得看全局。年岁带来经验、智慧和让事情慢下来的力量。"
+    - title: "教会"
+      body: "神职多是年长的人，贤者、村中长老、档案官。他们少和外界往来，常年隐居在图书馆或神殿。偶尔也有年轻人被吸引，做四处游走的顾问，劝人珍惜时光，寻找失传几代的古书和神器。"
+  loreSource: "《灰鹰活世界地名志》（Living Greyhawk Gazetteer，2000）诸神一章，中文载于「最深的地下城」"
+- id: greyhawk/lirr
+  portrait: gods/greyhawk/lirr.webp
+  emblem: gods/greyhawk/emblems/lirr.webp
+  god:
+    name: "丽儿"
+    en: "Lirr"
+    text: "小神，诗歌、散文、典籍和艺术的神。阵营混乱善良，圣徽是一本带插画的书。人称诗人女士、知识管理者。"
+  lore:
+    - title: "来历"
+      body: "她是黑色长发、深蓝眼睛的美丽奥尔迪安女子，随身一本书，能显出世上写过的任何诗文、法术和图画。凡是敬重知识、学问和艺术的生灵她都愿意合作，最恨毁掉或埋没艺术和知识的人。许多奥尔迪安的术士和法师拜她，尤其是嫌戴莱堡保守孤僻的那些。"
+    - title: "教义"
+      body: "写下来的文字，不论诗、文、神话还是日记，都是文化的钥匙。保存它们，过去的知识才传得到将来。艺术能用一幅画说清千百页的事；每丢一首诗、一本书、一幅画，就忘掉一段历史。"
+    - title: "教会"
+      body: "牧师走遍奥斯找知识、新闻、诗、传说、魔法和艺术品，潜进伊乌兹这类暴君的地盘，抢救可能被毁的东西。许多人会讲故事、会画画，但不唱歌，很容易找到家教、抄写员和画师的差事。新入门的要花几个月抄神殿里的书和画。"
+  loreSource: "《灰鹰活世界地名志》（Living Greyhawk Gazetteer，2000）诸神一章，中文载于「最深的地下城」"
+- id: greyhawk/llerg
+  portrait: gods/greyhawk/llerg.webp
+  emblem: gods/greyhawk/emblems/llerg.webp
+  god:
+    name: "勒格"
+    en: "Llerg"
+    text: "小神，野兽和力量的神。阵营混乱中立，圣徽是熊、蛇和鳄鱼三种之一。人称大熊、兽牙、最强之蛇、力量之神。"
+  lore:
+    - title: "来历"
+      body: "苏国神系里最野的神，嫌其他神太文明，只和寇德良性较劲，恨泰尔区。他是个披兽皮、系战带、毛发蓬乱的壮汉，也化作巨熊、大蛇和鳄鱼，三种动物都是他的圣物和圣徽。凶暴熊、凶暴鳄和巨蛇也许都是他的后代。"
+    - title: "教义"
+      body: "只有强壮，别人才敬你。要像野兽一样凶猛。人已经和心里的兽性断了联系，去看掠食者怎样活，你就会重新成为你本该是的样子。他帮野蛮人抵挡一步步侵过来的文明。"
+    - title: "教会"
+      body: "牧师从三种圣兽里选一种做图腾，在部落会议里居中调停，收成差时远出打猎。他们给兵器、战士和战场祈福，太平时教年轻人用兵器和徒手搏斗。也有人能看见异象，远行去弄明白它的意思。"
+  loreSource: "《灰鹰活世界地名志》（Living Greyhawk Gazetteer，2000）诸神一章，中文载于「最深的地下城」"
+- id: greyhawk/lydia
+  portrait: gods/greyhawk/lydia.webp
+  emblem: gods/greyhawk/emblems/lydia.webp
+  god:
+    name: "林蒂雅"
+    en: "Lydia"
+    text: "小神，音乐、知识和日光的神。阵营中立善良，圣徽是一只张开的手，射出七色光。"
+  lore:
+    - title: "来历"
+      body: "苏国的女神，是个精力充沛的老妇人，白发、目光清澈。她和许多神交换消息和歌。在某些方面她和佛塔斯相反：她要人人独立自由，好让人看见真理之光而不被刺瞎；这一点也讨泰德里昂喜欢。"
+    - title: "教义"
+      body: "人要靠知识改进自己。音乐是学习的钥匙，日光让人看清自己的无知。她的教会档案全部公开，因为她讨厌秘密，讨厌藏起消息害人的人。教义都写成诗，好记好传。她的教派借教育提高女子的地位，因此在父权社会里不受欢迎。"
+    - title: "教会"
+      body: "牧师多是女性，走到哪里就收集、传播消息，常有法兰恩的牧师同行。她们在村子之间奔走，教女人和孩子识字、学接生；她们喜欢真实的历史，不喜欢小说和道听途说。"
+  loreSource: "《灰鹰活世界地名志》（Living Greyhawk Gazetteer，2000）诸神一章，中文载于「最深的地下城」"
+- id: greyhawk/mayaheine
+  portrait: gods/greyhawk/mayaheine.webp
+  emblem: gods/greyhawk/emblems/mayaheine.webp
+  god:
+    name: "迈阿辛"
+    en: "Mayaheine"
+    text: "半神，守护、正义和英勇的神。阵营守序善良，圣徽是一面盾，配重剑、日芒、两个金球和两个胜利符文。人称盾之少女。"
+  lore:
+    - title: "来历"
+      body: "培罗的圣武士，不久前才从另一个世界来到奥斯，和黑暗邪恶作战。她身材极高，蓝眼，金褐发。盾牌「希望捍卫者」能把邪恶魔法弹回去，重剑「凯旋」一碰就能震慑恶魔和暴君。"
+    - title: "教义"
+      body: "保护需要保护的人，善才能长存。艰难危险时，勇气、意志和坚定是美德，守住正义、公平和正直最要紧。服从太阳之父培罗，和信仰盾之少女一样重要。她远道而来帮我们，信徒也该远行去替她行事。"
+    - title: "教会"
+      body: "牧师自己练、也教别人自卫，帮着修城墙和防御工事，许多人做了社群首领和法官。他们远行去证明勇气、纠正错事、捣毁邪恶的据点。教会出了很多圣武士，对别的信仰的圣武士也友好，始终敬重培罗的牧师。"
+  loreSource: "《灰鹰活世界地名志》（Living Greyhawk Gazetteer，2000）诸神一章，中文载于「最深的地下城」"
+- id: greyhawk/merikka
+  portrait: gods/greyhawk/merikka.webp
+  emblem: gods/greyhawk/emblems/merikka.webp
+  god:
+    name: "梅丽凯"
+    en: "Merikka"
+    text: "半神，农耕、农事和家园的神。阵营守序善良，圣徽是一篮谷物和一卷长卷轴。人称历法女士。"
+  lore:
+    - title: "来历"
+      body: "安静的奥尔迪安女神，听森岛的指引，和堂兄弟们（季节诸神）一起，让农人按时播种收割。她一天天、一季季、一年年地照看家庭的循环；因为执着于日子和循环，也成了孕妇的守护者。她是个不再年轻的灰发妇人，拿着一篮谷物和一卷长卷轴。她曾被萨奇克关在灰鹰城堡里。"
+    - title: "教义"
+      body: "农场兴旺、家庭稳固，靠的是守规矩、体谅家人、明白行事的后果。不细心照料，牲口长不大；不早做准备，地种不成；不省着粮，熬不过冬。夫妻相敬，孩子听话，父母爱护、教导子女。"
+    - title: "教会"
+      body: "牧师协调农人一起在最好的时节耕种收割，调解家里的纠纷，照顾孕妇，主持成年礼和婚礼。没有官府的地方，他们执法惩罚犯人，追人能追出很远。"
+  loreSource: "《灰鹰活世界地名志》（Living Greyhawk Gazetteer，2000）诸神一章，中文载于「最深的地下城」"
+- id: greyhawk/mouqol
+  portrait: gods/greyhawk/mouqol.webp
+  emblem: gods/greyhawk/emblems/mouqol.webp
+  god:
+    name: "芒寇"
+    en: "Mouqol"
+    text: "小神，贸易、谈判、冒险、估价和互惠的神。阵营绝对中立。人称商人。"
+  lore:
+    - title: "来历"
+      body: "巴克鲁尼什土地上的买卖归他管。光明与黑暗之战里，他和伊斯塔斯一样中立，又和婕斯泰一样给两边供货。传说他在巨灵当中游历过，最难缠的主顾也讲得下价。他的本事是看出主顾真正要什么，替珍宝找到它命中的主人。"
+    - title: "教义"
+      body: "不冒险就没回报。好买卖要同时满足需要和心愿。聪明人知道东西的成本和行情。贪婪会让富人变成欠债的。人生就是一场交易。集市就是圣地。"
+    - title: "教会"
+      body: "大城市的集市有时围着真正的神殿，多数地方只有一座简陋的祭坛或神龛；没有固定的什一税，但用集市的人要交一点钱，用来开销，剩下的拿去行善。牧师用法术防偷、防骗、防魔法诡计，替人鉴定货物，有人专精异国奇货。他们一生少出门，最多随商队走。每天早上做买卖或出门前祷告。"
+  loreSource: "《灰鹰活世界地名志》（Living Greyhawk Gazetteer，2000）诸神一章，中文载于「最深的地下城」"
+- id: greyhawk/myhriss
+  portrait: gods/greyhawk/myhriss.webp
+  emblem: gods/greyhawk/emblems/myhriss.webp
+  god:
+    name: "密丽斯"
+    en: "Myhriss"
+    text: "小神，爱情、浪漫和美的神。阵营中立善良。人称小可爱、光与暗之少女。"
+  lore:
+    - title: "来历"
+      body: "她有三种模样：头戴花环、刚成年的法兰少女；黑发白肤的热辣美人；金发碧眼、肤色棕褐的佳人。黑发时用长鞭，其余时用短弓。她对所有仁慈的神都亲切，避开可怕、粗鲁和可憎的神。薇·嘉丝不喜欢她，她却欣赏这位自负的苏国女神的魅力。"
+    - title: "教义"
+      body: "爱能治好世界的病。反目的人、交战的国，一段合适的姻缘就能和解；美能打动沉默的野兽和阴郁的暴君。美总是脆弱的，要护着它，毁掉美是大悲剧。美有许多样子，连邪恶的红龙展翅时也辉煌。"
+    - title: "教会"
+      body: "牧师爱幻想，总在身边的人和地方找爱与美的迹象。他们祝福年轻恋人、主持婚礼、做艺术品，四处去看美人和奇景。有人做外交官，凭外貌和魅力让最恨彼此的人坐下来听；也有人讨伐仇恨和丑恶，追查拆散有情人的人。"
+  loreSource: "《灰鹰活世界地名志》（Living Greyhawk Gazetteer，2000）诸神一章，中文载于「最深的地下城」"
+- id: greyhawk/norebo
+  portrait: gods/greyhawk/norebo.webp
+  emblem: gods/greyhawk/emblems/norebo.webp
+  god:
+    name: "毛利勃"
+    en: "Norebo"
+    text: "小神，运气、赌博和冒险的神。阵营混乱中立，圣徽是一对八面骰。人称赌神。"
+  lore:
+    - title: "来历"
+      body: "苏国很受欢迎的神，什么都肯赌，最爱掷骰，圣徽就是这么来的。他和本神系几乎所有女神都好过，最近一千年和薇·嘉丝在一起，虽然两人阵营不同。他特别看不起罗尔刹，觉得那家伙把赌博和冒险玩坏了。他长相身量都很普通，但能变成动物，想躲人时尤其如此。"
+    - title: "教义"
+      body: "人生充满冒险，和命运赌一把是唯一让人生有趣的事。财物和性命都只是一时拥有，有的时候就好好享受。他的神殿叫豪赌教堂，里面有赌场，捐献就是输掉的赌注；也有人捐钱求他挡开贼和刺客。"
+    - title: "教会"
+      body: "牧师什么都赌，一半时间泡在赌场。其他人在世上游荡，给人们的生活添点冒险；他们特别爱去搅扰艾历图尔、佛塔斯、圣库伯斯特这些刻板神祇的牧师和信徒。"
+  loreSource: "《灰鹰活世界地名志》（Living Greyhawk Gazetteer，2000）诸神一章，中文载于「最深的地下城」"
+- id: greyhawk/osprem
+  portrait: gods/greyhawk/osprem.webp
+  emblem: gods/greyhawk/emblems/osprem.webp
+  god:
+    name: "阿斯派姆"
+    en: "Osprem"
+    text: "小神，航海、船只和水手的神。阵营守序中立，圣徽是梭鱼或抹香鲸。"
+  lore:
+    - title: "来历"
+      body: "苏人奉她为水路的守护者，大体和蔼，比她一时的伴侣吉步更有同情心，但反对她、违她规矩的人她照样惩罚。她现身为穿长袍的美丽女子、海豚、梭鱼或抹香鲸。她不穿甲，靠一枚鲸之祖先送的鲸牙戒指护身。"
+    - title: "教义"
+      body: "海给人食物，也给人道路；像护家一样护着它，不然要承受她的怒火。尊敬她、守她的规矩，她就护着船和水手，领船穿过险水，也是海上探险队的守护神。挑战她规矩的人会遭冰风暴；据说曾有整座城因为冒犯她而被毁。"
+    - title: "教会"
+      body: "牧师都是熟练的航海家，在靠海吃饭的地方常是精神领袖，许多人因此有了政治地位。不常驻一地的就乘船旅行；离了水他们手脚笨，但在湖边河边比在内陆自在。"
+  loreSource: "《灰鹰活世界地名志》（Living Greyhawk Gazetteer，2000）诸神一章，中文载于「最深的地下城」"
+- id: greyhawk/phaulkon
+  portrait: gods/greyhawk/phaulkon.webp
+  emblem: gods/greyhawk/emblems/phaulkon.webp
+  god:
+    name: "费尔康"
+    en: "Phaulkon"
+    text: "小神，天空、风、云、鸟和箭术的神。阵营混乱善良，圣徽是一个带翼的人形剪影。"
+  lore:
+    - title: "来历"
+      body: "很活跃的神，宣扬善、搜寻恶，关心天空下发生的一切。他还是神器学者，也懂怎样废掉神器的力量。他是寇德的父亲，战力仅次于寇德，和爱尔莉·菲尼亚、吉斯卡这些相近的神交好。他是个强壮的赤膊男子，没有胡须，也没有翅膀。"
+    - title: "教义"
+      body: "战斗靠箭术取胜。天空是万物的穹顶，天上的生灵受祝福，因为它们脱离了泥土。主动向敌人开战，别等邪恶一点点蚕食。古代的战争器械最好别碰，用了可能大祸临头。"
+    - title: "教会"
+      body: "牧师观天看云，提前示警，守护飞禽的巢。他们教平民射箭打猎好养活自己，教农人分辨害鸟益鸟，教士兵更难的远程战法。听说有古代邪恶魔法的传闻，就去找源头，确保那东西被毁掉，至少被埋起来。他们爱流浪，住在天空下。"
+  loreSource: "《灰鹰活世界地名志》（Living Greyhawk Gazetteer，2000）诸神一章，中文载于「最深的地下城」"
+- id: greyhawk/pholtus
+  portrait: gods/greyhawk/pholtus.webp
+  emblem: gods/greyhawk/emblems/pholtus.webp
+  god:
+    name: "佛塔斯"
+    en: "Pholtus"
+    text: "中等神，光明、决心、律法、秩序、执拗，日与月的神。阵营守序善良，圣徽是大月露娜被小月塞莱涅遮住一角。人称目盲之光。"
+  lore:
+    - title: "来历"
+      body: "奥尔迪安律法的严苛守护者，高瘦，白袍白肤，金发，眼里燃着虔诚的火。他持银日法杖，一根镀银象牙杖，顶上是琥珀金的日轮。他自认是律法和自然秩序的权威。"
+    - title: "教义"
+      body: "唯一真理之路很严，但能保证公正。不全心投身秩序的人不能容。绝对相信目盲之光才值得称赞，混乱被根除的时代来临时，秩序的拥护者会得到回报。别的宗教，尤其混乱的，都不待见这个教派。信徒的赞词是「哦，目盲之光」，教派分微光、闪光、辉光三层。"
+    - title: "教会"
+      body: "牧师必须向不信的人传教，又不能容忍对教条的异议，所以常结伙远离教堂。他们见混乱就灭，灭了混乱再灭邪恶，和保守的圣武士处得好。不讲道时，他们做法官、律师和裁判。"
+  loreSource: "《灰鹰活世界地名志》（Living Greyhawk Gazetteer，2000）诸神一章，中文载于「最深的地下城」"
+- id: greyhawk/phyton
+  portrait: gods/greyhawk/phyton.webp
+  emblem: gods/greyhawk/emblems/phyton.webp
+  god:
+    name: "费尔坦"
+    en: "Phyton"
+    text: "小神，自然、美和农事的神。阵营混乱善良，圣徽是橡树前的一把弯刀。人称林地变形者。"
+  lore:
+    - title: "来历"
+      body: "苏国的神，高瘦年轻，能变成任何林中动物。他从前和许多自然神一样，如今却代表人对自然的驾驭，因此和守护森林的神对立；他执掌美，也惹恼了薇·嘉丝。他砍林开田、开山辟路、筑坝成塘。他的圣徽讲的是他从前的宗旨。"
+    - title: "教义"
+      body: "自然里最美的，莫过于人用自然造出的东西：一片庄稼、一园青草、排了水就成良田的沼泽，都和森林高山一样是奇迹。能驯的动物就驯，对人和人的活计太危险的就杀。"
+    - title: "教会"
+      body: "牧师守护农庄，替附近的土地找用处，通常各管方圆一天路程的一块地。他们会用法术给河改道供城用，清掉林里难看的植物让林子更宜人。也有人去荒野找该除的害兽、旧文明的遗迹和合用的野地。"
+  loreSource: "《灰鹰活世界地名志》（Living Greyhawk Gazetteer，2000）诸神一章，中文载于「最深的地下城」"
+- id: greyhawk/procan
+  portrait: gods/greyhawk/procan.webp
+  emblem: gods/greyhawk/emblems/procan.webp
+  god:
+    name: "普朗坎"
+    en: "Procan"
+    text: "中等神，海洋、海中生灵、盐、海上天气和航海的神。阵营混乱中立，圣徽是浪头上的三叉戟。人称风暴之王、海天之水手。"
+  lore:
+    - title: "来历"
+      body: "奥尔迪安风神阿居雅、莎提亚、泰尔区、文泰和天空之神佛涅丝的父亲。除了和他争海的阿斯派姆和吉步，别的神他多半不理。人们为了水域拜他，有些内陆人也拿他当天气之神。他贪婪、狂暴、狡诈，心情很少维持一个钟头。他的三叉戟「逆浪」用珊瑚、黄金和沉船宝藏打成。"
+    - title: "教义"
+      body: "海和天变化无常。水深不见底，没有普朗坎引路，浪能打碎任何船。要敬他，才躲得过他发怒的风暴，得到深蓝之水的恩惠。生命来自海，终要回到海。"
+    - title: "教会"
+      body: "牧师一生尽量过得简单，这个信仰几乎没有仪式。他们多住在海上或海边，照顾靠海吃饭的人，被认为能给船带来好运，常受雇于船长，或自己驾船，有的和海盗为敌，有的当了海盗头子。他们的圣水用盐水做。"
+  loreSource: "《灰鹰活世界地名志》（Living Greyhawk Gazetteer，2000）诸神一章，中文载于「最深的地下城」"
+- id: greyhawk/pyremius
+  portrait: gods/greyhawk/pyremius.webp
+  emblem: gods/greyhawk/emblems/pyremius.webp
+  god:
+    name: "匹里麻斯"
+    en: "Pyremius"
+    text: "小神，火、毒和谋杀的神。阵营中立邪恶，圣徽是长着蝠翼般耳朵的恶魔脸。人称烈火杀手、毒液恶魔、丑陋刺客。"
+  lore:
+    - title: "来历"
+      body: "他本是毒药和谋杀的半神，毒死了苏国的火之女神莱涅特，接过了她的神职。如今他是刺客的守护神，带一把名叫「红光」的长剑和一根名叫「毒蛇」的长鞭。他对恶魔友善，洁莱鼠和许多非人类部落拜他。他和别的神都保持距离，只有同为猩红兄弟会守护神的塞露例外。"
+    - title: "教义"
+      body: "世界将毁于火。威胁你的东西都该烧掉，挡你路的人都该杀掉。再强的敌人也要睡觉；倒在这种手段下的人该认命，善用这弱点的人最狡猾。照这说法，最好的牧师会互相猎杀，聪明的有时干脆离开神殿另立门户。"
+    - title: "教会"
+      body: "牧师留意别人的弱点和防御的破绽，拿高温试自己的耐力，谋算拥有他们想要之物的人，造好熔炉，去奇怪的地方找做毒药的稀有草木和材料。他们的神殿可以雇刺客；牧师之间长年不和，互相倾轧是常事。"
+  loreSource: "《灰鹰活世界地名志》（Living Greyhawk Gazetteer，2000）诸神一章，中文载于「最深的地下城」"
+- id: greyhawk/ralishaz
+  portrait: gods/greyhawk/ralishaz.webp
+  emblem: gods/greyhawk/emblems/ralishaz.webp
+  god:
+    name: "罗尔刹"
+    en: "Ralishaz"
+    text: "中等神，机缘、霉运、不幸和疯狂的神。阵营混乱中立，圣徽是三根骨头，用来占卜和赌博。人称无面者。"
+  lore:
+    - title: "来历"
+      body: "他变幻无常，时丑时美，时男时女，但常以穿着古怪的乞丐面目出现，除了一根木棍什么都不带。他奖赏或惩罚那些靠运气、靠冒险的人，看上去全凭随机。他也是疯狂之神，人们争论他的模样和怪念头是出于完全的疯狂，还是有更深的用意。"
+    - title: "教义"
+      body: "秩序并不存在，你身上只有随机、运气和几率。你也许能交好运，但宇宙终会扯平。随机和疯狂连在一起，最疯的人也许最接近宇宙的本质。仁慈和繁荣都是假象，人人迟早都会倒霉。"
+    - title: "教会"
+      body: "牧师是古怪的混合：宿命又鲁莽，淡然又拼命，全看他们那时怎么看世界。他们过得快活，可一倒霉就倒大霉。他们主持赌场，但老板们说不准他们是带来霉运还是赶走霉运。预兆说该走了就走，要不就掷骰子决定。"
+  loreSource: "《灰鹰活世界地名志》（Living Greyhawk Gazetteer，2000）诸神一章，中文载于「最深的地下城」"
+- id: greyhawk/rao
+  portrait: gods/greyhawk/rao.webp
+  emblem: gods/greyhawk/emblems/rao.webp
+  god:
+    name: "拉奥"
+    en: "Rao"
+    text: "大神，和平、理性和宁静的神。阵营守序善良，圣徽是木或铁做的白色心形，或神情平静的心形面具。人称仲裁者、平静之神。"
+  lore:
+    - title: "来历"
+      body: "他是个黑皮肤白头发的老人，手指纤细，总带着平静的笑。每有一份和平的献礼，他就年轻一天。他从不直接干涉奥斯，却造过一些善良的神器，最有名的是拉奥圣杖。他是伊乌兹的死敌，兹尔图斯的盟友，扎尔达是他的仆人。"
+    - title: "教义"
+      body: "理性是最要紧的天赋。理性引出对话，对话引出和平，和平引出宁静。人人对人讲理，世界就有秩序和和谐。有人不讲理、诉诸暴力，就要以理性和智慧引导的行动去制止，恢复和平。"
+    - title: "教会"
+      body: "牧师钻研知识、逻辑、神学和自省。他们宁取和平的办法，但意见被无视、理性的堡垒受威胁时，也绝不放弃动武。他们寻找新的思路、传说中宁静的地方，和能为秩序与善所用的强大魔法。"
+  loreSource: "《灰鹰活世界地名志》（Living Greyhawk Gazetteer，2000）诸神一章，中文载于「最深的地下城」"
+- id: greyhawk/raxivort
+  portrait: gods/greyhawk/raxivort.webp
+  emblem: gods/greyhawk/emblems/raxivort.webp
+  god:
+    name: "莱兹爱渥"
+    en: "Raxivort"
+    text: "小神，艾克瓦特、老鼠、鼠人和蝙蝠的神。阵营混乱邪恶，圣徽是冒蓝焰的手。人称艾克瓦特之王、老鼠之主、暗夜之翼。"
+  lore:
+    - title: "来历"
+      body: "艾克瓦特是一种矮小、蓝皮肤的类地精，分布在强盗王国、长角社旧地、骨骸边地等处。莱兹爱渥本是这一族最强的将军，被恶魔领主格拉兹特收留、赐予力量，做了几百年奴隶主。他带一把弯刃大刀「蔚蓝剃刀」，爱投各种刀片，左手能放出酸性的蓝火。"
+    - title: "教义"
+      body: "艾克瓦特将继承世界。他们和老鼠、鼠人、蝙蝠盟友会消灭敌人，尤其是地精和狗头人。靠狡猾、人多和小盟友，艾克瓦特能压倒一切对手。火和匕首是对付仇敌的工具；能变成鼠或蝠的，受双倍祝福。"
+    - title: "教会"
+      body: "牧师大多是艾克瓦特，也有些鼠类和蝠类的生物拜他。不打仗的牧师去古代遗迹里找魔法和兵器带回部落。他们比别的艾克瓦特谦逊，不怕人类，遇到人类时出面谈判。"
+  loreSource: "《灰鹰活世界地名志》（Living Greyhawk Gazetteer，2000）诸神一章，中文载于「最深的地下城」"
+- id: greyhawk/rudd
+  portrait: gods/greyhawk/rudd.webp
+  emblem: gods/greyhawk/emblems/rudd.webp
+  god:
+    name: "露德"
+    en: "Rudd"
+    text: "半神，机运、好运和技巧的神。阵营混乱中立，圣徽是靶心。人称魅力、决斗家。"
+  lore:
+    - title: "来历"
+      body: "她靠奥利达玛拉的帮助得了神格，是个干净利落的奥尔迪安女子，衣着合身，披长长的蓝斗篷。有人说她也是被萨奇克囚禁过的九位半神之一。近二十年她的教派很流行，尤其在冒险者当中。她是细剑大师，短弓从不失手。"
+    - title: "教义"
+      body: "成功靠技巧，也靠运气。别放弃远射，也别太指望它。成功的人在赌桌上或决斗里自有运气，尤其是凭本事拼的时候。能不能看出好运、抓住它，大概就是英雄和傻瓜的分别。"
+    - title: "教会"
+      body: "牧师练靠运气和身手的竞技，磨练战斗，做一切多练就能进步的事。他们在赌场、剑术和箭术学校做事，劝新手继续练，劝倒霉蛋另找乐子。他们出门是为了找刺激、长本事、补短处。"
+  loreSource: "《灰鹰活世界地名志》（Living Greyhawk Gazetteer，2000）诸神一章，中文载于「最深的地下城」"
+- id: greyhawk/sotillion
+  portrait: gods/greyhawk/sotillion.webp
+  emblem: gods/greyhawk/emblems/sotillion.webp
+  god:
+    name: "莎提亚"
+    en: "Sotillion"
+    text: "小神，夏天、南风、安逸和舒适的神。阵营混乱善良，圣徽是一头带翼的橙色老虎。人称夏日女王。"
+  lore:
+    - title: "来历"
+      body: "她是穿半透明衣裳的美丽女子，斜倚毛毯，手拿一瓶葡萄酒，身边一头带翼的橙色老虎。她伸手就能让人昏昏欲睡。她是兹尔图斯的妻子，靠丈夫的富有过着喜爱的安逸日子。虽然懒，亲人有事她也会出力。"
+    - title: "教义"
+      body: "南风吹来、播完种，就该放松，和有趣的人聊天，安心享受好吃的和暖和的天气。尽量避开辛苦和劳累。有人威胁你应得的享受，就像大猫护崽一样护着它，没有舒适的人生就没有乐趣。"
+    - title: "教会"
+      body: "牧师吃喝讲究，爱赴宴，听轻音乐、和有趣的人谈天、尝美食美酒。他们能让人放松、忘掉争执，是好的外交官。出门很讲排场，骑马、坐车或乘轿，去拜访熟人或赴宴。"
+  loreSource: "《灰鹰活世界地名志》（Living Greyhawk Gazetteer，2000）诸神一章，中文载于「最深的地下城」"
+- id: greyhawk/syrul
+  portrait: gods/greyhawk/syrul.webp
+  emblem: gods/greyhawk/emblems/syrul.webp
+  god:
+    name: "塞露"
+    en: "Syrul"
+    text: "小神，谎言、欺骗、背叛和虚假的诺言的神。阵营中立邪恶，圣徽是分叉的舌头。人称叉舌、老鬼婆、破誓者。"
+  lore:
+    - title: "来历"
+      body: "她看似一个衣衫褴褛、又脏又臭的老鬼婆，那只是幻象，遮着她说不出的真面目。她总带着「小骗子」，一把用邪恶独角兽的角做的毒匕首，和「残酷真相」，一根用金龙晶化的灵魂做的枯萎权杖。她能看穿一切诡计和幻术，是猩红兄弟会的守护神之一。"
+    - title: "教义"
+      body: "守住你所知之事的最好法子是说谎。言语比任何兵器都致命，一个完美的谎言能放倒最强的人。有利时守诺，无用时破誓。只有傻瓜才信人，背叛傻瓜是给他最好的礼物和教训。"
+    - title: "教会"
+      body: "牧师在最能惹麻烦的地方说谎：集市、法庭、使馆和算命摊。许多人是熟练的演员，自编自演地诽谤名人。他们参与辩论，被首领雇去迷惑间谍和靠不住的外国权贵。出门是为了躲迫害、找发财的传闻、骗贪婪愚蠢的寻宝人。"
+  loreSource: "《灰鹰活世界地名志》（Living Greyhawk Gazetteer，2000）诸神一章，中文载于「最深的地下城」"
+- id: greyhawk/telchur
+  portrait: gods/greyhawk/telchur.webp
+  emblem: gods/greyhawk/emblems/telchur.webp
+  god:
+    name: "泰尔区"
+    en: "Telchur"
+    text: "小神，冬天、寒冷和北风的神。阵营混乱中立，圣徽是雪原上一棵无叶树。人称冰之修士。"
+  lore:
+    - title: "来历"
+      body: "普朗坎的孩子里最坏的一个。他恨自己被派管一年里最冷最凄凉的几个月，不理亲人，反和怪东西来往，包括史拉族贵族、狼王和大魔鬼贝利尔。他是个黑眼珠的憔悴男子，胡须结满冰柱，挥舞一根冰杖。他爱冰封森林的寂静和寒风穿过山口的呼啸。"
+    - title: "教义"
+      body: "生命在春天开花、在夏天繁盛，但冬天总会来，带来死亡。大地冻住，最壮的嫩苗也长不出来。寒风遮蔽一切，从人兽身上抽走生气，吹灭火和希望，只留下无尽苍白的寂静。"
+    - title: "教会"
+      body: "牧师爱沉思，性情孤僻，不喜欢吵闹和玩笑，丰年也只过最必需的日子，只在夜里祷告。他们主持冬天的葬礼，帮合适的人熬过最冷的时节，也远行去把冰之修士的阴郁带给远方的人。"
+  loreSource: "《灰鹰活世界地名志》（Living Greyhawk Gazetteer，2000）诸神一章，中文载于「最深的地下城」"
+- id: greyhawk/tharizdun
+  portrait: gods/greyhawk/tharizdun.webp
+  emblem: gods/greyhawk/emblems/tharizdun.webp
+  god:
+    name: "萨瑞兹顿"
+    en: "Tharizdun"
+    text: "神力不详，无尽的黑暗、腐朽、熵、邪恶的知识和疯狂的神。阵营中立邪恶，圣徽是黑暗的螺旋，或倒置的金字塔。人称黑暗之神、无尽黑暗之主。"
+  lore:
+    - title: "来历"
+      body: "来历不明的古老邪神，诸神合力把他囚禁，已有上千年没有他的消息。据说他一被放出来，诸神就会再联手封他，因为他想毁掉整个宇宙。他的遗迹还在，遗物仍有力量。没有可靠的描述留下来，一般认为他没有固定的形态。"
+    - title: "教义"
+      body: "光要熄灭，完美要腐蚀，秩序要摧毁，心智要撕裂。仅存的少量文献记着邪恶的献祭、破坏，和对无辜者施加的恐怖。现存的教义都绕着数字三，绕着寻找与他力量相连的物品、和放他出来的法子。"
+    - title: "教会"
+      body: "许多牧师是疯子，其余的被骗，以为放他出来后，他重造世界时会给他们特权。他们极其隐秘，只信教中的人，举行怪异的仪式，探索能和他取得联系的古迹。因为神被囚，牧师必须和注入他力量的物品或地点有联系，才能准备法术。最近据说猩红兄弟会也有人拜他。"
+  loreSource: "《灰鹰活世界地名志》（Living Greyhawk Gazetteer，2000）诸神一章，中文载于「最深的地下城」"
+- id: greyhawk/trithereon
+  portrait: gods/greyhawk/trithereon.webp
+  emblem: gods/greyhawk/emblems/trithereon.webp
+  god:
+    name: "泰德里昂"
+    en: "Trithereon"
+    text: "中等神，个性、自由、报应和自卫的神。阵营混乱善良，圣徽是追击符文。人称召唤者。"
+  lore:
+    - title: "来历"
+      body: "高大健美的年轻男子，红金色头发，穿链甲衫和蓝或紫的衣服。他的圣徽追击符文，表示他追捕压迫者和暴君从不罢手。他有三件魔法兵器，其中一支短矛叫「毁灭先驱」。"
+    - title: "教义"
+      body: "人人都有活下去的权利，也有选择自己在世上位置的能力；束缚别人、用苛法压人的，都该被推翻。有人欺到头上，就教平民保护自己和家产。受了冤屈，没人帮就自己去报。这个信仰重独立过于教条，所以各人的做法都不一样。"
+    - title: "教会"
+      body: "牧师粗犷朴实，一身个人主义，从不怕质疑权威。住城里的教平民自卫，招募同样崇尚独立自由的游侠；住乡下的做探子，对付残暴的地主和凶恶的非人类。他们都盯着守序的教派，怕它们坐大。"
+  loreSource: "《灰鹰活世界地名志》（Living Greyhawk Gazetteer，2000）诸神一章，中文载于「最深的地下城」"
+- id: greyhawk/ulaa
+  portrait: gods/greyhawk/ulaa.webp
+  emblem: gods/greyhawk/emblems/ulaa.webp
+  god:
+    name: "欧拉"
+    en: "Ulaa"
+    text: "中等神，丘陵、高山和宝石的神。阵营守序善良，圣徽是心是红宝石的一座山。人称宝石夫人。"
+  lore:
+    - title: "来历"
+      body: "布莱尔德的妻子，族属不明：身形像矮人女子，脸却像侏儒，矮人、侏儒和人类都拜她。她的魔法战锤「骷髅击碎者」和丈夫的锤子出自同一个铁砧。土元素为她效力，她能穿过岩石，也能和奥斯之母说话。她把红宝石埋进地里，送给为她丈夫效力的人。"
+    - title: "教义"
+      body: "丘陵和高山是神圣美丽的地方，地表上是，地下血管般交错的坑道里也是。为善良的目的开采宝石是受祝福的，为纯粹的贪欲和恶意开采则可憎。大地最好的礼物是宝石，每一颗都带着大地的力量，把光反射千倍。"
+    - title: "教会"
+      body: "牧师住在高山上或山里，护着它们不受贪婪邪恶的人侵犯。他们保卫社群，捣毁邪恶种族的巢穴，教矿工和石匠找最好的工作点，给路过的旅人当向导，远行去寻别的宝石样本。他们痛恨奴隶制。"
+  loreSource: "《灰鹰活世界地名志》（Living Greyhawk Gazetteer，2000）诸神一章，中文载于「最深的地下城」"
+- id: greyhawk/vatun
+  portrait: gods/greyhawk/vatun.webp
+  emblem: gods/greyhawk/emblems/vatun.webp
+  god:
+    name: "瓦图"
+    en: "Vatun"
+    text: "小神，北地野蛮人、寒冷、冬天和极地野兽的神。阵营混乱中立，圣徽是雪地里落山的太阳。人称北地之神。"
+  lore:
+    - title: "来历"
+      body: "出了西尔隆安半岛，他基本被遗忘了。苏国的王室不拜他，他留在神系里，只因为苏人后裔的北地野蛮人拜他。两周会战期间，他被泰尔区的牧师囚禁。他挥一把名叫「寒冬之咬」的冰斧，一旦被放出来，就会成为一股寒冷愤怒的力量。"
+    - title: "教义"
+      body: "冬天是筛掉弱者、让强者活下来的时节。积雪埋掉懦夫，让人人忘了他们。大冬降临时，北方的人才是真正的幸存者，会继承这个世界。"
+    - title: "教会"
+      body: "牧师鼓动用武力对付泰尔区的信徒，帮部落熬过严冬，治伤，帮族人打仗。头脑冷静的被派去找考斯五刃，传说五刃合一就能放出瓦图。最近的传闻说，魔鬼也和他的被囚有关。"
+  loreSource: "《灰鹰活世界地名志》（Living Greyhawk Gazetteer，2000）诸神一章，中文载于「最深的地下城」"
+- id: greyhawk/velnius
+  portrait: gods/greyhawk/velnius.webp
+  emblem: gods/greyhawk/emblems/velnius.webp
+  god:
+    name: "佛涅丝"
+    en: "Velnius"
+    text: "小神，天空和天气的神。阵营绝对中立，圣徽是栖在云中的一只鸟。人称雨之衣、风之长者。"
+  lore:
+    - title: "来历"
+      body: "普朗坎的长子，家里最靠得住的一个。他是奥尔迪安风神的领袖，弟妹受挫或偷懒时，有权帮他们或管他们。他是个白发、高大的中年男子，披一件能倾泻雨水、射出闪电的羽毛斗篷。他和家人结盟，对中立和德鲁伊的神也友好。"
+    - title: "教义"
+      body: "天空是天堂的穹顶，生活所需从那里流下来。沙漠和旱地要雨，道路和沼泽要太阳，它们的请求都会被满足。风往哪吹都归他管。天气是祝福，即便风暴和干旱带来苦难，它也继续流向需要它的地方。"
+    - title: "教会"
+      body: "牧师爱谈论别人的利益，哪怕没必要插手。他们宁可说也不愿打，但被惹急了也很凶。庄稼缺水时求雨，天气反常时求晴，还远行去消除恶劣天气，有的是异教徒作祟，有的是佛涅丝的考验。"
+  loreSource: "《灰鹰活世界地名志》（Living Greyhawk Gazetteer，2000）诸神一章，中文载于「最深的地下城」"
+- id: greyhawk/wastri
+  portrait: gods/greyhawk/wastri.webp
+  emblem: gods/greyhawk/emblems/wastri.webp
+  god:
+    name: "瓦斯却"
+    en: "Wastri"
+    text: "半神，两栖类、执拗和自欺的神。阵营守序中立，圣徽是一只灰蟾蜍。人称跳跃先知、虚伪人类之锤。"
+  lore:
+    - title: "来历"
+      body: "狂热鼓吹人类至上，所以许多人认为他和猩红兄弟会有牵连。他穿灰黄两色的衣服，长得像个带蟾蜍样貌的人类，用一把长钩刀「淫猥之棒」刺他最爱的靶子：矮人、侏儒和半身人。"
+    - title: "教义"
+      body: "人类比别的种族都优越。兽人、地精和蛙人拿来给人类当仆人就够了，精灵、矮人、侏儒、半身人都该死。不同意你的都是错的，要让他们认错，必要时动武。能在水陆两地生活的生灵值得尊敬。"
+    - title: "教会"
+      body: "牧师鼓吹人类优越，寻找「劣等生物」的巢穴去剿，收集研究新品种的两栖类，喂养驯服蟾蜍。他的存在会慢慢改变他们的身体，最强的牧师日久变得更像蟾蜍而不像人。有人向法师、术士和刺客卖毒。"
+  loreSource: "《灰鹰活世界地名志》（Living Greyhawk Gazetteer，2000）诸神一章，中文载于「最深的地下城」"
+- id: greyhawk/wenta
+  portrait: gods/greyhawk/wenta.webp
+  emblem: gods/greyhawk/emblems/wenta.webp
+  god:
+    name: "文泰"
+    en: "Wenta"
+    text: "小神，秋天、西风、丰收和酿酒的神。阵营混乱善良，圣徽是一大杯啤酒。人称麦酒夫人、丰收之女。"
+  lore:
+    - title: "来历"
+      body: "最年轻的奥尔迪安风神，总是丰满红润的女子，手拿麦秆和一大杯啤酒。她随心所欲到处走，不和谁长久往来，所以和许多神都有关系。酿酒节那一周是她的圣期，她喜欢人们那时纵情玩乐。"
+    - title: "教义"
+      body: "秋天的凉风是收割季到来的信号。麦酒和啤酒的暖意能把冬寒推后，所以酿酒要像照顾爱人一样用心。秋天辛苦一天，晚上有凉风、好朋友和让人话多心跳的好酒补偿。"
+    - title: "教会"
+      body: "牧师友善开朗，不怕跟生人说话，只在日落前短短一会儿祷告。他们组织聚会，通常有酒，也指挥收割，让大家分担、早些干完。许多人成了酿酒行家，去各地享受当地的天气和人情。"
+  loreSource: "《灰鹰活世界地名志》（Living Greyhawk Gazetteer，2000）诸神一章，中文载于「最深的地下城」"
+- id: greyhawk/xan-yae
+  portrait: gods/greyhawk/xan-yae.webp
+  emblem: gods/greyhawk/emblems/xan-yae.webp
+  god:
+    name: "赞雅"
+    en: "Xan Yae"
+    text: "小神，暮光、阴影、潜行和心灵之力的神。阵营绝对中立。人称完美女士。"
+  lore:
+    - title: "来历"
+      body: "巴克鲁尼什女神，在法兰尼斯也有些名声，神殿隐秘地散在各地。她受不了卑劣的神权之争，盟友不多，只有志趣相近的几位；她反对匹里麻斯和佛塔斯，他们的光会毁掉她爱的阴影。她现身为巴克鲁尼什人，什么年纪、什么性别都可能，但总是苗条优雅。"
+    - title: "教义"
+      body: "实在依靠三个超自然的理念：宇宙之心，万物因心智造出并维持而存在；永恒和谐，生命皆有平衡，万物皆有对称，近于此就与自然相合；内在安宁，达到身心的平静。"
+    - title: "教会"
+      body: "牧师是和谐与纪律的代言人，找出激进的派别、同盟和政权，让它们趋于平衡。他们教人简单的武术，磨练要面对心灵挑战的人的意志，走遍世界找宇宙之心的证据，向身心修为更高的大师求教。他们不消极，而是主动寻求平衡。"
+  loreSource: "《灰鹰活世界地名志》（Living Greyhawk Gazetteer，2000）诸神一章，中文载于「最深的地下城」"
+- id: greyhawk/xerbo
+  portrait: gods/greyhawk/xerbo.webp
+  emblem: gods/greyhawk/emblems/xerbo.webp
+  god:
+    name: "吉步"
+    en: "Xerbo"
+    text: "小神，海洋、航行、钱财和商业的神。阵营绝对中立，圣徽是龙龟。人称海龙。"
+  lore:
+    - title: "来历"
+      body: "严格中立的神。他是个头发像海草一样蓬乱的高大男子，身披龙龟甲，持龙龟盾。他的三叉戟「暗洋」让他能支配一切海中生物、魅惑敌人。他也是商业之神，严厉的举止就是艰难的讨价还价；多数人敬他，是因为他管商业。他和阿斯派姆时而是伴侣。"
+    - title: "教义"
+      body: "海的法则是：没有哪种海中生物比别的更受宠。陆上生物，包括有智慧的，在海里没有地位；海是该敬畏的地方，不是拿来开发的。陆上生物在海上遇险没人会救，除非他们护过海或海中生物。做买卖别夹带私情，谁也不比谁高贵。"
+    - title: "教会"
+      body: "牧师要守护海洋和海中生物，照看商路上的商船，推动港口城市的生意谈判。他受不了在陆上长期劫掠，尤其是探废墟、闯地城这种蠢事。"
+  loreSource: "《灰鹰活世界地名志》（Living Greyhawk Gazetteer，2000）诸神一章，中文载于「最深的地下城」"
+- id: greyhawk/ye-cind
+  portrait: gods/greyhawk/ye-cind.webp
+  emblem: gods/greyhawk/emblems/ye-cind.webp
+  god:
+    name: "恩塞德"
+    en: "Ye'Cind"
+    text: "半神，音乐和魔法之歌的神。阵营混乱善良，圣徽是一支八孔长笛。人称吟游诗人。"
+  lore:
+    - title: "来历"
+      body: "他本是精通法术的精灵法师和大吟游诗人。他在塞哈涅·月虹的代理人面前用八孔长笛完美无瑕地演奏了一曲，柯瑞隆·拉瑞斯安便现身，赐他神性，奖赏他的勤勉。他是个穿绿蓝衣裳、相貌动人的精灵，总在吹那支长笛。"
+    - title: "教义"
+      body: "音乐是宇宙的样式和能量的镜子。雨声、穿林的风声、火的噼啪和雪崩的轰响，都是世界之乐的一部分。它超越语言和种族，能促成理解，也能煽起复仇的怒火。加上魔法，一首歌能改变世界和历史的走向。"
+    - title: "教会"
+      body: "牧师都是音乐的学者，熟悉许多乐器，很多人也涉猎别的魔法。他们寻找歌曲、自然里奇异的声音、魔法知识和大师级的演奏者，想懂得藏在万物外表下的心弦。许多人是才华横溢的作曲家。"
+  loreSource: "《灰鹰活世界地名志》（Living Greyhawk Gazetteer，2000）诸神一章，中文载于「最深的地下城」"
+- id: greyhawk/zagyg
+  portrait: gods/greyhawk/zagyg.webp
+  emblem: gods/greyhawk/emblems/zagyg.webp
+  god:
+    name: "萨奇克"
+    en: "Zagyg"
+    text: "半神，幽默、古怪、奥秘知识和不可预料的神。阵营混乱中立，圣徽是疯狂符文。人称疯狂大法师。"
+  lore:
+    - title: "来历"
+      body: "他就是从前灰鹰城最有名的执政市长萨奇克·伊拉格恩。他封神，靠的是抓住九个不同阵营的半神，其中有伊乌兹、梅丽凯、瓦斯却和露德。后来一群冒险者放出了其中几个，但那段囚禁已经让他得到了神格。做凡人时他就行事古怪，像个疯子。"
+    - title: "教义"
+      body: "人人都该被幽默逗乐或吓一跳，最好的法子是让他们纳闷好一阵；能做到这点的人享有优先权。用魔法去求一点点消息很要紧，毕竟人生该是不可预料的，要抛开重复的习惯。"
+    - title: "教会"
+      body: "为数不多的牧师爱给身边的人带来奇妙和笑声，尤其是那些需要喜剧来提振的阴郁灵魂。许多人兼做吟游诗人，笑话被误会或挨了打就远走，顺便找失落的魔法。大多数人至少有一个怪癖。"
+  loreSource: "《灰鹰活世界地名志》（Living Greyhawk Gazetteer，2000）诸神一章，中文载于「最深的地下城」"
+- id: greyhawk/zilchus
+  portrait: gods/greyhawk/zilchus.webp
+  emblem: gods/greyhawk/emblems/zilchus.webp
+  god:
+    name: "兹尔图斯"
+    en: "Zilchus"
+    text: "中等神，权力、威望、金钱、商业和影响的神。阵营守序中立，圣徽是攥着一袋钱的双手。人称大公会主、钱柜。"
+  lore:
+    - title: "来历"
+      body: "很受欢迎的奥尔迪安神，是个衣着考究、相貌平常却极其富有的奥尔迪安男子。他是莎提亚的丈夫、康娄的兄弟、拉奥的盟友，长于交际，这正是做生意的要诀。他很忙，没空搞琐碎的事。"
+    - title: "教义"
+      body: "在人的世界里，对钱的欲望也许挡不住。管住自己的这份欲望，利用别人的，就是成功和权力的钥匙。世上的事给了钱都能办得更好，看准这些机会的人在任何竞争里都占先。"
+    - title: "教会"
+      body: "牧师在商场上冷酷无情，深涉政治和经济，台上台下都做交易。他们为大商人、行会、政客或国家做事，替自己和雇主谋利、博名声。新入门的做些不起眼的活，比如管商队。"
+  loreSource: "《灰鹰活世界地名志》（Living Greyhawk Gazetteer，2000）诸神一章，中文载于「最深的地下城」"
+- id: greyhawk/zodal
+  portrait: gods/greyhawk/zodal.webp
+  emblem: gods/greyhawk/emblems/zodal.webp
+  god:
+    name: "扎尔达"
+    en: "Zodal"
+    text: "小神，仁慈、希望和宽恕的神。阵营中立善良，圣徽是半掩在灰衣下的男人的手。人称灰色之子、温和之手。"
+  lore:
+    - title: "来历"
+      body: "拉奥的仆人。即使在愤怒和报复的局面里，他也主张仁慈和同情，并把这份平和散到四周。他是个穿朴素灰袍的男子，双手饱经忧患。他把最可怕、最具破坏力的神都当朋友，相信只要够努力就能改变他们。居尔莉曾是他的情人。"
+    - title: "教义"
+      body: "只有仁慈和宽恕能改变邪恶，不论那是一个地精还是一整个国家。别管世上的麻烦有多大，要相信你的行为会带来更大的和平。快被拖进血、痛苦、愤怒或绝望的海里时，让扎尔达引着你。你是自己同情心的主人。"
+    - title: "教会"
+      body: "牧师过简单的日子，用学识和能力帮需要的人减轻痛苦。他们被卷进战争，是去救伤员、劝作恶的人回头。他们冒险是为了让人注意到他们的善行，寻找拉奥圣杖这样的神器，毁掉招灾的器物。"
+  loreSource: "《灰鹰活世界地名志》（Living Greyhawk Gazetteer，2000）诸神一章，中文载于「最深的地下城」"
+- id: greyhawk/zuoken
+  portrait: gods/greyhawk/zuoken.webp
+  emblem: gods/greyhawk/emblems/zuoken.webp
+  god:
+    name: "汝欧肯"
+    en: "Zuoken"
+    text: "半神，身体和心灵的技艺的神。阵营绝对中立，圣徽是出击的拳头。人称达苏和爱达大师、女士之仆。"
+  lore:
+    - title: "来历"
+      body: "登神的武术大师，为赞雅效力。他看上去是个寻常的巴克鲁尼什男子，却练成了最高深的爱达（「命运之赠礼」，心灵异能）和达苏（「冰雹落」，赞雅一派的徒手格斗术）。"
+    - title: "教义"
+      body: "学达苏就是通往完美的路，用兵器反而妨碍达到目标；一旦达到，就能驾驭万物，不怕失去完美的眼界。人要坚持不懈，才能达到身心的顶峰；要贯彻和谐，所以每件事都从两面想。"
+    - title: "教会"
+      body: "牧师传授达苏，讲赞雅和汝欧肯之道。他们四处流浪砥砺身心，在神殿内外经受许多试炼；遇到猩红兄弟会的武僧就动手。"
+  loreSource: "《灰鹰活世界地名志》（Living Greyhawk Gazetteer，2000）诸神一章，中文载于「最深的地下城」"
+- id: netherese/amaunator
+  portrait: gods/netherese/amaunator.webp
+  emblem: gods/netherese/emblems/amaunator.webp
+  god:
+    name: "阿曼纳塔"
+    en: "Amaunator"
+    text: "大神，官僚、契约、律法、秩序、太阳和王权的神。阵营守序中立，圣徽是中间有张脸的日轮。人称金光闪耀之神、永恒的光辉之主、法律的守护者。"
+    plane: "机械境"
+    href: "/mechanus/"
+    frame: "耐色瑞尔"
+    note: "住在永恒光辉之堡"
+  lore:
+    - title: "那时"
+      body: "律法和太阳之神，裁决公正而不留情，许多君主、战士和大法师敬他。他是个瘦高的银发男子，银白短须，皮肤泛着柔和的金光，一手权杖，一手巨大的法典，穿紫黑长袍。他凡事要有据可查，极讲字面，不太顾法律的本意。他也被当作时间的守护者，那是一纸和别的神订下的契约强加给他的头衔。耶各是他的挚友，柯萨是他的死敌。"
+    - title: "教义"
+      body: "法律就是权威，它维系社会的秩序，否则世界将陷入混乱。法律像太阳每天东升一样不可动摇，一切纷争和罪行都能在法律里化解。学法律，把它活进日子里，字字遵从；别质疑上位者的裁决。"
+    - title: "教会"
+      body: "祭司多是有权势的政客，做宗教领袖和顾问，等级森严、规矩繁多。他们个个要通晓各地大小法律，常到法庭上实践，也常当法官，替人断合同和买卖的纠纷，教会因此十分富足。最神圣的日子是纪念诸神在他公断下立约的那天，在每年第三个满月；夏至是另一个大日子。最宏伟的神殿在联众城，人称青色的太阳之城。"
+    - title: "后来"
+      body: "帝国覆灭后他沉寂下去，信仰几乎断绝，职权被提尔、海姆、托姆这几位守序的神分走。"
+  loreSource: "2 版《耐色瑞尔：魔法帝国》（Netheril: Empire of Magic，1996），中文载于「最深的地下城」"
+- id: netherese/koazh
+  portrait: gods/netherese/koazh.webp
+  emblem: gods/netherese/emblems/koazh.webp
+  god:
+    name: "柯萨"
+    en: "Kozah"
+    text: "大神，风暴、毁灭、叛乱、冲突、火灾和地震的神。阵营混乱邪恶，圣徽是深红底上两道白杠夹一道白色闪电。人称破坏神、暴虐之神、风暴之主、狂焰。"
+    plane: "万魔殿"
+    href: "/pandemonium/"
+    frame: "耐色瑞尔"
+    note: "住在毁灭堡"
+  lore:
+    - title: "那时"
+      body: "天地间的破坏之力，管风暴、山火、地震、龙卷和一切毁坏，招揽破坏者、劫匪和易被煽动的乌合之众。他是个宽肩黑发、满脸胡须的年轻男子，眼里金焰爆燃、电光乱窜，穿黑皮甲和半身铠，不戴头盔。凡是用魔法操控风和天气的，他都当仇敌，耐色瑞尔的大法师也不例外。他在飓风中心狂笑，在城里化作两团拳头似的雷云。"
+    - title: "教义"
+      body: "生命是一团乱麻，天地混沌交合的产物，所以能拿就拿，谁知道柯萨何时送你去阴间。只有柯萨能驾驭这些力量；向他祈祷、替他传教，才能免于狂风、冰雹、洪水、干旱和暴雪。"
+    - title: "教会"
+      body: "祭司叫风暴侍者，四处巡游，宣扬末日。他们放纵私欲，只要每十天唤一场风暴或干一件大规模的暴行就行，许多人干脆当了强盗。节令时召唤雷霆，要用闪电献祭一个有智慧的生灵。最大的神殿在蒙尼迦尔，建得像一道旋风，那里的人盼着魔法毁灭、帝国垮台。很多大法师下令禁止拜他。"
+    - title: "后来"
+      body: "耐色瑞尔的柯萨，就是后来费伦的塔烙斯。"
+  loreSource: "2 版《耐色瑞尔：魔法帝国》（Netheril: Empire of Magic，1996），中文载于「最深的地下城」"
+- id: netherese/moander
+  portrait: gods/netherese/moander.webp
+  emblem: gods/netherese/emblems/moander.webp
+  god:
+    name: "摩安多"
+    en: "Moander"
+    text: "小神，腐朽、腐败、堕落和寄生的神。阵营混乱邪恶，圣徽是直立的右手，掌心一张长獠牙的女人嘴。人称黑暗诱导者、腐蚀之神、伟岸的恐惧之神。"
+    plane: "无底深渊"
+    href: "/abyss/"
+    frame: "耐色瑞尔"
+    note: "住在拉然卓斯的残腐丘冢"
+  lore:
+    - title: "那时"
+      body: "腐蚀、堕落和腐朽之神，男女不明，文献多称它「它」。它是个冷酷卑鄙的暴君，以摧折弱小为乐，撒谎成性，把信徒当傀儡。人们描述它像一大团腐烂植物和肉块，隐约有人形，裹满卷曲的藤须，藤须末端是许多长满利齿、嘈杂不休的口。它的触须能钻进活物的身体，把人当木偶摆弄。"
+    - title: "教义"
+      body: "亲手拿活的祭品献给伟大的摩安多，砍倒大树作献祭，守护它显身的地方，热切地攫取力量。新人被摩安多之种控制时，会在噩梦里听到它的神旨：别怀疑我，去为我夺取力量和名势，去杀，让腐朽遮蔽万物。"
+    - title: "教会"
+      body: "入教的人要熬过一个仪式，被植入一颗摩安多之种，种子慢慢长遍全身，把内里化成腐烂的植物。祭司叫摩安多的宠仆，多是孤独迷茫的人。它的凡间之躯烂得很快，宠仆们忙着用朽木、粪土和腐尸给它堆新的身体，再用一滴活种的血唤醒它。他们不生病、不中毒，能吃任何腐烂的东西。"
+    - title: "后来"
+      body: "它的化身后来被凡德·维恩佛斯培消灭。"
+  loreSource: "2 版《耐色瑞尔：魔法帝国》（Netheril: Empire of Magic，1996），中文载于「最深的地下城」"
+- id: netherese/mystryl
+  portrait: gods/netherese/mystryl.webp
+  emblem: gods/netherese/emblems/mystryl.webp
+  god:
+    name: "密丝瑞尔"
+    en: "Mystryl"
+    text: "大神，魔法、咒语、魔网、施法者、创造、发明和知识的神。阵营混乱中立，圣徽是一颗蓝白色的星。人称秘境女神、缪斯、魔力之母、魔咒夫人。"
+    plane: "混沌海"
+    href: "/limbo/"
+    frame: "耐色瑞尔"
+    note: "住在魔法山"
+  lore:
+    - title: "那时"
+      body: "主宰魔法、咒语、创造、发明和知识的女神，传说教出了诸国度第一位施法者。任何法术一被创造，她立刻知晓。她是个美丽的人类女子，头发幻化着缤纷的颜色，皮肤发光，深蓝的眼里跃动着火光，穿一袭蓝白长袍。她轻佻又深邃，任性又稳重，心绪时刻在变，但大体做她认为对的事。"
+    - title: "教义"
+      body: "爱魔法，为爱而爱，别只把它当随手可用的兵器摆弄世界。魔法是艺术，是女神的礼物，能用它的人都受了大恩，要以高尚律己。常练魔法，也常造魔法，亲手做胜过靠别人；创造比使用更快乐，成果要惠及众人。"
+    - title: "教会"
+      body: "祭司叫秘境之侍，教会人数不多，因为许多大法师自信用不着神。各派系之间关系融洽。祭司能随意让全身或一只手亮起柔和的蓝白光。他们把魔法知识收进秘密的图书馆和密室，留意有潜力的施法者。入教或结合时行跃星式，众祭司合力让信徒飞上云端。唯一允许建在浮空城上的是伊奥勒姆的万秘神宫，不到百年扩建了七次。"
+    - title: "后来"
+      body: "卡尔萨斯想夺她的神力，她为了保住魔网牺牲了自己，耐色瑞尔的浮空城随之坠落。接替她的是密斯特拉。"
+  loreSource: "2 版《耐色瑞尔：魔法帝国》（Netheril: Empire of Magic，1996），中文载于「最深的地下城」"
+- id: netherese/tyche
+  portrait: gods/netherese/tyche.webp
+  emblem: gods/netherese/emblems/tyche.webp
+  god:
+    name: "提喀"
+    en: "Tyche"
+    text: "小神，运气、命运、灾祸、意外、冒险者和商人的神。阵营绝对中立，圣徽是正面红五芒星、反面红三角的发光银盘。人称司命夫人、厄运夫人、笑颜女士。"
+    plane: "奔放之野"
+    href: "/arborea/"
+    frame: "耐色瑞尔"
+    note: "住在奥林匹斯"
+  lore:
+    - title: "那时"
+      body: "运势、好运、胜利和命运的女神，掌管人生的旦夕祸福。人们赞美她，多半是怕她降祸。她身材高挑婀娜，苍白的长发有光泽，蓝绿眼里有金斑，爱穿紫银两色的华服。她爱开玩笑，也爱捉弄严肃的神；她和耶各、塔哥斯都有过情事，还动过追阿曼纳塔的念头。她常出现在赌场、宴会和节庆里。报好运时她化作银白的鹰或飞马；报厄运时成了十二尺高、狂笑扭曲的女巨人。"
+    - title: "教义"
+      body: "人要大胆，活着就是为了无畏和挑战。战吼是「幸运宠爱勇毅」。没方向、没目的的人很快会撞上厄运。勇敢的心和敢闯的行动，大多胜过周密的计划。把自己交给命运，相信自己的运气。"
+    - title: "教会"
+      body: "她很受冒险者欢迎。教会各自为政，每座神殿照高阶祭司的口味管，彼此常争权夺势。高位多由女性担任。祭司走遍各地，鼓动人去冒险、去追梦，只帮敢于挑战的人。见面互碰银盘、对暗语「挑战」「无惧」。仲夏是最大的节日，彻夜狂欢。因布鲁的神殿是一座大赌场，沙德的神殿阴森，满是阴谋。"
+    - title: "后来"
+      body: "后来她被摩安多的腐蚀分裂成两半，好的一半成了泰摩拉，坏的一半成了贝莎巴。"
+  loreSource: "2 版《耐色瑞尔：魔法帝国》（Netheril: Empire of Magic，1996），中文载于「最深的地下城」"

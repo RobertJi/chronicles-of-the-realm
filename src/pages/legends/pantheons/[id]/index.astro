@@ -37,7 +37,7 @@ const { p, prev, next } = Astro.props;
                 <span class="g-epithet">{g.rankName || ' '}</span>
                 <span class="g-name">{g.name}</span>
                 <span class="g-en latin">{g.en}</span>
-                <span class="g-tag">{g.portfolio || `住在${g.homes[g.homes.length - 1].plane}`}</span>
+                <span class="g-tag">{g.portfolio || (g.homes.length ? `住在${g.homes[g.homes.length - 1].plane}` : '')}</span>
               </a>
             </li>
           ))

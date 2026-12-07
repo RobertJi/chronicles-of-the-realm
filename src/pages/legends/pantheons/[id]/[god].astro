@@ -27,7 +27,7 @@ const facts: [string, string][] = [
   ['阵营', g.alignment],
   ['圣徽', g.symbol],
 ].filter(([, v]) => v) as [string, string][];
-const frames: Record<string, string> = { '1 版': '1 版《神祇与半神》', '3 版': '3 版《神祇与半神》', 费伦: '费伦诸界', 地理志: '地理志' };
+const frames: Record<string, string> = { '1 版': '1 版《神祇与半神》', '3 版': '3 版《神祇与半神》', 费伦: '费伦诸界', 地理志: '地理志', 龙枪: '《龙枪战役设定》', 耐色瑞尔: '《耐色瑞尔：魔法帝国》' };
 ---
 
 <Base title={`${g.name} · ${p.name}`} description={summary || `${p.name}的一位神。`}>
@@ -67,7 +67,29 @@ const frames: Record<string, string> = { '1 版': '1 版《神祇与半神》', 
       </div>
     </div>
 
-    <section class="wrap block">
+    {
+      g.lore.length > 0 && (
+        <section class="wrap block god-lore">
+          <div class="gilt-rule" aria-hidden="true">
+            <span />
+          </div>
+          <h2 class="block-title">神的事</h2>
+          <div class="prose">
+            {g.lore.map((l) => (
+              <>
+                <h3>{l.title}</h3>
+                {l.body.split(/\n\s*\n/).filter(Boolean).map((t) => (
+                  <p set:html={createLinker({ self: g.lord ?? g.href }).text(t.trim())} />
+                ))}
+              </>
+            ))}
+            {g.loreSource && <p class="lore-src">出处：{g.loreSource}</p>}
+          </div>
+        </section>
+      )
+    }
+
+    {g.homes.length > 0 && <section class="wrap block">
       <div class="gilt-rule" aria-hidden="true">
         <span></span>
       </div>
@@ -83,7 +105,7 @@ const frames: Record<string, string> = { '1 版': '1 版《神祇与半神》', 
           ))
         }
       </ul>
-    </section>
+    </section>}
 
     {
       g.stats.length > 0 && (
@@ -107,6 +129,19 @@ const frames: Record<string, string> = { '1 版': '1 版《神祇与半神》', 
     color: inherit;
     text-decoration: none;
     border-bottom: 1px solid var(--gilt-soft);
+  }
+  .god-lore .prose {
+    max-width: 46rem;
+  }
+  .god-lore h3 {
+    margin: 1.8rem 0 0.4rem;
+    font-size: var(--step-1);
+    color: var(--gilt);
+    letter-spacing: 0.12em;
+  }
+  .lore-src {
+    font-size: 0.85rem;
+    opacity: 0.6;
   }
   .god-lord {
     margin-top: 1.5rem;
