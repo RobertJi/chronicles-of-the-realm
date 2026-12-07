@@ -436,8 +436,8 @@ const worldEntries = defineCollection({
 const godArt = defineCollection({
   loader: file('./src/content/legends/gods.yaml'),
   schema: z.object({
-    portrait: z.string(), // R2 路径
-    emblem: z.string(), // R2 路径
+    portrait: z.string().optional(), // R2 路径；只补长文、还没排画的神不写
+    emblem: z.string().optional(), // R2 路径
     symbol: z.string().optional(), // 圣徽的文字；1 版的神写在 hub.yaml 里，这里不重复
     // 站里别处没写、只在 3 版《神祇与半神》里有的神：文字就写在这里。text 的写法和 hub.yaml 一样
     god: z
