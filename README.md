@@ -24,7 +24,7 @@ src/
     baator/          巴托九狱专题：文件的摆法和 abyss/ 一样
     celestia/        七重天堂山专题：同上
   content.config.ts  人物卡与编年史的字段定义
-  components/        尖拱画框、数据卡、人物变迁时间线
+  components/        长方形画框、数据卡、人物变迁时间线
   pages/             页面路由
   site.ts            站名、简介、页脚文字
 art/
@@ -108,7 +108,7 @@ assets.config.mjs    图片网址前缀（R2）
 神明和传奇，页面在 `/legends/`，导航里有一项：
 
 - 首页按神系排，点一个神系进去是里面的神，一位一个图位，再点进去是这位神的一页（`/legends/pantheons/<神系>/<神>/`）。神系在 `src/lib/legends.ts` 的 `PANTHEONS` 里登记。
-- 图位是一个尖拱：里面是头像，圣徽做成圆章压在拱的下沿（`src/components/legends/GodFrame.astro`）。图的路径记在 `src/content/legends/gods.yaml`，一位神一条，`id` 是「神系/锚点」；费伦的神圣徽的文字也写在那里。地理志里有专页的神用专页的图。新加一位神要在这里加一条，并在 `art/tasks.json` 里加两条任务。
+- 图位是一个 3:4 的长方形画框：里面是头像，圣徽做成圆章压在画框下沿（`src/components/legends/GodFrame.astro`）。图的路径记在 `src/content/legends/gods.yaml`，一位神一条，`id` 是「神系/锚点」；费伦的神圣徽的文字也写在那里。地理志里有专页的神用专页的图。新加一位神要在这里加一条，并在 `art/tasks.json` 里加两条任务。
 - 神不单写文件，`getGods()` 从四处汇出来：各卷 `hub.yaml` 里 `id: ddg1e` 的一节（正文第一句写神话的名字，如「希腊神话。」）、费伦诸界各条里题目叫「神祇领域」的分组、各卷领主里 `race` 写「神祇」的、`gods.yaml` 里带 `god` 的条目（只在 3 版《神祇与半神》里有的二十六位神，名字、文字、住所都写在那里）。要改一位神的文字，回这四处改。
 - 神的数据卡写在 `gods.yaml` 那一条的 `stats` 里，写法和生物库一样，详情页有卡就显示。现在有七十张，都照 3 版《神祇与半神》的数据块。地理志里有专页的神用专页的卡。
 - 数据卡里神器一级的装备写在 `relics`（名字、英文名、图标的 R2 路径、介绍），页面上排成图标加介绍（`src/components/abyss/RelicList.astro`）；寻常装备仍写在 `gear`。每件神器在 `art/tasks.json` 里有一条图标任务。
