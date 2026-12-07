@@ -49952,6 +49952,276 @@
       },
       "artDirectionVersion": 2,
       "source": "imagegen:exec-52e27039-d6d2-4b61-8823-3c90287a4ae8"
+    },
+    {
+      "key": "baator/plates/map.webp",
+      "status": "upload",
+      "kind": "scan",
+      "size": [
+        972,
+        1276
+      ],
+      "format": "webp",
+      "usedBy": "巴托九狱首页侧栏：原书插图",
+      "brief": "九狱剖面图",
+      "source": "undertopia:campaignsetting_85_2.jpg",
+      "contentFile": "src/content/baator/hub.yaml",
+      "notes": "原书扫描，已裁掉书页文字、放大两倍、转好 WebP，放在本机 art-output/baator/plates/map.webp。直接上传，不要重画。上传用 npm run art:upload。"
+    },
+    {
+      "key": "baator/plates/iron-city.webp",
+      "status": "upload",
+      "kind": "scan",
+      "size": [
+        624,
+        890
+      ],
+      "format": "webp",
+      "usedBy": "巴托九狱首页侧栏：原书插图",
+      "brief": "九狱里的铁城和一串魂",
+      "source": "undertopia:campaignsetting_85_1.jpg",
+      "contentFile": "src/content/baator/hub.yaml",
+      "notes": "原书扫描，已裁掉书页文字、放大两倍、转好 WebP，放在本机 art-output/baator/plates/iron-city.webp。直接上传，不要重画。上传用 npm run art:upload。"
+    },
+    {
+      "key": "outlands/plates/map.webp",
+      "status": "upload",
+      "kind": "scan",
+      "size": [
+        1120,
+        716
+      ],
+      "format": "webp",
+      "usedBy": "外域首页侧栏：原书插图",
+      "brief": "外域和十六门镇地图",
+      "source": "undertopia:campaignsetting_108_1.jpg",
+      "contentFile": "src/content/outlands/hub.yaml",
+      "notes": "原书扫描，已裁掉书页文字、放大两倍、转好 WebP，放在本机 art-output/outlands/plates/map.webp。直接上传，不要重画。上传用 npm run art:upload。"
+    },
+    {
+      "key": "pandemonium/plates/map.webp",
+      "status": "upload",
+      "kind": "scan",
+      "size": [
+        786,
+        1060
+      ],
+      "format": "webp",
+      "usedBy": "喧癫空隧首页侧栏：原书插图",
+      "brief": "喧癫空隧四层地图",
+      "source": "undertopia:campaignsetting_97_1.gif",
+      "contentFile": "src/content/pandemonium/hub.yaml",
+      "notes": "原书扫描，已裁掉书页文字、放大两倍、转好 WebP，放在本机 art-output/pandemonium/plates/map.webp。直接上传，不要重画。上传用 npm run art:upload。"
+    },
+    {
+      "key": "beastlands/plates/map.webp",
+      "status": "upload",
+      "kind": "scan",
+      "size": [
+        796,
+        1036
+      ],
+      "format": "webp",
+      "usedBy": "兽野首页侧栏：原书插图",
+      "brief": "兽野三层地图",
+      "source": "undertopia:campaignsetting_99_1.gif",
+      "contentFile": "src/content/beastlands/hub.yaml",
+      "notes": "原书扫描，已裁掉书页文字、放大两倍、转好 WebP，放在本机 art-output/beastlands/plates/map.webp。直接上传，不要重画。上传用 npm run art:upload。"
+    },
+    {
+      "key": "acheron/plates/map.webp",
+      "status": "upload",
+      "kind": "scan",
+      "size": [
+        852,
+        1124
+      ],
+      "format": "webp",
+      "usedBy": "阿刻戎首页侧栏：原书插图",
+      "brief": "阿刻戎四层地图",
+      "source": "undertopia:campaignsetting_100_1.gif",
+      "contentFile": "src/content/acheron/hub.yaml",
+      "notes": "原书扫描，已裁掉书页文字、放大两倍、转好 WebP，放在本机 art-output/acheron/plates/map.webp。直接上传，不要重画。上传用 npm run art:upload。"
+    },
+    {
+      "key": "acheron/plates/thuldanin-wreckage.webp",
+      "status": "upload",
+      "kind": "scan",
+      "size": [
+        1588,
+        548
+      ],
+      "format": "webp",
+      "usedBy": "图尔达宁层面页侧栏：原书插图",
+      "brief": "图尔达宁的废料堆",
+      "source": "undertopia:campaignsetting_100_2.gif",
+      "contentFile": "src/content/acheron/layers/02-thuldanin.md",
+      "notes": "原书扫描，已裁掉书页文字、放大两倍、转好 WebP，放在本机 art-output/acheron/plates/thuldanin-wreckage.webp。直接上传，不要重画。上传用 npm run art:upload。"
+    },
+    {
+      "key": "bytopia/plates/map.webp",
+      "status": "upload",
+      "kind": "scan",
+      "size": [
+        784,
+        1024
+      ],
+      "format": "webp",
+      "usedBy": "双生天堂首页侧栏：原书插图",
+      "brief": "双生天堂两层地图",
+      "source": "undertopia:campaignsetting_101_1.gif",
+      "contentFile": "src/content/bytopia/hub.yaml",
+      "notes": "原书扫描，已裁掉书页文字、放大两倍、转好 WebP，放在本机 art-output/bytopia/plates/map.webp。直接上传，不要重画。上传用 npm run art:upload。"
+    },
+    {
+      "key": "limbo/plates/map.webp",
+      "status": "upload",
+      "kind": "scan",
+      "size": [
+        1022,
+        1304
+      ],
+      "format": "webp",
+      "usedBy": "混沌海首页侧栏：原书插图",
+      "brief": "混沌海地图",
+      "source": "undertopia:campaignsetting_102_1.gif",
+      "contentFile": "src/content/limbo/hub.yaml",
+      "notes": "原书扫描，已裁掉书页文字、放大两倍、转好 WebP，放在本机 art-output/limbo/plates/map.webp。直接上传，不要重画。上传用 npm run art:upload。"
+    },
+    {
+      "key": "limbo/plates/slaad.webp",
+      "status": "upload",
+      "kind": "scan",
+      "size": [
+        854,
+        1344
+      ],
+      "format": "webp",
+      "usedBy": "混沌海首页侧栏：原书插图",
+      "brief": "史拉蟾和吉斯泽莱人",
+      "source": "undertopia:campaignsetting_102_2.gif",
+      "contentFile": "src/content/limbo/hub.yaml",
+      "notes": "原书扫描，已裁掉书页文字、放大两倍、转好 WebP，放在本机 art-output/limbo/plates/slaad.webp。直接上传，不要重画。上传用 npm run art:upload。"
+    },
+    {
+      "key": "mechanus/plates/map.webp",
+      "status": "upload",
+      "kind": "scan",
+      "size": [
+        1600,
+        1032
+      ],
+      "format": "webp",
+      "usedBy": "机械境首页侧栏：原书插图",
+      "brief": "机械境齿轮地图",
+      "source": "undertopia:campaignsetting_103_1.gif",
+      "contentFile": "src/content/mechanus/hub.yaml",
+      "notes": "原书扫描，已裁掉书页文字、放大两倍、转好 WebP，放在本机 art-output/mechanus/plates/map.webp。直接上传，不要重画。上传用 npm run art:upload。"
+    },
+    {
+      "key": "mechanus/plates/gear-island.webp",
+      "status": "upload",
+      "kind": "scan",
+      "size": [
+        1568,
+        532
+      ],
+      "format": "webp",
+      "usedBy": "机械境首页侧栏：原书插图",
+      "brief": "齿轮上的山海和城堡",
+      "source": "undertopia:campaignsetting_103_2.gif",
+      "contentFile": "src/content/mechanus/hub.yaml",
+      "notes": "原书扫描，已裁掉书页文字、放大两倍、转好 WebP，放在本机 art-output/mechanus/plates/gear-island.webp。直接上传，不要重画。上传用 npm run art:upload。"
+    },
+    {
+      "key": "ysgard/plates/map.webp",
+      "status": "upload",
+      "kind": "scan",
+      "size": [
+        770,
+        1018
+      ],
+      "format": "webp",
+      "usedBy": "约瑟园首页侧栏：原书插图",
+      "brief": "约瑟园三层地图",
+      "source": "undertopia:campaignsetting_104_1.gif",
+      "contentFile": "src/content/ysgard/hub.yaml",
+      "notes": "原书扫描，已裁掉书页文字、放大两倍、转好 WebP，放在本机 art-output/ysgard/plates/map.webp。直接上传，不要重画。上传用 npm run art:upload。"
+    },
+    {
+      "key": "arcadia/plates/map.webp",
+      "status": "upload",
+      "kind": "scan",
+      "size": [
+        800,
+        1060
+      ],
+      "format": "webp",
+      "usedBy": "世外桃源首页侧栏：原书插图",
+      "brief": "世外桃源两层地图",
+      "source": "undertopia:campaignsetting_105_1.gif",
+      "contentFile": "src/content/arcadia/hub.yaml",
+      "notes": "原书扫描，已裁掉书页文字、放大两倍、转好 WebP，放在本机 art-output/arcadia/plates/map.webp。直接上传，不要重画。上传用 npm run art:upload。"
+    },
+    {
+      "key": "gehenna/plates/map.webp",
+      "status": "upload",
+      "kind": "scan",
+      "size": [
+        928,
+        610
+      ],
+      "format": "webp",
+      "usedBy": "焦热地狱首页侧栏：原书插图",
+      "brief": "焦热地狱四层地图",
+      "source": "undertopia:campaignsetting_93_2.jpg",
+      "contentFile": "src/content/gehenna/hub.yaml",
+      "notes": "原书扫描，已裁掉书页文字、放大两倍、转好 WebP，放在本机 art-output/gehenna/plates/map.webp。直接上传，不要重画。上传用 npm run art:upload。"
+    },
+    {
+      "key": "gehenna/plates/crawling-city.webp",
+      "status": "upload",
+      "kind": "scan",
+      "size": [
+        600,
+        624
+      ],
+      "format": "webp",
+      "usedBy": "焦热地狱首页侧栏：原书插图",
+      "brief": "蠕行城",
+      "source": "undertopia:campaignsetting_94_1.jpg",
+      "contentFile": "src/content/gehenna/hub.yaml",
+      "notes": "原书扫描，已裁掉书页文字、放大两倍、转好 WebP，放在本机 art-output/gehenna/plates/crawling-city.webp。直接上传，不要重画。上传用 npm run art:upload。"
+    },
+    {
+      "key": "sidebars/baatezu-laws.webp",
+      "status": "upload",
+      "kind": "scan",
+      "size": [
+        1176,
+        1606
+      ],
+      "format": "webp",
+      "usedBy": "边栏「巴特兹的十一条律」里的插图",
+      "brief": "巴特兹律法插页",
+      "source": "undertopia:showimg.php/iid=413",
+      "contentFile": "src/content/sidebars/baatezu-laws.md",
+      "notes": "原书扫描，已裁掉书页文字、放大两倍、转好 WebP，放在本机 art-output/sidebars/baatezu-laws.webp。直接上传，不要重画。上传用 npm run art:upload。"
+    },
+    {
+      "key": "sidebars/inner-models.webp",
+      "status": "upload",
+      "kind": "scan",
+      "size": [
+        1066,
+        628
+      ],
+      "format": "webp",
+      "usedBy": "边栏「元素位面的原子理论」里的插图",
+      "brief": "内层位面的立体模型",
+      "source": "undertopia:campaignsetting_93_1.jpg",
+      "contentFile": "src/content/sidebars/elemental-atoms.md",
+      "notes": "原书扫描，已裁掉书页文字、放大两倍、转好 WebP，放在本机 art-output/sidebars/inner-models.webp。直接上传，不要重画。上传用 npm run art:upload。"
     }
   ]
 }

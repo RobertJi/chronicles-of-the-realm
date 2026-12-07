@@ -6,6 +6,8 @@ import { emblemArt, layerArt } from '../../lib/abyss-art';
 import { PLANES, type Plane } from '../../lib/planes';
 import { SECTIONS, sectionOfKind } from '../../lib/cosmos';
 import { createLinker } from '../../lib/lexicon.mjs';
+import Sidebars from '../sidebar/Sidebars.astro';
+import Figures from '../sidebar/Figures.astro';
 import '../../styles/abyss.css';
 
 
@@ -70,6 +72,8 @@ const showRulerText = d.rulerText !== rulers.map((r) => r.data.name).join('、')
             </>
           )
         }
+        <Sidebars at={`${P.id}/${d.slug}`} />
+        <Figures items={d.figures} />
       </aside>
     </div>
 

@@ -1,0 +1,439 @@
+/* ============================================================
+   边栏和原书插图
+   列表放在专题页的侧栏里，点开从右侧拉出一张「羊皮纸」读全文。
+   不收在 .abyss 之下：地理志三部的页面也用。
+   ============================================================ */
+
+.sb-head {
+  font-size: var(--step-0);
+  letter-spacing: 0.3em;
+  color: var(--gilt);
+  border-bottom: 1px solid var(--gilt-soft);
+  margin: 0 0 1rem;
+  padding-bottom: 0.6rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+}
+.sb-head .latin {
+  font-family: var(--fell);
+  font-style: italic;
+  letter-spacing: 0.05em;
+  font-weight: 400;
+  color: var(--vellum-dim);
+  font-size: 0.9rem;
+}
+
+/* ── 列表 ── */
+.sb {
+  margin-top: 2rem;
+}
+.sb ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.sb-lede {
+  color: var(--vellum-dim);
+  font-size: 0.92rem;
+  margin: -0.4rem 0 1rem;
+}
+.sb-group + .sb-group {
+  margin-top: 1.1rem;
+}
+.sb-gname {
+  font-size: 0.78rem;
+  font-weight: 400;
+  letter-spacing: 0.35em;
+  color: var(--verdigris);
+  margin: 0 0 0.35rem;
+}
+.sb-item {
+  all: unset;
+  box-sizing: border-box;
+  display: block;
+  width: 100%;
+  cursor: pointer;
+  padding: 0.55rem 1.6rem 0.6rem 0.9rem;
+  border-left: 2px solid var(--lapis-line);
+  position: relative;
+  transition: border-color 0.2s, background 0.2s;
+}
+.sb-item::after {
+  content: '›';
+  position: absolute;
+  right: 0.4rem;
+  top: 50%;
+  transform: translateY(-55%);
+  color: var(--gilt);
+  font-size: 1.3rem;
+  opacity: 0.5;
+  transition: opacity 0.2s, transform 0.2s;
+}
+.sb-item:hover,
+.sb-item:focus-visible {
+  border-left-color: var(--gilt);
+  background: linear-gradient(90deg, rgba(207, 169, 74, 0.09), transparent);
+}
+.sb-item:hover::after,
+.sb-item:focus-visible::after {
+  opacity: 1;
+  transform: translate(3px, -55%);
+}
+.sb-item:focus-visible {
+  outline: 1px dashed var(--gilt);
+  outline-offset: 2px;
+}
+.sb-title {
+  display: block;
+  color: var(--vellum);
+  font-weight: 700;
+  line-height: 1.5;
+}
+.sb-sum {
+  display: block;
+  color: var(--vellum-dim);
+  font-size: 0.86rem;
+  line-height: 1.6;
+  margin-top: 0.15rem;
+}
+
+/* 地理志三部：排成卡片 */
+.sb-band {
+  margin: 4rem 0 1rem;
+}
+.sb-band .sb-group ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr));
+  gap: 0.9rem;
+}
+.sb-band .sb-item {
+  border: 1px solid var(--lapis-line);
+  background: rgba(37, 43, 69, 0.5);
+  height: 100%;
+  padding: 0.9rem 1.8rem 1rem 1rem;
+}
+.sb-band .sb-item:hover,
+.sb-band .sb-item:focus-visible {
+  border-color: var(--gilt-soft);
+}
+
+/* ── 抽屉 ── */
+dialog.sb-drawer {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--vellum);
+  overflow: hidden;
+}
+dialog.sb-drawer::backdrop {
+  background: rgba(9, 10, 18, 0.62);
+  backdrop-filter: blur(2px);
+}
+.sb-sheet {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: min(44rem, 100%);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  background: var(--lapis-night);
+  border-left: 1px solid var(--gilt-soft);
+  box-shadow: -1.5rem 0 4rem rgba(0, 0, 0, 0.45);
+  padding: 0 clamp(1.25rem, 4vw, 3rem) 3rem;
+}
+dialog.sb-drawer[open] .sb-sheet {
+  animation: sb-in 0.32s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+@keyframes sb-in {
+  from {
+    transform: translateX(3rem);
+    opacity: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  dialog.sb-drawer[open] .sb-sheet {
+    animation: none;
+  }
+}
+.sb-top {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  padding: 1.6rem 0 1rem;
+  margin-bottom: 1.5rem;
+  background: var(--lapis-night);
+  border-bottom: 1px solid var(--gilt-soft);
+  box-shadow: 0 0.8rem 1rem -0.6rem rgba(9, 10, 18, 0.7);
+}
+.sb-kicker {
+  margin: 0 0 0.3rem;
+  font-size: 0.78rem;
+  letter-spacing: 0.35em;
+  color: var(--verdigris);
+}
+.sb-top h2 {
+  margin: 0;
+  font-size: var(--step-2);
+  line-height: 1.35;
+  color: var(--vellum);
+}
+.sb-en {
+  margin: 0.2rem 0 0;
+  font-family: var(--fell);
+  font-style: italic;
+  color: var(--vellum-dim);
+}
+.sb-close {
+  all: unset;
+  cursor: pointer;
+  flex: none;
+  width: 2.4rem;
+  height: 2.4rem;
+  display: grid;
+  place-items: center;
+  font-size: 1.7rem;
+  line-height: 1;
+  color: var(--gilt);
+  border: 1px solid var(--gilt-soft);
+  transition: background 0.2s;
+}
+.sb-close:hover,
+.sb-close:focus-visible {
+  background: rgba(207, 169, 74, 0.14);
+}
+.sb-body.prose {
+  max-width: none;
+  font-size: 1.02rem;
+  line-height: 1.95;
+}
+.sb-body.prose p {
+  margin: 0 0 1.05em;
+}
+.sb-body.prose h3 {
+  font-size: var(--step-1);
+  color: var(--gilt);
+  margin: 2em 0 0.6em;
+}
+.sb-body.prose h3:first-child {
+  margin-top: 0;
+}
+.sb-body.prose ul,
+.sb-body.prose ol {
+  padding-left: 1.4em;
+  margin: 0 0 1.1em;
+  list-style: revert;
+}
+.sb-body.prose li + li {
+  margin-top: 0.35em;
+}
+.sb-body.prose blockquote {
+  margin: 1.4em 0;
+}
+.sb-body.prose blockquote p:last-child {
+  margin-bottom: 0;
+}
+.sb-body.prose table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+  margin: 0 0 1.2em;
+}
+.sb-body.prose th,
+.sb-body.prose td {
+  border-bottom: 1px solid var(--lapis-line);
+  padding: 0.4rem 0.6rem 0.4rem 0;
+  text-align: left;
+  vertical-align: top;
+}
+.sb-body.prose th {
+  color: var(--gilt);
+  font-weight: 400;
+  letter-spacing: 0.1em;
+}
+.sb-foot {
+  margin-top: 2.5rem;
+  padding-top: 1.1rem;
+  border-top: 1px solid var(--gilt-soft);
+  font-size: 0.88rem;
+  color: var(--vellum-dim);
+  line-height: 1.75;
+}
+.sb-foot p {
+  margin: 0;
+}
+.sb-src b {
+  color: var(--gilt);
+  font-weight: 400;
+  letter-spacing: 0.2em;
+  margin-right: 0.7em;
+}
+.sb-note {
+  font-size: 0.8rem;
+  opacity: 0.8;
+}
+.sb-pager {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 1.4rem;
+}
+.sb-pager button {
+  all: unset;
+  cursor: pointer;
+  color: var(--gilt);
+  font-size: 0.92rem;
+  max-width: 48%;
+}
+.sb-pager button:last-child {
+  text-align: right;
+}
+.sb-pager button:hover,
+.sb-pager button:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+}
+
+/* ── 可以点开的插图 ── */
+.zfig {
+  margin: 1.8em 0;
+}
+.zfig-btn {
+  all: unset;
+  display: block;
+  cursor: zoom-in;
+  border: 1px solid var(--gilt-soft);
+  padding: 6px;
+  background: #efe6cf;
+  position: relative;
+}
+.zfig-btn img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0;
+  border: 0;
+  padding: 0;
+  background: none;
+}
+.zfig-btn::after {
+  content: '⤢';
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  width: 1.8rem;
+  height: 1.8rem;
+  display: grid;
+  place-items: center;
+  background: rgba(27, 31, 51, 0.8);
+  color: var(--gilt);
+  font-size: 1rem;
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+.zfig-btn:hover::after,
+.zfig-btn:focus-visible::after {
+  opacity: 1;
+}
+.zfig-btn:focus-visible {
+  outline: 1px dashed var(--gilt);
+  outline-offset: 3px;
+}
+.zfig figcaption {
+  margin-top: 0.6rem;
+  font-size: 0.86rem;
+  line-height: 1.7;
+  color: var(--vellum-dim);
+  text-align: left;
+}
+.zfig figcaption small {
+  display: block;
+  font-size: 0.78rem;
+  opacity: 0.8;
+  margin-top: 0.15rem;
+}
+.sb-figs {
+  margin-top: 2rem;
+}
+.sb-figs .zfig {
+  margin: 0 0 1.4rem;
+}
+
+/* 看大图 */
+dialog.zoom-view {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: rgba(9, 10, 18, 0.92);
+  color: var(--vellum);
+}
+dialog.zoom-view::backdrop {
+  background: transparent;
+}
+.zoom-stage {
+  position: absolute;
+  inset: 3.5rem 1rem 4.5rem;
+  display: grid;
+  place-items: center;
+  overflow: auto;
+}
+.zoom-stage img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  cursor: zoom-in;
+  background: #efe6cf;
+  padding: 6px;
+}
+dialog.zoom-view.is-full .zoom-stage {
+  place-items: start center;
+}
+dialog.zoom-view.is-full .zoom-stage img {
+  max-width: none;
+  max-height: none;
+  cursor: zoom-out;
+}
+.zoom-cap {
+  position: absolute;
+  left: 1rem;
+  right: 1rem;
+  bottom: 1.1rem;
+  margin: 0;
+  text-align: center;
+  font-size: 0.9rem;
+  color: var(--vellum-dim);
+}
+.zoom-close {
+  all: unset;
+  cursor: pointer;
+  position: absolute;
+  top: 0.9rem;
+  right: 1rem;
+  width: 2.4rem;
+  height: 2.4rem;
+  display: grid;
+  place-items: center;
+  font-size: 1.7rem;
+  color: var(--gilt);
+  border: 1px solid var(--gilt-soft);
+  z-index: 1;
+}

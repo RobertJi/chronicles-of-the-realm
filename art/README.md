@@ -7,7 +7,7 @@
 `art/tasks.json` 是唯一的任务来源，每张图一条：
 
 - `key`：R2 对象路径，也是页面引用的路径，例如 `aurelia/events/2-2.webp`。
-- `status`：`todo` 待画，`redo` 已有图但要重画，`done` 已完成。
+- `status`：`todo` 待画，`redo` 已有图但要重画，`upload` 图已备好、只差上传（见下面「上传方法」），`done` 已完成。
 - `size`、`aspect`、`format`：交付尺寸、比例、格式。
 - `usedBy`：图片用在网站哪里。
 - `brief`：画面要点。`prompt`：生成提示词，只有 `todo` 和 `redo` 才有。
@@ -83,3 +83,13 @@ npx wrangler r2 object put chronicles-assets/aurelia/lore/holy-symbol.webp \
 ## 现有图片
 
 已完成的图放在仓库根目录的 `art-output/` 里，文件路径与 key 一致，这个文件夹不进 git。已于首次部署前全部上传到 R2。
+
+### 已备好的图：status 为 upload
+
+有些图不用画：原书的地图和插图，已经裁好、放大、转成 WebP，放在本机 `art-output/<key>`。这些任务的 `status` 是 `upload`，`kind` 是 `scan`。在项目根目录运行一次：
+
+```bash
+npm run art:upload
+```
+
+它把每张传到 R2，再把任务标成 `done`，然后提交 `tasks.json`。只想看要传哪些，加 `-- --dry`。不要重画这些图。

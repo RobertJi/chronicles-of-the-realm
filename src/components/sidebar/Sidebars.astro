@@ -1,0 +1,113 @@
+---
+/**
+ * 边栏：列出挂在这里的几篇，点一篇从右侧拉出全文。
+ * card：放进位面专题首页、层面页的侧栏；band：地理志三部的页面上，排成一排卡片。
+ * 网址带 #sb-<文件名> 时打开页面就拉出那一篇。
+ */
+import { getSidebars, grouped, figureize } from '../../lib/sidebars';
+import { createLinker } from '../../lib/lexicon.mjs';
+import Zoom from './Zoom.astro';
+import '../../styles/sidebar.css';
+
+interface Props {
+  at: string;
+  variant?: 'card' | 'band';
+  lede?: string;
+}
+const { at, variant = 'card', lede } = Astro.props;
+const list = await getSidebars(at);
+const groups = grouped(list);
+// 每篇各用一个链接器：正文里提到的生物和领主，每篇第一次出现时加链接
+const bodies = Object.fromEntries(list.map((s) => [s.id, figureize(createLinker().html(s.rendered?.html ?? ''))]));
+---
+
+{
+  list.length > 0 && (
+    <section class:list={['sb', `sb-${variant}`]} aria-label="边栏">
+      <h2 class="sb-head">
+        边栏
+        <span class="latin">Sidebars</span>
+      </h2>
+      {lede && <p class="sb-lede">{lede}</p>}
+      {groups.map(([g, items]) => (
+        <div class="sb-group">
+          {g && <h3 class="sb-gname">{g}</h3>}
+          <ul>
+            {items.map((s) => (
+              <li>
+                <button type="button" class="sb-item" data-sb-open={s.id} aria-haspopup="dialog">
+                  <span class="sb-title">{s.data.title}</span>
+                  <span class="sb-sum">{s.data.summary}</span>
+                </button>
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))}
+    </section>
+  )
+}
+
+{
+  list.map((s, i) => (
+    <dialog class="sb-drawer" id={`sb-${s.id}`} aria-labelledby={`sb-${s.id}-t`}>
+      <div class="sb-sheet">
+        <header class="sb-top">
+          <div>
+            {s.data.group && <p class="sb-kicker">{s.data.group}</p>}
+            <h2 id={`sb-${s.id}-t`}>{s.data.title}</h2>
+            {s.data.en && <p class="sb-en latin">{s.data.en}</p>}
+          </div>
+          <button type="button" class="sb-close" data-sb-close aria-label="关闭">×</button>
+        </header>
+        <div class="sb-body prose" set:html={bodies[s.id]} />
+        <footer class="sb-foot">
+          <p class="sb-src">
+            <b>出处</b>
+            {s.data.source}
+          </p>
+          <p class="sb-note">照原文重写，不是原文的翻译。</p>
+          <nav class="sb-pager">
+            {i > 0 ? <button type="button" data-sb-open={list[i - 1].id}>‹ {list[i - 1].data.title}</button> : <span />}
+            {i < list.length - 1 ? <button type="button" data-sb-open={list[i + 1].id}>{list[i + 1].data.title} ›</button> : <span />}
+          </nav>
+        </footer>
+      </div>
+    </dialog>
+  ))
+}
+<Zoom />
+
+<script>
+  const openOne = (id: string, push = true) => {
+    const d = document.getElementById(`sb-${id}`) as HTMLDialogElement | null;
+    if (!d) return false;
+    document.querySelectorAll<HTMLDialogElement>('dialog.sb-drawer[open]').forEach((x) => x !== d && x.close());
+    if (!d.open) d.showModal();
+    d.querySelector('.sb-sheet')?.scrollTo(0, 0);
+    if (push) history.replaceState(null, '', `#sb-${id}`);
+    return true;
+  };
+  document.addEventListener('click', (e) => {
+    const t = e.target as HTMLElement;
+    const o = t.closest<HTMLElement>('[data-sb-open]');
+    if (o) {
+      openOne(o.dataset.sbOpen!);
+      return;
+    }
+    const d = t.closest<HTMLDialogElement>('dialog.sb-drawer');
+    // 点关闭按钮，或点抽屉外面的暗处
+    if (d && (t.closest('[data-sb-close]') || t === d)) d.close();
+  });
+  for (const d of document.querySelectorAll<HTMLDialogElement>('dialog.sb-drawer')) {
+    d.addEventListener('close', () => {
+      if (location.hash === `#${d.id}` && !document.querySelector('dialog.sb-drawer[open]')) history.replaceState(null, '', location.pathname + location.search);
+    });
+  }
+  const fromHash = () => {
+    const m = location.hash.match(/^#sb-(.+)$/);
+    if (m) openOne(decodeURIComponent(m[1]), false);
+  };
+  fromHash();
+  window.addEventListener('hashchange', fromHash);
+</script>

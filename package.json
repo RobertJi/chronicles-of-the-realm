@@ -13,6 +13,7 @@
     "check": "astro check",
     "art:check": "node scripts/art-check.mjs",
     "art:check:remote": "node scripts/art-check.mjs --remote",
+    "art:upload": "node scripts/art-upload.mjs",
     "names:check": "node scripts/names-check.mjs"
   },
   "dependencies": {

@@ -1,0 +1,39 @@
+---
+/** 看大图：页面上带 data-zoom 的按钮点开一个全屏的看图层。每页只放一个，几处同时引用时由浏览器去重 */
+---
+
+<script>
+  function setup() {
+    let dlg = document.getElementById('zoom-view') as HTMLDialogElement | null;
+    if (!dlg) {
+      dlg = document.createElement('dialog');
+      dlg.id = 'zoom-view';
+      dlg.className = 'zoom-view';
+      dlg.innerHTML =
+        '<button type="button" class="zoom-close" aria-label="关闭">×</button>' +
+        '<div class="zoom-stage"><img alt=""></div><p class="zoom-cap"></p>';
+      document.body.append(dlg);
+      dlg.addEventListener('click', (e) => {
+        const t = e.target as HTMLElement;
+        if (t === dlg || t.classList.contains('zoom-close') || t.classList.contains('zoom-stage')) dlg!.close();
+      });
+      // 点图放到原始大小，再点回到适应屏幕
+      dlg.querySelector('img')!.addEventListener('click', (e) => {
+        e.stopPropagation();
+        dlg!.classList.toggle('is-full');
+      });
+    }
+    document.addEventListener('click', (e) => {
+      const b = (e.target as HTMLElement).closest<HTMLElement>('[data-zoom]');
+      if (!b) return;
+      e.preventDefault();
+      const img = dlg!.querySelector('img')!;
+      img.src = b.dataset.zoom ?? '';
+      img.alt = b.dataset.zoomCap ?? '';
+      dlg!.querySelector('.zoom-cap')!.textContent = b.dataset.zoomCap ?? '';
+      dlg!.classList.remove('is-full');
+      dlg!.showModal();
+    });
+  }
+  setup();
+</script>

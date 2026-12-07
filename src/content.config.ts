@@ -178,6 +178,9 @@ const pair = z.tuple([z.string(), z.string()]);
 const triple = z.tuple([z.string(), z.string(), z.string()]);
 const palette = z.tuple([z.string(), z.string()]); // 占位示意画的两个主色
 
+/** 原书的图：地图、场景。图位在侧栏里，点开看大图。source 写出处 */
+const figure = z.object({ image: z.string(), alt: z.string(), caption: z.string(), source: z.string().default('') });
+
 /** 层面：一个 Markdown 文件 = 一层，正文写这一层的样子。各卷共用 */
 const layerSchema = z.object({
     slug: z.string(),
@@ -194,6 +197,7 @@ const layerSchema = z.object({
     palette,
     sites: z.array(z.object({ name: z.string(), en: z.string().default(''), text: z.string() })).default([]),
     hooks: z.array(z.string()).default([]),
+    figures: z.array(figure).default([]),
 });
 const layersOf = (plane: string) => defineCollection({ loader: glob({ pattern: '*.md', base: `./src/content/${plane}/layers` }), schema: layerSchema });
 const abyssLayers = layersOf('abyss');
@@ -476,6 +480,7 @@ const hubSchema = z.object({
       .default([]),
     sources: z.array(z.string()),
     notes: z.array(z.string()),
+    figures: z.array(figure).default([]),
 });
 const hubOf = (plane: string) => defineCollection({ loader: glob({ pattern: 'hub.yaml', base: `./src/content/${plane}` }), schema: hubSchema });
 const abyss = hubOf('abyss');
@@ -505,4 +510,26 @@ const hades = hubOf('hades');
 const gehenna = hubOf('gehenna');
 const acheron = hubOf('acheron');
 
-export const collections = { characters, chronicles, gazetteer, abyss, abyssLayers, abyssLords, baator, baatorLayers, baatorLords, celestia, celestiaLayers, celestiaLords, elysium, elysiumLayers, elysiumLords, arborea, arboreaLayers, arboreaLords, ysgard, ysgardLayers, ysgardLords, arcadia, arcadiaLayers, arcadiaLords, bytopia, bytopiaLayers, bytopiaLords, beastlands, beastlandsLayers, beastlandsLords, air, airLayers, airLords, earth, earthLayers, earthLords, fire, fireLayers, fireLords, water, waterLayers, waterLords, negative, negativeLayers, negativeLords, positive, positiveLayers, positiveLords, astral, astralLayers, astralLords, ethereal, etherealLayers, etherealLords, shadow, shadowLayers, shadowLords, outlands, outlandsLayers, outlandsLords, limbo, limboLayers, limboLords, mechanus, mechanusLayers, mechanusLords, pandemonium, pandemoniumLayers, pandemoniumLords, carceri, carceriLayers, carceriLords, hades, hadesLayers, hadesLords, gehenna, gehennaLayers, gehennaLords, acheron, acheronLayers, acheronLords, creatures, faerun, legends, godArt };
+
+/* ───────── 边栏 ───────── */
+
+/**
+ * 边栏：一个 Markdown 文件 = 一篇，挂在位面专题的首页、层面页，或地理志的某一部上。
+ * 页面上只列题目和一句话，点开从侧面拉出全文。正文是照原文重写的，不照搬。
+ * on 写挂在哪里：位面专题写卷名（如 baator），层面写「卷名/层的 slug」（如 baator/nessus），
+ * 地理志的三部写 gz/outer、gz/inner、gz/transitive。一篇可以挂几处。
+ */
+const sidebars = defineCollection({
+  loader: glob({ pattern: '*.md', base: './src/content/sidebars' }),
+  schema: z.object({
+    title: z.string(),
+    en: z.string().default(''),
+    group: z.string().default(''), // 同一处的边栏按 group 分组排
+    summary: z.string(), // 列表上的一句话
+    on: z.array(z.string()).min(1),
+    order: z.number().default(100),
+    source: z.string(), // 原文出处：书、文章、译者
+  }),
+});
+
+export const collections = { sidebars, characters, chronicles, gazetteer, abyss, abyssLayers, abyssLords, baator, baatorLayers, baatorLords, celestia, celestiaLayers, celestiaLords, elysium, elysiumLayers, elysiumLords, arborea, arboreaLayers, arboreaLords, ysgard, ysgardLayers, ysgardLords, arcadia, arcadiaLayers, arcadiaLords, bytopia, bytopiaLayers, bytopiaLords, beastlands, beastlandsLayers, beastlandsLords, air, airLayers, airLords, earth, earthLayers, earthLords, fire, fireLayers, fireLords, water, waterLayers, waterLords, negative, negativeLayers, negativeLords, positive, positiveLayers, positiveLords, astral, astralLayers, astralLords, ethereal, etherealLayers, etherealLords, shadow, shadowLayers, shadowLords, outlands, outlandsLayers, outlandsLords, limbo, limboLayers, limboLords, mechanus, mechanusLayers, mechanusLords, pandemonium, pandemoniumLayers, pandemoniumLords, carceri, carceriLayers, carceriLords, hades, hadesLayers, hadesLords, gehenna, gehennaLayers, gehennaLords, acheron, acheronLayers, acheronLords, creatures, faerun, legends, godArt };

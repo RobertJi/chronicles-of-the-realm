@@ -1,0 +1,35 @@
+---
+/** 原书的图：放在侧栏里的小图位，点开看大图。图还没传上 R2 时这一块不显示 */
+import { asset } from '../../lib/assets';
+import Zoom from './Zoom.astro';
+import '../../styles/sidebar.css';
+
+interface Props {
+  items: { image: string; alt: string; caption: string; source: string }[];
+  title?: string;
+}
+const { items, title = '原书插图' } = Astro.props;
+---
+
+{
+  items.length > 0 && (
+    <section class="sb-figs" data-figs>
+      <h2 class="sb-head">
+        {title}
+        <span class="latin">Plates</span>
+      </h2>
+      {items.map((f) => (
+        <figure class="zfig" data-zfig>
+          <button type="button" class="zfig-btn" data-zoom={asset(f.image)} data-zoom-cap={f.caption} aria-label={`看大图：${f.alt}`}>
+            <img src={asset(f.image)} alt={f.alt} loading="lazy" decoding="async" onerror="const s=this.closest('[data-figs]');this.closest('[data-zfig]').remove();if(s&&!s.querySelector('[data-zfig]'))s.remove()" />
+          </button>
+          <figcaption>
+            {f.caption}
+            {f.source && <small>{f.source}</small>}
+          </figcaption>
+        </figure>
+      ))}
+    </section>
+  )
+}
+<Zoom />

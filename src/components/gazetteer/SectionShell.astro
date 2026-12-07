@@ -3,6 +3,7 @@
 import Base from '../../layouts/Base.astro';
 import Emblem from './Emblem.astro';
 import { SECTIONS, PARTS, type SectionId } from '../../lib/cosmos';
+import Sidebars from '../sidebar/Sidebars.astro';
 import '../../styles/gazetteer.css';
 
 interface Props {
@@ -19,6 +20,7 @@ const others = PARTS.filter((s) => s.id !== id);
 
     <div class="wrap">
       <slot />
+      <Sidebars at={`gz/${id}`} variant="band" lede="关于这一部的几篇杂记。点一篇，从右边拉出来读。" />
     </div>
 
     <nav class="wrap gz-others" aria-label="地理志别的几部">

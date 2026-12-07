@@ -7,6 +7,8 @@ import { getPlane } from '../../lib/content';
 import { PLANES, type Plane } from '../../lib/planes';
 import { SECTIONS, sectionOfKind } from '../../lib/cosmos';
 import { createLinker } from '../../lib/lexicon.mjs';
+import Sidebars from '../sidebar/Sidebars.astro';
+import Figures from '../sidebar/Figures.astro';
 import '../../styles/abyss.css';
 
 interface Props {
@@ -102,19 +104,23 @@ const KIND: Record<string, string> = { 敌: 'foe', 盟: 'ally', 谋: 'ally', 情
           ))
         }
       </div>
-      <aside class="sheet traits-card">
-        <div class="sheet-head"><h2>位面特性</h2><p class="latin">Planar Traits</p></div>
-        <dl class="kv">
-          {
-            hub.traits.map(([k, v]) => (
-              <div>
-                <dt>{k}</dt>
-                <dd>{v}</dd>
-              </div>
-            ))
-          }
-        </dl>
-      </aside>
+      <div class="side-col">
+        <aside class="sheet traits-card">
+          <div class="sheet-head"><h2>位面特性</h2><p class="latin">Planar Traits</p></div>
+          <dl class="kv">
+            {
+              hub.traits.map(([k, v]) => (
+                <div>
+                  <dt>{k}</dt>
+                  <dd>{v}</dd>
+                </div>
+              ))
+            }
+          </dl>
+        </aside>
+        <Sidebars at={P.id} />
+        <Figures items={hub.figures} />
+      </div>
     </section>
 
 {hub.history.length > 0 && (

@@ -118,6 +118,16 @@ assets.config.mjs    图片网址前缀（R2）
 
 两处的条目都不进名词链接的词表，条目之间要互相指，用 Markdown 链接写。内容录自站长的 Notion 资料库（工作区「D&D Database」），照着重写成短句，没有照搬。
 
+## 边栏和原书插图
+
+位面专题的首页、层面页，地理志三部的页面，侧栏里可以挂「边栏」：一篇篇较长的杂记，页面上只列题目和一句话，点开从右边拉出全文。网址带 `#sb-<文件名>` 时，打开页面就拉出那一篇。
+
+- 一篇一个文件，放在 `src/content/sidebars/`。`on` 写挂在哪里：卷名（`baator`），层面（`baator/nessus`，斜杠后面是层的 slug），地理志三部（`gz/outer`、`gz/inner`、`gz/transitive`）。一篇可以挂几处。`group` 是分组，`order` 定次序，`source` 写原文出处。
+- 正文用 Markdown，小标题用 `###`。插图写完整网址：`![替代文字](https://chronicles-assets.robertji.com/sidebars/xxx.webp "图注")`，单独成段，页面上可以点开看大图；图没传上 R2 时整块不显示。
+- 内容照原文重写，不照搬。第一批取自「最深的地下城」（Undertopia）的多元宇宙研究一栏。组件在 `src/components/sidebar/`。
+
+原书的地图和插图写在各卷 `hub.yaml`、层面文件的 `figures` 里（`image`、`alt`、`caption`、`source`），排在侧栏的边栏下面，点开看大图。这些图在 `art/tasks.json` 里的状态是 `upload`：已经裁好放在本机 `art-output/`，运行 `npm run art:upload` 传上 R2。
+
 ## 新增一个人物
 
 1. 在 `art/tasks.json` 里为这个人物的每张图加一条任务，交给美术 agent 生成并上传到 R2。
