@@ -1,0 +1,54 @@
+---
+/** 地理志 · 一个世界的一栏：条目的图位目录 */
+import Base from '../../../../layouts/Base.astro';
+import LordArch from '../../../../components/abyss/LordArch.astro';
+import { getWorlds, getWorldEntries } from '../../../../lib/content';
+import { worldHref } from '../../../../lib/worlds';
+import { MATERIAL } from '../../../../lib/cosmos';
+import '../../../../styles/abyss.css';
+
+export async function getStaticPaths() {
+  const out = [];
+  for (const w of await getWorlds()) {
+    const all = await getWorldEntries(w.id);
+    for (const s of w.data.shelves) {
+      const list = all.filter((e) => e.data.section === s.id);
+      if (list.length) out.push({ params: { world: w.id, section: s.id }, props: { w, s, list } });
+    }
+  }
+  return out;
+}
+const { w, s, list } = Astro.props;
+const d = w.data;
+---
+
+<Base title={`${s.name} · ${d.name} · 地理志`} description={s.lede}>
+  <div class="abyss entry-shelf">
+    <div class="wrap">
+      <p class="crumb"><a href="/gazetteer/">地理志</a><span>/</span><a href={MATERIAL.href}>{MATERIAL.name}</a><span>/</span><a href={worldHref(w.id)}>{d.name}</a><span>/</span>{s.name}</p>
+    </div>
+    <header class="wrap bestiary-head">
+      <p class="kicker">{d.name}</p>
+      <h1>{s.name}</h1>
+      <p class="hero-en latin">{s.en}</p>
+      <p class="lede">{`${s.lede}目前收录 ${list.length} ${s.noun}。`}</p>
+    </header>
+
+    <section class="wrap">
+      <ul class="gallery small">
+        {
+          list.map(({ data: e }) => (
+            <li>
+              <a href={worldHref(w.id, s.id, e.slug)}>
+                <LordArch slug={e.slug} image={e.image} palette={d.palette} mark={s.id} alt={e.image ? e.name : `${e.name}的图位`} />
+                <span class="g-epithet">{e.role}</span>
+                <span class="g-name">{e.name}</span>
+                <span class="g-en latin">{e.en}</span>
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </section>
+  </div>
+</Base>

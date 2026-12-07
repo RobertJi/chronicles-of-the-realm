@@ -1,0 +1,155 @@
+---
+/** 地理志 · 主物质界 · 一个世界的卷首：概述、原书插图、各栏目录、边栏 */
+import Base from '../../../layouts/Base.astro';
+import Sidebars from '../../../components/sidebar/Sidebars.astro';
+import Figures from '../../../components/sidebar/Figures.astro';
+import { getWorlds, getWorldEntries } from '../../../lib/content';
+import { worldHref } from '../../../lib/worlds';
+import { MATERIAL } from '../../../lib/cosmos';
+import { createLinker } from '../../../lib/lexicon.mjs';
+import '../../../styles/abyss.css';
+
+export async function getStaticPaths() {
+  const worlds = await getWorlds();
+  return worlds.map((w) => ({ params: { world: w.id }, props: { w } }));
+}
+const { w } = Astro.props;
+const d = w.data;
+const all = await getWorldEntries(w.id);
+const shelves = d.shelves.map((s) => ({ ...s, list: all.filter((e) => e.data.section === s.id) })).filter((s) => s.list.length > 0);
+const lk = createLinker({ self: worldHref(w.id) });
+---
+
+<Base title={`${d.name} · 地理志`} description={d.lede}>
+  <div class="abyss entry-hub world-hub">
+    <div class="wrap">
+      <p class="crumb"><a href="/gazetteer/">地理志</a><span>/</span><a href={MATERIAL.href}>{MATERIAL.name}</a><span>/</span>{d.name}</p>
+    </div>
+    <header class="wrap bestiary-head">
+      <p class="kicker">{MATERIAL.name}</p>
+      <h1>{d.name}</h1>
+      <p class="hero-en latin">{d.en} · {d.planet}</p>
+      <p class="lede">{d.lede}</p>
+    </header>
+
+    <div class="wrap world-body">
+      <div class="prose world-intro">
+        <Fragment set:html={lk.html(w.rendered?.html ?? '')} />
+        <p class="world-src">出处：{d.source}</p>
+      </div>
+      <aside class="world-side">
+        <Figures items={d.figures} />
+      </aside>
+    </div>
+
+    <section class="wrap shelf-parts">
+      {
+        shelves.map((s) => (
+          <article class="shelf-part">
+            <h2>
+              <a href={worldHref(w.id, s.id)}>{s.name}</a>
+              <small class="latin">{s.en}</small>
+            </h2>
+            <p>{s.lede}</p>
+            <p class="shelf-count">
+              共 {s.list.length} {s.noun}
+            </p>
+            <ul>
+              {s.list.map((e) => (
+                <li>
+                  <a href={worldHref(w.id, s.id, e.data.slug)}>{e.data.name}</a>
+                </li>
+              ))}
+            </ul>
+          </article>
+        ))
+      }
+    </section>
+    <div class="wrap hub-sb">
+      <Sidebars at={w.id} variant="band" lede={`${d.name}的历史、风土和杂记。点一篇，从右边拉出来读。`} />
+    </div>
+  </div>
+</Base>
+
+<style>
+  .world-body {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 22rem);
+    gap: clamp(2rem, 5vw, 4.5rem);
+    align-items: start;
+    padding-bottom: 3rem;
+  }
+  .world-body:not(:has(.sb-figs)) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .world-intro {
+    max-width: 46rem;
+  }
+  .world-src {
+    font-size: 0.85rem;
+    opacity: 0.6;
+  }
+  .world-side :global(.sb-figs) {
+    margin-top: 0;
+  }
+  @media (width <= 900px) {
+    .world-body {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+  .hub-sb {
+    padding-bottom: 4rem;
+  }
+  .shelf-parts {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 2rem 2.5rem;
+    padding-bottom: 3rem;
+    border-top: 1px solid var(--gilt-soft, rgba(201, 168, 106, 0.3));
+    padding-top: 2.5rem;
+  }
+  .shelf-part h2 {
+    margin: 0 0 0.4rem;
+    font-size: 1.5rem;
+  }
+  .shelf-part h2 a {
+    color: inherit;
+    text-decoration: none;
+    border-bottom: 1px solid var(--gilt, #c9a86a);
+  }
+  .shelf-part h2 small {
+    display: block;
+    margin-top: 0.3rem;
+    font-size: 0.85rem;
+    font-weight: 400;
+    opacity: 0.6;
+    font-style: italic;
+  }
+  .shelf-part p {
+    margin: 0.5rem 0;
+    line-height: 1.8;
+    opacity: 0.85;
+  }
+  .shelf-part .shelf-count {
+    font-size: 0.85rem;
+    opacity: 0.6;
+  }
+  .shelf-part ul {
+    list-style: none;
+    margin: 0.6rem 0 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem 1rem;
+    font-size: 0.95rem;
+  }
+  .shelf-part ul a {
+    color: inherit;
+    text-decoration: none;
+    opacity: 0.85;
+  }
+  .shelf-part ul a:hover {
+    opacity: 1;
+    text-decoration: underline;
+  }
+</style>

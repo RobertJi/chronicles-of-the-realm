@@ -50,3 +50,15 @@ export async function getFaerun(section?: string) {
 export async function getLegends(section?: string) {
   return (await getCollection('legends', (e) => !section || e.data.section === section)).sort(byOrder);
 }
+
+/* ───────── 主物质界的别的世界 ───────── */
+
+/** 各世界的首页，按 order */
+export async function getWorlds() {
+  return (await getCollection('worlds')).sort((a, b) => a.data.order - b.data.order);
+}
+
+/** 一个世界的条目；给了栏就只要那一栏。条目 id 是「世界/栏/文件名」 */
+export async function getWorldEntries(world: string, section?: string) {
+  return (await getCollection('worldEntries', (e) => e.id.startsWith(`${world}/`) && (!section || e.data.section === section))).sort(byOrder);
+}

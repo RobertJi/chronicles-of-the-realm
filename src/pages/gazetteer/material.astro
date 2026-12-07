@@ -1,8 +1,9 @@
 ---
-/** 地理志 · 主物质界：一个世界一卷，现在只有费伦 */
+/** 地理志 · 主物质界：一个世界一卷。费伦在前，别的世界见 src/content/worlds/ */
 import Base from '../../layouts/Base.astro';
 import Emblem from '../../components/gazetteer/Emblem.astro';
-import { getFaerun } from '../../lib/content';
+import { getFaerun, getWorlds, getWorldEntries } from '../../lib/content';
+import { worldHref } from '../../lib/worlds';
 import { MATERIAL, PARTS } from '../../lib/cosmos';
 import { FAERUN, FAERUN_SHELVES, faerunHref } from '../../lib/faerun';
 import { getGods } from '../../lib/legends';
@@ -10,6 +11,12 @@ import '../../styles/gazetteer.css';
 
 const faerunAll = await getFaerun();
 const shelves = FAERUN_SHELVES.map((s) => ({ ...s, count: faerunAll.filter((e) => e.data.section === s.id).length })).filter((s) => s.count > 0);
+const worlds = await Promise.all(
+  (await getWorlds()).map(async (w) => {
+    const all = await getWorldEntries(w.id);
+    return { w, shelves: w.data.shelves.map((s) => ({ ...s, count: all.filter((e) => e.data.section === s.id).length })).filter((s) => s.count > 0) };
+  }),
+);
 const others = PARTS.filter((p) => p.id !== 'material');
 // 住所写在主物质界的神
 const gods = (await getGods()).filter((g) => g.homes.some((h) => h.plane === MATERIAL.name));
@@ -28,10 +35,10 @@ const gods = (await getGods()).filter((g) => g.homes.some((h) => h.plane === MAT
     </header>
     <div class="wrap">
       <div class="mp-intro">
-      <p class="gz-lede">{MATERIAL.lede}已成 1 卷。</p>
+      <p class="gz-lede">{MATERIAL.lede}已成 {1 + worlds.length} 卷。</p>
       <p class="gz-lede">
         照 3 版的说法，一个战役世界有它自己的一个主物质界，各带一套外层位面：核心规则书和灰鹰用<a href="/gazetteer/outer/">大轮</a
-        >，费伦用世界树。两个主物质界不直接相通，要借<a href="/shadow/">阴影位面</a>过去。
+        >，费伦用世界树，艾伯伦有十三个绕着它转的位面，克莱恩和阿塔斯各有自己的一套。两个主物质界不直接相通，要借<a href="/shadow/">阴影位面</a>过去。魔域不是主物质界，是以太迷雾里的一个半位面，因为它从各个世界抓人，也放在这一部。
       </p>
       </div>
     </div>
@@ -60,6 +67,33 @@ const gods = (await getGods()).filter((g) => g.homes.some((h) => h.plane === MAT
           }
         </ul>
       </article>
+      {
+        worlds.map(({ w, shelves: ws }) => (
+          <article class="mp-world">
+            <a class="gz-part-head" href={worldHref(w.id)}>
+              <Emblem id="material" />
+              <span>
+                <h2>{w.data.name}</h2>
+                <span class="gz-part-en latin">
+                  {w.data.en} · {w.data.planet}
+                </span>
+              </span>
+            </a>
+            <p class="gz-part-lede">{w.data.lede}</p>
+            <ul class="mp-shelves">
+              {ws.map((s) => (
+                <li>
+                  <a href={worldHref(w.id, s.id)}>{s.name}</a>
+                  <span class="mp-count">
+                    {s.count} {s.noun}
+                  </span>
+                  <p>{s.lede}</p>
+                </li>
+              ))}
+            </ul>
+          </article>
+        ))
+      }
     </section>
 
     {
@@ -115,6 +149,9 @@ const gods = (await getGods()).filter((g) => g.homes.some((h) => h.plane === MAT
   }
   .mp-world {
     padding: 2rem 0 0;
+  }
+  .mp-world + .mp-world {
+    margin-top: 2.5rem;
   }
   .mp-world .gz-part-lede {
     max-width: 46rem;

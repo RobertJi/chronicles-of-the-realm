@@ -403,11 +403,35 @@ const entrySchema = z.object({
     .default([]),
   stats: z.array(statCard).default([]),
   source: z.string().default('Notion 资料库'),
+  image: z.string().optional(), // 条目图，R2 路径；没有就画占位
+  figures: z.array(figure).default([]), // 原书插图
 });
 // 条目的 id 用「栏/文件名」，两栏里可以有同名的 slug
 const entryLoader = (dir: string) => glob({ pattern: '*/*.md', base: `./src/content/${dir}`, generateId: ({ entry }) => entry.replace(/\.md$/, '') });
 const faerun = defineCollection({ loader: entryLoader('faerun'), schema: entrySchema });
 const legends = defineCollection({ loader: entryLoader('legends'), schema: entrySchema });
+/**
+ * 主物质界里费伦以外的世界：一个世界一个目录 src/content/worlds/<世界>/。
+ * world.md 是这一卷的首页（概述、栏、原书插图），<栏>/<条>.md 是条目，写法和费伦一样。
+ */
+const worlds = defineCollection({
+  loader: glob({ pattern: '*/world.md', base: './src/content/worlds', generateId: ({ entry }) => entry.split('/')[0] }),
+  schema: z.object({
+    name: z.string(),
+    en: z.string(),
+    planet: z.string(), // 星球和大陆，标题下的小字
+    order: z.number().default(100),
+    lede: z.string(),
+    palette: z.tuple([z.string(), z.string()]),
+    shelves: z.array(z.object({ id: z.string(), name: z.string(), en: z.string(), lede: z.string(), noun: z.string() })),
+    figures: z.array(figure).default([]),
+    source: z.string(),
+  }),
+});
+const worldEntries = defineCollection({
+  loader: glob({ pattern: '*/*/*.md', base: './src/content/worlds', generateId: ({ entry }) => entry.replace(/\.md$/, '') }),
+  schema: entrySchema,
+});
 /** 神的头像、圣徽和数据卡：一位神一条，id 是「神系/锚点」。神的文字多半不在这里，见 src/lib/legends.ts */
 const godArt = defineCollection({
   loader: file('./src/content/legends/gods.yaml'),
@@ -532,4 +556,4 @@ const sidebars = defineCollection({
   }),
 });
 
-export const collections = { sidebars, characters, chronicles, gazetteer, abyss, abyssLayers, abyssLords, baator, baatorLayers, baatorLords, celestia, celestiaLayers, celestiaLords, elysium, elysiumLayers, elysiumLords, arborea, arboreaLayers, arboreaLords, ysgard, ysgardLayers, ysgardLords, arcadia, arcadiaLayers, arcadiaLords, bytopia, bytopiaLayers, bytopiaLords, beastlands, beastlandsLayers, beastlandsLords, air, airLayers, airLords, earth, earthLayers, earthLords, fire, fireLayers, fireLords, water, waterLayers, waterLords, negative, negativeLayers, negativeLords, positive, positiveLayers, positiveLords, astral, astralLayers, astralLords, ethereal, etherealLayers, etherealLords, shadow, shadowLayers, shadowLords, outlands, outlandsLayers, outlandsLords, limbo, limboLayers, limboLords, mechanus, mechanusLayers, mechanusLords, pandemonium, pandemoniumLayers, pandemoniumLords, carceri, carceriLayers, carceriLords, hades, hadesLayers, hadesLords, gehenna, gehennaLayers, gehennaLords, acheron, acheronLayers, acheronLords, creatures, faerun, legends, godArt };
+export const collections = { sidebars, worlds, worldEntries, characters, chronicles, gazetteer, abyss, abyssLayers, abyssLords, baator, baatorLayers, baatorLords, celestia, celestiaLayers, celestiaLords, elysium, elysiumLayers, elysiumLords, arborea, arboreaLayers, arboreaLords, ysgard, ysgardLayers, ysgardLords, arcadia, arcadiaLayers, arcadiaLords, bytopia, bytopiaLayers, bytopiaLords, beastlands, beastlandsLayers, beastlandsLords, air, airLayers, airLords, earth, earthLayers, earthLords, fire, fireLayers, fireLords, water, waterLayers, waterLords, negative, negativeLayers, negativeLords, positive, positiveLayers, positiveLords, astral, astralLayers, astralLords, ethereal, etherealLayers, etherealLords, shadow, shadowLayers, shadowLords, outlands, outlandsLayers, outlandsLords, limbo, limboLayers, limboLords, mechanus, mechanusLayers, mechanusLords, pandemonium, pandemoniumLayers, pandemoniumLords, carceri, carceriLayers, carceriLords, hades, hadesLayers, hadesLords, gehenna, gehennaLayers, gehennaLords, acheron, acheronLayers, acheronLords, creatures, faerun, legends, godArt };

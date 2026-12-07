@@ -49955,7 +49955,7 @@
     },
     {
       "key": "baator/plates/map.webp",
-      "status": "upload",
+      "status": "done",
       "kind": "scan",
       "size": [
         972,
@@ -49970,7 +49970,7 @@
     },
     {
       "key": "baator/plates/iron-city.webp",
-      "status": "upload",
+      "status": "done",
       "kind": "scan",
       "size": [
         624,
@@ -49985,7 +49985,7 @@
     },
     {
       "key": "outlands/plates/map.webp",
-      "status": "upload",
+      "status": "done",
       "kind": "scan",
       "size": [
         1120,
@@ -50000,7 +50000,7 @@
     },
     {
       "key": "pandemonium/plates/map.webp",
-      "status": "upload",
+      "status": "done",
       "kind": "scan",
       "size": [
         786,
@@ -50015,7 +50015,7 @@
     },
     {
       "key": "beastlands/plates/map.webp",
-      "status": "upload",
+      "status": "done",
       "kind": "scan",
       "size": [
         796,
@@ -50030,7 +50030,7 @@
     },
     {
       "key": "acheron/plates/map.webp",
-      "status": "upload",
+      "status": "done",
       "kind": "scan",
       "size": [
         852,
@@ -50045,7 +50045,7 @@
     },
     {
       "key": "acheron/plates/thuldanin-wreckage.webp",
-      "status": "upload",
+      "status": "done",
       "kind": "scan",
       "size": [
         1588,
@@ -50060,7 +50060,7 @@
     },
     {
       "key": "bytopia/plates/map.webp",
-      "status": "upload",
+      "status": "done",
       "kind": "scan",
       "size": [
         784,
@@ -50075,7 +50075,7 @@
     },
     {
       "key": "limbo/plates/map.webp",
-      "status": "upload",
+      "status": "done",
       "kind": "scan",
       "size": [
         1022,
@@ -50090,7 +50090,7 @@
     },
     {
       "key": "limbo/plates/slaad.webp",
-      "status": "upload",
+      "status": "done",
       "kind": "scan",
       "size": [
         854,
@@ -50105,7 +50105,7 @@
     },
     {
       "key": "mechanus/plates/map.webp",
-      "status": "upload",
+      "status": "done",
       "kind": "scan",
       "size": [
         1600,
@@ -50120,7 +50120,7 @@
     },
     {
       "key": "mechanus/plates/gear-island.webp",
-      "status": "upload",
+      "status": "done",
       "kind": "scan",
       "size": [
         1568,
@@ -50135,7 +50135,7 @@
     },
     {
       "key": "ysgard/plates/map.webp",
-      "status": "upload",
+      "status": "done",
       "kind": "scan",
       "size": [
         770,
@@ -50150,7 +50150,7 @@
     },
     {
       "key": "arcadia/plates/map.webp",
-      "status": "upload",
+      "status": "done",
       "kind": "scan",
       "size": [
         800,
@@ -50165,7 +50165,7 @@
     },
     {
       "key": "gehenna/plates/map.webp",
-      "status": "upload",
+      "status": "done",
       "kind": "scan",
       "size": [
         928,
@@ -50180,7 +50180,7 @@
     },
     {
       "key": "gehenna/plates/crawling-city.webp",
-      "status": "upload",
+      "status": "done",
       "kind": "scan",
       "size": [
         600,
@@ -50195,7 +50195,7 @@
     },
     {
       "key": "sidebars/baatezu-laws.webp",
-      "status": "upload",
+      "status": "done",
       "kind": "scan",
       "size": [
         1176,
@@ -50210,7 +50210,7 @@
     },
     {
       "key": "sidebars/inner-models.webp",
-      "status": "upload",
+      "status": "done",
       "kind": "scan",
       "size": [
         1066,
@@ -50222,6 +50222,366 @@
       "source": "undertopia:campaignsetting_93_1.jpg",
       "contentFile": "src/content/sidebars/elemental-atoms.md",
       "notes": "原书扫描，已裁掉书页文字、放大两倍、转好 WebP，放在本机 art-output/sidebars/inner-models.webp。直接上传，不要重画。上传用 npm run art:upload。"
+    },
+    {
+      "key": "worlds/eberron/plates/khorvaire.webp",
+      "status": "upload",
+      "kind": "scan",
+      "size": [
+        1400,
+        1046
+      ],
+      "format": "webp",
+      "usedBy": "艾伯伦卷首：原书插图",
+      "brief": "科瓦雷大陆地图",
+      "source": "undertopia:showimg iid=963",
+      "contentFile": "src/content/worlds/eberron/world.md",
+      "notes": "原书图，已处理好放在本机 art-output/worlds/eberron/plates/khorvaire.webp。直接上传，不要重画。上传用 npm run art:upload。"
+    },
+    {
+      "key": "worlds/eberron/plates/cosmology.webp",
+      "status": "upload",
+      "kind": "scan",
+      "size": [
+        1140,
+        1142
+      ],
+      "format": "webp",
+      "usedBy": "艾伯伦卷首：原书插图",
+      "brief": "艾伯伦十三位面示意图",
+      "source": "undertopia:showimg iid=863",
+      "contentFile": "src/content/worlds/eberron/world.md",
+      "notes": "原书图，已处理好放在本机 art-output/worlds/eberron/plates/cosmology.webp。直接上传，不要重画。上传用 npm run art:upload。"
+    },
+    {
+      "key": "worlds/eberron/plates/silver-flame-symbol.webp",
+      "status": "upload",
+      "kind": "scan",
+      "size": [
+        1080,
+        1440
+      ],
+      "format": "webp",
+      "usedBy": "银焰教会条目图",
+      "brief": "银焰圣徽，抠掉白底放在 3:4 深色底上",
+      "source": "undertopia:showimg iid=400",
+      "contentFile": "src/content/worlds/eberron/orgs/church-of-the-silver-flame.md",
+      "notes": "原书图，已处理好放在本机 art-output/worlds/eberron/plates/silver-flame-symbol.webp。直接上传，不要重画。上传用 npm run art:upload。"
+    },
+    {
+      "key": "worlds/eberron/plates/silver-flame-cathedral.webp",
+      "status": "upload",
+      "kind": "scan",
+      "size": [
+        800,
+        516
+      ],
+      "format": "webp",
+      "usedBy": "银焰教会条目：原书插图",
+      "brief": "银焰大圣堂",
+      "source": "undertopia:showimg iid=399",
+      "contentFile": "src/content/worlds/eberron/orgs/church-of-the-silver-flame.md",
+      "notes": "原书图，已处理好放在本机 art-output/worlds/eberron/plates/silver-flame-cathedral.webp。直接上传，不要重画。上传用 npm run art:upload。"
+    },
+    {
+      "key": "worlds/eberron/plates/sovereign-host.webp",
+      "status": "upload",
+      "kind": "scan",
+      "size": [
+        810,
+        705
+      ],
+      "format": "webp",
+      "usedBy": "边栏「天命诸神和黑暗六邪」里的插图",
+      "brief": "天命诸神圣徽",
+      "source": "undertopia:showimg iid=401",
+      "contentFile": "src/content/sidebars/eberron-faiths.md",
+      "notes": "原书图，已处理好放在本机 art-output/worlds/eberron/plates/sovereign-host.webp。直接上传，不要重画。上传用 npm run art:upload。"
+    },
+    {
+      "key": "faerun/plates/realmspace.webp",
+      "status": "upload",
+      "kind": "scan",
+      "size": [
+        800,
+        480
+      ],
+      "format": "webp",
+      "usedBy": "边栏「托瑞尔的星空」里的插图",
+      "brief": "托瑞尔星系示意图",
+      "source": "undertopia:showimg iid=165",
+      "contentFile": "src/content/sidebars/realmspace.md",
+      "notes": "原书图，已处理好放在本机 art-output/faerun/plates/realmspace.webp。直接上传，不要重画。上传用 npm run art:upload。"
+    },
+    {
+      "key": "faerun/plates/newfort.webp",
+      "status": "upload",
+      "kind": "scan",
+      "size": [
+        1084,
+        710
+      ],
+      "format": "webp",
+      "usedBy": "银月联邦条目：原书插图",
+      "brief": "新堡村示意图",
+      "source": "undertopia:campaignsetting_56_1s.jpg",
+      "contentFile": "src/content/faerun/lands/silver-marches.md",
+      "notes": "原书图，已处理好放在本机 art-output/faerun/plates/newfort.webp。直接上传，不要重画。上传用 npm run art:upload。"
+    },
+    {
+      "key": "faerun/plates/evermeet-map.webp",
+      "status": "upload",
+      "kind": "scan",
+      "size": [
+        708,
+        948
+      ],
+      "format": "webp",
+      "usedBy": "永聚岛条目：原书插图",
+      "brief": "永聚岛地图",
+      "source": "undertopia:showimg iid=1300",
+      "contentFile": "src/content/faerun/lands/evermeet.md",
+      "notes": "原书图，已处理好放在本机 art-output/faerun/plates/evermeet-map.webp。直接上传，不要重画。上传用 npm run art:upload。"
+    },
+    {
+      "key": "faerun/plates/skuld.webp",
+      "status": "upload",
+      "kind": "scan",
+      "size": [
+        800,
+        530
+      ],
+      "format": "webp",
+      "usedBy": "穆罕瑞德条目：原书插图",
+      "brief": "史卡德城",
+      "source": "undertopia:showimg iid=1297",
+      "contentFile": "src/content/faerun/lands/mulhorand.md",
+      "notes": "原书图，已处理好放在本机 art-output/faerun/plates/skuld.webp。直接上传，不要重画。上传用 npm run art:upload。"
+    },
+    {
+      "key": "faerun/plates/halruaa.webp",
+      "status": "upload",
+      "kind": "scan",
+      "size": [
+        800,
+        554
+      ],
+      "format": "webp",
+      "usedBy": "哈鲁阿条目：原书插图",
+      "brief": "哈鲁阿的城和天空船",
+      "source": "undertopia:showimg iid=1314",
+      "contentFile": "src/content/faerun/lands/halruaa.md",
+      "notes": "原书图，已处理好放在本机 art-output/faerun/plates/halruaa.webp。直接上传，不要重画。上传用 npm run art:upload。"
+    },
+    {
+      "key": "faerun/plates/waterdeep-arms.webp",
+      "status": "upload",
+      "kind": "scan",
+      "size": [
+        312,
+        366
+      ],
+      "format": "webp",
+      "usedBy": "深水城条目：原书插图",
+      "brief": "深水城城徽",
+      "source": "undertopia:showimg iid=869",
+      "contentFile": "src/content/faerun/lands/waterdeep.md",
+      "notes": "原书图，已处理好放在本机 art-output/faerun/plates/waterdeep-arms.webp。直接上传，不要重画。上传用 npm run art:upload。"
+    },
+    {
+      "key": "worlds/eberron/houses/cannith.webp",
+      "status": "upload",
+      "kind": "scan",
+      "size": [
+        1080,
+        1440
+      ],
+      "format": "webp",
+      "usedBy": "艾伯伦 cannith 家族条目图",
+      "brief": "cannith 家族家徽，抠掉白底放在 3:4 深色底上",
+      "source": "undertopia:showimg iid=1017",
+      "contentFile": "src/content/worlds/eberron/orgs/house-cannith.md",
+      "notes": "原书图，已处理好放在本机 art-output/worlds/eberron/houses/cannith.webp。直接上传，不要重画。上传用 npm run art:upload。"
+    },
+    {
+      "key": "worlds/eberron/houses/deneith.webp",
+      "status": "upload",
+      "kind": "scan",
+      "size": [
+        1080,
+        1440
+      ],
+      "format": "webp",
+      "usedBy": "艾伯伦 deneith 家族条目图",
+      "brief": "deneith 家族家徽，抠掉白底放在 3:4 深色底上",
+      "source": "undertopia:showimg iid=1018",
+      "contentFile": "src/content/worlds/eberron/orgs/house-deneith.md",
+      "notes": "原书图，已处理好放在本机 art-output/worlds/eberron/houses/deneith.webp。直接上传，不要重画。上传用 npm run art:upload。"
+    },
+    {
+      "key": "worlds/eberron/houses/ghallanda.webp",
+      "status": "upload",
+      "kind": "scan",
+      "size": [
+        1080,
+        1440
+      ],
+      "format": "webp",
+      "usedBy": "艾伯伦 ghallanda 家族条目图",
+      "brief": "ghallanda 家族家徽，抠掉白底放在 3:4 深色底上",
+      "source": "undertopia:showimg iid=1019",
+      "contentFile": "src/content/worlds/eberron/orgs/house-ghallanda.md",
+      "notes": "原书图，已处理好放在本机 art-output/worlds/eberron/houses/ghallanda.webp。直接上传，不要重画。上传用 npm run art:upload。"
+    },
+    {
+      "key": "worlds/eberron/houses/jorasco.webp",
+      "status": "upload",
+      "kind": "scan",
+      "size": [
+        1080,
+        1440
+      ],
+      "format": "webp",
+      "usedBy": "艾伯伦 jorasco 家族条目图",
+      "brief": "jorasco 家族家徽，抠掉白底放在 3:4 深色底上",
+      "source": "undertopia:showimg iid=1020",
+      "contentFile": "src/content/worlds/eberron/orgs/house-jorasco.md",
+      "notes": "原书图，已处理好放在本机 art-output/worlds/eberron/houses/jorasco.webp。直接上传，不要重画。上传用 npm run art:upload。"
+    },
+    {
+      "key": "worlds/eberron/houses/kundarak.webp",
+      "status": "upload",
+      "kind": "scan",
+      "size": [
+        1080,
+        1440
+      ],
+      "format": "webp",
+      "usedBy": "艾伯伦 kundarak 家族条目图",
+      "brief": "kundarak 家族家徽，抠掉白底放在 3:4 深色底上",
+      "source": "undertopia:showimg iid=1021",
+      "contentFile": "src/content/worlds/eberron/orgs/house-kundarak.md",
+      "notes": "原书图，已处理好放在本机 art-output/worlds/eberron/houses/kundarak.webp。直接上传，不要重画。上传用 npm run art:upload。"
+    },
+    {
+      "key": "worlds/eberron/houses/lyrandar.webp",
+      "status": "upload",
+      "kind": "scan",
+      "size": [
+        1080,
+        1440
+      ],
+      "format": "webp",
+      "usedBy": "艾伯伦 lyrandar 家族条目图",
+      "brief": "lyrandar 家族家徽，抠掉白底放在 3:4 深色底上",
+      "source": "undertopia:showimg iid=1022",
+      "contentFile": "src/content/worlds/eberron/orgs/house-lyrandar.md",
+      "notes": "原书图，已处理好放在本机 art-output/worlds/eberron/houses/lyrandar.webp。直接上传，不要重画。上传用 npm run art:upload。"
+    },
+    {
+      "key": "worlds/eberron/houses/medani.webp",
+      "status": "upload",
+      "kind": "scan",
+      "size": [
+        1080,
+        1440
+      ],
+      "format": "webp",
+      "usedBy": "艾伯伦 medani 家族条目图",
+      "brief": "medani 家族家徽，抠掉白底放在 3:4 深色底上",
+      "source": "undertopia:showimg iid=1023",
+      "contentFile": "src/content/worlds/eberron/orgs/house-medani.md",
+      "notes": "原书图，已处理好放在本机 art-output/worlds/eberron/houses/medani.webp。直接上传，不要重画。上传用 npm run art:upload。"
+    },
+    {
+      "key": "worlds/eberron/houses/orien.webp",
+      "status": "upload",
+      "kind": "scan",
+      "size": [
+        1080,
+        1440
+      ],
+      "format": "webp",
+      "usedBy": "艾伯伦 orien 家族条目图",
+      "brief": "orien 家族家徽，抠掉白底放在 3:4 深色底上",
+      "source": "undertopia:showimg iid=1024",
+      "contentFile": "src/content/worlds/eberron/orgs/house-orien.md",
+      "notes": "原书图，已处理好放在本机 art-output/worlds/eberron/houses/orien.webp。直接上传，不要重画。上传用 npm run art:upload。"
+    },
+    {
+      "key": "worlds/eberron/houses/phiarlan.webp",
+      "status": "upload",
+      "kind": "scan",
+      "size": [
+        1080,
+        1440
+      ],
+      "format": "webp",
+      "usedBy": "艾伯伦 phiarlan 家族条目图",
+      "brief": "phiarlan 家族家徽，抠掉白底放在 3:4 深色底上",
+      "source": "undertopia:showimg iid=1025",
+      "contentFile": "src/content/worlds/eberron/orgs/house-phiarlan.md",
+      "notes": "原书图，已处理好放在本机 art-output/worlds/eberron/houses/phiarlan.webp。直接上传，不要重画。上传用 npm run art:upload。"
+    },
+    {
+      "key": "worlds/eberron/houses/sivis.webp",
+      "status": "upload",
+      "kind": "scan",
+      "size": [
+        1080,
+        1440
+      ],
+      "format": "webp",
+      "usedBy": "艾伯伦 sivis 家族条目图",
+      "brief": "sivis 家族家徽，抠掉白底放在 3:4 深色底上",
+      "source": "undertopia:showimg iid=1026",
+      "contentFile": "src/content/worlds/eberron/orgs/house-sivis.md",
+      "notes": "原书图，已处理好放在本机 art-output/worlds/eberron/houses/sivis.webp。直接上传，不要重画。上传用 npm run art:upload。"
+    },
+    {
+      "key": "worlds/eberron/houses/tharashk.webp",
+      "status": "upload",
+      "kind": "scan",
+      "size": [
+        1080,
+        1440
+      ],
+      "format": "webp",
+      "usedBy": "艾伯伦 tharashk 家族条目图",
+      "brief": "tharashk 家族家徽，抠掉白底放在 3:4 深色底上",
+      "source": "undertopia:showimg iid=1028",
+      "contentFile": "src/content/worlds/eberron/orgs/house-tharashk.md",
+      "notes": "原书图，已处理好放在本机 art-output/worlds/eberron/houses/tharashk.webp。直接上传，不要重画。上传用 npm run art:upload。"
+    },
+    {
+      "key": "worlds/eberron/houses/thuranni.webp",
+      "status": "upload",
+      "kind": "scan",
+      "size": [
+        1080,
+        1440
+      ],
+      "format": "webp",
+      "usedBy": "艾伯伦 thuranni 家族条目图",
+      "brief": "thuranni 家族家徽，抠掉白底放在 3:4 深色底上",
+      "source": "undertopia:showimg iid=1029",
+      "contentFile": "src/content/worlds/eberron/orgs/house-thuranni.md",
+      "notes": "原书图，已处理好放在本机 art-output/worlds/eberron/houses/thuranni.webp。直接上传，不要重画。上传用 npm run art:upload。"
+    },
+    {
+      "key": "worlds/eberron/houses/vadalis.webp",
+      "status": "upload",
+      "kind": "scan",
+      "size": [
+        1080,
+        1440
+      ],
+      "format": "webp",
+      "usedBy": "艾伯伦 vadalis 家族条目图",
+      "brief": "vadalis 家族家徽，抠掉白底放在 3:4 深色底上",
+      "source": "undertopia:showimg iid=1030",
+      "contentFile": "src/content/worlds/eberron/orgs/house-vadalis.md",
+      "notes": "原书图，已处理好放在本机 art-output/worlds/eberron/houses/vadalis.webp。直接上传，不要重画。上传用 npm run art:upload。"
     }
   ]
 }

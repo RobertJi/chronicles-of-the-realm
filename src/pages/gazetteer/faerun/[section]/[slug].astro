@@ -34,4 +34,5 @@ const at = (e: typeof entry) => ({ href: faerunHref(s.id, e.data.slug), name: e.
   prev={prev !== entry ? at(prev) : undefined}
   next={next !== entry ? at(next) : undefined}
   up={{ href: faerunHref(s.id), label: s.name }}
+  sidebarAt={`faerun/${s.id}/${entry.data.slug}`}
 />

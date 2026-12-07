@@ -437,3 +437,12 @@ dialog.zoom-view.is-full .zoom-stage img {
   border: 1px solid var(--gilt-soft);
   z-index: 1;
 }
+
+/* 条目页：立绘下面挂边栏和插图时，立绘栏不再跟着滚 */
+.abyss .lord-portrait:has(.sb, .sb-figs) {
+  position: static;
+}
+.lord-portrait > .sb,
+.lord-portrait > .sb-figs {
+  margin-top: 2.2rem;
+}

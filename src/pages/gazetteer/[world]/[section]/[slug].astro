@@ -1,0 +1,43 @@
+---
+/** 地理志 · 一个世界的一条 */
+import EntryPage from '../../../../components/entry/EntryPage.astro';
+import { getWorlds, getWorldEntries } from '../../../../lib/content';
+import { worldHref } from '../../../../lib/worlds';
+import { MATERIAL } from '../../../../lib/cosmos';
+
+export async function getStaticPaths() {
+  const out = [];
+  for (const w of await getWorlds()) {
+    const all = await getWorldEntries(w.id);
+    for (const sh of w.data.shelves) {
+      const list = all.filter((e) => e.data.section === sh.id);
+      list.forEach((entry, i) => {
+        out.push({
+          params: { world: w.id, section: sh.id, slug: entry.data.slug },
+          props: { w, sh, entry, prev: list[(i - 1 + list.length) % list.length], next: list[(i + 1) % list.length] },
+        });
+      });
+    }
+  }
+  return out;
+}
+const { w, sh, entry, prev, next } = Astro.props;
+const s = { ...sh, palette: w.data.palette };
+const at = (e: typeof entry) => ({ href: worldHref(w.id, s.id, e.data.slug), name: e.data.name });
+---
+
+<EntryPage
+  entry={entry}
+  shelf={s}
+  href={worldHref(w.id, s.id, entry.data.slug)}
+  crumbs={[
+    { href: '/gazetteer/', label: '地理志' },
+    { href: MATERIAL.href, label: MATERIAL.name },
+    { href: worldHref(w.id), label: w.data.name },
+    { href: worldHref(w.id, s.id), label: s.name },
+  ]}
+  prev={prev !== entry ? at(prev) : undefined}
+  next={next !== entry ? at(next) : undefined}
+  up={{ href: worldHref(w.id, s.id), label: s.name }}
+  sidebarAt={`${w.id}/${s.id}/${entry.data.slug}`}
+/>

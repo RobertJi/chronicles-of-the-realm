@@ -10,9 +10,12 @@ import StatCards from '../abyss/StatCards.astro';
 import type { Shelf } from '../../lib/faerun';
 import { crText } from '../../lib/cr';
 import { createLinker } from '../../lib/lexicon.mjs';
+import Sidebars from '../sidebar/Sidebars.astro';
+import Figures from '../sidebar/Figures.astro';
 import '../../styles/abyss.css';
+import '../../styles/sidebar.css';
 
-type Entry = CollectionEntry<'faerun'> | CollectionEntry<'legends'>;
+type Entry = CollectionEntry<'faerun'> | CollectionEntry<'legends'> | CollectionEntry<'worldEntries'>;
 interface Props {
   entry: Entry;
   shelf: Shelf;
@@ -21,8 +24,9 @@ interface Props {
   prev?: { href: string; name: string };
   next?: { href: string; name: string };
   up: { href: string; label: string };
+  sidebarAt?: string; // 边栏挂点，如 faerun/lands/cormyr
 }
-const { entry, shelf: s, href, crumbs, prev, next, up } = Astro.props;
+const { entry, shelf: s, href, crumbs, prev, next, up, sidebarAt } = Astro.props;
 const d = entry.data;
 const lk = createLinker({ self: href });
 const body = entry.rendered?.html ?? '';
@@ -46,7 +50,9 @@ const paras = (t: string) => t.split(/\n\s*\n/).filter(Boolean);
 
     <div class="wrap lord-hero">
       <div class="lord-portrait">
-        <LordArch slug={d.slug} palette={s.palette} mark={s.id} alt={`${d.name}的图位`} loading="eager" />
+        <LordArch slug={d.slug} image={d.image} palette={s.palette} mark={s.id} alt={d.image ? d.name : `${d.name}的图位`} loading="eager" />
+        {sidebarAt && <Sidebars at={sidebarAt} />}
+        <Figures items={d.figures} />
       </div>
       <div class="lord-text">
         {d.role && <p class="epithet">{d.role}</p>}

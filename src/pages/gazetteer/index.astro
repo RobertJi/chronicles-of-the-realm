@@ -8,12 +8,13 @@ import CosmosMap from '../../components/gazetteer/CosmosMap.astro';
 import Emblem from '../../components/gazetteer/Emblem.astro';
 import { getGazetteer } from '../../lib/content';
 import { SECTIONS, MATERIAL, WHEEL, HUB, ARMILLARY } from '../../lib/cosmos';
-import { getFaerun } from '../../lib/content';
+import { getFaerun, getWorlds } from '../../lib/content';
+import { worldHref } from '../../lib/worlds';
 import { FAERUN, FAERUN_SHELVES, faerunHref } from '../../lib/faerun';
 import '../../styles/gazetteer.css';
 
 const all = await getGazetteer();
-const lede = '位面和地方。一处一卷，写它的样子、它的历史、住在那里的东西。照 3 版的宇宙观分成四部：外层位面、内层位面、过渡位面，还有凡人住的主物质界。费伦是主物质界里的一卷。';
+const lede = '位面和地方。一处一卷，写它的样子、它的历史、住在那里的东西。照 3 版的宇宙观分成四部：外层位面、内层位面、过渡位面，还有凡人住的主物质界。费伦、灰鹰、龙枪这些世界在主物质界里，一个世界一卷。';
 
 // 每部目录里各卷的顺序：外层按罗盘从守序善良起，内层从生到死，过渡位面按 order
 const ORDER: Record<string, string[]> = {
@@ -28,6 +29,7 @@ const sections = SECTIONS.map((s) => {
 });
 const faerunAll = await getFaerun();
 const faerun = FAERUN_SHELVES.map((s) => ({ ...s, count: faerunAll.filter((e) => e.data.section === s.id).length })).filter((s) => s.count > 0);
+const worlds = await getWorlds();
 const others = all.filter((e) => !SECTIONS.some((s) => s.kind === e.data.kind)).map((e) => e.data);
 ---
 
@@ -92,9 +94,14 @@ const others = all.filter((e) => !SECTIONS.some((s) => s.kind === e.data.kind)).
           </span>
         </a>
         <p class="gz-part-lede">{MATERIAL.lede}</p>
-        <p class="gz-part-count">已成 1 卷</p>
+        <p class="gz-part-count">已成 {1 + worlds.length} 卷</p>
         <ul class="gz-part-list">
           <li><a href={FAERUN.href}>{FAERUN.name}</a></li>
+          {worlds.map((w) => (
+            <li>
+              <a href={worldHref(w.id)}>{w.data.name}</a>
+            </li>
+          ))}
         </ul>
         <p class="gz-part-lede gz-part-sub">
           {FAERUN.name}：{faerun.map((s, i) => (

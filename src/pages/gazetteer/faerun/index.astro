@@ -4,6 +4,7 @@ import Base from '../../../layouts/Base.astro';
 import { getFaerun } from '../../../lib/content';
 import { FAERUN, FAERUN_SHELVES, faerunHref } from '../../../lib/faerun';
 import { MATERIAL } from '../../../lib/cosmos';
+import Sidebars from '../../../components/sidebar/Sidebars.astro';
 import '../../../styles/abyss.css';
 
 const all = await getFaerun();
@@ -50,12 +51,18 @@ const shelves = FAERUN_SHELVES.map((s) => ({ ...s, list: all.filter((e) => e.dat
         ))
       }
     </section>
+    <div class="wrap hub-sb">
+      <Sidebars at="faerun" variant="band" lede="费伦的历史、魔法和日常。点一篇，从右边拉出来读。" />
+    </div>
   </div>
 </Base>
 
 <style>
   .lede a {
     color: inherit;
+  }
+  .hub-sb {
+    padding-bottom: 4rem;
   }
   .shelf-parts {
     display: grid;
