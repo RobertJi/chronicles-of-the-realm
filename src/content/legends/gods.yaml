@@ -2025,34 +2025,74 @@
   portrait: gods/faerunian/auril.webp
   emblem: gods/faerunian/emblems/auril.webp
   symbol: "白边灰菱形上的白雪花"
+  lore:
+    - title: "教义"
+      body: "用冰封住大地，见到火就扑灭。投向寒冷与寒风的怀抱：砍倒防风林，在墙上屋顶上凿洞，迎接「女神的气息」。"
+  loreSource: "3 版《信仰与神系》（Faiths and Pantheons，2002），中文载于「最深的地下城」"
 - id: faerunian/azuth
   portrait: gods/faerunian/azuth.webp
   emblem: gods/faerunian/emblems/azuth.webp
   symbol: "食指向上的左手，周围一圈蓝色的火"
+  lore:
+    - title: "教义"
+      body: "理性是接近魔法的最好途径，魔法可以通过学习和思考来研究和简化。施法时保持冷静警觉，免得铸成连魔法也挽回不了的错。明智地使用这门艺术。"
+    - title: "教会"
+      body: "神职有法师和武僧，但教会里以牧师为主，统称教士，促进奥术施法者之间互通消息。信仰中心多在文明国度，尤其是有强大奥术行会的城市；在那里，教士支撑着法师联盟，那是阿祖斯当第一任传道法师以来就为所有法师服务的组织。"
+  loreSource: "3 版《信仰与神系》（Faiths and Pantheons，2002），中文载于「最深的地下城」"
 - id: faerunian/bane
   portrait: gods/faerunian/bane.webp
   emblem: gods/faerunian/emblems/bane.webp
   symbol: "攥紧的黑拳，指缝里透出绿光"
+  lore:
+    - title: "教义"
+      body: "只侍奉班恩。畏惧他的大能，并让别人比你更畏惧地服侍他。敢挺身抵抗班恩的人终将被黑暗之手击倒，反抗者唯有一死。"
+    - title: "教会"
+      body: "他要牧师和信徒不择手段，用仇恨、恐惧、毁灭和斗争爬到自己社会的最高位，偏好让牧师借着法律的掩护从内部腐蚀现有的体制。神殿的样子显出他森严的等级：用棱角尖锐的巨石砌成高耸的大建筑，饰满尖刺，窗子窄小，防御不输堡垒。"
+  loreSource: "3 版《信仰与神系》（Faiths and Pantheons，2002），中文载于「最深的地下城」"
 - id: faerunian/beshaba
   portrait: gods/faerunian/beshaba.webp
   emblem: gods/faerunian/emblems/beshaba.webp
   symbol: "红底上的一对黑鹿角"
+  lore:
+    - title: "教义"
+      body: "人人都会遭厄运侵扰，只有追随贝莎巴才能避开她的力量。好运不是越多越好，好运越多，厄运也越多；聪明人会设法压一压好运，以求平衡。"
+  loreSource: "3 版《信仰与神系》（Faiths and Pantheons，2002），中文载于「最深的地下城」"
 - id: faerunian/chauntea
   portrait: gods/faerunian/chauntea.webp
   emblem: gods/faerunian/emblems/chauntea.webp
   symbol: "金色麦穗编成的环上一朵盛开的玫瑰"
+  lore:
+    - title: "教义"
+      body: "生长和收割是永恒循环的一环，是生命最自然的部分。毫无意义的破坏、砍伐之后不加重建，都是可鄙的错误。每天至少帮一个生命兴旺起来。"
+    - title: "教会"
+      body: "神职分两派，势力相当：照料城镇村落里的农人和靠农业谋生者的，自称「牧者」；另一派更古老。她的牧师和德鲁伊多半也是农人或园丁，牧者在农村社群里尤其受敬重，他们多生在小村和乡野。"
+  loreSource: "3 版《信仰与神系》（Faiths and Pantheons，2002），中文载于「最深的地下城」"
 - id: faerunian/cyric
   portrait: gods/faerunian/cyric.webp
   emblem: gods/faerunian/emblems/cyric.webp
   symbol: "紫黑色日芒上一个没有下颌的白骷髅"
+  lore:
+    - title: "教义"
+      body: "胆敢反对希瑞克的人都得死。在他的无上力量前屈服，把不信唯一真神的愚民的血献给他。畏惧并尊敬掌权的人，杀光弱者、伪善者和伪先知，击垮别的信仰。"
+    - title: "教会"
+      body: "牧师四处散播纷争、行刺杀人，用恐惧让人信他；他们支持残暴、贪权的统治者，不放过任何密谋的机会，只是小心别惹来太强的敌人。神殿是腐败的邪恶源头，样子各不相同，反映他混乱的本性，许多藏在山洞、废屋、塌了的下水道和弃置的地牢里。"
+  loreSource: "3 版《信仰与神系》（Faiths and Pantheons，2002），中文载于「最深的地下城」"
 - id: faerunian/deneir
   portrait: gods/faerunian/deneir.webp
   emblem: gods/faerunian/emblems/deneir.webp
   symbol: "一支点着的蜡烛，下面一只三角瞳孔的眼睛"
+  lore:
+    - title: "教义"
+      body: "记录并保存一切知识，供后人使用，别让它散佚。严惩损毁书籍的人，他亵渎了宝贵的知识。读和写是迪奈尔赐给凡人的两件珍贵礼物。"
+  loreSource: "3 版《信仰与神系》（Faiths and Pantheons，2002），中文载于「最深的地下城」"
 - id: faerunian/eldath
   portrait: gods/faerunian/eldath.webp
   emblem: gods/faerunian/emblems/eldath.webp
   symbol: "落进静水潭的瀑布"
+  lore:
+    - title: "教义"
+      body: "和平与宁静只能在内心深处找到，不能靠外力强加。尽力寻求内心的平静。到处种树种草，细心照料。"
+  loreSource: "3 版《信仰与神系》（Faiths and Pantheons，2002），中文载于「最深的地下城」"
 - id: faerunian/finder-wyvernspur
   portrait: gods/faerunian/finder-wyvernspur.webp
   emblem: gods/faerunian/emblems/finder-wyvernspur.webp
@@ -2069,10 +2109,20 @@
   portrait: gods/faerunian/gwaeron-windstrom.webp
   emblem: gods/faerunian/emblems/gwaeron-windstrom.webp
   symbol: "白星和棕色的爪印"
+  lore:
+    - title: "教义"
+      body: "他的教导和梅莉凯一脉相承：所有有智慧的生灵都能和自然和谐共存，别怕荒野，投入它的怀抱，守护「一体至衡」。"
+  loreSource: "3 版《信仰与神系》（Faiths and Pantheons，2002），中文载于「最深的地下城」"
 - id: faerunian/helm
   portrait: gods/faerunian/helm.webp
   emblem: gods/faerunian/emblems/helm.webp
   symbol: "竖起的左手铁手套，掌心一只睁着的眼睛"
+  lore:
+    - title: "教义"
+      body: "无论如何，绝不辜负自己的职责。时刻警醒，谨慎地坚守、等候、监视，公正勤勉地执行命令。保护弱者、穷人、伤者和幼者，绝不为自己牺牲他们。"
+    - title: "教会"
+      body: "牧师相信只有尽职警醒、纯粹忠诚，才能让警醒者恢复昔日的力量；身为守护者，他们四处训练卫兵，宣扬只有通过警醒者考验的人才配做守卫。神殿一律建成大型防御建筑，多是邻近邪恶危险地区的堡垒，组成抵御强敌的防线。"
+  loreSource: "3 版《信仰与神系》（Faiths and Pantheons，2002），中文载于「最深的地下城」"
 - id: faerunian/hoar
   portrait: gods/faerunian/hoar.webp
   emblem: gods/faerunian/emblems/hoar.webp
@@ -2081,6 +2131,12 @@
   portrait: gods/faerunian/ilmater.webp
   emblem: gods/faerunian/emblems/ilmater.webp
   symbol: "用红绳捆住手腕的一双白手"
+  lore:
+    - title: "教义"
+      body: "帮助世上所有受伤的人，替别人承受苦难是最神圣的事。你为别人受苦，伊尔玛特会给你撑下去的勇气和力量。不论遭受何种痛苦和危险，都要坚守正确的原则。"
+    - title: "教会"
+      body: "牧师把所有的东西分给穷人，安抚沮丧的人，照料伤者，替受压迫的人出头，给迷路的人指路，救济饥民和流民。神殿多在乡间，挨着主要商路，好让疲惫的旅人歇脚；多数以教会的圣人命名，哭泣之神的教会封了许多崇高的信徒为圣人。"
+  loreSource: "3 版《信仰与神系》（Faiths and Pantheons，2002），中文载于「最深的地下城」"
 - id: faerunian/jergal
   portrait: gods/faerunian/jergal.webp
   emblem: gods/faerunian/emblems/jergal.webp
@@ -2097,22 +2153,46 @@
   portrait: gods/faerunian/kelemvor.webp
   emblem: gods/faerunian/emblems/kelemvor.webp
   symbol: "竖起的白骨手臂提着一架金天平"
+  lore:
+    - title: "教义"
+      body: "死亡是生命循环的一环，不是结束而是开始，不是惩罚而是必需。死亡是有序的进程，没有虚假、遮掩和随意。帮助人们理解死亡，不必畏惧。"
+    - title: "教会"
+      body: "牧师主持葬礼，处理各种与死亡有关的事务，也常应统治者之请监督遗嘱执行；他们向大众讲述死后的安宁，确保死者得到妥当的安葬。成员多沉默寡言，甚至阴沉；许多人是在不死生物的袭击中失去挚爱，或自己曾死过又被带回人间，之后才入教的。"
+  loreSource: "3 版《信仰与神系》（Faiths and Pantheons，2002），中文载于「最深的地下城」"
 - id: faerunian/lathander
   portrait: gods/faerunian/lathander.webp
   emblem: gods/faerunian/emblems/lathander.webp
   symbol: "玫瑰色、红色和黄色宝石拼成的日出"
+  lore:
+    - title: "教义"
+      body: "为帮助他人而奋斗，怀着新的希望和梦想，为人类和盟友的繁荣努力。为新的成长、为生灵、为新生和复兴而工作是神圣的职责。完善自己，充实思想。"
+    - title: "教会"
+      body: "牧师多是热情洋溢的理想主义者，真正的「早起的人」，支持社会、人文和政治上的进步，替人民争权利，鼓励艺术，促进各族融合。教堂装饰华丽，有许多雕像和彩色玻璃窗，显出教会的富有；每座都有一间朝东的大厅，好让集会的人看见日出的第一道光。"
+  loreSource: "3 版《信仰与神系》（Faiths and Pantheons，2002），中文载于「最深的地下城」"
 - id: faerunian/lliira
   portrait: gods/faerunian/lliira.webp
   emblem: gods/faerunian/emblems/lliira.webp
   symbol: "橙、黄、红三颗六芒星排成三角"
+  lore:
+    - title: "教义"
+      body: "每一天都是「快乐之舞」里的一步，这支舞由无忧无虑的生命跳成。去找快乐，并和别人分享。生命的盛宴由众人共享。"
+  loreSource: "3 版《信仰与神系》（Faiths and Pantheons，2002），中文载于「最深的地下城」"
 - id: faerunian/loviatar
   portrait: gods/faerunian/loviatar.webp
   emblem: gods/faerunian/emblems/loviatar.webp
   symbol: "九尾带刺的鞭子"
+  lore:
+    - title: "教义"
+      body: "世界充满痛苦和折磨，我们能做的只有直面这些避不开的苦痛，并加倍还给造成苦痛的人。仁慈是伤害最好的伙伴，有仁慈衬托，痛苦才更深。"
+  loreSource: "3 版《信仰与神系》（Faiths and Pantheons，2002），中文载于「最深的地下城」"
 - id: faerunian/lurue
   portrait: gods/faerunian/lurue.webp
   emblem: gods/faerunian/emblems/lurue.webp
   symbol: "弦月前的银角独角兽头"
+  lore:
+    - title: "教义"
+      body: "圣独角兽是希望、欢乐和援助的象征，是穷困、不幸和被遗弃的人的屏障。人生要细细品味，充满欢笑。每件差事都是挑战。"
+  loreSource: "3 版《信仰与神系》（Faiths and Pantheons，2002），中文载于「最深的地下城」"
 - id: faerunian/malar
   portrait: gods/faerunian/malar.webp
   emblem: gods/faerunian/emblems/malar.webp
@@ -2121,18 +2201,40 @@
   portrait: gods/faerunian/mask.webp
   emblem: gods/faerunian/emblems/mask.webp
   symbol: "泛着红色的黑绒面具"
+  lore:
+    - title: "教义"
+      body: "一切阴影覆盖之处都归马斯克。只有握在手里的东西才真正属于你，所以世界真正属于身手快、舌头巧、手指灵的人。时时保守秘密、小心谨慎。"
+    - title: "教会"
+      body: "他的教会富有程度仅次于沃金的教会，牧师替教会「攒」下数不清的财富，藏在许多秘密地点；他们不像矮人那样为贪而囤，而是拿钱去用。牧师日常就是策划或执行阴谋，援助个体盗贼和盗贼行会，并向他们收规费；各地神殿对待独行盗贼的办法不一，有的一边帮忙一边暗中通风报信。"
+  loreSource: "3 版《信仰与神系》（Faiths and Pantheons，2002），中文载于「最深的地下城」"
 - id: faerunian/mielikki
   portrait: gods/faerunian/mielikki.webp
   emblem: gods/faerunian/emblems/mielikki.webp
   symbol: "朝左的独角兽头，金角蓝眼"
+  lore:
+    - title: "教义"
+      body: "所有有智慧的生灵都能和自然和谐共存，不必互相毁灭。别怕荒野，投入它的怀抱，荒野之道不是邪恶之道。守护「一体至衡」，学习自然。"
+    - title: "教会"
+      body: "牧师和德鲁伊致力于保护自然，尤其是森林，不让邪恶或无知造成破坏，常在森林边缘的小社群之间巡回，劝居民照料森林。成员平时四散各处，很少大批聚集；她极少有大型神殿，信徒多在林间圣地或小祭坛祈祷。"
+  loreSource: "3 版《信仰与神系》（Faiths and Pantheons，2002），中文载于「最深的地下城」"
 - id: faerunian/milil
   portrait: gods/faerunian/milil.webp
   emblem: gods/faerunian/emblems/milil.webp
   symbol: "银叶编成的五弦竖琴"
+  lore:
+    - title: "教义"
+      body: "人生像一首歌，从出生奏起，到最后一个音符才归于寂静。要努力让整首歌更华美动听，别只偏重词或曲。"
+  loreSource: "3 版《信仰与神系》（Faiths and Pantheons，2002），中文载于「最深的地下城」"
 - id: faerunian/mystra
   portrait: gods/faerunian/mystra.webp
   emblem: gods/faerunian/emblems/mystra.webp
   symbol: "七颗蓝白的星围成一圈，中间流出红雾"
+  lore:
+    - title: "教义"
+      body: "为魔法本身而爱它，别只把它当成把世界改成你想要样子的兵器。真正的智慧是懂得魔法，而不是使用魔法；力量越强，越要少用。魔法是艺术，是女神的礼物，有幸掌握的人要谨慎谦逊，用得聪明有效，并且始终去学习和创造新的魔法。"
+    - title: "教会"
+      body: "教会要保存一切魔法知识，让魔法流传下去，不管费伦诸族和诸神自己的命运如何。他们维护秘密图书馆、私人避难所、戒备森严的实验室和隐蔽的储藏室，留意精通法术和可能成为重要施法者的人，到墓穴、危险遗迹甚至巫妖那里追寻古老魔法的来源。他们认为知道宝物在哪、有什么力量比拥有它更要紧，但能从恶人、不负责任和神志不清的人手里夺走时，也会去夺。神殿大小样式不拘，有的就是天然洞穴，都是魔法造出的艺术品，多有一个夜里能望见星空的中庭。正式服饰是蓝袍，有时镶白边，头上要戴一件蓝色的东西。"
+  loreSource: "3 版《信仰与神系》（Faiths and Pantheons，2002），中文载于「最深的地下城」"
 - id: faerunian/nobanion
   portrait: gods/faerunian/nobanion.webp
   emblem: gods/faerunian/emblems/nobanion.webp
@@ -2141,6 +2243,12 @@
   portrait: gods/faerunian/oghma.webp
   emblem: gods/faerunian/emblems/oghma.webp
   symbol: "一卷空白的卷轴"
+  lore:
+    - title: "教义"
+      body: "知识就是一切，而作为知识来源的构想比知识更珍贵。知识没有重量，善用它却能移山。知识是人得到的最大恩赐，比凡人的劳力更有价值。"
+    - title: "教会"
+      body: "牧师被称为「命名者」。教会欢迎各族、各种理念的人，牧师都发誓遵从装订者的旨意，一生寻找、管理和保护知识。神殿多在城里，像图书馆一样满是做研究的辅祭和书籍、地图、卷轴；许多信徒以卖文具、替人抄写、卖地图为业。"
+  loreSource: "3 版《信仰与神系》（Faiths and Pantheons，2002），中文载于「最深的地下城」"
 - id: faerunian/red-knight
   portrait: gods/faerunian/red-knight.webp
   emblem: gods/faerunian/emblems/red-knight.webp
@@ -2149,10 +2257,20 @@
   portrait: gods/faerunian/savras.webp
   emblem: gods/faerunian/emblems/savras.webp
   symbol: "装着各种眼睛的水晶球"
+  lore:
+    - title: "教义"
+      body: "凡人的无知是一切愚行的根源。去看清大小事物的真相，不加掩饰。只说实话，谎言和误导即便出于好意，也是一切悲痛的根源。别被优柔寡断困住，也别不加分析就行动。"
+  loreSource: "3 版《信仰与神系》（Faiths and Pantheons，2002），中文载于「最深的地下城」"
 - id: faerunian/selune
   portrait: gods/faerunian/selune.webp
   emblem: gods/faerunian/emblems/selune.webp
   symbol: "一双女子的眼睛，四周七颗银星"
+  lore:
+    - title: "教义"
+      body: "让所有渴望她光芒的人都受到照拂。月有盈亏，人生也是如此。信赖她的光，她祝福所有被月光照到的生命。"
+    - title: "教会"
+      body: "牧师说，月光照到的地方都是女神的圣地。信徒极有耐心，随时以宽容倾听、以双手抚慰别人。她的神殿各式各样，有荒野里的小祭坛，也有露天或开天窗的大殿，但一定有波光粼粼的水池和小巧的花园。"
+  loreSource: "3 版《信仰与神系》（Faiths and Pantheons，2002），中文载于「最深的地下城」"
 - id: faerunian/shar
   portrait: gods/faerunian/shar.webp
   emblem: gods/faerunian/emblems/shar.webp
@@ -2167,14 +2285,28 @@
   portrait: gods/faerunian/sharess.webp
   emblem: gods/faerunian/emblems/sharess.webp
   symbol: "女子的嘴唇"
+  lore:
+    - title: "教义"
+      body: "人生就该尽量体验各种欢娱，在自己和他人的感官享乐里尽情放纵。凡能带来欢愉舒畅的就是好的，凡好的也必定带来欢愉舒畅。"
+  loreSource: "3 版《信仰与神系》（Faiths and Pantheons，2002），中文载于「最深的地下城」"
 - id: faerunian/shaundakul
   portrait: gods/faerunian/shaundakul.webp
   emblem: gods/faerunian/emblems/shaundakul.webp
   symbol: "披着旅行斗篷、踏风而行的大胡子男人"
+  lore:
+    - title: "教义"
+      body: "以身作则，把援手的教导带到世界各地，尤其向寻找未知土地和新商机的开拓者宣讲。设法找到并净化他的古老圣坛。"
+    - title: "教会"
+      body: "牧师常离开家，替旅人、商队和探矿队当向导和护卫，许多人给冒险队伍带路，或自己就成了探险者。他喜欢信徒为他建圣坛，多在极偏僻乃至无人之地，通常是高处的石台，上面一把石椅。"
+  loreSource: "3 版《信仰与神系》（Faiths and Pantheons，2002），中文载于「最深的地下城」"
 - id: faerunian/shiallia
   portrait: gods/faerunian/shiallia.webp
   emblem: gods/faerunian/emblems/shiallia.webp
   symbol: "金色的橡实"
+  lore:
+    - title: "教义"
+      body: "一切生命在世上的真正目的，是创造后继的生命。世界由自然构成，其中的生灵只该关心继续生存。不必畏惧死亡。"
+  loreSource: "3 版《信仰与神系》（Faiths and Pantheons，2002），中文载于「最深的地下城」"
 - id: faerunian/siamorphe
   portrait: gods/faerunian/siamorphe.webp
   emblem: gods/faerunian/emblems/siamorphe.webp
@@ -2183,22 +2315,50 @@
   portrait: gods/faerunian/silvanus.webp
   emblem: gods/faerunian/emblems/silvanus.webp
   symbol: "一片鲜绿的橡树叶"
+  lore:
+    - title: "教义"
+      body: "西凡那斯洞察万物、平衡一切，调节洪旱、冰火和生死。遇到问题，唯有退开一步客观审视才能看清全局，盲从众人只会把自己关起来。"
+    - title: "教会"
+      body: "教会不懈守护神圣的「一体至衡」，不让文明带来过多的狩猎和农耕；为了抑制文明和人口过度膨胀，有成员暗中资助盗匪。教会避免建大型正式神殿，偏爱住在小社群里，但也聚在大城市，努力在城里造出森林般的绿地。"
+  loreSource: "3 版《信仰与神系》（Faiths and Pantheons，2002），中文载于「最深的地下城」"
 - id: faerunian/sune
   portrait: gods/faerunian/sune.webp
   emblem: gods/faerunian/emblems/sune.webp
   symbol: "红发美人的脸"
+  lore:
+    - title: "教义"
+      body: "美不只在表面，它发自一个人的内心，显出他对待世界的真实一面。相信爱，相信真爱终将获胜。跟随你的心，走向你真正的命运。淑妮爱每一个人，也爱你。"
+    - title: "教会"
+      body: "牧师唯美而享乐，在一切事物里寻找快乐和美，追求艺术享受就是她们的生命：她们买下见到的美丽画作、雕塑和手工艺品，资助艺术家。她们会拒绝不想要的亲近，但尽力和人建立友谊与浪漫，走到哪里就把爱带到哪里。"
+  loreSource: "3 版《信仰与神系》（Faiths and Pantheons，2002），中文载于「最深的地下城」"
 - id: faerunian/talona
   portrait: gods/faerunian/talona.webp
   emblem: gods/faerunian/emblems/talona.webp
   symbol: "紫色三角上的三滴琥珀色泪珠"
+  lore:
+    - title: "教义"
+      body: "痛苦与欢愉、生与死都是相对的，但死亡的力量远大于它的对立面，更该敬畏。死亡是真正伟大的平衡之力，是每个人迟早要面对的命运。"
+  loreSource: "3 版《信仰与神系》（Faiths and Pantheons，2002），中文载于「最深的地下城」"
 - id: faerunian/talos
   portrait: gods/faerunian/talos.webp
   emblem: gods/faerunian/emblems/talos.webp
   symbol: "从一点射出的三道闪电"
+  lore:
+    - title: "教义"
+      body: "生命是一团随机和混乱，塔烙斯随时可能取走你的命，所以趁还能抓的时候尽量抓。信徒要四处宣扬塔烙斯的威力，提醒别人他的愤怒。"
+    - title: "教会"
+      body: "他很难找到让他喜欢的信徒，所以派所有牧师到处宣扬他的名号和威力，吸收新人，不管是怕他的力量，还是想借拜他得到毁灭之力。教会名声极坏，多数神殿和圣坛建在隐秘处，在许多国家信徒被当作不法之徒；公开的神殿往往修成城堡或带围墙的庄园。"
+  loreSource: "3 版《信仰与神系》（Faiths and Pantheons，2002），中文载于「最深的地下城」"
 - id: faerunian/tempus
   portrait: gods/faerunian/tempus.webp
   emblem: gods/faerunian/emblems/tempus.webp
   symbol: "血红的盾上一把燃烧的银剑"
+  lore:
+    - title: "教义"
+      body: "坦帕斯自己不去夺取胜利，只帮配得上胜利的战士。战争是公平的，对双方都有压迫也有援助；经得住考验的人成为伟大的领袖，经不住的就失败身亡。"
+    - title: "教会"
+      body: "他要牧师把战斗看作一种规矩、一种受尊敬的声望、一种专业的活法、一种控制血腥暴戾的手段、一种解决争执和世仇的方法。神殿给人的第一印象是军营而不是庙宇，中央是供奉阵亡战士的祭坛，四周堆着他们用过的破甲残兵。"
+  loreSource: "3 版《信仰与神系》（Faiths and Pantheons，2002），中文载于「最深的地下城」"
 - id: faerunian/torm
   portrait: gods/faerunian/torm.webp
   emblem: gods/faerunian/emblems/torm.webp
@@ -2207,10 +2367,22 @@
   portrait: gods/faerunian/tymora.webp
   emblem: gods/faerunian/emblems/tymora.webp
   symbol: "铸着女神的脸、围着一圈三叶草的银币"
+  lore:
+    - title: "教义"
+      body: "大胆行事才算真正活着。多数时候，冒险的勇气和决心比谨慎周密的计划更重要。别犹豫，相信女神，把自己交给命运，相信自己的运气。"
+    - title: "教会"
+      body: "牧师爱欢乐的气氛和自发的进取心，相信冒的险越大，得的运越多。神殿也是冒险团体的补给站，提供各种服务和货品。每座神殿自成体系，对教义各有一套解释，各地高阶祭司心血来潮聚会时常起争执。"
+  loreSource: "3 版《信仰与神系》（Faiths and Pantheons，2002），中文载于「最深的地下城」"
 - id: faerunian/tyr
   portrait: gods/faerunian/tyr.webp
   emblem: gods/faerunian/emblems/tyr.webp
   symbol: "战锤头上架着一架平衡的天平"
+  lore:
+    - title: "教义"
+      body: "揭示真相，惩罚罪行，纠正错误，行事始终真实公正。维护法律，走到哪里都守法，在哪里都指出违法的人。"
+    - title: "教会"
+      body: "教会要信徒把秩序带到无序之地，惩罚对邪恶视而不见的人，用审慎公正的司法保护文明的繁荣，以仁慈的力量和武装的警觉来体现正义。牧师把法律带到无法之地，常身兼法官、陪审和刽子手；没有法条可依时，就照以眼还眼、以牙还牙一类的规矩判。"
+  loreSource: "3 版《信仰与神系》（Faiths and Pantheons，2002），中文载于「最深的地下城」"
 - id: faerunian/ubtao
   portrait: gods/faerunian/ubtao.webp
   emblem: gods/faerunian/emblems/ubtao.webp
@@ -2219,6 +2391,12 @@
   portrait: gods/faerunian/umberlee.webp
   emblem: gods/faerunian/emblems/umberlee.webp
   symbol: "向左右两边卷起的蓝绿色浪头"
+  lore:
+    - title: "教义"
+      body: "海是蛮荒之境，胆敢进入她领地的人最好准备付出代价。人人都该知道泼辣女王的名号，惧怕她的力量。"
+    - title: "教会"
+      body: "她要牧师四处讲述她从前带来的灾祸、袭击海岸城镇的风暴，以此要凡人敬她。在一些情形下，牧师也会替人向女神祈求恩惠。"
+  loreSource: "3 版《信仰与神系》（Faiths and Pantheons，2002），中文载于「最深的地下城」"
 - id: faerunian/uthgar
   portrait: gods/faerunian/uthgar.webp
   emblem: gods/faerunian/emblems/uthgar.webp
@@ -2231,10 +2409,20 @@
   portrait: gods/faerunian/velsharoon.webp
   emblem: gods/faerunian/emblems/velsharoon.webp
   symbol: "黑色六边形上戴王冠的大笑骷髅"
+  lore:
+    - title: "教义"
+      body: "生与死是不灭的一体两面，倒向任何一面都会被吞噬、随波逐流。真正的力量在生死之间的双重地带，借着探索和延展凡物的形态去获得。"
+  loreSource: "3 版《信仰与神系》（Faiths and Pantheons，2002），中文载于「最深的地下城」"
 - id: faerunian/waukeen
   portrait: gods/faerunian/waukeen.webp
   emblem: gods/faerunian/emblems/waukeen.webp
   symbol: "金币上朝左的女子侧脸"
+  lore:
+    - title: "教义"
+      body: "做买卖是致富的最佳途径。让整个世界的经济流通起来，所有文明都能更进一步，所有有智慧的生灵都能更幸福。设法破除一切阻碍贸易的东西。"
+    - title: "教会"
+      body: "信徒在世界各地旅行，协助商人交易，也为大城里的神殿效力。神殿也是当地的融资中心、兑换所和寄存处，私下也提供别的服务；几乎都在繁荣的大城，风格各异，但无论是高耸的大教堂还是寻常的廊柱神殿，都一样金碧辉煌。"
+  loreSource: "3 版《信仰与神系》（Faiths and Pantheons，2002），中文载于「最深的地下城」"
 - id: mulhorandi/anhur
   portrait: gods/mulhorandi/anhur.webp
   emblem: gods/mulhorandi/emblems/anhur.webp
@@ -2561,22 +2749,44 @@
   portrait: gods/drow/eilistraee.webp
   emblem: gods/drow/emblems/eilistraee.webp
   symbol: "满月前一柄银剑，绕着银丝"
+  lore:
+    - title: "教义"
+      body: "除了和邪恶战斗，要仁慈善良，把欢乐带到各处。勤学并传授新的乐曲、舞蹈和流畅的剑术，促进各族和睦共处，帮助外来者。"
+    - title: "教会"
+      body: "信徒时时鼓励卓尔重返地表，调和卓尔和地表各族的关系，向他们证明卓尔也可以是费伦的善良一员。神殿多建在深洞入口和幽暗的森林里，好让牧师夜里走进林中沐浴月光；她们几乎不在地底建神殿。"
+  loreSource: "3 版《信仰与神系》（Faiths and Pantheons，2002），中文载于「最深的地下城」"
 - id: drow/ghaunadaur
   portrait: gods/drow/ghaunadaur.webp
   emblem: gods/drow/emblems/ghaunadaur.webp
   symbol: "紫、堇、黑三重圆上一只发紫的眼睛"
+  lore:
+    - title: "教义"
+      body: "每个生物在世上都有发挥力量的一席之地：有的淘汰弱者、让族群更强，有的离开族群，替族人找更好的活法。"
+  loreSource: "3 版《信仰与神系》（Faiths and Pantheons，2002），中文载于「最深的地下城」"
 - id: drow/kiaransalee
   portrait: gods/drow/kiaransalee.webp
   emblem: gods/drow/emblems/kiaransalee.webp
   symbol: "戴满银戒指的卓尔女子的手"
+  lore:
+    - title: "教义"
+      body: "每个生命终要面对死亡，虚掷光阴关心怎样活下去的蠢人，必遭残酷的报复。只有绝对服从的不死者才是真正的力量。猎杀那些轻视她的人，再把他们活化成不死仆从。"
+  loreSource: "3 版《信仰与神系》（Faiths and Pantheons，2002），中文载于「最深的地下城」"
 - id: drow/selvetarm
   portrait: gods/drow/selvetarm.webp
   emblem: gods/drow/emblems/selvetarm.webp
   symbol: "交叉的剑和钉头锤上一只蜘蛛"
+  lore:
+    - title: "教义"
+      body: "战斗是展现个人力量的最好方式，只有通过战斗和死亡，你才能彻底了解你的伙伴，也就是你的武器。时时精进战技，教给愿意和你并肩作战的人。"
+  loreSource: "3 版《信仰与神系》（Faiths and Pantheons，2002），中文载于「最深的地下城」"
 - id: drow/vhaeraun
   portrait: gods/drow/vhaeraun.webp
   emblem: gods/drow/emblems/vhaeraun.webp
   symbol: "两片黑玻璃镜片连成的半脸面具"
+  lore:
+    - title: "教义"
+      body: "蒙面君王的阴影终将摆脱蜘蛛神后的暴政，夺回在地表应有的权力和地位。现在的母系社会该被推翻，罗丝织下的内斗罗网该被抛弃，卓尔该重回地表。"
+  loreSource: "3 版《信仰与神系》（Faiths and Pantheons，2002），中文载于「最深的地下城」"
 - id: orc/bahgtru
   portrait: gods/orc/bahgtru.webp
   emblem: gods/orc/emblems/bahgtru.webp
