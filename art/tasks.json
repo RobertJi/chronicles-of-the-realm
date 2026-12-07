@@ -2026,6 +2026,114 @@
       "source": "imagegen:exec-fd6efbbe-6d69-4ed8-9ee3-e447b2e9d9a4"
     },
     {
+      "key": "baator/lords/geryon.webp",
+      "status": "todo",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "领主页「吉里昂」主立绘；巴托首页领主图鉴",
+      "brief": "十尺高的英俊黑发男子，腰下是三十尺长的巨蛇，背生漆黑大翼，尾端如剃刀，手握牛角号",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Geryon, a fallen archduke of Hell: a handsome man with black hair and black eyes from the waist up, a powerful bare chest, the lower body a huge serpent coiling thirty feet long ending in a razor-sharp tail sting, a pair of great black feathered wings, holding an ornate bull's horn, set against a frozen sea of ice floes. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: deep slate blue, black, muted gold, pale ice. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "baator/emblems/geryon.webp",
+      "status": "todo",
+      "kind": "emblem",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "领主页「吉里昂」徽记",
+      "brief": "一支牛角号；深蓝底，背后红宝石色的圆",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A single emblem centered on a plain deep lapis-blue background (#1b2a5a, not black) with a large ruby-red circle behind it. Symmetrical, iconic, drawn like an enamel badge, lots of empty space. The emblem: a single curved bull's horn used as a war horn, with a metal mouthpiece band. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "和巴托其余 10 张徽记成套：同样的深蓝底、同样大小的红宝石色圆、同样的线条粗细。"
+    },
+    {
+      "key": "baator/lords/hag-countess.webp",
+      "status": "todo",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "领主页「鬼婆伯爵夫人」主立绘；巴托首页领主图鉴",
+      "brief": "瘀伤色皮肤、满身疣疮的丑陋老鬼婆，背生残缺黑羽翼，红眼，持炽焰巨剑，骑梦魇",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of the Hag Countess, a night hag who once ruled a layer of Hell: an extremely ugly old crone with bruise-purple skin covered in warts, tattered black feathered wings like a twisted dark angel, glowing red eyes, wearing a dark regal gown and a thin crown, holding a flaming greatsword, beside a black nightmare horse with burning hooves on a vast tilted slope. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: bruise violet, mauve, black, ember orange, dusty rose. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "baator/emblems/hag-countess.webp",
+      "status": "todo",
+      "kind": "emblem",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "领主页「鬼婆伯爵夫人」徽记",
+      "brief": "白底上一对黑色羽翼；深蓝底，背后红宝石色的圆",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A single emblem centered on a plain deep lapis-blue background (#1b2a5a, not black) with a large ruby-red circle behind it. Symmetrical, iconic, drawn like an enamel badge, lots of empty space. The emblem: a pair of black feathered wings spread on a small white shield shape. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "和巴托其余 10 张徽记成套：同样的深蓝底、同样大小的红宝石色圆、同样的线条粗细。"
+    },
+    {
+      "key": "abyss/lords/adimarchus.webp",
+      "status": "todo",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "领主页「安丁玛楚斯」主立绘；深渊首页领主图鉴",
+      "brief": "美丽的双性堕天使，淡紫肌肤、金色游走纹路、刃状金属金翼、黑眼，右眼燃烟火，持光鞭和利爪金手套；身后隐约另一形态的灰黑触手",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Adimarchus, a fallen angel turned mad demon prince: a beautiful androgynous angel with pale lavender skin traced by shifting golden tattoo-like patterns, razor-edged metallic golden wings, black eyes, the right eye burning with smoky fire, wearing a golden breastplate, holding a whip of light and wearing a golden gauntlet with talons; behind him the faint shadow of his other form with four dark tentacles. Chains of an asylum faintly around him. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: lavender, gold, charcoal, smoky violet. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark."
+    },
+    {
+      "key": "abyss/emblems/adimarchus.webp",
+      "status": "todo",
+      "kind": "emblem",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "领主页「安丁玛楚斯」邪徽",
+      "brief": "一只燃着烟火的右眼；深蓝底，背后淡金的圆",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. A single emblem centered on a plain deep lapis-blue background (#1b2a5a, not black) with a large pale gold circle behind it. Symmetrical, iconic, drawn like an enamel badge, lots of empty space. The emblem: a single eye with smoky flame rising from it. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "和深渊其余邪徽成套：同样的深蓝底、同样大小的淡金圆、同样的线条粗细。"
+    },
+    {
       "key": "gods/greek/aphrodite.webp",
       "status": "done",
       "kind": "portrait",

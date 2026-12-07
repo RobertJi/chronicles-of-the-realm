@@ -50,6 +50,7 @@ const body = entry.rendered?.html;
           <div>
             <dt>国度</dt>
             <dd>
+              {realms.length === 0 && d.realm}
               {
                 realms.map((l, i) => (
                   <>
