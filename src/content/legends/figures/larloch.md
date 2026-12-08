@@ -17,6 +17,7 @@ stats:
   - source: "《黑暗领主》"
     edition: "3 版"
     type: "中型不死生物（人类巫妖），法师 20／史诗 12"
+    alignment: "守序邪恶"
     hd: 32
     dice: "32d12"
     hp: 208

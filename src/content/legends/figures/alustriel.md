@@ -17,6 +17,7 @@ stats:
   - source: "原文没写出处"
     edition: "3 版"
     type: "中型类人生物（人类），法师 20／术士 2／大法师 2"
+    alignment: "混乱善良"
     hd: 24
     dice: "原文写 20d4+120"
     hp: 162

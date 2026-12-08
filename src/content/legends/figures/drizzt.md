@@ -18,6 +18,7 @@ stats:
   - source: "原文没写出处"
     edition: "3 版"
     type: "中型类人生物（精灵），战士 10／野蛮人 1／游侠 5"
+    alignment: "混乱善良"
     hd: 16
     dice: "10d10+20 加 1d12+2 加 5d10+10"
     hp: 124

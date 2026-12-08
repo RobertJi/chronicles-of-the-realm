@@ -17,6 +17,7 @@ stats:
   - source: "原文没写出处"
     edition: "3 版"
     type: "中型类人生物（人类），法师 24／大法师 3"
+    alignment: "守序中立"
     hd: 27
     dice: "24d4+192 加 3d4+24"
     hp: 284

@@ -17,6 +17,7 @@ stats:
   - source: "《五国》"
     edition: "3.5 版"
     type: "中型构造体（活体构造体），战士 2／工匠 5／战俑金刚 5"
+    alignment: "守序邪恶"
     hd: 12
     hp: 121
     init: "+1"
