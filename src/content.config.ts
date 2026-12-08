@@ -438,8 +438,10 @@ const godArt = defineCollection({
   schema: z.object({
     portrait: z.string().optional(), // R2 路径；只补长文、还没排画的神不写
     emblem: z.string().optional(), // R2 路径
-    symbol: z.string().optional(), // 圣徽的文字；1 版的神写在 hub.yaml 里，这里不重复
-    // 站里别处没写、只在 3 版《神祇与半神》里有的神：文字就写在这里。text 的写法和 hub.yaml 一样
+    symbol: z.string().optional(), // 圣徽的文字；god.text 或 text 里写了就不重复
+    // 费伦诸界或领主专页里已经有的神，神力、掌管、阵营、圣徽那一句写在这里，写法和 god.text 一样
+    text: z.string().optional(),
+    // 站里别处没写的神：文字就写在这里
     god: z
       .object({
         name: z.string(),

@@ -1,12 +1,11 @@
 /**
  * 神明和传奇：神系，和另外两栏条目（人物、器物）。
  *
- * 神不单写文件，从站里已有的四处汇出来：
- * - 地理志各卷 hub.yaml 里 id 为 ddg1e 的一节：1 版《神祇与半神》的神，正文第一句写它属于哪个神话。
- * - src/content/legends/gods.yaml 里带 god 的条目：只在 3 版《神祇与半神》里有的神。
+ * 神不单写文件，从站里已有的三处汇出来：
+ * - src/content/legends/gods.yaml 里带 god 的条目：3 版《神祇与半神》等书里的神。
  * - 费伦诸界各条里题目叫「神祇领域」的分组：费伦的神，按它住的那一界归神系。
  * - 各卷领主里 race 写「神祇」的：别处没收到的，归灰鹰神系。
- * 要改一位神的文字，回这四处改。
+ * 要改一位神的文字，回这三处改。
  *
  * 头像和圣徽的图另记在 src/content/legends/gods.yaml：一位神一条，id 是「神系/锚点」。
  * 费伦的神在 Notion 里没有圣徽的说法，圣徽的文字也写在那里。地理志里有专页的神用专页的图。
@@ -54,38 +53,22 @@ export interface Pantheon {
   en: string;
   group: string;
   lede: string;
-  /** 1 版《神祇与半神》里这个神系的叫法，hub.yaml 的正文第一句 */
-  ddg?: string;
 }
 
 /** 占位画的配色，按组分：底色、圆盘 */
 const GROUP_PALETTE: Record<string, [string, string]> = {
   人间的神话: ['#24304a', '#d8c088'],
-  小说里的神: ['#2c2440', '#b8a8d8'],
   各个世界的神: ['#1f3340', '#a8c8c0'],
   各族的神: ['#33291f', '#d0a878'],
 };
 export const pantheonPalette = (id: string) => GROUP_PALETTE[pantheon(id).group];
 
-export const PANTHEON_GROUPS = ['人间的神话', '小说里的神', '各个世界的神', '各族的神'];
-
-const DDG = '出自 1 版《神祇与半神》，只收书里写明住在外层、内层或过渡位面的神。';
+export const PANTHEON_GROUPS = ['人间的神话', '各个世界的神', '各族的神'];
 
 export const PANTHEONS: Pantheon[] = [
-  { id: 'greek', name: '希腊神系', en: 'Greek Mythos', group: '人间的神话', ddg: '希腊神话', lede: DDG },
-  { id: 'norse', name: '北欧神系', en: 'Norse Mythos', group: '人间的神话', ddg: '北欧神话', lede: DDG },
-  { id: 'egyptian', name: '埃及神系', en: 'Egyptian Mythos', group: '人间的神话', ddg: '埃及神话', lede: DDG },
-  { id: 'chinese', name: '中国神系', en: 'Chinese Mythos', group: '人间的神话', ddg: '中国神话', lede: DDG },
-  { id: 'indian', name: '印度神系', en: 'Indian Mythos', group: '人间的神话', ddg: '印度神话', lede: DDG },
-  { id: 'japanese', name: '日本神系', en: 'Japanese Mythos', group: '人间的神话', ddg: '日本神话', lede: DDG },
-  { id: 'celtic', name: '凯尔特神系', en: 'Celtic Mythos', group: '人间的神话', ddg: '凯尔特神话', lede: DDG },
-  { id: 'finnish', name: '芬兰神系', en: 'Finnish Mythos', group: '人间的神话', ddg: '芬兰神话', lede: DDG },
-  { id: 'babylonian', name: '巴比伦神系', en: 'Babylonian Mythos', group: '人间的神话', ddg: '巴比伦神话', lede: DDG },
-  { id: 'sumerian', name: '苏美尔神系', en: 'Sumerian Mythos', group: '人间的神话', ddg: '苏美尔神话', lede: DDG },
-  { id: 'american-indian', name: '美洲印第安神系', en: 'American Indian Mythos', group: '人间的神话', ddg: '美洲印第安神话', lede: DDG },
-  { id: 'nehwon', name: '奈温神系', en: 'Nehwon Mythos', group: '小说里的神', ddg: '奈温神话', lede: DDG },
-  { id: 'melnibonean', name: '梅尔尼博内神系', en: 'Melnibonéan Mythos', group: '小说里的神', ddg: '梅尔尼博内神话', lede: DDG },
-  { id: 'cthulhu', name: '克苏鲁神话', en: 'Cthulhu Mythos', group: '小说里的神', ddg: '克苏鲁神话', lede: DDG },
+  { id: 'greek', name: '希腊神系', en: 'The Olympian Pantheon', group: '人间的神话', lede: '照 3 版《神祇与半神》的奥林匹斯神系一章。' },
+  { id: 'norse', name: '北欧神系', en: 'The Asgardian Pantheon', group: '人间的神话', lede: '照 3 版《神祇与半神》的阿斯加德神系一章。' },
+  { id: 'egyptian', name: '埃及神系', en: 'The Pharaonic Pantheon', group: '人间的神话', lede: '照 3 版《神祇与半神》的法老神系一章。' },
   {
     id: 'faerunian',
     name: '费伦神系',
@@ -113,13 +96,6 @@ export const PANTHEONS: Pantheon[] = [
     en: 'Gods of Krynn',
     group: '各个世界的神',
     lede: '龙枪世界克莱恩的神，分光明、平衡、黑暗三路，加上三位月神。凡人之年代结束时，帕拉丁成了凡人，塔克西斯死了；其余十九位照《龙枪战役设定》。',
-  },
-  {
-    id: 'netherese',
-    name: '耐色瑞尔神系',
-    en: 'The Netherese Pantheon',
-    group: '各个世界的神',
-    lede: '耐色瑞尔帝国时代的神，照 2 版《耐色瑞尔：魔法帝国》。帝国覆灭后，他们有的死了，有的沉寂，有的换了名字。耶各、莎尔和苏伦至今还在，写在费伦神系里。',
   },
   { id: 'elven', name: '精灵神系', en: 'The Seldarine', group: '各族的神', lede: '精灵的神。' },
   { id: 'dwarven', name: '矮人神系', en: 'The Morndinsamman', group: '各族的神', lede: '矮人的神，灰矮人的两位也算在这里。' },
@@ -159,7 +135,7 @@ const FR_GOD: Record<string, string> = { eilistraee: 'drow', urdlen: 'gnome' };
 /* ───────── 神 ───────── */
 
 export interface GodHome {
-  frame: string; // 哪一套说法：「1 版」「费伦」「地理志」
+  frame: string; // 哪一套说法：「3 版」「费伦」「地理志」
   plane: string;
   href: string;
   realm?: string; // 领地的名字
@@ -259,37 +235,13 @@ async function build(): Promise<God[]> {
     }
   }
 
-  // 二、1 版《神祇与半神》的神，写在各卷的 hub.yaml 里
+  // 二、地理志各卷的领主，下一步挂到神身上
   const lords = new Map<string, { href: string; name: string; en: string; tagline: string; plane: string; planeHref: string; race: string; portrait: string; emblem: string; symbol: string; cr: number | null; stats: StatCard[] }>();
   for (const p of planes) {
     const slug = p.data.slug;
     if (!p.data.href) continue;
-    const [hub] = await getCollection(slug as 'abyss');
     for (const l of await getCollection(`${slug}Lords` as 'abyssLords')) {
       lords.set(keyOf(l.data.en), { href: `/${slug}/lords/${l.data.slug}/`, name: l.data.name, en: l.data.en, tagline: l.data.tagline, plane: p.data.name, planeHref: p.data.href, race: l.data.race, portrait: l.data.portrait, emblem: l.data.emblem, symbol: l.data.symbol, cr: l.data.cr, stats: l.data.stats });
-    }
-    const section = hub?.data.extras?.find((x: { id: string }) => x.id === 'ddg1e');
-    for (const it of section?.items ?? []) {
-      const [label, ...rest] = it.body.split('。');
-      const en = (it.en ?? '').split(' · ')[0];
-      const key = keyOf(en || it.name);
-      const text = rest.join('。').trim();
-      const home: GodHome = { frame: '1 版', plane: p.data.name, href: p.data.href };
-      const racial = label === '非人种族的神';
-      const id = racial ? 'monstrous' : PANTHEONS.find((x) => x.ddg === label)?.id;
-      if (!id) throw new Error(`${slug}/hub.yaml：「${it.name}」的神系「${label}」没有在 src/lib/legends.ts 登记`);
-      // 各族的神在费伦诸界里也有：并成一条，两处住所都写
-      const fr = racial ? gods.get(key) : undefined;
-      if (fr) {
-        if (fr.name !== it.name) fr.aka.push(fr.name);
-        Object.assign(fr, { name: it.name, text, rank: rankOf(text) });
-        fr.homes.unshift(home);
-        continue;
-      }
-      const dkey = `${id}:${key}`;
-      const had = gods.get(dkey);
-      if (had) had.homes.push(home); // 同一位神书里写了两处
-      else gods.set(dkey, { key, name: it.name, aka: [], en, pantheon: id, text, rank: rankOf(text), homes: [home] });
     }
   }
 
@@ -314,6 +266,13 @@ async function build(): Promise<God[]> {
     const [pantheon, key] = a.id.split('/');
     if (!PANTHEONS.some((x) => x.id === pantheon)) throw new Error(`gods.yaml：「${a.id}」的神系没有在 src/lib/legends.ts 登记`);
     gods.set(`${pantheon}:${key}`, { key, name: n.name, aka: [], en: n.en, pantheon, text: n.text, rank: rankOf(n.text), homes: n.plane ? [{ frame: n.frame, plane: n.plane, href: n.href, note: n.note }] : [] });
+  }
+  // 五、别处已经有的神，神力、掌管、阵营、圣徽那一句补在 gods.yaml 的 text 里
+  for (const a of arts) {
+    if (!a.data.text) continue;
+    const g = [...gods.values()].find((x) => `${x.pantheon}/${x.key}` === a.id);
+    if (!g) throw new Error(`gods.yaml：「${a.id}」写了 text，站里却没有这位神`);
+    Object.assign(g, { text: a.data.text, rank: rankOf(a.data.text), plain: false });
   }
   const finish = ({ lordSymbol, plain, ...g }: Draft): God => {
     const a = art.get(`${g.pantheon}/${g.key}`);

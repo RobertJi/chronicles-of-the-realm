@@ -1,7 +1,8 @@
 # 神的头像和圣徽。一位神一条，id 是「神系/锚点」，锚点是英文名压成的小写连字符。
-# 神的文字不在这里：1 版的神在各卷 hub.yaml，费伦的神在 faerun/realms。见 src/lib/legends.ts。
+# 带 god 的条目连文字也在这里；费伦的神文字在 faerun/realms。见 src/lib/legends.ts。
 # symbol 是圣徽的文字，只给那两处没写的神补。
 - id: greek/aphrodite
+  god: {"name": "阿佛洛狄忒", "en": "Aphrodite", "text": "中等神，爱和美的神。阵营混乱善良，圣徽是海贝。", "plane": "奥林匹斯", "href": "/arborea/", "note": "书里的住所写作奥林匹斯。大轮宇宙里奥林匹斯在奔放之野。"}
   portrait: gods/greek/aphrodite.webp
   emblem: gods/greek/emblems/aphrodite.webp
   stats:
@@ -51,6 +52,7 @@
       body: "牧师是媒人或开导失恋者的人，常爱管别人的私事；也是十足的享乐派，一有机会就尽情享受，直到下一个机会出现。多数人文雅爱安定，只有少数去冒险。神殿用上等艺术品和珍贵器物装饰得富丽堂皇，只建在城里。"
   loreSource: "3 版《神祇与半神》（Deities and Demigods，2002）奥林匹斯神系一章，中文载于「最深的地下城」"
 - id: greek/apollo
+  god: {"name": "阿波罗", "en": "Apollo", "text": "中等神，光、音乐和医疗的神。阵营混乱善良，圣徽是里拉琴。", "plane": "奥林匹斯", "href": "/arborea/", "note": "书里的住所写作奥林匹斯。大轮宇宙里奥林匹斯在奔放之野。"}
   portrait: gods/greek/apollo.webp
   emblem: gods/greek/emblems/apollo.webp
   stats:
@@ -99,6 +101,7 @@
       body: "牧师多穿金或黄，做顾问、教师、使节和医者，宁取和平的角色，尽力调解纠纷、医治伤者；议事解决不了时，也不怕拿起武器。神殿常建在阳光充足处、山洞或温泉旁，附有医所，通常还有预言室，供牧师预言未来。"
   loreSource: "3 版《神祇与半神》（Deities and Demigods，2002）奥林匹斯神系一章，中文载于「最深的地下城」"
 - id: greek/ares
+  god: {"name": "阿瑞斯", "en": "Ares", "text": "中等神，战争和纷争的神。阵营混乱邪恶，圣徽是矛。", "plane": "奥林匹斯", "href": "/arborea/", "note": "书里的住所写作奥林匹斯。大轮宇宙里奥林匹斯在奔放之野。"}
   portrait: gods/greek/ares.webp
   emblem: gods/greek/emblems/ares.webp
   stats:
@@ -143,6 +146,7 @@
       body: "牧师爱穿深红，到处挑起冲突和战争。许多人给好战的君主当将军和参谋，也有人领着嗜血的匪帮横行乡间；不打仗时就苦练战技。他们和雅典娜的牧师一见面必见血。神殿很少，多是吓唬平民的要塞、匪巢和军事据点。"
   loreSource: "3 版《神祇与半神》（Deities and Demigods，2002）奥林匹斯神系一章，中文载于「最深的地下城」"
 - id: greek/artemis
+  god: {"name": "阿耳忒弥斯", "en": "Artemis", "text": "中等神，狩猎和分娩的神。阵营中立善良，圣徽是月轮上的弓和箭。", "plane": "奥林匹斯", "href": "/arborea/", "note": "书里的住所写作奥林匹斯。大轮宇宙里奥林匹斯在奔放之野。"}
   portrait: gods/greek/artemis.webp
   emblem: gods/greek/emblems/artemis.webp
   stats:
@@ -189,6 +193,7 @@
       body: "牧师全是女性，守贞不嫁，想脱离文明回到林中，大半时间和动物、林中精类在一起，常穿鹿皮衣或苔绿短袍。城里她多和阿波罗共用神殿；野外散着专属她的简朴小坛，在圣林里或清溪边。"
   loreSource: "3 版《神祇与半神》（Deities and Demigods，2002）奥林匹斯神系一章，中文载于「最深的地下城」"
 - id: greek/athena
+  god: {"name": "雅典娜", "en": "Athena", "text": "大神，智慧和文明的神。阵营守序善良，圣徽是猫头鹰。", "plane": "奥林匹斯", "href": "/arborea/", "note": "书里的住所写作奥林匹斯。大轮宇宙里奥林匹斯在奔放之野。"}
   portrait: gods/greek/athena.webp
   emblem: gods/greek/emblems/athena.webp
   stats:
@@ -235,16 +240,8 @@
     - title: "教会"
       body: "牧师随时准备和阿瑞斯的信徒交手，其余时间保卫文明之地不受外敌侵犯；平日做法官、顾问、策士和教师。教会资助工匠，赞助公共工程。神殿庄严悦目，在怪物和盗匪出没的地方会加固，但修的时候仍讲究好看。"
   loreSource: "3 版《神祇与半神》（Deities and Demigods，2002）奥林匹斯神系一章，中文载于「最深的地下城」"
-- id: greek/atlas
-  portrait: gods/greek/atlas.webp
-  emblem: gods/greek/emblems/atlas.webp
-- id: greek/coeus
-  portrait: gods/greek/coeus.webp
-  emblem: gods/greek/emblems/coeus.webp
-- id: greek/crius
-  portrait: gods/greek/crius.webp
-  emblem: gods/greek/emblems/crius.webp
 - id: greek/demeter
+  god: {"name": "得墨忒耳", "en": "Demeter", "text": "小神，农事的神。阵营绝对中立，圣徽是母马的头。", "plane": "奥林匹斯", "href": "/arborea/", "note": "书里的住所写作奥林匹斯。大轮宇宙里奥林匹斯在奔放之野。"}
   portrait: gods/greek/demeter.webp
   emblem: gods/greek/emblems/demeter.webp
   stats:
@@ -290,6 +287,7 @@
       body: "牧师都是厄琉西斯秘仪的成员，穿绿、金或棕色短袍，主持农事庆典，给播种和收获祝福，引新人入秘仪，很少有人去冒险。神殿遍地都是，从华美的大殿到村头的小坛。"
   loreSource: "3 版《神祇与半神》（Deities and Demigods，2002）奥林匹斯神系一章，中文载于「最深的地下城」"
 - id: greek/dionysus
+  god: {"name": "狄俄尼索斯", "en": "Dionysus", "text": "中等神，欢笑和酒的神。阵营混乱中立，圣徽是顶着松果的酒神杖。", "plane": "奥林匹斯", "href": "/arborea/", "note": "书里的住所写作奥林匹斯。大轮宇宙里奥林匹斯在奔放之野。"}
   portrait: gods/greek/dionysus.webp
   emblem: gods/greek/emblems/dionysus.webp
   stats:
@@ -337,10 +335,8 @@
     - title: "教会"
       body: "牧师都属俄耳甫斯秘仪，穿葡萄色或紫色外衣，主持令人迷醉的仪式，通常有豪饮和盛宴；常见的一项是撕食生牛肉，模仿扎格柔斯死于泰坦之手。神殿多建在洞里，因为扎格柔斯生在洞里。"
   loreSource: "3 版《神祇与半神》（Deities and Demigods，2002）奥林匹斯神系一章，中文载于「最深的地下城」"
-- id: greek/epimetheus
-  portrait: gods/greek/epimetheus.webp
-  emblem: gods/greek/emblems/epimetheus.webp
 - id: greek/hades
+  god: {"name": "哈得斯", "en": "Hades", "text": "大神，冥界的神。阵营中立邪恶，圣徽是黑公羊。"}
   portrait: gods/greek/hades.webp
   emblem: gods/greek/emblems/hades.webp
   stats:
@@ -386,6 +382,7 @@
       body: "牧师和他一样严肃阴郁，穿黑衣，主要在葬礼和每年祭祖时履职，这些仪式都庄重肃穆，和别的奥林匹斯庆典正相反。神殿建在地下、洞里或低洼处，地面要低于地平线，黑暗无窗，让人想起冥界。"
   loreSource: "3 版《神祇与半神》（Deities and Demigods，2002）奥林匹斯神系一章，中文载于「最深的地下城」"
 - id: greek/hecate
+  god: {"name": "赫卡忒", "en": "Hecate", "text": "中等神，魔法和月亮的神。阵营中立邪恶，圣徽是落月。"}
   portrait: gods/greek/hecate.webp
   emblem: gods/greek/emblems/hecate.webp
   stats:
@@ -433,6 +430,7 @@
       body: "牧师很少，多兼做法师或术士，爱穿蓝白，像月光的颜色。他们多独自做事，研究魔法、制造物品、寻找传说中的宝藏。神殿是牧师的据点和避难所，藏得很好，常在黑暗深处、闹鬼的林子里，或有不死生物守着。"
   loreSource: "3 版《神祇与半神》（Deities and Demigods，2002）奥林匹斯神系一章，中文载于「最深的地下城」"
 - id: greek/hera
+  god: {"name": "赫拉", "en": "Hera", "text": "大神，婚姻和权谋的神。阵营绝对中立，圣徽是孔雀羽毛扇。", "plane": "奥林匹斯", "href": "/arborea/", "note": "书里的住所写作奥林匹斯。大轮宇宙里奥林匹斯在奔放之野。"}
   portrait: gods/greek/hera.webp
   emblem: gods/greek/emblems/hera.webp
   stats:
@@ -478,6 +476,7 @@
       body: "牧师穿蓝或紫的短袍，主持婚礼，最出名的举动是严厉警告新郎要对妻子忠诚；也主持新官就职和国王加冕。大城里有她的大神殿，别处不太受欢迎。"
   loreSource: "3 版《神祇与半神》（Deities and Demigods，2002）奥林匹斯神系一章，中文载于「最深的地下城」"
 - id: greek/hermes
+  god: {"name": "赫耳墨斯", "en": "Hermes", "text": "中等神，旅行和商贸的神。阵营混乱善良，圣徽是双蛇杖。", "plane": "奥林匹斯", "href": "/arborea/", "note": "书里的住所写作奥林匹斯。大轮宇宙里奥林匹斯在奔放之野。"}
   portrait: gods/greek/hermes.webp
   emblem: gods/greek/emblems/hermes.webp
   stats:
@@ -526,10 +525,8 @@
     - title: "教会"
       body: "牧师很少安分，总在忙或在路上：做使节、法官、通译、钱币兑换商、测量员或探险者。路边常有他的小坛，正经神殿却很少。"
   loreSource: "3 版《神祇与半神》（Deities and Demigods，2002）奥林匹斯神系一章，中文载于「最深的地下城」"
-- id: greek/kronos
-  portrait: gods/greek/kronos.webp
-  emblem: gods/greek/emblems/kronos.webp
 - id: greek/nike
+  god: {"name": "尼刻", "en": "Nike", "text": "半神，胜利的神。阵营守序中立，圣徽是长翅膀的女子。", "plane": "奥林匹斯", "href": "/arborea/", "note": "书里的住所写作奥林匹斯。大轮宇宙里奥林匹斯在奔放之野。"}
   portrait: gods/greek/nike.webp
   emblem: gods/greek/emblems/nike.webp
   stats:
@@ -573,10 +570,8 @@
     - title: "教会"
       body: "她的神职很少，倒常出现在各种狂热的派系里，那些牧师被说服，相信自己一派注定最终获胜。她的祭坛和神殿是纪念大胜的，随处可见：得胜的军队常在战场上立坛谢她，将领和贵族世家也立坛纪念自己的胜利。"
   loreSource: "3 版《神祇与半神》（Deities and Demigods，2002）奥林匹斯神系一章，中文载于「最深的地下城」"
-- id: greek/oceanus
-  portrait: gods/greek/oceanus.webp
-  emblem: gods/greek/emblems/oceanus.webp
 - id: greek/poseidon
+  god: {"name": "波塞冬", "en": "Poseidon", "text": "大神，海和地震的神。阵营混乱中立，圣徽是三叉戟。", "plane": "奥林匹斯", "href": "/arborea/", "note": "书里的住所写作奥林匹斯。大轮宇宙里奥林匹斯在奔放之野。"}
   portrait: gods/greek/poseidon.webp
   emblem: gods/greek/emblems/poseidon.webp
   stats:
@@ -622,10 +617,8 @@
     - title: "教会"
       body: "牧师的苦差是平息他的脾气：献祭、给船祝福、随船出海。他们是奥林匹斯诸神里最常出门的牧师，很少久属一座神殿。神殿都建在看得见海的地方，海角、崖边或岛上，殿里常有海风穿过。"
   loreSource: "3 版《神祇与半神》（Deities and Demigods，2002）奥林匹斯神系一章，中文载于「最深的地下城」"
-- id: greek/prometheus
-  portrait: gods/greek/prometheus.webp
-  emblem: gods/greek/emblems/prometheus.webp
 - id: greek/tyche
+  god: {"name": "堤喀", "en": "Tyche", "text": "小神，好运的神。阵营绝对中立，圣徽是红色五芒星。", "plane": "奥林匹斯", "href": "/arborea/", "note": "书里的住所写作奥林匹斯。大轮宇宙里奥林匹斯在奔放之野。"}
   portrait: gods/greek/tyche.webp
   emblem: gods/greek/emblems/tyche.webp
   stats:
@@ -672,9 +665,9 @@
       body: "牧师穿蓝短袍，不只在神殿，也在酒馆、赌场、街头这些需要运气的地方，以她的名义领祷、主祭，在平民中很流行。她在许多地方有小神坛，没有大神殿。"
   loreSource: "3 版《神祇与半神》（Deities and Demigods，2002）奥林匹斯神系一章，中文载于「最深的地下城」"
 - id: greek/zeus
+  god: {"name": "宙斯", "en": "Zeus", "text": "大神，天空的神，众神之主。阵营混乱善良，圣徽是握着一把闪电的拳头。", "plane": "奥林匹斯", "href": "/arborea/", "note": "书里的住所写作奥林匹斯。大轮宇宙里奥林匹斯在奔放之野。"}
   portrait: gods/greek/zeus.webp
   emblem: gods/greek/emblems/zeus.webp
-  symbol: "握着一把闪电的拳头"
   stats:
     - source: "《神祇与半神》"
       edition: "3 版"
@@ -720,6 +713,7 @@
       body: "他的神职是奥林匹斯所有牧师里地位最高的，众神之王的牧师也就是牧师中的统治者。他们穿白短袍，每月在大神殿领信徒献祭一次。有奥林匹斯信徒的地方就有宙斯神殿，再小的镇有了一座华丽的宙斯神殿，居民也会自豪。"
   loreSource: "3 版《神祇与半神》（Deities and Demigods，2002）奥林匹斯神系一章，中文载于「最深的地下城」"
 - id: norse/aegir
+  god: {"name": "埃吉尔", "en": "Aegir", "text": "中等神，海和风暴的神。阵营中立邪恶，圣徽是汹涌的海浪。"}
   portrait: gods/norse/aegir.webp
   emblem: gods/norse/emblems/aegir.webp
   stats:
@@ -758,6 +752,7 @@
         - ["造物", "能造同水和海有关的魔法物品，市价不超过二十万金币。"]
       note: "照录《神祇与半神》。这本书是 3 版的，数据块里没有接触和措手不及的防御等级，没有基本攻击加值，也没有挑战等级，这里不补。神力的译名是这里定的。"
 - id: norse/balder
+  god: {"name": "巴德尔", "en": "Balder", "text": "中等神，美和诗的神。阵营中立善良，圣徽是镶宝石的银杯。", "plane": "阿斯加德", "href": "/ysgard/", "note": "书里的住所写作阿斯加德。大轮宇宙里阿斯加德在约瑟园。"}
   portrait: gods/norse/balder.webp
   emblem: gods/norse/emblems/balder.webp
   stats:
@@ -797,10 +792,8 @@
         - ["自动动作", "估价、金工、石工，难度在 25 以下的，他可以当自由动作做；表演放宽到 39 以下。一轮最多十次。"]
         - ["造物", "能造魔法乐器和魔法的画具、材料，市价不超过二十万金币。"]
       note: "照录《神祇与半神》。这本书是 3 版的，数据块里没有接触和措手不及的防御等级，没有基本攻击加值，也没有挑战等级，这里不补。神力的译名是这里定的。"
-- id: norse/bragi
-  portrait: gods/norse/bragi.webp
-  emblem: gods/norse/emblems/bragi.webp
 - id: norse/forseti
+  god: {"name": "福尔塞提", "en": "Forseti", "text": "中等神，正义和法律的神。阵营绝对中立，圣徽是一个长胡子男人的头。", "plane": "阿斯加德", "href": "/ysgard/", "note": "书里的住所写作阿斯加德。大轮宇宙里阿斯加德在约瑟园。"}
   portrait: gods/norse/forseti.webp
   emblem: gods/norse/emblems/forseti.webp
   stats:
@@ -846,6 +839,7 @@
       body: "牧师信奉正义，同时尊重北欧的复仇传统，常替社群做法官、中人和仲裁者，也因此受敬重；他们常及时劝开争吵的人，坚持未经公正审判谁也不该受罚。神殿带法庭，常常开庭，和别的北欧神殿一样常有堡垒，有的也兼做本地监狱，另有供议法、断案、藏法律书和放盔甲的小屋。这里比别的北欧神殿安静压抑，开庭时尤其如此；求助解决纠纷的人，可以要求一名以上神职出席的私下会谈。"
   loreSource: "3 版《神祇与半神》（Deities and Demigods，2002）北欧神系一章，中文载于「最深的地下城」"
 - id: norse/frey
+  god: {"name": "弗雷", "en": "Frey", "text": "大神，丰饶和太阳的神。阵营中立善良，圣徽是冰蓝色的巨剑。", "plane": "阿斯加德", "href": "/ysgard/", "note": "书里的住所写作阿斯加德。大轮宇宙里阿斯加德在约瑟园。"}
   portrait: gods/norse/frey.webp
   emblem: gods/norse/emblems/frey.webp
   stats:
@@ -888,6 +882,7 @@
       gear: "他原有一把 +5 舞空防御幽冥之触锋锐长剑，为了娶女巨人格尔德，送给了替他说亲的持盾侍从斯基尼尔。"
       note: "照录《神祇与半神》。这本书是 3 版的，数据块里没有接触和措手不及的防御等级，没有基本攻击加值，也没有挑战等级，这里不补。神力的译名是这里定的。"
 - id: norse/freya
+  god: {"name": "芙蕾雅", "en": "Freya", "text": "中等神，丰饶和爱的神。阵营中立善良，圣徽是隼。", "plane": "阿斯加德", "href": "/ysgard/", "note": "书里的住所写作阿斯加德。大轮宇宙里阿斯加德在约瑟园。"}
   portrait: gods/norse/freya.webp
   emblem: gods/norse/emblems/freya.webp
   stats:
@@ -928,6 +923,7 @@
         - {"name": "羽衣", "en": "Cloak of Feathers", "icon": "gods/norse/relics/cloak-of-feathers.webp", "text": "披上能飞，也能随意变成一只隼，数据按天界鹰算。"}
       note: "照录《神祇与半神》。这本书是 3 版的，数据块里没有接触和措手不及的防御等级，没有基本攻击加值，也没有挑战等级，这里不补。神力的译名是这里定的。"
 - id: norse/frigga
+  god: {"name": "弗丽嘉", "en": "Frigga", "text": "大神，生育和丰饶的神。阵营绝对中立，圣徽是猫。", "plane": "阿斯加德", "href": "/ysgard/", "note": "书里的住所写作阿斯加德。大轮宇宙里阿斯加德在约瑟园。"}
   portrait: gods/norse/frigga.webp
   emblem: gods/norse/emblems/frigga.webp
   stats:
@@ -972,6 +968,7 @@
       body: "神职多是扎根日常的平民，懂得养家的难处和添丁的责任，帮扶信徒，必要时给人安慰，也给人和牲口接生，乡下的还照顾生病的野兽。神殿和别的亚萨神殿一样坚固可守，只是更小更简朴，备有占卜用具、供神职和信徒谈心的小房间和一些医疗器具，乡间的还有野兽的医所。来客能在那里找到温暖干燥的歇脚处，真有难处的人会受到谦和慷慨的帮助，神职只盼他们能重新自立。"
   loreSource: "3 版《神祇与半神》（Deities and Demigods，2002）北欧神系一章，中文载于「最深的地下城」"
 - id: norse/heimdall
+  god: {"name": "海姆达尔", "en": "Heimdall", "text": "中等神，警觉和忠诚的神。阵营守序善良，圣徽是弯曲的号角。", "plane": "阿斯加德", "href": "/ysgard/", "note": "书里的住所写作阿斯加德。大轮宇宙里阿斯加德在约瑟园。"}
   portrait: gods/norse/heimdall.webp
   emblem: gods/norse/emblems/heimdall.webp
   stats:
@@ -1020,6 +1017,7 @@
       body: "许多神职兼做战士或游侠，也有圣武士和武僧献身于他，虽不合北欧风俗。神殿常是社群防御的一部分，至少有一座瞭望塔，窗是箭孔，门易于封堵。信徒也宴饮狂欢，但总在一天的某些时辰节制。来客会被细细打量，看是否学得了他的洞察力；带来防务消息的人被领进挂满地图和防御计划的「作战室」。"
   loreSource: "3 版《神祇与半神》（Deities and Demigods，2002）北欧神系一章，中文载于「最深的地下城」"
 - id: norse/hel
+  god: {"name": "海拉", "en": "Hel", "text": "中等神，冥界的神。阵营中立邪恶，圣徽是一张半边腐烂的女人脸。"}
   portrait: gods/norse/hel.webp
   emblem: gods/norse/emblems/hel.webp
   stats:
@@ -1062,10 +1060,8 @@
     - title: "教义"
       body: "她对活人没有什么教导，只关心她死去的宠臣。献身于她的人有自己的信条：他们觉得社会不公地囚禁、放逐、冷落了他们，常为真有或臆想的小事寻仇。"
   loreSource: "3 版《神祇与半神》（Deities and Demigods，2002）北欧神系一章，中文载于「最深的地下城」"
-- id: norse/idun
-  portrait: gods/norse/idun.webp
-  emblem: gods/norse/emblems/idun.webp
 - id: norse/loki
+  god: {"name": "洛基", "en": "Loki", "text": "大神，盗贼和诡计的神。阵营混乱邪恶，圣徽是火焰。"}
   portrait: gods/norse/loki.webp
   emblem: gods/norse/emblems/loki.webp
   stats:
@@ -1105,16 +1101,8 @@
         - ["自动动作", "游荡者的本职技能，难度在 30 以下的，他可以当自由动作做，一轮最多二十次。"]
         - ["造物", "能造同游荡者或刺客有关的魔法物品。"]
       note: "照录《神祇与半神》。这本书是 3 版的，数据块里没有接触和措手不及的防御等级，没有基本攻击加值，也没有挑战等级，这里不补。神力的译名是这里定的。"
-- id: norse/magni
-  portrait: gods/norse/magni.webp
-  emblem: gods/norse/emblems/magni.webp
-- id: norse/modi
-  portrait: gods/norse/modi.webp
-  emblem: gods/norse/emblems/modi.webp
-- id: norse/norns
-  portrait: gods/norse/norns.webp
-  emblem: gods/norse/emblems/norns.webp
 - id: norse/odin
+  god: {"name": "奥丁", "en": "Odin", "text": "大神，知识和战争的神。阵营中立善良，圣徽是注视着的蓝眼睛。", "plane": "阿斯加德", "href": "/ysgard/", "note": "书里的住所写作阿斯加德。大轮宇宙里阿斯加德在约瑟园。"}
   portrait: gods/norse/odin.webp
   emblem: gods/norse/emblems/odin.webp
   stats:
@@ -1158,6 +1146,7 @@
         - {"name": "赫利兹斯基亚尔夫", "en": "Hlidskjalf", "icon": "gods/norse/relics/hlidskjalf.webp", "text": "至高王座。坐在上面，探知检定得 +30 洞察加值，用预言法术不受距离和位面的限制。"}
       note: "照录《神祇与半神》。这本书是 3 版的，数据块里没有接触和措手不及的防御等级，没有基本攻击加值，也没有挑战等级，这里不补。神力的译名是这里定的。"
 - id: norse/sif
+  god: {"name": "希芙", "en": "Sif", "text": "小神，战争的神。阵营混乱善良，圣徽是举起的剑。", "plane": "阿斯加德", "href": "/ysgard/", "note": "书里的住所写作阿斯加德。大轮宇宙里阿斯加德在约瑟园。"}
   portrait: gods/norse/sif.webp
   emblem: gods/norse/emblems/sif.webp
   stats:
@@ -1200,6 +1189,7 @@
       body: "信徒多是出色的斗士，许多是武器大师，想学武艺的人常被指去找她的信徒或神殿。她和丈夫索尔一样看重战场上的个人，只是索尔讲力气，她讲技巧，两边信徒常善意地较量。"
   loreSource: "3 版《神祇与半神》（Deities and Demigods，2002）北欧神系一章，中文载于「最深的地下城」"
 - id: norse/surtur
+  god: {"name": "苏尔特尔", "en": "Surtur", "text": "中等神，火巨人和战争的神。阵营守序邪恶，圣徽是燃烧的剑。"}
   portrait: gods/norse/surtur.webp
   emblem: gods/norse/emblems/surtur.webp
   stats:
@@ -1239,6 +1229,7 @@
         - ["造物", "能造任何魔法武器和盔甲、和金工有关的奇物、生火或用火的物品，市价不超过二十万金币。"]
       note: "照录《神祇与半神》。这本书是 3 版的，数据块里没有接触和措手不及的防御等级，没有基本攻击加值，也没有挑战等级，这里不补。神力的译名是这里定的。体型一栏原文是 Gargantuan，照占据 20 尺见方写。"
 - id: norse/thor
+  god: {"name": "索尔", "en": "Thor", "text": "大神，风暴和雷的神。阵营混乱善良，圣徽是锤子。", "plane": "阿斯加德", "href": "/ysgard/", "note": "书里的住所写作阿斯加德。大轮宇宙里阿斯加德在约瑟园。"}
   portrait: gods/norse/thor.webp
   emblem: gods/norse/emblems/thor.webp
   stats:
@@ -1289,6 +1280,7 @@
       body: "牧师多披甲提锤，提醒社群警惕一切威胁，性子实在、勇往直前，很受平民欢迎；半兽人的牧师在人类社群里也被接纳。神殿和奥丁的一样，啤酒、蜜酒和热饭管够，比力气是待客的一部分，又能很快改成要塞，有盔甲室和报警的塔楼，旁边总有铁匠铺，也有房间供人祷告、求他平息风暴。来客常被拉去拼酒、赛跑或摔跤；谁带来挑战的消息，众人立刻响应。"
   loreSource: "3 版《神祇与半神》（Deities and Demigods，2002）北欧神系一章，中文载于「最深的地下城」"
 - id: norse/thrym
+  god: {"name": "索列姆", "en": "Thrym", "text": "中等神，霜巨人和寒冷的神。阵营混乱邪恶，圣徽是白色的双头斧。"}
   portrait: gods/norse/thrym.webp
   emblem: gods/norse/emblems/thrym.webp
   stats:
@@ -1331,6 +1323,7 @@
       body: "他极少给巨人以外的存在神力，但人间确有少数人得他青睐，暗中为巨人冰封世界出力。他在人间的神殿和洛基的一样藏着；在约顿海姆则是巨大的隐蔽堡垒，日夜响着锻打声，秘密囤积兵器，支援神职和巨人并肩作战。闯进他神殿的人，只有几秒钟表明忠诚，牧师不留活口泄露他们的事。"
   loreSource: "3 版《神祇与半神》（Deities and Demigods，2002）北欧神系一章，中文载于「最深的地下城」"
 - id: norse/tyr
+  god: {"name": "提尔", "en": "Tyr", "text": "中等神，勇气和谋略的神。阵营守序中立，圣徽是剑。", "plane": "阿斯加德", "href": "/ysgard/", "note": "书里的住所写作阿斯加德。大轮宇宙里阿斯加德在约瑟园。"}
   portrait: gods/norse/tyr.webp
   emblem: gods/norse/emblems/tyr.webp
   stats:
@@ -1377,6 +1370,7 @@
       body: "神职若不是天生左撇子，就要苦练左手使兵器；行仪式时右臂套一只封口的皮袖，模仿他们的神。他们平时温和、体谅、鼓舞人，但耐心有限。神殿是组织严密的要塞，有值班卫兵和人人可看的值班表，有盔甲间和练武厅，还可能有场地给本地人练兵。来客会发现日程不迁就他们；热心守日程守规矩的人受欢迎，懒散和混乱不被容忍。"
   loreSource: "3 版《神祇与半神》（Deities and Demigods，2002）北欧神系一章，中文载于「最深的地下城」"
 - id: norse/uller
+  god: {"name": "乌勒尔", "en": "Uller", "text": "小神，狩猎和冬天的神。阵营混乱中立，圣徽是长弓。", "plane": "阿斯加德", "href": "/ysgard/", "note": "书里的住所写作阿斯加德。大轮宇宙里阿斯加德在约瑟园。"}
   portrait: gods/norse/uller.webp
   emblem: gods/norse/emblems/uller.webp
   stats:
@@ -1424,10 +1418,8 @@
     - title: "教会"
       body: "神职常替神殿和社群打猎，冬天滑雪或乘雪橇，在被冰雪隔开的村子之间送信，人人带弓。神殿连着猎人小屋，有储藏室和做雪板、雪橇、弓箭的工坊，厨房连着屠宰间，低阶神职在那里剥洗他赐的猎物。尊重自然平衡和盘中食物的来客都受欢迎，猎人尤其受欢迎，神职乐于和他们交流技艺。"
   loreSource: "3 版《神祇与半神》（Deities and Demigods，2002）北欧神系一章，中文载于「最深的地下城」"
-- id: norse/vidar
-  portrait: gods/norse/vidar.webp
-  emblem: gods/norse/emblems/vidar.webp
 - id: egyptian/anubis
+  god: {"name": "阿努比斯", "en": "Anubis", "text": "小神，审判和死亡的神。阵营守序中立，圣徽是黑豺。"}
   portrait: gods/egyptian/anubis.webp
   emblem: gods/egyptian/emblems/anubis.webp
   stats:
@@ -1478,6 +1470,7 @@
       body: "牧师少，也不太受欢迎，一提起他们就让人想到葬礼和坟墓；不是人人都瘦削阴沉，但这样的确实不少。同大多数法老神系的牧师一样，他们穿白袍，男牧师剃光头发。神殿总挨着墓地，既是葬礼礼堂和尸体防腐所，也是严密看守的宗教与魔法知识宝库。"
   loreSource: "3 版《神祇与半神》（Deities and Demigods，2002）法老神系一章，中文载于「最深的地下城」"
 - id: egyptian/bast
+  god: {"name": "芭丝特", "en": "Bast", "text": "小神，猫和复仇的神。阵营混乱善良，圣徽是猫。"}
   portrait: gods/egyptian/bast.webp
   emblem: gods/egyptian/emblems/bast.webp
   stats:
@@ -1525,6 +1518,7 @@
       body: "同大多数法老神系的牧师一样，他们穿白袍，男牧师剃光头发。她的牧师像盯着闯进家门的坏蛋的猫一样，时刻警惕邪恶，在法老神职里常做平民的守护者。神殿用法老神殿的通常格局，她也常被供在许多小神龛和家族祭坛里。因为她，猫在法老文明里地位尊崇，虐猫是罪，会招来她的愤怒。"
   loreSource: "3 版《神祇与半神》（Deities and Demigods，2002）法老神系一章，中文载于「最深的地下城」"
 - id: egyptian/bes
+  god: {"name": "贝斯", "en": "Bes", "text": "小神，运气和音乐的神。阵营混乱中立，圣徽是他自己那副畸形的像。"}
   portrait: gods/egyptian/bes.webp
   emblem: gods/egyptian/emblems/bes.webp
   stats:
@@ -1570,13 +1564,8 @@
     - title: "教会"
       body: "他名气大，牧师却很少，常被看作无赖：逃避职责，不要名声，以捉弄自命不凡的人为乐，在牧师阶层里不受尊重，也不守规矩。他没有正式的神殿和仪典，供在普通人家的神龛里，更多是在赌场、酒馆和路边的小龛里。"
   loreSource: "3 版《神祇与半神》（Deities and Demigods，2002）法老神系一章，中文载于「最深的地下城」"
-- id: egyptian/geb
-  portrait: gods/egyptian/geb.webp
-  emblem: gods/egyptian/emblems/geb.webp
-- id: egyptian/horus
-  portrait: gods/egyptian/horus.webp
-  emblem: gods/egyptian/emblems/horus.webp
 - id: egyptian/isis
+  god: {"name": "伊西斯", "en": "Isis", "text": "大神，丰产和魔法的神。阵营中立善良，圣徽是安卡和星。"}
   portrait: gods/egyptian/isis.webp
   emblem: gods/egyptian/emblems/isis.webp
   stats:
@@ -1621,6 +1610,7 @@
       body: "牧师常兼做法师或术士，多数人专精某一系法术；同样穿长袍、男的剃发，但绝大多数是女性。凡信法老诸神的地方都有她的神殿，常和奥西里斯、拉-哈拉克提共用一座宏伟大殿，各有内庭，许多牧师同时侍奉三位。"
   loreSource: "3 版《神祇与半神》（Deities and Demigods，2002）法老神系一章，中文载于「最深的地下城」"
 - id: egyptian/ptah
+  god: {"name": "卜塔", "en": "Ptah", "text": "中等神，手艺、知识和秘密的神。阵营守序中立，圣徽是公牛。"}
   portrait: gods/egyptian/ptah.webp
   emblem: gods/egyptian/emblems/ptah.webp
   stats:
@@ -1666,10 +1656,8 @@
     - title: "教会"
       body: "牧师很少，他也是各神系里最不受尊崇的一位。他的牧师不守法老牧师穿白袍的规矩，穿缀着闪亮银星的黑法衣，男的照例剃发，竭力效法他们的神。神殿小而精雕细刻，多建在偏远处，天花板常做成繁星满天的夜空。"
   loreSource: "3 版《神祇与半神》（Deities and Demigods，2002）法老神系一章，中文载于「最深的地下城」"
-- id: egyptian/seker
-  portrait: gods/egyptian/seker.webp
-  emblem: gods/egyptian/emblems/seker.webp
 - id: egyptian/set
+  god: {"name": "塞特", "en": "Set", "text": "大神，黑暗和沙漠风暴的神。阵营混乱邪恶，圣徽是盘着的眼镜蛇。"}
   portrait: gods/egyptian/set.webp
   emblem: gods/egyptian/emblems/set.webp
   stats:
@@ -1715,13 +1703,8 @@
     - title: "教会"
       body: "低阶牧师暗中行事，伪装成勤勉善良的平民，把他的邪徽刺在身上隐秘处，绝不公开显露信仰。力量强了，就越来越敢露面炫耀：男牧师也剃发，却宣称自己不算真正的牧师，宁穿黑甲不穿白袍。信徒多秘密聚会，在隐蔽的神祠或洞窟里祭他，因为神殿会成为拉-哈拉克提的圣武士和其他正义力量的靶子；偏远沙漠里也可能有他的巨大神殿。"
   loreSource: "3 版《神祇与半神》（Deities and Demigods，2002）法老神系一章，中文载于「最深的地下城」"
-- id: egyptian/shu
-  portrait: gods/egyptian/shu.webp
-  emblem: gods/egyptian/emblems/shu.webp
-- id: egyptian/tefnut
-  portrait: gods/egyptian/tefnut.webp
-  emblem: gods/egyptian/emblems/tefnut.webp
 - id: egyptian/thoth
+  god: {"name": "托特", "en": "Thoth", "text": "中等神，知识和智慧的神。阵营绝对中立，圣徽是朱鹭。"}
   portrait: gods/egyptian/thoth.webp
   emblem: gods/egyptian/emblems/thoth.webp
   stats:
@@ -1769,258 +1752,6 @@
     - title: "教会"
       body: "牧师多是抄写员、史家、贤者、数学家和信使，搜集保护知识，建图书馆和学院来收藏、传授。同大多数法老神系的牧师一样，他们穿白袍，男牧师剃光头发。牧师大多是男性。神殿常带有或挨着图书馆和学堂；和阿努比斯墓边神殿不同，托特神殿的知识向所有人公开。"
   loreSource: "3 版《神祇与半神》（Deities and Demigods，2002）法老神系一章，中文载于「最深的地下城」"
-- id: chinese/chao-kung-ming
-  portrait: gods/chinese/chao-kung-ming.webp
-  emblem: gods/chinese/emblems/chao-kung-ming.webp
-- id: chinese/chih-chiang-fyu-ya
-  portrait: gods/chinese/chih-chiang-fyu-ya.webp
-  emblem: gods/chinese/emblems/chih-chiang-fyu-ya.webp
-- id: chinese/chih-sung-tzu
-  portrait: gods/chinese/chih-sung-tzu.webp
-  emblem: gods/chinese/emblems/chih-sung-tzu.webp
-- id: chinese/chung-kuel
-  portrait: gods/chinese/chung-kuel.webp
-  emblem: gods/chinese/emblems/chung-kuel.webp
-- id: chinese/fei-lien-feng-po
-  portrait: gods/chinese/fei-lien-feng-po.webp
-  emblem: gods/chinese/emblems/fei-lien-feng-po.webp
-- id: chinese/huan-ti
-  portrait: gods/chinese/huan-ti.webp
-  emblem: gods/chinese/emblems/huan-ti.webp
-- id: chinese/kuan-yin
-  portrait: gods/chinese/kuan-yin.webp
-  emblem: gods/chinese/emblems/kuan-yin.webp
-- id: chinese/lei-kung
-  portrait: gods/chinese/lei-kung.webp
-  emblem: gods/chinese/emblems/lei-kung.webp
-- id: chinese/lu-yueh
-  portrait: gods/chinese/lu-yueh.webp
-  emblem: gods/chinese/emblems/lu-yueh.webp
-- id: chinese/no-cha
-  portrait: gods/chinese/no-cha.webp
-  emblem: gods/chinese/emblems/no-cha.webp
-- id: chinese/shan-hai-ching
-  portrait: gods/chinese/shan-hai-ching.webp
-  emblem: gods/chinese/emblems/shan-hai-ching.webp
-- id: chinese/shang-ti
-  portrait: gods/chinese/shang-ti.webp
-  emblem: gods/chinese/emblems/shang-ti.webp
-- id: chinese/tou-mu
-  portrait: gods/chinese/tou-mu.webp
-  emblem: gods/chinese/emblems/tou-mu.webp
-- id: chinese/wen-chung
-  portrait: gods/chinese/wen-chung.webp
-  emblem: gods/chinese/emblems/wen-chung.webp
-- id: chinese/yen-wang-yeh
-  portrait: gods/chinese/yen-wang-yeh.webp
-  emblem: gods/chinese/emblems/yen-wang-yeh.webp
-- id: indian/agni
-  portrait: gods/indian/agni.webp
-  emblem: gods/indian/emblems/agni.webp
-- id: indian/indra
-  portrait: gods/indian/indra.webp
-  emblem: gods/indian/emblems/indra.webp
-- id: indian/kali
-  portrait: gods/indian/kali.webp
-  emblem: gods/indian/emblems/kali.webp
-- id: indian/karttikeya
-  portrait: gods/indian/karttikeya.webp
-  emblem: gods/indian/emblems/karttikeya.webp
-- id: indian/lakshmi
-  portrait: gods/indian/lakshmi.webp
-  emblem: gods/indian/emblems/lakshmi.webp
-- id: indian/ratri
-  portrait: gods/indian/ratri.webp
-  emblem: gods/indian/emblems/ratri.webp
-- id: indian/rudra
-  portrait: gods/indian/rudra.webp
-  emblem: gods/indian/emblems/rudra.webp
-- id: indian/surya
-  portrait: gods/indian/surya.webp
-  emblem: gods/indian/emblems/surya.webp
-- id: indian/tvashtri
-  portrait: gods/indian/tvashtri.webp
-  emblem: gods/indian/emblems/tvashtri.webp
-- id: indian/ushas
-  portrait: gods/indian/ushas.webp
-  emblem: gods/indian/emblems/ushas.webp
-- id: indian/varuna
-  portrait: gods/indian/varuna.webp
-  emblem: gods/indian/emblems/varuna.webp
-- id: indian/vishnu
-  portrait: gods/indian/vishnu.webp
-  emblem: gods/indian/emblems/vishnu.webp
-- id: indian/yama
-  portrait: gods/indian/yama.webp
-  emblem: gods/indian/emblems/yama.webp
-- id: japanese/hachiman
-  portrait: gods/japanese/hachiman.webp
-  emblem: gods/japanese/emblems/hachiman.webp
-- id: japanese/oh-kuni-nushi
-  portrait: gods/japanese/oh-kuni-nushi.webp
-  emblem: gods/japanese/emblems/oh-kuni-nushi.webp
-- id: japanese/raiden
-  portrait: gods/japanese/raiden.webp
-  emblem: gods/japanese/emblems/raiden.webp
-- id: japanese/susanowo
-  portrait: gods/japanese/susanowo.webp
-  emblem: gods/japanese/emblems/susanowo.webp
-- id: japanese/tsukiyomi
-  portrait: gods/japanese/tsukiyomi.webp
-  emblem: gods/japanese/emblems/tsukiyomi.webp
-- id: celtic/brigit
-  portrait: gods/celtic/brigit.webp
-  emblem: gods/celtic/emblems/brigit.webp
-- id: celtic/dagda
-  portrait: gods/celtic/dagda.webp
-  emblem: gods/celtic/emblems/dagda.webp
-- id: celtic/diancecht
-  portrait: gods/celtic/diancecht.webp
-  emblem: gods/celtic/emblems/diancecht.webp
-- id: celtic/dunatis
-  portrait: gods/celtic/dunatis.webp
-  emblem: gods/celtic/emblems/dunatis.webp
-- id: celtic/goibhniu
-  portrait: gods/celtic/goibhniu.webp
-  emblem: gods/celtic/emblems/goibhniu.webp
-- id: celtic/lugh
-  portrait: gods/celtic/lugh.webp
-  emblem: gods/celtic/emblems/lugh.webp
-- id: celtic/manannan-mac-lir
-  portrait: gods/celtic/manannan-mac-lir.webp
-  emblem: gods/celtic/emblems/manannan-mac-lir.webp
-- id: celtic/morrigan
-  portrait: gods/celtic/morrigan.webp
-  emblem: gods/celtic/emblems/morrigan.webp
-- id: celtic/nuada
-  portrait: gods/celtic/nuada.webp
-  emblem: gods/celtic/emblems/nuada.webp
-- id: celtic/oghma
-  portrait: gods/celtic/oghma.webp
-  emblem: gods/celtic/emblems/oghma.webp
-- id: celtic/silvanus
-  portrait: gods/celtic/silvanus.webp
-  emblem: gods/celtic/emblems/silvanus.webp
-- id: finnish/ahto
-  portrait: gods/finnish/ahto.webp
-  emblem: gods/finnish/emblems/ahto.webp
-- id: finnish/kiputytto
-  portrait: gods/finnish/kiputytto.webp
-  emblem: gods/finnish/emblems/kiputytto.webp
-- id: finnish/loviatar
-  portrait: gods/finnish/loviatar.webp
-  emblem: gods/finnish/emblems/loviatar.webp
-- id: finnish/surma
-  portrait: gods/finnish/surma.webp
-  emblem: gods/finnish/emblems/surma.webp
-- id: finnish/tuonetar
-  portrait: gods/finnish/tuonetar.webp
-  emblem: gods/finnish/emblems/tuonetar.webp
-- id: finnish/tuoni
-  portrait: gods/finnish/tuoni.webp
-  emblem: gods/finnish/emblems/tuoni.webp
-- id: finnish/ukko
-  portrait: gods/finnish/ukko.webp
-  emblem: gods/finnish/emblems/ukko.webp
-- id: finnish/untamo
-  portrait: gods/finnish/untamo.webp
-  emblem: gods/finnish/emblems/untamo.webp
-- id: babylonian/anshar
-  portrait: gods/babylonian/anshar.webp
-  emblem: gods/babylonian/emblems/anshar.webp
-- id: babylonian/anu
-  portrait: gods/babylonian/anu.webp
-  emblem: gods/babylonian/emblems/anu.webp
-- id: babylonian/druaga
-  portrait: gods/babylonian/druaga.webp
-  emblem: gods/babylonian/emblems/druaga.webp
-- id: babylonian/girru
-  portrait: gods/babylonian/girru.webp
-  emblem: gods/babylonian/emblems/girru.webp
-- id: babylonian/ishtar
-  portrait: gods/babylonian/ishtar.webp
-  emblem: gods/babylonian/emblems/ishtar.webp
-- id: babylonian/marduk
-  portrait: gods/babylonian/marduk.webp
-  emblem: gods/babylonian/emblems/marduk.webp
-- id: babylonian/nergal
-  portrait: gods/babylonian/nergal.webp
-  emblem: gods/babylonian/emblems/nergal.webp
-- id: babylonian/ramman
-  portrait: gods/babylonian/ramman.webp
-  emblem: gods/babylonian/emblems/ramman.webp
-- id: sumerian/enki
-  portrait: gods/sumerian/enki.webp
-  emblem: gods/sumerian/emblems/enki.webp
-- id: sumerian/enlil
-  portrait: gods/sumerian/enlil.webp
-  emblem: gods/sumerian/emblems/enlil.webp
-- id: sumerian/inanna
-  portrait: gods/sumerian/inanna.webp
-  emblem: gods/sumerian/emblems/inanna.webp
-- id: sumerian/nanna-sin
-  portrait: gods/sumerian/nanna-sin.webp
-  emblem: gods/sumerian/emblems/nanna-sin.webp
-- id: sumerian/nin-hursag
-  portrait: gods/sumerian/nin-hursag.webp
-  emblem: gods/sumerian/emblems/nin-hursag.webp
-- id: sumerian/utu
-  portrait: gods/sumerian/utu.webp
-  emblem: gods/sumerian/emblems/utu.webp
-- id: nehwon/aarth
-  portrait: gods/nehwon/aarth.webp
-  emblem: gods/nehwon/emblems/aarth.webp
-- id: nehwon/gods-of-trouble
-  portrait: gods/nehwon/gods-of-trouble.webp
-  emblem: gods/nehwon/emblems/gods-of-trouble.webp
-- id: nehwon/hate
-  portrait: gods/nehwon/hate.webp
-  emblem: gods/nehwon/emblems/hate.webp
-- id: nehwon/issek-of-the-jug
-  portrait: gods/nehwon/issek-of-the-jug.webp
-  emblem: gods/nehwon/emblems/issek-of-the-jug.webp
-- id: nehwon/kos
-  portrait: gods/nehwon/kos.webp
-  emblem: gods/nehwon/emblems/kos.webp
-- id: nehwon/rat-god
-  portrait: gods/nehwon/rat-god.webp
-  emblem: gods/nehwon/emblems/rat-god.webp
-- id: nehwon/red-god
-  portrait: gods/nehwon/red-god.webp
-  emblem: gods/nehwon/emblems/red-god.webp
-- id: nehwon/spider-god
-  portrait: gods/nehwon/spider-god.webp
-  emblem: gods/nehwon/emblems/spider-god.webp
-- id: nehwon/votishal
-  portrait: gods/nehwon/votishal.webp
-  emblem: gods/nehwon/emblems/votishal.webp
-- id: melnibonean/grome
-  portrait: gods/melnibonean/grome.webp
-  emblem: gods/melnibonean/emblems/grome.webp
-- id: melnibonean/kakatal
-  portrait: gods/melnibonean/kakatal.webp
-  emblem: gods/melnibonean/emblems/kakatal.webp
-- id: melnibonean/misha
-  portrait: gods/melnibonean/misha.webp
-  emblem: gods/melnibonean/emblems/misha.webp
-- id: melnibonean/straasha
-  portrait: gods/melnibonean/straasha.webp
-  emblem: gods/melnibonean/emblems/straasha.webp
-- id: cthulhu/azathoth
-  portrait: gods/cthulhu/azathoth.webp
-  emblem: gods/cthulhu/emblems/azathoth.webp
-- id: cthulhu/cthuga
-  portrait: gods/cthulhu/cthuga.webp
-  emblem: gods/cthulhu/emblems/cthuga.webp
-- id: cthulhu/ithaqua
-  portrait: gods/cthulhu/ithaqua.webp
-  emblem: gods/cthulhu/emblems/ithaqua.webp
-- id: cthulhu/nyarlathotep
-  portrait: gods/cthulhu/nyarlathotep.webp
-  emblem: gods/cthulhu/emblems/nyarlathotep.webp
-- id: cthulhu/yog-sothoth
-  portrait: gods/cthulhu/yog-sothoth.webp
-  emblem: gods/cthulhu/emblems/yog-sothoth.webp
 - id: faerunian/auril
   portrait: gods/faerunian/auril.webp
   emblem: gods/faerunian/emblems/auril.webp
@@ -2151,14 +1882,6 @@
   portrait: gods/faerunian/jergal.webp
   emblem: gods/faerunian/emblems/jergal.webp
   symbol: "卷轴上一个没有下颌的骷髅和一支羽毛笔"
-  lore:
-    - title: "耐色瑞尔的时候"
-      body: "那时他是灰色荒野的大神，万物终结之主，管死亡、死者、坟墓和不死生物，负责记下每个亡魂的去处、维持死界的秩序。他喜怒不形于色，声音空洞如废墓里的低语，被画成一具枯瘦的木乃伊，淡黄的眼，昆虫般的下颚。他和阿曼纳塔交情深，和提喀勉强合作。"
-    - title: "那时的教义"
-      body: "人一出生，就注定有一处永恒的安息地；活着就是去找到它。权势和欢乐、软弱和痛苦一样短暂，只有死亡是绝对的。为混乱的生命找秩序，做好迎接死亡的准备。不死不是解脱，只是少数被选中侍奉他的人的义务。"
-    - title: "那时的教会"
-      body: "祭司被称作末日公证者，日复一日地维护记载亡者和灵魂归宿的卷轴，也受雇保管税册、记录生死、整理贵族家谱、处理尸体。付不起体面葬礼的人，死后会被当作僵尸劳工用上一阵抵债。最古老的神殿在塞汶顿，人称末日穹庐，高阶祭司是一具强大的古木乃伊。"
-  loreSource: "2 版《耐色瑞尔：魔法帝国》（Netheril: Empire of Magic，1996），中文载于「最深的地下城」"
 - id: faerunian/kelemvor
   portrait: gods/faerunian/kelemvor.webp
   emblem: gods/faerunian/emblems/kelemvor.webp
@@ -2280,19 +2003,11 @@
       body: "让所有渴望她光芒的人都受到照拂。月有盈亏，人生也是如此。信赖她的光，她祝福所有被月光照到的生命。"
     - title: "教会"
       body: "牧师说，月光照到的地方都是女神的圣地。信徒极有耐心，随时以宽容倾听、以双手抚慰别人。她的神殿各式各样，有荒野里的小祭坛，也有露天或开天窗的大殿，但一定有波光粼粼的水池和小巧的花园。"
-    - title: "耐色瑞尔的时候"
-      body: "那时她是约瑟园的大神，住在月之门，管月亮、星辰、梦，纯洁、美、爱情和婚姻，航海和认路，流浪的人，善良和中立的兽化人，还有秋天。人称银色女士、月之少女、白夜之女。迦纳斯、密丝瑞尔、提喀是她的盟友，柯萨、摩安多、莎尔、塔哥斯是她的仇家。\n\n帝国覆灭以后她的神力一路往下掉，一度只剩小神的力量，靠别的神庇护才没折在莎尔手里；爱和美归了淑妮。动荡之年以后她回到中等神。提喀分成泰摩拉和贝莎巴的时候，她为老朋友掉的眼泪成了神器「苏伦之泪」；传说哪天那两位重新合成提喀，这件神器就会碎掉。"
-  loreSource: "3 版《信仰与神系》（Faiths and Pantheons，2002），中文载于「最深的地下城」；耐色瑞尔一节据 2 版《耐色瑞尔：魔法帝国》的神表（末日守卫 2004 年整理，载于纯美苹果园），苏伦之泪出自《瓦罗的魔法全指南》（Volo's Guide to All Things Magical）"
+  loreSource: "3 版《信仰与神系》（Faiths and Pantheons，2002），中文载于「最深的地下城」"
 - id: faerunian/shar
   portrait: gods/faerunian/shar.webp
   emblem: gods/faerunian/emblems/shar.webp
   symbol: "深紫色镶边的黑圆盘"
-  lore:
-    - title: "耐色瑞尔的时候"
-      body: "那时她已是灰色荒野的大神，管黑暗、夜晚、憎恨、失落、遗忘、噩梦、谎言、秘密、背叛和谋杀，住在失却之殿。她被画成紫睛黑眸的高大女子，或紫黑肤色、乌发飘逸的美人。她爱策划阴谋、摆布别人，常拉着摩安多和柯萨入伙。她恨阿曼纳塔的光和教条；和苏伦的仗从时间破晓时就开始了，谁也不指望宽恕。"
-    - title: "那时的教会"
-      body: "教会由一个个地下小组组成，每组一名牧师带几个信徒，彼此多不相识，也不穿统一的服装。信徒互称夜之兄弟、夜之姊妹。教义要他们只对忠于自己的人吐露秘密，不信任何成功的希望或许诺，尽力熄灭月光。"
-  loreSource: "2 版《耐色瑞尔：魔法帝国》（Netheril: Empire of Magic，1996），中文载于「最深的地下城」"
 - id: faerunian/sharess
   portrait: gods/faerunian/sharess.webp
   emblem: gods/faerunian/emblems/sharess.webp
@@ -2480,6 +2195,7 @@
   emblem: gods/elven/emblems/aerdrie-faenya.webp
   symbol: "云上一只鸟的剪影"
 - id: elven/corellon-larethian
+  text: "大神，精灵的神。阵营混乱善良，圣徽是一弯新月。"
   portrait: gods/elven/corellon-larethian.webp
   emblem: gods/elven/emblems/corellon-larethian.webp
   stats:
@@ -2605,6 +2321,7 @@
   emblem: gods/dwarven/emblems/marthammor-duin.webp
   symbol: "高筒靴前竖着的一柄钉头锤"
 - id: dwarven/moradin
+  text: "大神，矮人的神。阵营守序善良，圣徽是锤子和铁砧。"
   portrait: gods/dwarven/moradin.webp
   emblem: gods/dwarven/emblems/moradin.webp
   stats:
@@ -2724,6 +2441,7 @@
   emblem: gods/halfling/emblems/urogalan.webp
   symbol: "狗头的剪影"
 - id: halfling/yondalla
+  text: "大神，半身人的神。阵营守序善良，圣徽是画着丰饶角的盾。"
   portrait: gods/halfling/yondalla.webp
   emblem: gods/halfling/emblems/yondalla.webp
   stats:
@@ -2820,6 +2538,7 @@
   emblem: gods/orc/emblems/bahgtru.webp
   symbol: "折断的腿骨"
 - id: orc/gruumsh
+  text: "大神，兽人的神。阵营混乱邪恶，圣徽是一只空眼眶。"
   portrait: gods/orc/gruumsh.webp
   emblem: gods/orc/emblems/gruumsh.webp
   stats:
@@ -2892,16 +2611,6 @@
 - id: giant/grolantor
   portrait: gods/giant/grolantor.webp
   emblem: gods/giant/emblems/grolantor.webp
-  lore:
-    - title: "样貌"
-      body: "一个二十五尺高的山丘巨人，腰上系着几条拿矮人胡子编的带子，手里一根特大的木棒，名叫「碎矮人」。恐狼是他的圣兽。"
-    - title: "家世"
-      body: "盎恩的儿子，第三代巨人神，母亲是一位没留下名字的天空女神。长辈管他和弗摩巨人的神卡隆托（Karontor）叫「矮子」。兄弟里他第二坏、第一蠢，兄弟们嫌他又蠢又弱，不认他。他和不忠的曼诺结过盟，被盎恩流放到卡瑟利；盎恩退隐以后这道禁令没人管了，他如今在卡瑟利和无底深渊之间来回。\n\n传说山丘巨人是他造的：把早先各窝巨人里长不大的凑到一起配种，后来又和蛇、蛇发的鬼婆、鬼婆的女神卡姬卢娜（Cegilune）交配，血统越来越杂。双头巨人据说是他和一条两头都长着脑袋的巨蛇的后代。他几次被姐姐西亚缇追着打，在地精和矮人的神里仇家不少。"
-    - title: "领地"
-      body: "农场在卡瑟利第二层酸林狱层。他头顶那几颗球归沙托狱魔管，它们向他称臣，不是敬他，是怕他手下那支巨人祈并者的大军。领地本身不过一间木屋。费伦的说法是农场在巨人之乡的山麓，祈并者在附近的山丘上游荡，逮到别的祈并者就吃。"
-    - title: "教义"
-      body: "强壮，蠢得理直气壮。他教信徒欺负「小个子」，也就是比山丘巨人小的一切种族。他的萨满死不承认山丘巨人比别的巨人矮。双头巨人把他当成两面的神来拜，教义和山丘巨人的出入不小，两族常因此结不成盟。最要紧的一条：永远不认弱，见了弱的就碾碎。"
-  loreSource: "一楼夜雨 2013 年发在纯美苹果园的编译稿，原文是英文维基条目，底本是 2 版《怪物神话》（Monster Mythology，1992）"
 - id: giant/hiatea
   portrait: gods/giant/hiatea.webp
   emblem: gods/giant/emblems/hiatea.webp
@@ -2918,18 +2627,6 @@
   portrait: gods/giant/skoraeus-stonebones.webp
   emblem: gods/giant/emblems/skoraeus-stonebones.webp
   symbol: "钟乳石"
-  lore:
-    - title: "样貌"
-      body: "一个巨大的石巨人，四肢粗壮，皮肤像花岗岩。人称石之王、活岩石。埋在世界核心的诅咒和魔法，他知道许多。守序和混乱他都信不过。洞熊是他的圣兽。"
-    - title: "家世"
-      body: "盎恩的儿子，第二代巨人神，和苏尔特尔、索列姆差不多同时出生。据说是兄弟们的恶把他逼到了地下，从此除了自己和石巨人什么都不管。非办不可的时候，他会去找矮人和侏儒的神：矮人的杜马松垠是他的盟友，侏儒的神他偶尔也去坐坐。"
-    - title: "领地"
-      body: "没有固定的领地。他在主物质界和外层位面之间走，有时住在世界的核心，靠岩石的颤动知道外面的事。他从不到地面上来，连一条通地面的路也不留。"
-    - title: "教义"
-      body: "除了石巨人他什么都不关心。照他的意思，石巨人最好跟谁都不来往。他教信徒：美就是真，知识就是力量；秘密是最大的力量，幽暗地域里全是秘密。"
-    - title: "教会"
-      body: "祭司穿石灰色的袍子和兽皮。石巨人的社会由他们主持，管得沉闷、守旧。他们看守从前留下的杰作和知识，教族人躲着别的巨人，别的种族更不用说。他们能从岩石的形状和颜色里看兆头，许多时间花在冥想和雕刻上，使战锤。每三个月左右，祭司独自下到地底，不带吃的，四天后回来。信别的神的石巨人也得听他们的，违了教诲就要冥想赎罪。灰鹰的水晶雾山脉和洛特米尔山里有他的信徒。"
-  loreSource: "一楼夜雨 2013 年发在纯美苹果园的编译稿，原文是英文维基条目，底本是 2 版《怪物神话》（Monster Mythology，1992）"
 - id: giant/stronmaus
   portrait: gods/giant/stronmaus.webp
   emblem: gods/giant/emblems/stronmaus.webp
@@ -2938,18 +2635,6 @@
   portrait: gods/giant/surtr.webp
   emblem: gods/giant/emblems/surtr.webp
   symbol: "燃烧的剑"
-  lore:
-    - title: "样貌"
-      body: "一个特别高大的火巨人，头发和眉毛是噼啪作响的火，穿一身烧红的铁甲，使一把十五尺长的燃烧铁剑。地狱犬是他的圣兽。"
-    - title: "家世"
-      body: "盎恩的儿子，第二代巨人神，和司寇雷乌斯、索列姆差不多同时出生。冰和火处不来，他和索列姆也一样，两边的信徒也一样。"
-    - title: "领地"
-      body: "约瑟园第二层火之乡整层都算他的王国。境内有一道门通火元素位面的黄铜城，火巨灵在那一头设了前哨，火巨人和火巨灵互相雇佣。火山连成的山脉叫大蛇之脊，是他堆起来的。这里唯一的液体是铅湖，火巨人把犯人扔进去。有名的地方还有诺加诺克镇、苏尔特尔的锻炉和他那座石头法塔。"
-    - title: "教义"
-      body: "火纯净，火有力。弱的和不纯的被火烧伤，强的活下来。火是好用的工具，要敬着它，管不住就危险。"
-    - title: "教会"
-      body: "信徒差不多全是巨人，少数别族的人得了他许可，都瞒着不说。祭司多半是建筑师和铁匠，不干这两样的负责讲故事，给部族鼓劲。他们穿战盔和铁板甲，一身火红，使巨剑。神庙多半藏着；不藏的是巨大的厅堂，里面存着兵器，为终结世界的那一战预备着。来客只有几秒钟说明来意，火巨人不喜欢留目击者。圣日是夏至。他不要献祭，也不要谁赎罪。"
-  loreSource: "一楼夜雨 2013 年发在纯美苹果园的编译稿，原文是英文维基条目，底本是 2 版《怪物神话》（Monster Mythology，1992）。更细的资料在 3 版《神祇与半神》的北欧神系里"
 - id: giant/thrym
   portrait: gods/giant/thrym.webp
   emblem: gods/giant/emblems/thrym.webp
@@ -2957,22 +2642,6 @@
 - id: giant/vaprak
   portrait: gods/giant/vaprak.webp
   emblem: gods/giant/emblems/vaprak.webp
-  lore:
-    - title: "样貌"
-      body: "一个棕绿相间的可怕人形，样子在巨魔和食人魔之间。人称毁灭者。他不谋划，也不多想，只管用最快的速度砸烂眼前的东西，也催着信徒这么干。"
-    - title: "家世"
-      body: "盎恩的敌人。传说一个丑陋的女食人魔扮了相去勾引盎恩，生下来的就是他。他对别的巨人神又敬又怕，更怕自己的族人丢下他去拜他们。他有三个儿子，据说是世上最早的三个食人魔法师。"
-    - title: "领地"
-      body: "碎石域，无底深渊第 524 层，一道巨崖底下的一个简陋的洞。费伦的说法是这个洞在巨人之乡，那里别的住民都看不起他和他的祈并者，他们则躲着巨人走。"
-    - title: "教会"
-      body: "他教信徒打得狂、抢得凶。他自己心里怕，就让信徒一刻不得闲。祭司穿血红的铁甲和战盔，要壮，要好斗，到处找仗打；平日拿木棍互相敲打当锻炼，在一个只认拳头的社会里这样才站得住。他们使巨木棒。神龛设在巨魔和食人魔的巢里。\n\n有的巨魔部落有个怪仪式叫「六日夜」：想出头的人不带吃的，只带一点水，把自己关进黑洞里六天，表示对他和对首领的忠心。熬过来的人，身价就不一样了。"
-  loreSource: "一楼夜雨 2013 年发在纯美苹果园的编译稿，原文是英文维基条目，底本是 2 版《怪物神话》（Monster Mythology，1992）"
-- id: monstrous/blibdoolpoolp
-  portrait: gods/monstrous/blibdoolpoolp.webp
-  emblem: gods/monstrous/emblems/blibdoolpoolp.webp
-- id: monstrous/eadro
-  portrait: gods/monstrous/eadro.webp
-  emblem: gods/monstrous/emblems/eadro.webp
 - id: monstrous/great-mother
   portrait: gods/monstrous/great-mother.webp
   emblem: gods/monstrous/emblems/great-mother.webp
@@ -2981,9 +2650,6 @@
   portrait: gods/monstrous/hlal.webp
   emblem: gods/monstrous/emblems/hlal.webp
   symbol: "翻开的书"
-- id: monstrous/hruggek
-  portrait: gods/monstrous/hruggek.webp
-  emblem: gods/monstrous/emblems/hruggek.webp
 - id: monstrous/ilsensine
   portrait: gods/monstrous/ilsensine.webp
   emblem: gods/monstrous/emblems/ilsensine.webp
@@ -3039,24 +2705,9 @@
     - title: "教会"
       body: "牧师平常的活是指挥战争、组织劫掠商队、布置部落的防御，尤其是造陷阱，还监督采矿；有的组织探险队去找新矿。每个狗头人社群都有他的神殿或祭坛，直接凿在坚硬的岩石里，要走一条又窄又曲折、满是陷阱的小道才能到，殿里昏暗狭窄。"
   loreSource: "3 版《神祇与半神》（Deities and Demigods，2002）D&D 神系一章，中文载于「最深的地下城」"
-- id: monstrous/laogzed
-  portrait: gods/monstrous/laogzed.webp
-  emblem: gods/monstrous/emblems/laogzed.webp
-- id: monstrous/maglubiyet
-  portrait: gods/monstrous/maglubiyet.webp
-  emblem: gods/monstrous/emblems/maglubiyet.webp
 - id: monstrous/null
   portrait: gods/monstrous/null.webp
   emblem: gods/monstrous/emblems/null.webp
-- id: monstrous/sekolah
-  portrait: gods/monstrous/sekolah.webp
-  emblem: gods/monstrous/emblems/sekolah.webp
-- id: monstrous/semuanya
-  portrait: gods/monstrous/semuanya.webp
-  emblem: gods/monstrous/emblems/semuanya.webp
-- id: monstrous/skerrit
-  portrait: gods/monstrous/skerrit.webp
-  emblem: gods/monstrous/emblems/skerrit.webp
 - id: monstrous/task
   portrait: gods/monstrous/task.webp
   emblem: gods/monstrous/emblems/task.webp
@@ -3112,12 +2763,6 @@
     - title: "教会"
       body: "和巴哈姆特一样，她几乎没有牧师和神殿，只接受邪恶的牧师；他们和她一样，在找一块只属于恶龙的「净土」。多数恶龙拜她，却几乎没有哪条在巢里给她设神龛，因为不想让她那双贪婪的眼睛总盯着自己的宝藏。"
   loreSource: "3 版《神祇与半神》（Deities and Demigods，2002）D&D 神系一章，中文载于「最深的地下城」"
-- id: american-indian/hotoru
-  portrait: gods/american-indian/hotoru.webp
-  emblem: gods/american-indian/emblems/hotoru.webp
-- id: american-indian/raven
-  portrait: gods/american-indian/raven.webp
-  emblem: gods/american-indian/emblems/raven.webp
 - id: monstrous/bahamut
   god: {"name": "巴哈姆特", "en": "Bahamut", "text": "小神，善龙和风的神。阵营守序善良，圣徽是乳白色星云上的一颗星。人称白金龙、善龙之王、北风之主。", "plane": "七重天堂山", "href": "/celestia/"}
   portrait: gods/monstrous/bahamut.webp
@@ -5638,250 +5283,6 @@
     - title: "教会"
       body: "牧师传授达苏，讲赞雅和汝欧肯之道。他们四处流浪砥砺身心，在神殿内外经受许多试炼；遇到猩红兄弟会的武僧就动手。"
   loreSource: "《灰鹰活世界地名志》（Living Greyhawk Gazetteer，2000）诸神一章，中文载于「最深的地下城」"
-- id: netherese/amaunator
-  portrait: gods/netherese/amaunator.webp
-  emblem: gods/netherese/emblems/amaunator.webp
-  god:
-    name: "阿曼纳塔"
-    en: "Amaunator"
-    text: "大神，官僚、契约、律法、秩序、太阳和王权的神。阵营守序中立，圣徽是中间有张脸的日轮。人称金光闪耀之神、永恒的光辉之主、法律的守护者。"
-    plane: "机械境"
-    href: "/mechanus/"
-    frame: "耐色瑞尔"
-    note: "住在永恒光辉之堡"
-  lore:
-    - title: "那时"
-      body: "律法和太阳之神，裁决公正而不留情，许多君主、战士和大法师敬他。他是个瘦高的银发男子，银白短须，皮肤泛着柔和的金光，一手权杖，一手巨大的法典，穿紫黑长袍。他凡事要有据可查，极讲字面，不太顾法律的本意。他也被当作时间的守护者，那是一纸和别的神订下的契约强加给他的头衔。耶各是他的挚友，柯萨是他的死敌。"
-    - title: "教义"
-      body: "法律就是权威，它维系社会的秩序，否则世界将陷入混乱。法律像太阳每天东升一样不可动摇，一切纷争和罪行都能在法律里化解。学法律，把它活进日子里，字字遵从；别质疑上位者的裁决。"
-    - title: "教会"
-      body: "祭司多是有权势的政客，做宗教领袖和顾问，等级森严、规矩繁多。他们个个要通晓各地大小法律，常到法庭上实践，也常当法官，替人断合同和买卖的纠纷，教会因此十分富足。最神圣的日子是纪念诸神在他公断下立约的那天，在每年第三个满月；夏至是另一个大日子。最宏伟的神殿在联众城，人称青色的太阳之城。"
-    - title: "后来"
-      body: "帝国覆灭后他沉寂下去，信仰几乎断绝，职权被提尔、海姆、托姆这几位守序的神分走。"
-  loreSource: "2 版《耐色瑞尔：魔法帝国》（Netheril: Empire of Magic，1996），中文载于「最深的地下城」"
-- id: netherese/koazh
-  portrait: gods/netherese/koazh.webp
-  emblem: gods/netherese/emblems/koazh.webp
-  god:
-    name: "柯萨"
-    en: "Kozah"
-    text: "大神，风暴、毁灭、叛乱、冲突、火灾和地震的神。阵营混乱邪恶，圣徽是深红底上两道白杠夹一道白色闪电。人称破坏神、暴虐之神、风暴之主、狂焰。"
-    plane: "万魔殿"
-    href: "/pandemonium/"
-    frame: "耐色瑞尔"
-    note: "住在毁灭堡"
-  lore:
-    - title: "那时"
-      body: "天地间的破坏之力，管风暴、山火、地震、龙卷和一切毁坏，招揽破坏者、劫匪和易被煽动的乌合之众。他是个宽肩黑发、满脸胡须的年轻男子，眼里金焰爆燃、电光乱窜，穿黑皮甲和半身铠，不戴头盔。凡是用魔法操控风和天气的，他都当仇敌，耐色瑞尔的大法师也不例外。他在飓风中心狂笑，在城里化作两团拳头似的雷云。"
-    - title: "教义"
-      body: "生命是一团乱麻，天地混沌交合的产物，所以能拿就拿，谁知道柯萨何时送你去阴间。只有柯萨能驾驭这些力量；向他祈祷、替他传教，才能免于狂风、冰雹、洪水、干旱和暴雪。"
-    - title: "教会"
-      body: "祭司叫风暴侍者，四处巡游，宣扬末日。他们放纵私欲，只要每十天唤一场风暴或干一件大规模的暴行就行，许多人干脆当了强盗。节令时召唤雷霆，要用闪电献祭一个有智慧的生灵。最大的神殿在蒙尼迦尔，建得像一道旋风，那里的人盼着魔法毁灭、帝国垮台。很多大法师下令禁止拜他。"
-    - title: "后来"
-      body: "耐色瑞尔的柯萨，就是后来费伦的塔烙斯。"
-  loreSource: "2 版《耐色瑞尔：魔法帝国》（Netheril: Empire of Magic，1996），中文载于「最深的地下城」"
-- id: netherese/moander
-  portrait: gods/netherese/moander.webp
-  emblem: gods/netherese/emblems/moander.webp
-  god:
-    name: "摩安多"
-    en: "Moander"
-    text: "小神，腐朽、腐败、堕落和寄生的神。阵营混乱邪恶，圣徽是直立的右手，掌心一张长獠牙的女人嘴。人称黑暗诱导者、腐蚀之神、伟岸的恐惧之神。"
-    plane: "无底深渊"
-    href: "/abyss/"
-    frame: "耐色瑞尔"
-    note: "住在拉然卓斯的残腐丘冢"
-  lore:
-    - title: "那时"
-      body: "腐蚀、堕落和腐朽之神，男女不明，文献多称它「它」。它是个冷酷卑鄙的暴君，以摧折弱小为乐，撒谎成性，把信徒当傀儡。人们描述它像一大团腐烂植物和肉块，隐约有人形，裹满卷曲的藤须，藤须末端是许多长满利齿、嘈杂不休的口。它的触须能钻进活物的身体，把人当木偶摆弄。"
-    - title: "教义"
-      body: "亲手拿活的祭品献给伟大的摩安多，砍倒大树作献祭，守护它显身的地方，热切地攫取力量。新人被摩安多之种控制时，会在噩梦里听到它的神旨：别怀疑我，去为我夺取力量和名势，去杀，让腐朽遮蔽万物。"
-    - title: "教会"
-      body: "入教的人要熬过一个仪式，被植入一颗摩安多之种，种子慢慢长遍全身，把内里化成腐烂的植物。祭司叫摩安多的宠仆，多是孤独迷茫的人。它的凡间之躯烂得很快，宠仆们忙着用朽木、粪土和腐尸给它堆新的身体，再用一滴活种的血唤醒它。他们不生病、不中毒，能吃任何腐烂的东西。"
-    - title: "后来"
-      body: "它的化身后来被凡德·维恩佛斯培消灭。"
-  loreSource: "2 版《耐色瑞尔：魔法帝国》（Netheril: Empire of Magic，1996），中文载于「最深的地下城」"
-- id: netherese/mystryl
-  portrait: gods/netherese/mystryl.webp
-  emblem: gods/netherese/emblems/mystryl.webp
-  god:
-    name: "密丝瑞尔"
-    en: "Mystryl"
-    text: "大神，魔法、咒语、魔网、施法者、创造、发明和知识的神。阵营混乱中立，圣徽是一颗蓝白色的星。人称秘境女神、缪斯、魔力之母、魔咒夫人。"
-    plane: "混沌海"
-    href: "/limbo/"
-    frame: "耐色瑞尔"
-    note: "住在魔法山"
-  lore:
-    - title: "那时"
-      body: "主宰魔法、咒语、创造、发明和知识的女神，传说教出了诸国度第一位施法者。任何法术一被创造，她立刻知晓。她是个美丽的人类女子，头发幻化着缤纷的颜色，皮肤发光，深蓝的眼里跃动着火光，穿一袭蓝白长袍。她轻佻又深邃，任性又稳重，心绪时刻在变，但大体做她认为对的事。"
-    - title: "教义"
-      body: "爱魔法，为爱而爱，别只把它当随手可用的兵器摆弄世界。魔法是艺术，是女神的礼物，能用它的人都受了大恩，要以高尚律己。常练魔法，也常造魔法，亲手做胜过靠别人；创造比使用更快乐，成果要惠及众人。"
-    - title: "教会"
-      body: "祭司叫秘境之侍，教会人数不多，因为许多大法师自信用不着神。各派系之间关系融洽。祭司能随意让全身或一只手亮起柔和的蓝白光。他们把魔法知识收进秘密的图书馆和密室，留意有潜力的施法者。入教或结合时行跃星式，众祭司合力让信徒飞上云端。唯一允许建在浮空城上的是伊奥勒姆的万秘神宫，不到百年扩建了七次。"
-    - title: "后来"
-      body: "卡尔萨斯想夺她的神力，她为了保住魔网牺牲了自己，耐色瑞尔的浮空城随之坠落。接替她的是密斯特拉。"
-  loreSource: "2 版《耐色瑞尔：魔法帝国》（Netheril: Empire of Magic，1996），中文载于「最深的地下城」"
-- id: netherese/tyche
-  portrait: gods/netherese/tyche.webp
-  emblem: gods/netherese/emblems/tyche.webp
-  god:
-    name: "提喀"
-    en: "Tyche"
-    text: "小神，运气、命运、灾祸、意外、冒险者和商人的神。阵营绝对中立，圣徽是正面红五芒星、反面红三角的发光银盘。人称司命夫人、厄运夫人、笑颜女士。"
-    plane: "奔放之野"
-    href: "/arborea/"
-    frame: "耐色瑞尔"
-    note: "住在奥林匹斯"
-  lore:
-    - title: "那时"
-      body: "运势、好运、胜利和命运的女神，掌管人生的旦夕祸福。人们赞美她，多半是怕她降祸。她身材高挑婀娜，苍白的长发有光泽，蓝绿眼里有金斑，爱穿紫银两色的华服。她爱开玩笑，也爱捉弄严肃的神；她和耶各、塔哥斯都有过情事，还动过追阿曼纳塔的念头。她常出现在赌场、宴会和节庆里。报好运时她化作银白的鹰或飞马；报厄运时成了十二尺高、狂笑扭曲的女巨人。"
-    - title: "教义"
-      body: "人要大胆，活着就是为了无畏和挑战。战吼是「幸运宠爱勇毅」。没方向、没目的的人很快会撞上厄运。勇敢的心和敢闯的行动，大多胜过周密的计划。把自己交给命运，相信自己的运气。"
-    - title: "教会"
-      body: "她很受冒险者欢迎。教会各自为政，每座神殿照高阶祭司的口味管，彼此常争权夺势。高位多由女性担任。祭司走遍各地，鼓动人去冒险、去追梦，只帮敢于挑战的人。见面互碰银盘、对暗语「挑战」「无惧」。仲夏是最大的节日，彻夜狂欢。因布鲁的神殿是一座大赌场，沙德的神殿阴森，满是阴谋。"
-    - title: "后来"
-      body: "后来她被摩安多的腐蚀分裂成两半，好的一半成了泰摩拉，坏的一半成了贝莎巴。"
-  loreSource: "2 版《耐色瑞尔：魔法帝国》（Netheril: Empire of Magic，1996），中文载于「最深的地下城」"
-- id: monstrous/nomog-geaya
-  portrait: gods/monstrous/nomog-geaya.webp
-  emblem: gods/monstrous/emblems/nomog-geaya.webp
-  god:
-    name: "诺莫格-嘎雅"
-    en: "Nomog-Geaya"
-    text: "小神，大地精的神，管战争和权威。阵营守序邪恶，圣徽是交叉的阔剑和手斧。人称将军。"
-    plane: "阿刻戎"
-    href: "/acheron/"
-    frame: "怪物神话"
-    note: "住在克朗戈，马格鲁比耶的地盘。马格鲁比耶让他住进来，是为了看着他"
-  lore:
-    - title: "样貌"
-      body: "一个高大有力的大地精，淡灰色的皮，冷橙色的眼，一口鲨鱼似的牙。他一只手不离阔剑，另一只手不离手斧。除了残忍，他脸上没有别的表情；非说不可的时候才开口。他就拿这份沉默和冷硬当威严。"
-    - title: "关系"
-      body: "他听命于马格鲁比耶，在大地精心里排在马格鲁比耶后面。他厌恶地精的神库戈拜亚格（Khurgorbaeyag），马格鲁比耶把这两位都安置在克朗戈，放在眼皮底下。"
-    - title: "士兵五条"
-      body: "一，用钢和火武装自己。二，把所有大地精部落收到你的旗下。三，猎杀精灵和地精。四，把俘虏活活烧死献给诺莫格-嘎雅，别的祭品他不收。五，没有什么荣誉在诺莫格-嘎雅之上。"
-    - title: "末令兵团"
-      body: "灰鹰的西奥瑞克有一个教团叫末令兵团（Soldiers of the Last Order），创立的人是他的牧师加尔泰（Galtai）。他们照士兵五条行事，相信五条都做到了，他就会降临奥斯，带来一个新世界。他给这些人法术，却不敢公开替他们撑腰；马格鲁比耶把他们看成对自己的威胁。这个教团和他的牧师进阶职业见《龙》杂志第 315 期，那里记他神格 9，给火、战争、守序三个领域。"
-  loreSource: "一楼夜雨 2013 年发在纯美苹果园的编译稿，原文是英文维基条目，底本是 2 版《怪物神话》（Monster Mythology，1992）；末令兵团一节据 lsls 的回帖"
-- id: monstrous/gzemnid
-  portrait: gods/monstrous/gzemnid.webp
-  emblem: gods/monstrous/emblems/gzemnid.webp
-  god:
-    name: "格泽姆尼德"
-    en: "Gzemnid"
-    text: "小神，眼魔的神，管气和雾、遮蔽、欺骗。阵营不详，圣徽是缠着触须的青铜权杖。人称气之巨眼。"
-    plane: "外域"
-    href: "/outlands/"
-    frame: "怪物神话"
-    note: "在外域有一处藏魔法宝物和知识的秘窟"
-  lore:
-    - title: "性情"
-      body: "他不像多数眼魔那么好斗，更会算计，能不动手就不动手。他是幻术的行家，最拿手的是把东西和地方的真相藏起来、拧歪。他像母亲一样在外域有一处秘窟，收着魔法宝物和知识；和母亲不同的是，为了添收藏他肯谈、肯换。能直接杀了闯进来的人拿走东西，他当然更乐意；碰上明摆着比他强、又没先动手的一伙人，他才坐下来谈，谈的时候拿魔法权杖给自己占便宜。他常派化身到主物质界搜罗魔法物品。"
-    - title: "家世"
-      body: "大主母的孩子。她的儿女里，成了神的只知道他一个。拜他的差不多全是眼魔，而且是混乱邪恶的那些。"
-    - title: "化身"
-      body: "一只天蓝色的大眼魔，一只中眼，十只小眼，头顶另有一圈两尺长的小触手，像戴着王冠。这些触手灵活到能使权杖和魔杖。哪个法师手里有他想要的东西，他可能先送一个兆头过去：虚实之间一团翻腾的触手，握着一根权杖，有时就用这个样子直接开口。眼下他的心思在收集能造幻象的强力魔法物品，好让自己更强。"
-  loreSource: "一楼夜雨 2013 年发在纯美苹果园的编译稿，原文是英文维基条目，底本是 2 版《怪物神话》（Monster Mythology，1992），夹有同好编写的《眼魔之书》里的译文"
-- id: monstrous/gorellik
-  portrait: gods/monstrous/gorellik.webp
-  emblem: gods/monstrous/emblems/gorellik.webp
-  god:
-    name: "苟莱利克"
-    en: "Gorellik"
-    text: "半神，豺狼人的旧神，管狩猎、鬣狗和鬣齿兽。阵营混乱邪恶，圣徽是一颗有斑的白色鬣齿兽头。人称猎人、流浪的鬣狗、衰弱之神。"
-    plane: "喧癫空隧"
-    href: "/pandemonium/"
-    frame: "怪物神话"
-    note: "没有领地，在喧癫空隧和无底深渊之间游荡"
-  lore:
-    - title: "怎么衰落的"
-      body: "他是豺狼人最早的守护神，教他们驯鬣齿兽打猎。史前的时候他起码是一位小神。后来豺狼人先改拜巨人的神，再后来恶魔领主耶诺古起来了，把信徒都拢了过去；耶诺古的牧师比他那些不会巫医本事的萨满强。豺狼人的神话里没有谁造了他们这一说，哪个神都没法凭造物主的身份留住他们，他们只拜力量。他教给他们的也正是这个，结果自己栽在这上头。如今他只剩半神的力量，越来越野，越来越像兽。"
-    - title: "样貌"
-      body: "他有两个样子。一个是高大肮脏的豺狼人，黑眼睛，使一把叫「豺牙」的魔法戟，被它砍中的人会吓得掉头就跑。另一个是一头有斑的白色鬣齿兽，利齿利爪；力量衰弱以后他多用这个样子，好伏击路上碰见的东西。别的神名下的豺狼人被这头鬣齿兽咬中，会变成一头只忠于他的鬣齿兽。\n\n哪个样子他都不会施法。他身边总跟着一小群鬣狗和鬣齿兽。他身上的臭味让人作呕，却能迷住犬类，没有犬类会咬他。影响心灵的法术对他没用。"
-    - title: "如今"
-      body: "他在喧癫空隧和深渊里漫无目的地走，信徒一年比一年少，他也不想办法。别的神嫌他野蛮、过时，算不上神，没有谁是他的朋友；也没有谁把他当成值得操心的敌人，连耶诺古都很少想起这位被自己顶掉的前任。\n\n他难得到主物质界来。来了就找豺狼人的寨子：拜耶诺古的，他连寨子带神龛一起毁掉；还拜他的，要么变成鬣齿兽带走，要么留下一头聪明的鬣齿兽萨满给他们。弗林德从不拜他。四版里，他被耶诺古杀了。"
-    - title: "萨满"
-      body: "极少，都是孤立小部落里的雄性豺狼人。他们得是好猎手，带着部落的猎队，别的职责没有。有萨满的部落更凶，养的鬣狗也驯得好。仪式上他们披鬣狗皮，有黑白斑的鬣齿兽皮更好，只是难得。他难得给兆头，给的话是远处的笑声或者嚎叫；惹恼他的人会在夜里不见，第二天只找到啃剩的骨头。"
-  loreSource: "一楼夜雨 2013 年发在纯美苹果园的编译稿，原文是英文维基条目，底本是 2 版《怪物神话》（Monster Mythology，1992）"
-- id: monstrous/psilofyr
-  portrait: gods/monstrous/psilofyr.webp
-  emblem: gods/monstrous/emblems/psilofyr.webp
-  god:
-    name: "泼斯洛菲尔"
-    en: "Psilofyr"
-    text: "中等神，蕈人的神，管群落、医治和哲学。阵营守序中立，圣徽是装着水晶小瓶的菌丝篮。人称蕈人之王、真菌之父、伟大的沉思者。"
-    plane: "机械境"
-    href: "/mechanus/"
-    frame: "怪物神话"
-    note: "住在菌丝境，一枚大齿轮里掏出来的圆洞"
-  lore:
-    - title: "样貌"
-      body: "一个巨大的蕈人，身子浮在离地一点的地方，大片菌丝在身后像波浪一样飘。他的颜色跟着心情变，也跟着四周变，平常是灰蓝色。他好静，爱想事，靠心念和人相通。和树人的神艾曼狄赛因（Emmantiensien）、精灵的瑞利芬·拉拉希尔一样，他和世界树有牵连：有的画像把他画成一棵真菌的世界树，菌丝穿过诸位面，连着世界树的根，一直伸到每一位蕈人王的家里。"
-    - title: "关系"
-      body: "盟友有深侏儒的柯拉德伦·滑手和侏儒的沙苟祯·地唤者，还有卓尔的善神伊莉丝翠。仇家是罗丝和她那一系的卓尔神、灰矮人的拉杜格、侏儒的乌尔德连、卓尔的维伦，以及幽暗地域里别的好动刀兵的神。他和祖格莫伊是什么关系没人说得清，总归好不了。"
-    - title: "领地"
-      body: "菌丝境是机械境一枚大齿轮里掏出来的一个正圆的洞，从这一面一直掏到那一面。洞里一股真菌腐烂的甜味，地上铺满真菌，发着暗紫色的光，钟乳石和石笋按着规律排开。正中一片深不见底的湖，湖里升起一朵巨大的蘑菇，是他的宫殿。心里存着动武念头的人，他会赶出去。这地方有一条古怪的规矩：只有不找它的人才找得到它。"
-    - title: "教义和牧师王"
-      body: "他要信徒躲开冲突，少和有血有肉的种族来往，那些种族暴躁、轻率。没有什么比活着更值得珍惜。最早的蕈人炼药的本事，是他亲自启示的。\n\n他没有正式的祭司。每二十位蕈人王里他挑一位，给他牧师的法术，这样的王叫牧师王，职责和别的王一样，只是多了神赐的本事，族人有难时拿来用。他一直和各位蕈人王心念相通，所以用不着降兆头；选下一任王的时候，他给高阶的蕈人指路。哪个群落遭了大难，他会派化身去：那位王和化身一起冥想一天一夜，此后一到四天里使得出化身的法术。"
-    - title: "代理人"
-      body: "一个十二级的蕈人牧师，名叫赛宾·腐朽者（Cybin Decayer），守序中立。他行事低调，说话声音很小，不愿意叫人注意。"
-  loreSource: "一楼夜雨 2013 年发在纯美苹果园的编译稿，原文是英文维基条目，底本是 2 版《怪物神话》（Monster Mythology，1992）；代理人一节据 lsls 的回帖"
-- id: monstrous/ramenos
-  portrait: gods/monstrous/ramenos.webp
-  emblem: gods/monstrous/emblems/ramenos.webp
-  god:
-    name: "拉曼诺斯"
-    en: "Ramenos"
-    text: "小神，狂蛙人的神，管昏睡、迷醉和腐烂。阵营混乱邪恶。"
-    plane: "无底深渊"
-    href: "/abyss/"
-    frame: "怪物神话"
-    note: "住在第 74 层祖母绿域的沉睡国度，和蛇人的神麦尔绍克合住一层"
-  lore:
-    - title: "样貌"
-      body: "从前他强壮、好动。如今他大半时间睡着，连自己的死活都懒得管。他的样子是一只臃肿的巨蛙，胃没有底。在沉睡国度里，恶魔把祭品扔进他张着的嘴。"
-    - title: "关系"
-      body: "他几乎什么都不关心。他和麦尔绍克合住深渊的一层，有一种说法是，这两位本是太初那条世界巨蛇的两面。灰鹰的两栖半神瓦斯却也有大批狂蛙人信徒，这两位之间怎么算，没人说得清。他从前的配偶是史拉蟾领主乌拉-纳斯，一只身子肥得和腿不相称的浮肿史拉蟾。"
-    - title: "教会"
-      body: "狂蛙人（Bullywug）把他当祖先拜。他的祭司在族里算不上强，多半是首领的亲戚，给首领出主意，一个个都泡在草药的迷醉里。他们召来的怪物比别人多，只是有四分之一的时候管不住。要见他，得在他破败的神庙里办对了古礼，召出他的化身；别的打扰他一概不理。"
-    - title: "从前和后来"
-      body: "蒙昧的年代里，他是一个蛙形类人种族的神，那个种族已经绝了，狂蛙人是他们退化的后代。丛林深处、高原上、南方的沼泽里，还有神庙的废墟和巨大的石像，石像张着大嘴等活祭，是他旧日风光的见证。此后他沉进梦和毒里，一点点把自己耗掉。他只有一个最原始的创世神话，狂蛙人在里面连个角色也没有。\n\n四版的《恶魔大典》说他已经死了，尸体成了深渊第 53 层的噬菌体温床。"
-  loreSource: "一楼夜雨 2013 年发在纯美苹果园的编译稿，原文是英文维基条目，底本是 2 版《怪物神话》（Monster Mythology，1992），译者艾伦·斯诺；四版的结局据 lsls 的回帖"
-- id: netherese/jannath
-  portrait: gods/netherese/jannath.webp
-  emblem: gods/netherese/emblems/jannath.webp
-  god:
-    name: "迦纳斯"
-    en: "Jannath"
-    text: "大神，荒野、森林、野兽、海洋、农耕和夏天的神。阵营中立善良，圣徽是绿野上一捆金色的麦子。人称伟大母亲、谷物女神、金色女神、森林之母。"
-    plane: "极乐境"
-    href: "/elysium/"
-    frame: "耐色瑞尔"
-    note: "住在伟大母亲的花园"
-  lore:
-    - title: "那时"
-      body: "旷野和深地都归她看守：野地、森林、野兽，海和海里的活物，田、牧场、农夫、园丁，连四大元素和夏天也在她名下。苏伦和提喀是她的盟友，耶各、柯萨、摩安多是她的仇家。善良和中立的人都拜她。"
-    - title: "后来"
-      body: "帝国覆灭以后她改叫裳缇亚，在后来的费伦神系里仍是数一数二的大神。海洋归了安博里，森林归了梅莉凯，她一心管农事。"
-  loreSource: "2 版《耐色瑞尔：魔法帝国》（Netheril: Empire of Magic，1996）的神表，末日守卫 2004 年整理，载于纯美苹果园"
-- id: netherese/targus
-  portrait: gods/netherese/targus.webp
-  emblem: gods/netherese/emblems/targus.webp
-  god:
-    name: "塔哥斯"
-    en: "Targus"
-    text: "大神，战争、武艺、决斗、狂战士和劫掠的神。阵营混乱中立，圣徽是五条握弯刀的黑臂逆时针排成一圈。人称掠夺者、众兵器之主、战争之王。"
-    plane: "混沌海"
-    href: "/limbo/"
-    frame: "耐色瑞尔"
-    note: "住在战争之园"
-  lore:
-    - title: "那时"
-      body: "耐色瑞尔人的战神，什么阵营的人都拜他。莎尔是他的盟友，摩安多是他的仇家，苏伦也和他不对付。"
-    - title: "后来"
-      body: "几个神系并成费伦神系的时候，一项神职只能归一位神。他和泰法理克神系的战神坦帕斯争战争，打输了。坦帕斯没要他的命，他降成半神，改名卡瑞茍斯，如今只有少数蛮族部落还念他的名字。"
-  loreSource: "2 版《耐色瑞尔：魔法帝国》（Netheril: Empire of Magic，1996）的神表，末日守卫 2004 年整理，载于纯美苹果园"
 - id: gnome/gelf-darkhearth
   portrait: gods/gnome/gelf-darkhearth.webp
   emblem: gods/gnome/emblems/gelf-darkhearth.webp
@@ -5950,3 +5351,22 @@
     - title: "使命"
       body: "她的差事多半是把分了手的恋人重新撮合到一起：去救被关起来的侏儒妻子，护送新郎赶到婚礼，或者在两个为婚事吵翻的贵族中间传话。她的使者是一位二十级的迦勒天使牧师，听她召唤的有勃拉尼天使、迦勒天使和火元素。"
   loreSource: "3.5 版《石之族裔》（Races of Stone，2004）第二章，鬼左译，原载「最深的地下城」；叶公好Dragon 2021 年转贴于纯美苹果园。这位神是这本书新添的"
+- id: monstrous/blibdoolpoolp
+  portrait: gods/monstrous/blibdoolpoolp.webp
+  emblem: gods/monstrous/emblems/blibdoolpoolp.webp
+- id: monstrous/hruggek
+  portrait: gods/monstrous/hruggek.webp
+  emblem: gods/monstrous/emblems/hruggek.webp
+- id: monstrous/laogzed
+  portrait: gods/monstrous/laogzed.webp
+  emblem: gods/monstrous/emblems/laogzed.webp
+- id: monstrous/maglubiyet
+  portrait: gods/monstrous/maglubiyet.webp
+  emblem: gods/monstrous/emblems/maglubiyet.webp
+- id: monstrous/sekolah
+  portrait: gods/monstrous/sekolah.webp
+  emblem: gods/monstrous/emblems/sekolah.webp
+- id: drow/lolth
+  text: "中等神，卓尔和蜘蛛的神。阵营混乱邪恶，圣徽是一只蜘蛛。"
+- id: gnome/garl-glittergold
+  text: "大神，侏儒、幽默、机智、幻术、切宝石和打首饰的神。阵营中立善良，圣徽是一块金子。"

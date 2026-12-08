@@ -8,7 +8,7 @@ cr: null
 role: 树上的伏击者
 tagline: "倒挂在树上的长尾猴，附近有人用魔法或灵能，它就扑过来。"
 palette: ["#4a4038", "#b8a488"]
-source: "同好的 3 版改写，donkey 2007 年转贴于纯美苹果园；原型出自 1 版《怪物图鉴》"
+source: "同好的 3 版改写，donkey 2007 年转贴于纯美苹果园"
 facts:
   type: "中型魔兽"
   alignment: "总是混乱中立"

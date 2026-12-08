@@ -27,7 +27,7 @@ const facts: [string, string][] = [
   ['阵营', g.alignment],
   ['圣徽', g.symbol],
 ].filter(([, v]) => v) as [string, string][];
-const frames: Record<string, string> = { '1 版': '1 版《神祇与半神》', '3 版': '3 版《神祇与半神》', 费伦: '费伦诸界', 地理志: '地理志', 龙枪: '《龙枪战役设定》', 耐色瑞尔: '《耐色瑞尔：魔法帝国》', 怪物神话: '2 版《怪物神话》' };
+const frames: Record<string, string> = { '3 版': '3 版《神祇与半神》', 费伦: '费伦诸界', 地理志: '地理志', 龙枪: '《龙枪战役设定》' };
 ---
 
 <Base title={`${g.name} · ${p.name}`} description={summary || `${p.name}的一位神。`}>
