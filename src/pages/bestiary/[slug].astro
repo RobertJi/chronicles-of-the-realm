@@ -31,7 +31,7 @@ const sourceText = books.length ? books.join('、') : (d.source ?? '—');
 /** 只收简介的条目：出处后面带页码，不显示「暂无数据卡」 */
 const f = d.facts;
 /** 简介条目后来补了数据卡的：书名和页码留着，数据卡的来源排在后面 */
-const bookLine = f && d.source ? `${d.source}，第 ${f.page} 页` : null;
+const bookLine = f && d.source ? (f.page ? `${d.source}，第 ${f.page} 页` : d.source) : null;
 const sourceFull = bookLine ? [bookLine, ...books.filter((b) => b !== d.source)].join('；') : sourceText;
 ---
 

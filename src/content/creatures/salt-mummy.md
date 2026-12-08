@@ -2,7 +2,7 @@
 slug: salt-mummy
 name: 盐尸
 en: "Salt Mummy"
-aliases: []
+aliases: [盐渍木乃伊]
 family: 无死生物
 cr: 8.0
 role: 盐矿里的

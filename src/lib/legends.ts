@@ -119,7 +119,7 @@ export const PANTHEONS: Pantheon[] = [
     name: '耐色瑞尔神系',
     en: 'The Netherese Pantheon',
     group: '各个世界的神',
-    lede: '耐色瑞尔帝国时代的神，照 2 版《耐色瑞尔：魔法帝国》。帝国覆灭后，他们有的死了，有的沉寂，有的换了名字。耶各和莎尔至今还在，写在费伦神系里。',
+    lede: '耐色瑞尔帝国时代的神，照 2 版《耐色瑞尔：魔法帝国》。帝国覆灭后，他们有的死了，有的沉寂，有的换了名字。耶各、莎尔和苏伦至今还在，写在费伦神系里。',
   },
   { id: 'elven', name: '精灵神系', en: 'The Seldarine', group: '各族的神', lede: '精灵的神。' },
   { id: 'dwarven', name: '矮人神系', en: 'The Morndinsamman', group: '各族的神', lede: '矮人的神，灰矮人的两位也算在这里。' },

@@ -16724,6 +16724,252 @@
       "prompt": "Match the reference's art style only: clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, limited palette of deep lapis, muted gold, copper, sage green and ivory. a glowing silver disk bearing a red five-pointed star Single emblem centered on a plain dark field, like an engraved medallion. Serene and luminous, never saccharine. Square 1:1 heraldic emblem. EXACT specified subject ONLY, no extra animal, human face, plant, star, crown, weapon, ring or frame unless explicitly named. Bold flat shapes and broad strokes legible at 48px, entire symbol in central 65% circular safe area on plain navy #1b2a5a. Correct quantities, no readable characters. No text, no letters, no readable runes, no border frame, no watermark."
     },
     {
+      "key": "gods/monstrous/nomog-geaya.webp",
+      "status": "todo",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 其他种族的神「诺莫格-嘎雅」头像",
+      "brief": "诺莫格-嘎雅（Nomog-Geaya）。大地精的「将军」。灰皮、橙眼、鲨鱼牙的高大大地精，一手阔剑一手手斧。画面见提示词",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only: clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, limited palette of deep lapis, muted gold, copper, sage green and ivory. Nomog-Geaya, hobgoblin god of war and authority: a huge, powerfully built hobgoblin with ash-gray skin, cold orange eyes and shark-like teeth, grim and expressionless, in dark plate armor, a broadsword in one hand and a handaxe in the other. Three-quarter figure, plain dark background with a soft halo. Somber and menacing, never gory. Respect specified creature species and exact limb/head counts, not generic human figures. Tall 3:4 portrait, half to three-quarter figure. Navy backdrop with restrained soft halo, sparse relevant motifs. Designed for pointed Gothic arch crop: head around upper third, top 10% clear; face, essential hands, crown and ENTIRE sacred weapons in central 65% width and above bottom 20%. No key object at bottom centre or upper corners. Fit full weapon tips inside image; shorten projection through perspective if necessary. No painted arch or frame. No text, no letters, no readable runes, no border frame, no watermark."
+    },
+    {
+      "key": "gods/monstrous/emblems/nomog-geaya.webp",
+      "status": "todo",
+      "kind": "emblem",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 其他种族的神「诺莫格-嘎雅」圣徽",
+      "brief": "交叉的阔剑和手斧",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only: clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, limited palette of deep lapis, muted gold, copper, sage green and ivory. a broadsword and a handaxe crossed Single emblem centered on a plain dark field, like an engraved medallion. Somber and menacing, never gory. Square 1:1 heraldic emblem. EXACT specified subject ONLY, no extra animal, human face, plant, star, crown, weapon, ring or frame unless explicitly named. Bold flat shapes and broad strokes legible at 48px, entire symbol in central 65% circular safe area on plain navy #1b2a5a. Correct quantities, no readable characters. No text, no letters, no readable runes, no border frame, no watermark."
+    },
+    {
+      "key": "gods/monstrous/gzemnid.webp",
+      "status": "todo",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 其他种族的神「格泽姆尼德」头像",
+      "brief": "格泽姆尼德（Gzemnid）。眼魔的「气之巨眼」。天蓝色大眼魔，一只中眼十只小眼，头顶一圈小触手握着青铜权杖，身边有雾。画面见提示词",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only: clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, limited palette of deep lapis, muted gold, copper, sage green and ivory. Gzemnid, beholder god of gases and deception: a gigantic sky-blue beholder, a floating spherical body with ONE large central eye, a wide toothy mouth and TEN eyestalks, plus a crown-like ring of short thin tentacles on top, one of them gripping a bronze rod, wisps of pale fog curling around it. No human figure. Three-quarter figure, plain dark background with a soft halo. Somber and menacing, never gory. Respect specified creature species and exact limb/head counts, not generic human figures. Tall 3:4 portrait, half to three-quarter figure. Navy backdrop with restrained soft halo, sparse relevant motifs. Designed for pointed Gothic arch crop: head around upper third, top 10% clear; face, essential hands, crown and ENTIRE sacred weapons in central 65% width and above bottom 20%. No key object at bottom centre or upper corners. Fit full weapon tips inside image; shorten projection through perspective if necessary. No painted arch or frame. No text, no letters, no readable runes, no border frame, no watermark."
+    },
+    {
+      "key": "gods/monstrous/emblems/gzemnid.webp",
+      "status": "todo",
+      "kind": "emblem",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 其他种族的神「格泽姆尼德」圣徽",
+      "brief": "缠着触须的青铜权杖",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only: clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, limited palette of deep lapis, muted gold, copper, sage green and ivory. a bronze rod wrapped in thin tentacles Single emblem centered on a plain dark field, like an engraved medallion. Somber and menacing, never gory. Square 1:1 heraldic emblem. EXACT specified subject ONLY, no extra animal, human face, plant, star, crown, weapon, ring or frame unless explicitly named. Bold flat shapes and broad strokes legible at 48px, entire symbol in central 65% circular safe area on plain navy #1b2a5a. Correct quantities, no readable characters. No text, no letters, no readable runes, no border frame, no watermark."
+    },
+    {
+      "key": "gods/monstrous/gorellik.webp",
+      "status": "todo",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 其他种族的神「苟莱利克」头像",
+      "brief": "苟莱利克（Gorellik）。豺狼人的旧神。高瘦肮脏的豺狼人持戟，身边一头有斑的白色鬣齿兽。画面见提示词",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only: clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, limited palette of deep lapis, muted gold, copper, sage green and ivory. Gorellik, fading gnoll god of the hunt: a tall, gaunt, filthy hyena-headed gnoll with black eyes holding a halberd upright, a huge mottled white prehistoric hyena (hyaenodon) at his side. Three-quarter figure, plain dark background with a soft halo. Somber and menacing, never gory. Respect specified creature species and exact limb/head counts, not generic human figures. Tall 3:4 portrait, half to three-quarter figure. Navy backdrop with restrained soft halo, sparse relevant motifs. Designed for pointed Gothic arch crop: head around upper third, top 10% clear; face, essential hands, crown and ENTIRE sacred weapons in central 65% width and above bottom 20%. No key object at bottom centre or upper corners. Fit full weapon tips inside image; shorten projection through perspective if necessary. No painted arch or frame. No text, no letters, no readable runes, no border frame, no watermark."
+    },
+    {
+      "key": "gods/monstrous/emblems/gorellik.webp",
+      "status": "todo",
+      "kind": "emblem",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 其他种族的神「苟莱利克」圣徽",
+      "brief": "有斑的白色鬣齿兽头",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only: clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, limited palette of deep lapis, muted gold, copper, sage green and ivory. the head of a mottled white prehistoric hyena (hyaenodon) Single emblem centered on a plain dark field, like an engraved medallion. Somber and menacing, never gory. Square 1:1 heraldic emblem. EXACT specified subject ONLY, no extra animal, human face, plant, star, crown, weapon, ring or frame unless explicitly named. Bold flat shapes and broad strokes legible at 48px, entire symbol in central 65% circular safe area on plain navy #1b2a5a. Correct quantities, no readable characters. No text, no letters, no readable runes, no border frame, no watermark."
+    },
+    {
+      "key": "gods/monstrous/psilofyr.webp",
+      "status": "todo",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 其他种族的神「泼斯洛菲尔」头像",
+      "brief": "泼斯洛菲尔（Psilofyr）。蕈人的神。灰蓝色的巨大蕈人浮在离地一点的地方，身后菌丝像波浪。画面见提示词",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only: clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, limited palette of deep lapis, muted gold, copper, sage green and ivory. Psilofyr, god of the myconids: a giant mushroom-person (myconid) with a broad cap and a gray-blue body, floating just above the ground, vast ribbons of mycelium drifting behind like waves, a faint violet glow of fungus below. No human face. Three-quarter figure, plain dark background with a soft halo. Serene and luminous, never saccharine. Respect specified creature species and exact limb/head counts, not generic human figures. Tall 3:4 portrait, half to three-quarter figure. Navy backdrop with restrained soft halo, sparse relevant motifs. Designed for pointed Gothic arch crop: head around upper third, top 10% clear; face, essential hands, crown and ENTIRE sacred weapons in central 65% width and above bottom 20%. No key object at bottom centre or upper corners. Fit full weapon tips inside image; shorten projection through perspective if necessary. No painted arch or frame. No text, no letters, no readable runes, no border frame, no watermark."
+    },
+    {
+      "key": "gods/monstrous/emblems/psilofyr.webp",
+      "status": "todo",
+      "kind": "emblem",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 其他种族的神「泼斯洛菲尔」圣徽",
+      "brief": "装着水晶小瓶的菌丝篮",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only: clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, limited palette of deep lapis, muted gold, copper, sage green and ivory. a basket woven of mycelium threads holding a crystal vial Single emblem centered on a plain dark field, like an engraved medallion. Serene and luminous, never saccharine. Square 1:1 heraldic emblem. EXACT specified subject ONLY, no extra animal, human face, plant, star, crown, weapon, ring or frame unless explicitly named. Bold flat shapes and broad strokes legible at 48px, entire symbol in central 65% circular safe area on plain navy #1b2a5a. Correct quantities, no readable characters. No text, no letters, no readable runes, no border frame, no watermark."
+    },
+    {
+      "key": "gods/monstrous/ramenos.webp",
+      "status": "todo",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 其他种族的神「拉曼诺斯」头像",
+      "brief": "拉曼诺斯（Ramenos）。狂蛙人的神。臃肿的巨蛙，半闭着眼，张着大嘴，蹲在沼泽和残破石像之间。画面见提示词",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only: clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, limited palette of deep lapis, muted gold, copper, sage green and ivory. Ramenos, bullywug god of somnolence and decay: an immense bloated frog with half-closed drowsy eyes and an enormous gaping maw, squatting among swamp reeds and crumbling stone ruins. No human figure. Three-quarter figure, plain dark background with a soft halo. Somber and menacing, never gory. Respect specified creature species and exact limb/head counts, not generic human figures. Tall 3:4 portrait, half to three-quarter figure. Navy backdrop with restrained soft halo, sparse relevant motifs. Designed for pointed Gothic arch crop: head around upper third, top 10% clear; face, essential hands, crown and ENTIRE sacred weapons in central 65% width and above bottom 20%. No key object at bottom centre or upper corners. Fit full weapon tips inside image; shorten projection through perspective if necessary. No painted arch or frame. No text, no letters, no readable runes, no border frame, no watermark."
+    },
+    {
+      "key": "gods/monstrous/emblems/ramenos.webp",
+      "status": "todo",
+      "kind": "emblem",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 其他种族的神「拉曼诺斯」圣徽",
+      "brief": "张着大嘴的蛙",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only: clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, limited palette of deep lapis, muted gold, copper, sage green and ivory. a bloated toad with a wide gaping mouth, seen from the front Single emblem centered on a plain dark field, like an engraved medallion. Somber and menacing, never gory. Square 1:1 heraldic emblem. EXACT specified subject ONLY, no extra animal, human face, plant, star, crown, weapon, ring or frame unless explicitly named. Bold flat shapes and broad strokes legible at 48px, entire symbol in central 65% circular safe area on plain navy #1b2a5a. Correct quantities, no readable characters. No text, no letters, no readable runes, no border frame, no watermark.",
+      "notes": "原文没有写圣徽，这里照他的样子画，待核对"
+    },
+    {
+      "key": "gods/netherese/jannath.webp",
+      "status": "todo",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 耐色瑞尔神系「迦纳斯」头像",
+      "brief": "迦纳斯（Jannath）。耐色瑞尔的大地之母。头戴麦穗和夏花的妇人，绿金长袍，抱一捆金麦。画面见提示词",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only: clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, limited palette of deep lapis, muted gold, copper, sage green and ivory. Jannath, Netherese earth-mother goddess: a mature, kindly woman with golden-brown hair crowned with wheat ears and summer flowers, in a green and gold gown, cradling a sheaf of golden wheat, faint forest leaves and sea waves behind her. Three-quarter figure, plain dark background with a soft halo. Serene and luminous, never saccharine. Classic medieval fantasy clothing, respect each specified race and character. Tall 3:4 portrait, half to three-quarter figure. Navy backdrop with restrained soft halo, sparse relevant motifs. Designed for pointed Gothic arch crop: head around upper third, top 10% clear; face, essential hands, crown and ENTIRE sacred weapons in central 65% width and above bottom 20%. No key object at bottom centre or upper corners. Fit full weapon tips inside image; shorten projection through perspective if necessary. No painted arch or frame. No text, no letters, no readable runes, no border frame, no watermark."
+    },
+    {
+      "key": "gods/netherese/emblems/jannath.webp",
+      "status": "todo",
+      "kind": "emblem",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 耐色瑞尔神系「迦纳斯」圣徽",
+      "brief": "绿野上一捆金色的麦子",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only: clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, limited palette of deep lapis, muted gold, copper, sage green and ivory. a sheaf of golden wheat on a green field Single emblem centered on a plain dark field, like an engraved medallion. Serene and luminous, never saccharine. Square 1:1 heraldic emblem. EXACT specified subject ONLY, no extra animal, human face, plant, star, crown, weapon, ring or frame unless explicitly named. Bold flat shapes and broad strokes legible at 48px, entire symbol in central 65% circular safe area on plain navy #1b2a5a. Correct quantities, no readable characters. No text, no letters, no readable runes, no border frame, no watermark."
+    },
+    {
+      "key": "gods/netherese/targus.webp",
+      "status": "todo",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 耐色瑞尔神系「塔哥斯」头像",
+      "brief": "塔哥斯（Targus）。耐色瑞尔的战神。高大带伤的武人，黑甲，举着弯刀。画面见提示词",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only: clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, limited palette of deep lapis, muted gold, copper, sage green and ivory. Targus, Netherese god of war: a towering battle-scarred warrior with wild dark hair in blackened armor, raising a curved scimitar, banners and crossed blades faintly behind him. Three-quarter figure, plain dark background with a soft halo. Serene and luminous, never saccharine. Classic medieval fantasy clothing, respect each specified race and character. Tall 3:4 portrait, half to three-quarter figure. Navy backdrop with restrained soft halo, sparse relevant motifs. Designed for pointed Gothic arch crop: head around upper third, top 10% clear; face, essential hands, crown and ENTIRE sacred weapons in central 65% width and above bottom 20%. No key object at bottom centre or upper corners. Fit full weapon tips inside image; shorten projection through perspective if necessary. No painted arch or frame. No text, no letters, no readable runes, no border frame, no watermark."
+    },
+    {
+      "key": "gods/netherese/emblems/targus.webp",
+      "status": "todo",
+      "kind": "emblem",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 耐色瑞尔神系「塔哥斯」圣徽",
+      "brief": "五条握弯刀的黑臂逆时针排成一圈",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only: clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, limited palette of deep lapis, muted gold, copper, sage green and ivory. five black arms each holding a scimitar, arranged as a counter-clockwise pinwheel Single emblem centered on a plain dark field, like an engraved medallion. Serene and luminous, never saccharine. Square 1:1 heraldic emblem. EXACT specified subject ONLY, no extra animal, human face, plant, star, crown, weapon, ring or frame unless explicitly named. Bold flat shapes and broad strokes legible at 48px, entire symbol in central 65% circular safe area on plain navy #1b2a5a. Correct quantities, no readable characters. No text, no letters, no readable runes, no border frame, no watermark."
+    },
+    {
       "key": "ysgard/relics/kelmar.webp",
       "status": "done",
       "kind": "item",
@@ -52952,6 +53198,285 @@
       },
       "artDirectionVersion": 2,
       "source": "imagegen:exec-52e27039-d6d2-4b61-8823-3c90287a4ae8"
+    },
+    {
+      "key": "bestiary/pack-fiend.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物页「炼狱狼蟑」",
+      "contentFile": "src/content/creatures/pack-fiend.md",
+      "family": "魔兽",
+      "priority": 2,
+      "brief": "炼狱狼蟑（Pack Fiend）；灰色荒野上成群游荡的东西，一半像狼，一半像蟑螂。头又长又光，脸像枯骨，一身甲壳，蝎尾带毒。",
+      "reference": [],
+      "prompt": "Use case: illustration-story. Asset type: a polished fantasy bestiary painting of 炼狱狼蟑 (pack fiend), one complete subject in a 3:4 vertical composition. SUBJECT AND REQUIRED ANATOMY: One large wolf-shaped predator with FOUR legs, body covered in dark chitinous cockroach-like plates, a long smooth skull-like head with sunken eye sockets and a toothy jaw, and ONE segmented scorpion tail with a stinger curled over its back. Identity: pack fiend; family: 魔兽. INDIVIDUAL COLOR DIRECTION: ash gray and dull bone chitin with oily brown joints. MATERIAL AND EDGE LANGUAGE: hard segmented chitin plates, dry bone-like face. PAINTING TREATMENT: bleak muted creature oils. COMPOSITION AND GESTURE: distinct species-appropriate three-quarter pose; all limbs separated and every tip inside central 65% with broad margins. HABITAT, LIGHT AND BACKGROUND: colorless gray wasteland under flat dim light. Unify only the high illustration quality, legible silhouette and encyclopedia presentation. Let THIS species determine the color, material and paint handling. No fixed blue-green-gold palette, no navy poster backdrop, no gold disk, no repeated halo, no ornamental metallic outline around fur or skin. The body must retain its actual named colors. Every head, foot, wing tip and tail tip stays inside the frame with breathing room. One subject only, sparse habitat cues, no riders or opponents. Non-graphic standalone creature study, no explanatory diagram. No text, no border frame, no watermark. Framing: entire silhouette must fit the central 80% of the canvas with visible negative space around ALL tips.",
+      "visualPlan": {
+        "colors": "ash gray and dull bone chitin with oily brown joints",
+        "material": "hard segmented chitin plates, dry bone-like face",
+        "scene": "colorless gray wasteland under flat dim light",
+        "style": "bleak muted creature oils",
+        "palette": [
+          "#3a3d44",
+          "#a3a79b"
+        ],
+        "pose": "distinct species-appropriate three-quarter pose; all limbs separated and every tip inside central 65% with broad margins",
+        "profile": "character"
+      },
+      "artDirectionVersion": 2
+    },
+    {
+      "key": "bestiary/su-monster.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物页「超能怪」",
+      "contentFile": "src/content/creatures/su-monster.md",
+      "family": "魔兽",
+      "priority": 2,
+      "brief": "超能怪（Su-Monster）；长尾巴的猴子，用尾巴倒挂在树枝上，四只爪子加一张嘴一起招呼。",
+      "reference": [],
+      "prompt": "Use case: illustration-story. Asset type: a polished fantasy bestiary painting of 超能怪 (su-monster), one complete subject in a 3:4 vertical composition. SUBJECT AND REQUIRED ANATOMY: One lean medium-sized monkey-like beast hanging UPSIDE DOWN by its long prehensile tail from a branch, FOUR clawed limbs spread, a snarling fanged muzzle. Identity: su-monster; family: 魔兽. INDIVIDUAL COLOR DIRECTION: dirty gray fur, black face, red-stained paws. MATERIAL AND EDGE LANGUAGE: short coarse fur, bare leathery tail. PAINTING TREATMENT: shadowy forest creature oils. COMPOSITION AND GESTURE: distinct species-appropriate three-quarter pose; all limbs separated and every tip inside central 65% with broad margins. HABITAT, LIGHT AND BACKGROUND: dark temperate forest canopy, one thick branch. Unify only the high illustration quality, legible silhouette and encyclopedia presentation. Let THIS species determine the color, material and paint handling. No fixed blue-green-gold palette, no navy poster backdrop, no gold disk, no repeated halo, no ornamental metallic outline around fur or skin. The body must retain its actual named colors. Every head, foot, wing tip and tail tip stays inside the frame with breathing room. One subject only, sparse habitat cues, no riders or opponents. Non-graphic standalone creature study, no explanatory diagram. No text, no border frame, no watermark. Framing: entire silhouette must fit the central 80% of the canvas with visible negative space around ALL tips.",
+      "visualPlan": {
+        "colors": "dirty gray fur, black face, red-stained paws",
+        "material": "short coarse fur, bare leathery tail",
+        "scene": "dark temperate forest canopy, one thick branch",
+        "style": "shadowy forest creature oils",
+        "palette": [
+          "#4a4038",
+          "#b8a488"
+        ],
+        "pose": "distinct species-appropriate three-quarter pose; all limbs separated and every tip inside central 65% with broad margins",
+        "profile": "character"
+      },
+      "artDirectionVersion": 2
+    },
+    {
+      "key": "bestiary/mercurial-slime.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物页「水银胶泥怪」",
+      "contentFile": "src/content/creatures/mercurial-slime.md",
+      "family": "泥怪",
+      "priority": 2,
+      "brief": "水银胶泥怪（Mercurial Slime）；荒远天宇里漂着的一大滴银液，银面把星光映成花纹。",
+      "reference": [],
+      "prompt": "Use case: illustration-story. Asset type: a polished fantasy bestiary painting of 水银胶泥怪 (mercurial slime), one complete subject in a 3:4 vertical composition. SUBJECT AND REQUIRED ANATOMY: One large floating blob of liquid silver, a quivering mirror-like drop about ten feet across, no eyes, no mouth, no limbs, its surface reflecting starlight in swirling colored patterns. Identity: mercurial slime; family: 泥怪. INDIVIDUAL COLOR DIRECTION: bright mercury silver with faint rainbow reflections. MATERIAL AND EDGE LANGUAGE: liquid metal, perfectly smooth and reflective. PAINTING TREATMENT: luminous cosmic oils. COMPOSITION AND GESTURE: distinct species-appropriate three-quarter pose; all limbs separated and every tip inside central 65% with broad margins. HABITAT, LIGHT AND BACKGROUND: deep black starry void, distant tiny sailing ship silhouette. Unify only the high illustration quality, legible silhouette and encyclopedia presentation. Let THIS species determine the color, material and paint handling. No fixed blue-green-gold palette, no navy poster backdrop, no gold disk, no repeated halo, no ornamental metallic outline around fur or skin. The body must retain its actual named colors. Every head, foot, wing tip and tail tip stays inside the frame with breathing room. One subject only, sparse habitat cues, no riders or opponents. Non-graphic standalone creature study, no explanatory diagram. No text, no border frame, no watermark. Framing: entire silhouette must fit the central 80% of the canvas with visible negative space around ALL tips.",
+      "visualPlan": {
+        "colors": "bright mercury silver with faint rainbow reflections",
+        "material": "liquid metal, perfectly smooth and reflective",
+        "scene": "deep black starry void, distant tiny sailing ship silhouette",
+        "style": "luminous cosmic oils",
+        "palette": [
+          "#2c3440",
+          "#c8ccd4"
+        ],
+        "pose": "distinct species-appropriate three-quarter pose; all limbs separated and every tip inside central 65% with broad margins",
+        "profile": "character"
+      },
+      "artDirectionVersion": 2
+    },
+    {
+      "key": "bestiary/asherati.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物页「灰烬人」",
+      "contentFile": "src/content/creatures/asherati.md",
+      "family": "类人生物",
+      "priority": 2,
+      "brief": "灰烬人（Asherati）；住在沙漠底下的人。皮肤锈红光滑，没有毛发，象牙色的眼睛，皮肤能亮起来像里面烧着火。",
+      "reference": [],
+      "prompt": "Use case: illustration-story. Asset type: a polished fantasy bestiary painting of 灰烬人 (asherati), one complete subject in a 3:4 vertical composition. SUBJECT AND REQUIRED ANATOMY: One slender hairless humanoid with smooth rust-red skin faintly glowing from within, ivory-colored eyes, wearing minimal close-fitting desert garments, rising waist-deep out of a sand dune as if swimming in it, TWO arms. Identity: asherati; family: 类人生物. INDIVIDUAL COLOR DIRECTION: rust-red glowing skin, ivory eyes, pale sand. MATERIAL AND EDGE LANGUAGE: smooth warm skin, fine loose sand. PAINTING TREATMENT: warm desert figure oils. COMPOSITION AND GESTURE: distinct species-appropriate three-quarter pose; all limbs separated and every tip inside central 65% with broad margins. HABITAT, LIGHT AND BACKGROUND: rolling sand dunes at dusk. Unify only the high illustration quality, legible silhouette and encyclopedia presentation. Let THIS species determine the color, material and paint handling. No fixed blue-green-gold palette, no navy poster backdrop, no gold disk, no repeated halo, no ornamental metallic outline around fur or skin. The body must retain its actual named colors. Every head, foot, wing tip and tail tip stays inside the frame with breathing room. One subject only, sparse habitat cues, no riders or opponents. Non-graphic standalone creature study, no explanatory diagram. No text, no border frame, no watermark. Framing: entire silhouette must fit the central 80% of the canvas with visible negative space around ALL tips.",
+      "visualPlan": {
+        "colors": "rust-red glowing skin, ivory eyes, pale sand",
+        "material": "smooth warm skin, fine loose sand",
+        "scene": "rolling sand dunes at dusk",
+        "style": "warm desert figure oils",
+        "palette": [
+          "#8a4a32",
+          "#e0b070"
+        ],
+        "pose": "distinct species-appropriate three-quarter pose; all limbs separated and every tip inside central 65% with broad margins",
+        "profile": "character"
+      },
+      "artDirectionVersion": 2
+    },
+    {
+      "key": "bestiary/karsite.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物页「卡尔萨斯人」",
+      "contentFile": "src/content/creatures/karsite.md",
+      "family": "类人生物",
+      "priority": 2,
+      "brief": "卡尔萨斯人（Karsite）；带卡尔萨斯血脉的人类，壮实，施不了法，法术打在身上反倒疗伤。",
+      "reference": [],
+      "prompt": "Use case: illustration-story. Asset type: a polished fantasy bestiary painting of 卡尔萨斯人 (karsite), one complete subject in a 3:4 vertical composition. SUBJECT AND REQUIRED ANATOMY: One sturdy, commanding human warrior in medium armor holding a longsword, pale hair, one eye pale and one dark, a fading spell breaking apart harmlessly against his chest. Identity: karsite; family: 类人生物. INDIVIDUAL COLOR DIRECTION: steel gray armor, pale violet magic fragments, weathered skin. MATERIAL AND EDGE LANGUAGE: worn steel and leather. PAINTING TREATMENT: restrained heroic portrait oils. COMPOSITION AND GESTURE: distinct species-appropriate three-quarter pose; all limbs separated and every tip inside central 65% with broad margins. HABITAT, LIGHT AND BACKGROUND: ruined stone hall with broken floating masonry in the distance. Unify only the high illustration quality, legible silhouette and encyclopedia presentation. Let THIS species determine the color, material and paint handling. No fixed blue-green-gold palette, no navy poster backdrop, no gold disk, no repeated halo, no ornamental metallic outline around fur or skin. The body must retain its actual named colors. Every head, foot, wing tip and tail tip stays inside the frame with breathing room. One subject only, sparse habitat cues, no riders or opponents. Non-graphic standalone creature study, no explanatory diagram. No text, no border frame, no watermark. Framing: entire silhouette must fit the central 80% of the canvas with visible negative space around ALL tips.",
+      "visualPlan": {
+        "colors": "steel gray armor, pale violet magic fragments, weathered skin",
+        "material": "worn steel and leather",
+        "scene": "ruined stone hall with broken floating masonry in the distance",
+        "style": "restrained heroic portrait oils",
+        "palette": [
+          "#3a3550",
+          "#b8a8c8"
+        ],
+        "pose": "distinct species-appropriate three-quarter pose; all limbs separated and every tip inside central 65% with broad margins",
+        "profile": "character"
+      },
+      "artDirectionVersion": 2
+    },
+    {
+      "key": "bestiary/azurin.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物页「魂裔」",
+      "contentFile": "src/content/creatures/azurin.md",
+      "family": "类人生物",
+      "priority": 2,
+      "brief": "魂裔（Azurin）；生来摸得着魂能的人类，眼白泛着天蓝色的光。",
+      "reference": [],
+      "prompt": "Use case: illustration-story. Asset type: a polished fantasy bestiary painting of 魂裔 (azurin), one complete subject in a 3:4 vertical composition. SUBJECT AND REQUIRED ANATOMY: One ordinary-looking young human adult in traveler clothes whose eye whites glow sky blue, a soft blue shimmer of soul energy gathering around one raised hand, TWO arms. Identity: azurin; family: 类人生物. INDIVIDUAL COLOR DIRECTION: sky-blue glow, warm skin, earth-toned clothes. MATERIAL AND EDGE LANGUAGE: soft cloth, translucent blue light. PAINTING TREATMENT: calm luminous portrait oils. COMPOSITION AND GESTURE: distinct species-appropriate three-quarter pose; all limbs separated and every tip inside central 65% with broad margins. HABITAT, LIGHT AND BACKGROUND: quiet meadow at dawn. Unify only the high illustration quality, legible silhouette and encyclopedia presentation. Let THIS species determine the color, material and paint handling. No fixed blue-green-gold palette, no navy poster backdrop, no gold disk, no repeated halo, no ornamental metallic outline around fur or skin. The body must retain its actual named colors. Every head, foot, wing tip and tail tip stays inside the frame with breathing room. One subject only, sparse habitat cues, no riders or opponents. Non-graphic standalone creature study, no explanatory diagram. No text, no border frame, no watermark. Framing: entire silhouette must fit the central 80% of the canvas with visible negative space around ALL tips.",
+      "visualPlan": {
+        "colors": "sky-blue glow, warm skin, earth-toned clothes",
+        "material": "soft cloth, translucent blue light",
+        "scene": "quiet meadow at dawn",
+        "style": "calm luminous portrait oils",
+        "palette": [
+          "#24405a",
+          "#a8d0e8"
+        ],
+        "pose": "distinct species-appropriate three-quarter pose; all limbs separated and every tip inside central 65% with broad margins",
+        "profile": "character"
+      },
+      "artDirectionVersion": 2
+    },
+    {
+      "key": "bestiary/shulassakar.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物页「羽蛇人」",
+      "contentFile": "src/content/creatures/shulassakar.md",
+      "family": "怪物类人",
+      "priority": 2,
+      "brief": "羽蛇人（Shulassakar）血誓者；像人的蛇人近亲，皮肤上有会变色的彩纹，常被当成纹身，使长弓。",
+      "reference": [],
+      "prompt": "Use case: illustration-story. Asset type: a polished fantasy bestiary painting of 羽蛇人 (shulassakar), one complete subject in a 3:4 vertical composition. SUBJECT AND REQUIRED ANATOMY: One graceful human-looking archer with shifting multicolored patterns like tattoos across the skin, slit serpentine eyes, a few bright feathers in the hair, holding a longbow, TWO arms TWO legs, no tail. Identity: shulassakar; family: 怪物类人. INDIVIDUAL COLOR DIRECTION: rainbow feather hues of green, gold and red on bronze skin. MATERIAL AND EDGE LANGUAGE: smooth patterned skin, soft plumage, polished wood bow. PAINTING TREATMENT: bright jungle figure oils. COMPOSITION AND GESTURE: distinct species-appropriate three-quarter pose; all limbs separated and every tip inside central 65% with broad margins. HABITAT, LIGHT AND BACKGROUND: overgrown jungle ruin with shafts of sunlight. Unify only the high illustration quality, legible silhouette and encyclopedia presentation. Let THIS species determine the color, material and paint handling. No fixed blue-green-gold palette, no navy poster backdrop, no gold disk, no repeated halo, no ornamental metallic outline around fur or skin. The body must retain its actual named colors. Every head, foot, wing tip and tail tip stays inside the frame with breathing room. One subject only, sparse habitat cues, no riders or opponents. Non-graphic standalone creature study, no explanatory diagram. No text, no border frame, no watermark. Framing: entire silhouette must fit the central 80% of the canvas with visible negative space around ALL tips.",
+      "visualPlan": {
+        "colors": "rainbow feather hues of green, gold and red on bronze skin",
+        "material": "smooth patterned skin, soft plumage, polished wood bow",
+        "scene": "overgrown jungle ruin with shafts of sunlight",
+        "style": "bright jungle figure oils",
+        "palette": [
+          "#2f5048",
+          "#e8c860"
+        ],
+        "pose": "distinct species-appropriate three-quarter pose; all limbs separated and every tip inside central 65% with broad margins",
+        "profile": "character"
+      },
+      "artDirectionVersion": 2
+    },
+    {
+      "key": "bestiary/vampire-lord.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物页「吸血鬼王」",
+      "contentFile": "src/content/creatures/vampire-lord.md",
+      "family": "模板",
+      "priority": 2,
+      "brief": "吸血鬼王（Vampire Lord）；吸血鬼里的主子，飞得起来，能起雾变天，身后是听命的夜之子嗣。",
+      "reference": [],
+      "prompt": "Use case: illustration-story. Asset type: a polished fantasy bestiary painting of 吸血鬼王 (vampire lord), one complete subject in a 3:4 vertical composition. SUBJECT AND REQUIRED ANATOMY: One tall pale aristocratic vampire hovering just above the ground in a dark high-collared coat, TWO arms, long fingers, a calm commanding gaze, a few bats and a wolf as faint shapes in the mist behind. Identity: vampire lord; family: 模板. INDIVIDUAL COLOR DIRECTION: deep wine red, black and bone white. MATERIAL AND EDGE LANGUAGE: heavy velvet, cold pale skin, drifting fog. PAINTING TREATMENT: gothic moonlit oils. COMPOSITION AND GESTURE: distinct species-appropriate three-quarter pose; all limbs separated and every tip inside central 65% with broad margins. HABITAT, LIGHT AND BACKGROUND: castle battlement in rolling fog under storm clouds. Unify only the high illustration quality, legible silhouette and encyclopedia presentation. Let THIS species determine the color, material and paint handling. No fixed blue-green-gold palette, no navy poster backdrop, no gold disk, no repeated halo, no ornamental metallic outline around fur or skin. The body must retain its actual named colors. Every head, foot, wing tip and tail tip stays inside the frame with breathing room. One subject only, sparse habitat cues, no riders or opponents. Non-graphic standalone creature study, no explanatory diagram. No text, no border frame, no watermark. Framing: entire silhouette must fit the central 80% of the canvas with visible negative space around ALL tips.",
+      "visualPlan": {
+        "colors": "deep wine red, black and bone white",
+        "material": "heavy velvet, cold pale skin, drifting fog",
+        "scene": "castle battlement in rolling fog under storm clouds",
+        "style": "gothic moonlit oils",
+        "palette": [
+          "#3a1820",
+          "#c8a0a0"
+        ],
+        "pose": "distinct species-appropriate three-quarter pose; all limbs separated and every tip inside central 65% with broad margins",
+        "profile": "character"
+      },
+      "artDirectionVersion": 2
+    },
+    {
+      "key": "bestiary/archlich.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物页「大巫妖」",
+      "contentFile": "src/content/creatures/archlich.md",
+      "family": "模板",
+      "priority": 2,
+      "brief": "大巫妖（Archlich）；走了巫妖这条路、心没有坏的施法者。",
+      "reference": [],
+      "prompt": "Use case: illustration-story. Asset type: a polished fantasy bestiary painting of 大巫妖 (archlich), one complete subject in a 3:4 vertical composition. SUBJECT AND REQUIRED ANATOMY: One robed skeletal lich with a gentle, dignified posture, soft white lights in the eye sockets, holding an open book in TWO bony hands, a small glowing phylactery at the belt. Identity: archlich; family: 模板. INDIVIDUAL COLOR DIRECTION: ivory bone, soft warm white light, faded blue-gray robes. MATERIAL AND EDGE LANGUAGE: dry bone, worn embroidered cloth, old parchment. PAINTING TREATMENT: quiet candlelit scholar oils. COMPOSITION AND GESTURE: distinct species-appropriate three-quarter pose; all limbs separated and every tip inside central 65% with broad margins. HABITAT, LIGHT AND BACKGROUND: old library alcove with warm lamplight. Unify only the high illustration quality, legible silhouette and encyclopedia presentation. Let THIS species determine the color, material and paint handling. No fixed blue-green-gold palette, no navy poster backdrop, no gold disk, no repeated halo, no ornamental metallic outline around fur or skin. The body must retain its actual named colors. Every head, foot, wing tip and tail tip stays inside the frame with breathing room. One subject only, sparse habitat cues, no riders or opponents. Non-graphic standalone creature study, no explanatory diagram. No text, no border frame, no watermark. Framing: entire silhouette must fit the central 80% of the canvas with visible negative space around ALL tips.",
+      "visualPlan": {
+        "colors": "ivory bone, soft warm white light, faded blue-gray robes",
+        "material": "dry bone, worn embroidered cloth, old parchment",
+        "scene": "old library alcove with warm lamplight",
+        "style": "quiet candlelit scholar oils",
+        "palette": [
+          "#2c3a4a",
+          "#d8d0b0"
+        ],
+        "pose": "distinct species-appropriate three-quarter pose; all limbs separated and every tip inside central 65% with broad margins",
+        "profile": "character"
+      },
+      "artDirectionVersion": 2
     },
     {
       "key": "baator/plates/map.webp",

@@ -365,7 +365,7 @@ const creatures = defineCollection({
         type: z.string(), // 体型和类型
         alignment: z.string(),
         habitat: z.string(), // 出没地
-        page: z.number().int(), // 书里的页码
+        page: z.number().int().optional(), // 书里的页码；论坛转述、查不到页码的不写
         crText: z.string().optional(), // 一个条目有几档挑战等级时写范围，如「1/2 到 10」
       })
       .optional(),
