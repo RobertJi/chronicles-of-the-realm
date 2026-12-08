@@ -16970,6 +16970,150 @@
       "prompt": "Match the reference's art style only: clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, limited palette of deep lapis, muted gold, copper, sage green and ivory. five black arms each holding a scimitar, arranged as a counter-clockwise pinwheel Single emblem centered on a plain dark field, like an engraved medallion. Serene and luminous, never saccharine. Square 1:1 heraldic emblem. EXACT specified subject ONLY, no extra animal, human face, plant, star, crown, weapon, ring or frame unless explicitly named. Bold flat shapes and broad strokes legible at 48px, entire symbol in central 65% circular safe area on plain navy #1b2a5a. Correct quantities, no readable characters. No text, no letters, no readable runes, no border frame, no watermark."
     },
     {
+      "key": "gods/gnome/gelf-darkhearth.webp",
+      "status": "todo",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 侏儒神系「格尔夫·暗炉」头像",
+      "brief": "格尔夫·暗炉（Gelf Darkhearth）。侏儒的熵和复仇之神。灰皮黑须的小个子，又怒又悲，握战锤。画面见提示词",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only: clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, limited palette of deep lapis, muted gold, copper, sage green and ivory. Gelf Darkhearth, brooding gnome god of entropy and revenge: a small gray-skinned gnome with a thick black beard and angry, sorrowful eyes, in dark plain clothes, gripping a warhammer, a cold hearth behind him. Three-quarter figure, plain dark background with a soft halo. Serene and luminous, never saccharine. Classic medieval fantasy clothing, respect each specified race and character. Tall 3:4 portrait, half to three-quarter figure. Navy backdrop with restrained soft halo, sparse relevant motifs. Designed for pointed Gothic arch crop: head around upper third, top 10% clear; face, essential hands, crown and ENTIRE sacred weapons in central 65% width and above bottom 20%. No key object at bottom centre or upper corners. Fit full weapon tips inside image; shorten projection through perspective if necessary. No painted arch or frame. No text, no letters, no readable runes, no border frame, no watermark."
+    },
+    {
+      "key": "gods/gnome/emblems/gelf-darkhearth.webp",
+      "status": "todo",
+      "kind": "emblem",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 侏儒神系「格尔夫·暗炉」圣徽",
+      "brief": "一座熄了火的暗炉",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only: clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, limited palette of deep lapis, muted gold, copper, sage green and ivory. a cold, dark hearth with dead embers Single emblem centered on a plain dark field, like an engraved medallion. Serene and luminous, never saccharine. Square 1:1 heraldic emblem. EXACT specified subject ONLY, no extra animal, human face, plant, star, crown, weapon, ring or frame unless explicitly named. Bold flat shapes and broad strokes legible at 48px, entire symbol in central 65% circular safe area on plain navy #1b2a5a. Correct quantities, no readable characters. No text, no letters, no readable runes, no border frame, no watermark.",
+      "notes": "《石之族裔》没有写这位神的圣徽，这里照他的样子和传说画，待核对"
+    },
+    {
+      "key": "gods/gnome/the-glutton.webp",
+      "status": "todo",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 侏儒神系「暴食者」头像",
+      "brief": "暴食者（The Glutton）。侏儒的灾祸之神。一只肥硕贪婪的狼獾，蹲在塌了的地穴里。画面见提示词",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only: clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, limited palette of deep lapis, muted gold, copper, sage green and ivory. The Glutton, gnome god of disaster and greed: a huge, bloated, ravenous wolverine with matted fur, bared teeth and small greedy eyes, crouched in a collapsed burrow tunnel. No human figure. Three-quarter figure, plain dark background with a soft halo. Somber and menacing, never gory. Respect specified creature species and exact limb/head counts, not generic human figures. Tall 3:4 portrait, half to three-quarter figure. Navy backdrop with restrained soft halo, sparse relevant motifs. Designed for pointed Gothic arch crop: head around upper third, top 10% clear; face, essential hands, crown and ENTIRE sacred weapons in central 65% width and above bottom 20%. No key object at bottom centre or upper corners. Fit full weapon tips inside image; shorten projection through perspective if necessary. No painted arch or frame. No text, no letters, no readable runes, no border frame, no watermark."
+    },
+    {
+      "key": "gods/gnome/emblems/the-glutton.webp",
+      "status": "todo",
+      "kind": "emblem",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 侏儒神系「暴食者」圣徽",
+      "brief": "狼獾的头",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only: clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, limited palette of deep lapis, muted gold, copper, sage green and ivory. the snarling head of a fat wolverine Single emblem centered on a plain dark field, like an engraved medallion. Somber and menacing, never gory. Square 1:1 heraldic emblem. EXACT specified subject ONLY, no extra animal, human face, plant, star, crown, weapon, ring or frame unless explicitly named. Bold flat shapes and broad strokes legible at 48px, entire symbol in central 65% circular safe area on plain navy #1b2a5a. Correct quantities, no readable characters. No text, no letters, no readable runes, no border frame, no watermark.",
+      "notes": "《石之族裔》没有写这位神的圣徽，这里照他的样子和传说画，待核对"
+    },
+    {
+      "key": "gods/gnome/rill-cleverthrush.webp",
+      "status": "todo",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 侏儒神系「瑞尔·巧鸫」头像",
+      "brief": "瑞尔·巧鸫（Rill Cleverthrush）。侏儒的发明之神。戴眼镜的老匠人，举着一颗多切面的红宝石。画面见提示词",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only: clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, limited palette of deep lapis, muted gold, copper, sage green and ivory. Rill Cleverthrush, gnome god of invention: an elderly bespectacled gnome craftsman at a workbench, holding up a large many-faceted ruby to the light, tools and small gears around him. Three-quarter figure, plain dark background with a soft halo. Serene and luminous, never saccharine. Classic medieval fantasy clothing, respect each specified race and character. Tall 3:4 portrait, half to three-quarter figure. Navy backdrop with restrained soft halo, sparse relevant motifs. Designed for pointed Gothic arch crop: head around upper third, top 10% clear; face, essential hands, crown and ENTIRE sacred weapons in central 65% width and above bottom 20%. No key object at bottom centre or upper corners. Fit full weapon tips inside image; shorten projection through perspective if necessary. No painted arch or frame. No text, no letters, no readable runes, no border frame, no watermark."
+    },
+    {
+      "key": "gods/gnome/emblems/rill-cleverthrush.webp",
+      "status": "todo",
+      "kind": "emblem",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 侏儒神系「瑞尔·巧鸫」圣徽",
+      "brief": "一颗多切面的红宝石",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only: clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, limited palette of deep lapis, muted gold, copper, sage green and ivory. a large many-faceted ruby Single emblem centered on a plain dark field, like an engraved medallion. Serene and luminous, never saccharine. Square 1:1 heraldic emblem. EXACT specified subject ONLY, no extra animal, human face, plant, star, crown, weapon, ring or frame unless explicitly named. Bold flat shapes and broad strokes legible at 48px, entire symbol in central 65% circular safe area on plain navy #1b2a5a. Correct quantities, no readable characters. No text, no letters, no readable runes, no border frame, no watermark.",
+      "notes": "《石之族裔》没有写这位神的圣徽，这里照他的样子和传说画，待核对"
+    },
+    {
+      "key": "gods/gnome/sheyanna-flaxenstrand.webp",
+      "status": "todo",
+      "kind": "portrait",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 侏儒神系「谢安娜·亚麻发」头像",
+      "brief": "谢安娜·亚麻发（Sheyanna Flaxenstrand）。侏儒的爱和美之神。金发碧眼的侏儒公主，举着金色的火炬。画面见提示词",
+      "reference": [
+        "aurelia/portrait.webp",
+        "abyss/hero.webp"
+      ],
+      "prompt": "Match the reference's art style only: clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, limited palette of deep lapis, muted gold, copper, sage green and ivory. Sheyanna Flaxenstrand, gnome goddess of love and beauty: a beautiful gnome princess with long flaxen-gold hair and blue eyes, smiling warmly, holding a golden torch with a bright flame. Three-quarter figure, plain dark background with a soft halo. Serene and luminous, never saccharine. Classic medieval fantasy clothing, respect each specified race and character. Tall 3:4 portrait, half to three-quarter figure. Navy backdrop with restrained soft halo, sparse relevant motifs. Designed for pointed Gothic arch crop: head around upper third, top 10% clear; face, essential hands, crown and ENTIRE sacred weapons in central 65% width and above bottom 20%. No key object at bottom centre or upper corners. Fit full weapon tips inside image; shorten projection through perspective if necessary. No painted arch or frame. No text, no letters, no readable runes, no border frame, no watermark."
+    },
+    {
+      "key": "gods/gnome/emblems/sheyanna-flaxenstrand.webp",
+      "status": "todo",
+      "kind": "emblem",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "神明和传奇 · 侏儒神系「谢安娜·亚麻发」圣徽",
+      "brief": "一支燃着的金色火炬",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "prompt": "Match the reference's art style only: clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, limited palette of deep lapis, muted gold, copper, sage green and ivory. a golden torch with a bright flame Single emblem centered on a plain dark field, like an engraved medallion. Serene and luminous, never saccharine. Square 1:1 heraldic emblem. EXACT specified subject ONLY, no extra animal, human face, plant, star, crown, weapon, ring or frame unless explicitly named. Bold flat shapes and broad strokes legible at 48px, entire symbol in central 65% circular safe area on plain navy #1b2a5a. Correct quantities, no readable characters. No text, no letters, no readable runes, no border frame, no watermark.",
+      "notes": "《石之族裔》没有写这位神的圣徽，这里照他的样子和传说画，待核对"
+    },
+    {
       "key": "ysgard/relics/kelmar.webp",
       "status": "done",
       "kind": "item",
@@ -53472,6 +53616,223 @@
         "palette": [
           "#2c3a4a",
           "#d8d0b0"
+        ],
+        "pose": "distinct species-appropriate three-quarter pose; all limbs separated and every tip inside central 65% with broad margins",
+        "profile": "character"
+      },
+      "artDirectionVersion": 2
+    },
+    {
+      "key": "bestiary/astral-searcher.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物页「星界搜寻者」",
+      "contentFile": "src/content/creatures/astral-searcher.md",
+      "family": "其他异界生物",
+      "priority": 2,
+      "brief": "星界搜寻者（Astral Searcher）；星界里活过来的念头，雾一样的人形，伸着手要抓一副身子。",
+      "reference": [],
+      "prompt": "Use case: illustration-story. Asset type: a polished fantasy bestiary painting of 星界搜寻者 (astral searcher), one complete subject in a 3:4 vertical composition. SUBJECT AND REQUIRED ANATOMY: One vague humanoid figure made of pale drifting mist, no face details, TWO elongated arms reaching forward with grasping hands, lower body trailing off into vapor. Identity: astral searcher; family: 其他异界生物. INDIVIDUAL COLOR DIRECTION: pale silver-gray mist with faint violet glow. MATERIAL AND EDGE LANGUAGE: translucent vapor, soft dissolving edges. PAINTING TREATMENT: ethereal luminous oils. COMPOSITION AND GESTURE: distinct species-appropriate three-quarter pose; all limbs separated and every tip inside central 65% with broad margins. HABITAT, LIGHT AND BACKGROUND: endless silvery astral void with a few distant points of light. Unify only the high illustration quality, legible silhouette and encyclopedia presentation. Let THIS species determine the color, material and paint handling. No fixed blue-green-gold palette, no navy poster backdrop, no gold disk, no repeated halo, no ornamental metallic outline around fur or skin. The body must retain its actual named colors. Every head, foot, wing tip and tail tip stays inside the frame with breathing room. One subject only, sparse habitat cues, no riders or opponents. Non-graphic standalone creature study, no explanatory diagram. No text, no border frame, no watermark. Framing: entire silhouette must fit the central 80% of the canvas with visible negative space around ALL tips.",
+      "visualPlan": {
+        "colors": "pale silver-gray mist with faint violet glow",
+        "material": "translucent vapor, soft dissolving edges",
+        "scene": "endless silvery astral void with a few distant points of light",
+        "style": "ethereal luminous oils",
+        "palette": [
+          "#3c4258",
+          "#cfd4e6"
+        ],
+        "pose": "distinct species-appropriate three-quarter pose; all limbs separated and every tip inside central 65% with broad margins",
+        "profile": "character"
+      },
+      "artDirectionVersion": 2
+    },
+    {
+      "key": "bestiary/astral-streaker.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物页「星界纹鸟」",
+      "contentFile": "src/content/creatures/astral-streaker.md",
+      "family": "其他异界生物",
+      "priority": 2,
+      "brief": "星界纹鸟（Astral Streaker）；乌鸦大小的黑鸟，亮绿的眼，胸口深红，腿上绑着送信的小包。",
+      "reference": [],
+      "prompt": "Use case: illustration-story. Asset type: a polished fantasy bestiary painting of 星界纹鸟 (astral streaker), one complete subject in a 3:4 vertical composition. SUBJECT AND REQUIRED ANATOMY: One crow-sized bird with glossy black feathers, bright green eyes and a deep crimson breast, TWO wings spread in fast flight, a tiny message pouch tied to one leg. Identity: astral streaker; family: 其他异界生物. INDIVIDUAL COLOR DIRECTION: glossy black, crimson breast, vivid green eyes. MATERIAL AND EDGE LANGUAGE: sleek feathers with sharp wingtips. PAINTING TREATMENT: crisp naturalist bird oils. COMPOSITION AND GESTURE: distinct species-appropriate three-quarter pose; all limbs separated and every tip inside central 65% with broad margins. HABITAT, LIGHT AND BACKGROUND: silvery astral void, a faint streak of light trailing behind. Unify only the high illustration quality, legible silhouette and encyclopedia presentation. Let THIS species determine the color, material and paint handling. No fixed blue-green-gold palette, no navy poster backdrop, no gold disk, no repeated halo, no ornamental metallic outline around fur or skin. The body must retain its actual named colors. Every head, foot, wing tip and tail tip stays inside the frame with breathing room. One subject only, sparse habitat cues, no riders or opponents. Non-graphic standalone creature study, no explanatory diagram. No text, no border frame, no watermark. Framing: entire silhouette must fit the central 80% of the canvas with visible negative space around ALL tips.",
+      "visualPlan": {
+        "colors": "glossy black, crimson breast, vivid green eyes",
+        "material": "sleek feathers with sharp wingtips",
+        "scene": "silvery astral void, a faint streak of light trailing behind",
+        "style": "crisp naturalist bird oils",
+        "palette": [
+          "#1f2530",
+          "#b8323c"
+        ],
+        "pose": "distinct species-appropriate three-quarter pose; all limbs separated and every tip inside central 65% with broad margins",
+        "profile": "character"
+      },
+      "artDirectionVersion": 2
+    },
+    {
+      "key": "bestiary/astral-whale.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物页「星界鲸」",
+      "contentFile": "src/content/creatures/astral-whale.md",
+      "family": "其他异界生物",
+      "priority": 2,
+      "brief": "星界鲸（Astral Whale）；在银色虚空里独自游着的巨鲸。",
+      "reference": [],
+      "prompt": "Use case: illustration-story. Asset type: a polished fantasy bestiary painting of 星界鲸 (astral whale), one complete subject in a 3:4 vertical composition. SUBJECT AND REQUIRED ANATOMY: One enormous whale with a long body, TWO flippers and a broad tail fluke, swimming through open silver emptiness instead of water, no ocean surface. Identity: astral whale; family: 其他异界生物. INDIVIDUAL COLOR DIRECTION: slate blue-gray hide with pale underside and silver highlights. MATERIAL AND EDGE LANGUAGE: smooth thick whale skin with old scars. PAINTING TREATMENT: serene monumental oils. COMPOSITION AND GESTURE: distinct species-appropriate three-quarter pose; all limbs separated and every tip inside central 65% with broad margins. HABITAT, LIGHT AND BACKGROUND: vast silvery astral void, tiny drifting rock for scale. Unify only the high illustration quality, legible silhouette and encyclopedia presentation. Let THIS species determine the color, material and paint handling. No fixed blue-green-gold palette, no navy poster backdrop, no gold disk, no repeated halo, no ornamental metallic outline around fur or skin. The body must retain its actual named colors. Every head, foot, wing tip and tail tip stays inside the frame with breathing room. One subject only, sparse habitat cues, no riders or opponents. Non-graphic standalone creature study, no explanatory diagram. No text, no border frame, no watermark. Framing: entire silhouette must fit the central 80% of the canvas with visible negative space around ALL tips.",
+      "visualPlan": {
+        "colors": "slate blue-gray hide with pale underside and silver highlights",
+        "material": "smooth thick whale skin with old scars",
+        "scene": "vast silvery astral void, tiny drifting rock for scale",
+        "style": "serene monumental oils",
+        "palette": [
+          "#2a3448",
+          "#c0c8d8"
+        ],
+        "pose": "distinct species-appropriate three-quarter pose; all limbs separated and every tip inside central 65% with broad margins",
+        "profile": "character"
+      },
+      "artDirectionVersion": 2
+    },
+    {
+      "key": "bestiary/obsidian-dragon.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物页「黑曜石龙」",
+      "contentFile": "src/content/creatures/obsidian-dragon.md",
+      "family": "龙",
+      "priority": 2,
+      "brief": "黑曜石龙（Obsidian Dragon）；宝石龙，皮又黑又光，关节处有剃刀一样的棱，窝在火山边。",
+      "reference": [],
+      "prompt": "Use case: illustration-story. Asset type: a polished fantasy bestiary painting of 黑曜石龙 (obsidian dragon), one complete subject in a 3:4 vertical composition. SUBJECT AND REQUIRED ANATOMY: One dragon with FOUR legs, TWO wings and a long tail, smooth glassy black hide whose scales blend together, razor-sharp edges where the joints meet, haughty raised head, embers glowing in its throat. Identity: obsidian dragon; family: 龙. INDIVIDUAL COLOR DIRECTION: glossy volcanic-glass black with orange-red reflected glow. MATERIAL AND EDGE LANGUAGE: polished obsidian surfaces, razor ridges. PAINTING TREATMENT: dramatic volcanic oils. COMPOSITION AND GESTURE: distinct species-appropriate three-quarter pose; all limbs separated and every tip inside central 65% with broad margins. HABITAT, LIGHT AND BACKGROUND: rim of an active volcano, lava light from below. Unify only the high illustration quality, legible silhouette and encyclopedia presentation. Let THIS species determine the color, material and paint handling. No fixed blue-green-gold palette, no navy poster backdrop, no gold disk, no repeated halo, no ornamental metallic outline around fur or skin. The body must retain its actual named colors. Every head, foot, wing tip and tail tip stays inside the frame with breathing room. One subject only, sparse habitat cues, no riders or opponents. Non-graphic standalone creature study, no explanatory diagram. No text, no border frame, no watermark. Framing: entire silhouette must fit the central 80% of the canvas with visible negative space around ALL tips.",
+      "visualPlan": {
+        "colors": "glossy volcanic-glass black with orange-red reflected glow",
+        "material": "polished obsidian surfaces, razor ridges",
+        "scene": "rim of an active volcano, lava light from below",
+        "style": "dramatic volcanic oils",
+        "palette": [
+          "#1c1c22",
+          "#d05a2a"
+        ],
+        "pose": "distinct species-appropriate three-quarter pose; all limbs separated and every tip inside central 65% with broad margins",
+        "profile": "character"
+      },
+      "artDirectionVersion": 2
+    },
+    {
+      "key": "bestiary/aarakocra.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物页「阿拉柯剌人」",
+      "contentFile": "src/content/creatures/aarakocra.md",
+      "family": "怪物类人",
+      "priority": 2,
+      "brief": "阿拉柯剌人（Aarakocra）；浩劫残阳的鸟人，像瘦长的秃鹰，灰脸黑眼，翼展二十尺，翅膀中间有三指的手。",
+      "reference": [],
+      "prompt": "Use case: illustration-story. Asset type: a polished fantasy bestiary painting of 阿拉柯剌人 (aarakocra of Athas), one complete subject in a 3:4 vertical composition. SUBJECT AND REQUIRED ANATOMY: One tall lean bird-person resembling a gaunt vulture, gray face, black eyes, a large beak covering most of the head, TWO huge feathered wings with small three-fingered hands at the wing joint, TWO taloned legs, a bony chest plate. Identity: aarakocra of Athas; family: 怪物类人. INDIVIDUAL COLOR DIRECTION: silver-white to tan feathers, gray bare face. MATERIAL AND EDGE LANGUAGE: dry ragged feathers, horn beak. PAINTING TREATMENT: sun-bleached desert oils. COMPOSITION AND GESTURE: distinct species-appropriate three-quarter pose; all limbs separated and every tip inside central 65% with broad margins. HABITAT, LIGHT AND BACKGROUND: high rocky crag above a red desert under a harsh sun. Unify only the high illustration quality, legible silhouette and encyclopedia presentation. Let THIS species determine the color, material and paint handling. No fixed blue-green-gold palette, no navy poster backdrop, no gold disk, no repeated halo, no ornamental metallic outline around fur or skin. The body must retain its actual named colors. Every head, foot, wing tip and tail tip stays inside the frame with breathing room. One subject only, sparse habitat cues, no riders or opponents. Non-graphic standalone creature study, no explanatory diagram. No text, no border frame, no watermark. Framing: entire silhouette must fit the central 80% of the canvas with visible negative space around ALL tips.",
+      "visualPlan": {
+        "colors": "silver-white to tan feathers, gray bare face",
+        "material": "dry ragged feathers, horn beak",
+        "scene": "high rocky crag above a red desert under a harsh sun",
+        "style": "sun-bleached desert oils",
+        "palette": [
+          "#7a6a55",
+          "#b8c4d0"
+        ],
+        "pose": "distinct species-appropriate three-quarter pose; all limbs separated and every tip inside central 65% with broad margins",
+        "profile": "character"
+      },
+      "artDirectionVersion": 2
+    },
+    {
+      "key": "bestiary/tiger-general.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物页「虎将军」",
+      "contentFile": "src/content/creatures/tiger-general.md",
+      "family": "怪物类人",
+      "priority": 2,
+      "brief": "虎将军（Tiger General）；虎头虎手的高大武人，披甲，手持带刺的长链。",
+      "reference": [],
+      "prompt": "Use case: illustration-story. Asset type: a polished fantasy bestiary painting of 虎将军 (tiger general), one complete subject in a 3:4 vertical composition. SUBJECT AND REQUIRED ANATOMY: One large powerfully built humanoid with a tiger head and clawed tiger hands, striped fur, wearing ornate East Asian style armor, TWO arms holding a long spiked chain, standing firm. Identity: tiger general; family: 怪物类人. INDIVIDUAL COLOR DIRECTION: orange and black striped fur, dark lacquered armor with gold trim. MATERIAL AND EDGE LANGUAGE: thick striped fur, lacquered plates, iron chain. PAINTING TREATMENT: bold East Asian ink-and-color inspired oils. COMPOSITION AND GESTURE: distinct species-appropriate three-quarter pose; all limbs separated and every tip inside central 65% with broad margins. HABITAT, LIGHT AND BACKGROUND: misty subtropical jungle with bamboo. Unify only the high illustration quality, legible silhouette and encyclopedia presentation. Let THIS species determine the color, material and paint handling. No fixed blue-green-gold palette, no navy poster backdrop, no gold disk, no repeated halo, no ornamental metallic outline around fur or skin. The body must retain its actual named colors. Every head, foot, wing tip and tail tip stays inside the frame with breathing room. One subject only, sparse habitat cues, no riders or opponents. Non-graphic standalone creature study, no explanatory diagram. No text, no border frame, no watermark. Framing: entire silhouette must fit the central 80% of the canvas with visible negative space around ALL tips.",
+      "visualPlan": {
+        "colors": "orange and black striped fur, dark lacquered armor with gold trim",
+        "material": "thick striped fur, lacquered plates, iron chain",
+        "scene": "misty subtropical jungle with bamboo",
+        "style": "bold East Asian ink-and-color inspired oils",
+        "palette": [
+          "#8a4a1c",
+          "#e8c070"
+        ],
+        "pose": "distinct species-appropriate three-quarter pose; all limbs separated and every tip inside central 65% with broad margins",
+        "profile": "character"
+      },
+      "artDirectionVersion": 2
+    },
+    {
+      "key": "bestiary/chiao.webp",
+      "status": "todo",
+      "kind": "creature",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "生物页「伥鬼」",
+      "contentFile": "src/content/creatures/chiao.md",
+      "family": "类人生物",
+      "priority": 2,
+      "brief": "伥鬼（Chiao）；皮肤上有虎纹的丛林部族战士，双手各握一只虎爪，背着标枪。",
+      "reference": [],
+      "prompt": "Use case: illustration-story. Asset type: a polished fantasy bestiary painting of 伥鬼 (chiao tiger-striped tribesman), one complete subject in a 3:4 vertical composition. SUBJECT AND REQUIRED ANATOMY: One lean jungle warrior, human-shaped, with tiger-like dark stripes across tawny skin, simple hide clothing, TWO hands each gripping a bagh-nakh claw weapon, javelins slung on the back. Identity: chiao tiger-striped tribesman; family: 类人生物. INDIVIDUAL COLOR DIRECTION: tawny skin with dark stripes, earth-toned hides. MATERIAL AND EDGE LANGUAGE: bare striped skin, rough hide, iron claws. PAINTING TREATMENT: earthy jungle figure oils. COMPOSITION AND GESTURE: distinct species-appropriate three-quarter pose; all limbs separated and every tip inside central 65% with broad margins. HABITAT, LIGHT AND BACKGROUND: dense subtropical jungle undergrowth, dappled light. Unify only the high illustration quality, legible silhouette and encyclopedia presentation. Let THIS species determine the color, material and paint handling. No fixed blue-green-gold palette, no navy poster backdrop, no gold disk, no repeated halo, no ornamental metallic outline around fur or skin. The body must retain its actual named colors. Every head, foot, wing tip and tail tip stays inside the frame with breathing room. One subject only, sparse habitat cues, no riders or opponents. Non-graphic standalone creature study, no explanatory diagram. No text, no border frame, no watermark. Framing: entire silhouette must fit the central 80% of the canvas with visible negative space around ALL tips.",
+      "visualPlan": {
+        "colors": "tawny skin with dark stripes, earth-toned hides",
+        "material": "bare striped skin, rough hide, iron claws",
+        "scene": "dense subtropical jungle undergrowth, dappled light",
+        "style": "earthy jungle figure oils",
+        "palette": [
+          "#6a4a20",
+          "#d8a850"
         ],
         "pose": "distinct species-appropriate three-quarter pose; all limbs separated and every tip inside central 65% with broad margins",
         "profile": "character"

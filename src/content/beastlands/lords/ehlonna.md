@@ -12,7 +12,7 @@ realm: "兽野克里伽拉，独角兽林"
 portrait: beastlands/lords/ehlonna.webp
 emblem: beastlands/emblems/ehlonna.webp
 symbol: "人立的独角兽"
-domains: "动物、善良、植物、太阳"
+domains: "动物、善良、植物、太阳；《完美神力》添轻灵"
 palette: ["#1f3a24", "#8fd0a0"]
 tagline: "森林、林地、草木鸟兽和丰饶的女神。她照看住在林子里、爱林子、靠林子过活的好人。"
 cr: null

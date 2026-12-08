@@ -4,8 +4,9 @@ import { asset } from './assets';
 export type Sidebar = CollectionEntry<'sidebars'>;
 
 /** 挂在某一处的边栏，按 order 排。at 的写法见 content.config.ts 的 sidebars */
-export async function getSidebars(at: string): Promise<Sidebar[]> {
-  const all = await getCollection('sidebars', (e) => e.data.on.includes(at));
+export async function getSidebars(at: string | string[]): Promise<Sidebar[]> {
+  const ats = Array.isArray(at) ? at : [at];
+  const all = await getCollection('sidebars', (e) => e.data.on.some((o) => ats.includes(o)));
   return all.sort((a, b) => a.data.order - b.data.order || a.data.title.localeCompare(b.data.title, 'zh'));
 }
 

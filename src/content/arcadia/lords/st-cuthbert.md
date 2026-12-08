@@ -12,7 +12,7 @@ realm: "世外桃源第一层，圣库伯斯特大教堂"
 portrait: arcadia/lords/st-cuthbert.webp
 emblem: arcadia/emblems/st-cuthbert.webp
 symbol: "镶红宝石的星芒"
-domains: "毁灭、守序、保护、力量"
+domains: "毁灭、守序、保护、力量；《完美神力》添支配"
 palette: ["#3a2a24", "#d86a5a"]
 tagline: "惩戒、常识、智慧、热忱、诚实、真理和纪律的神。话说不通，棍子说得通。"
 cr: null

@@ -3,6 +3,8 @@ import { crText } from '../../lib/cr';
 import Base from '../../layouts/Base.astro';
 import LordArch from '../../components/abyss/LordArch.astro';
 import { getCreatures } from '../../lib/content';
+import Sidebars from '../../components/sidebar/Sidebars.astro';
+import { getSidebars } from '../../lib/sidebars';
 import '../../styles/abyss.css';
 
 const all = await getCreatures();
@@ -40,6 +42,14 @@ const NOTE: Record<string, string> = {
 const families = [...new Set([...ORDER, ...all.map((c) => c.data.family)])]
   .map((f) => ({ name: f, list: all.filter((c) => c.data.family === f) }))
   .filter((f) => f.list.length);
+// 一族共有的边栏：一篇挂在几族上的，只在排在前面的那一族下面列一次，免得同一页出现两个同名的抽屉
+const shown = new Set<string>();
+const famSb: Record<string, string[]> = {};
+for (const f of families) {
+  const ids = (await getSidebars(`bestiary/family/${f.name}`)).map((s) => s.id).filter((id) => !shown.has(id));
+  ids.forEach((id) => shown.add(id));
+  famSb[f.name] = ids;
+}
 ---
 
 <Base title="生物库" description="全站统一的生物名录：每种生物一个标准称谓、一页介绍、一张数据卡。">
@@ -60,6 +70,7 @@ const families = [...new Set([...ORDER, ...all.map((c) => c.data.family)])]
             {f.name}
             <small>{NOTE[f.name] ?? ''}</small>
           </h2>
+          {famSb[f.name].length > 0 && <Sidebars at={`bestiary/family/${f.name}`} only={famSb[f.name]} variant="band" lede="这一族共有的几篇。点一篇，从右边拉出来读；这一族每种生物的页上也挂着。" />}
           <ul class="gallery small">
             {f.list.map(({ id, data: d }) => (
               <li>

@@ -5,6 +5,7 @@ import Base from '../../layouts/Base.astro';
 import Plate from '../../components/abyss/Plate.astro';
 import LordArch from '../../components/abyss/LordArch.astro';
 import StatCards from '../../components/abyss/StatCards.astro';
+import Sidebars from '../../components/sidebar/Sidebars.astro';
 import { scene } from '../../lib/abyss-art';
 import { getCreatures } from '../../lib/content';
 import { createLinker, findMentions } from '../../lib/lexicon.mjs';
@@ -44,6 +45,7 @@ const sourceFull = bookLine ? [bookLine, ...books.filter((b) => b !== d.source)]
     <div class="wrap lord-hero">
       <div class="lord-portrait">
         <LordArch slug={d.slug} image={d.portrait} palette={d.palette} alt={`${d.name}画像`} caption loading="eager" />
+        <Sidebars at={[`bestiary/${entry.id}`, `bestiary/family/${d.family}`]} />
       </div>
       <div class="lord-text">
         <p class="epithet">{d.role}</p>

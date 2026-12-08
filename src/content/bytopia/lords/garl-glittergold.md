@@ -12,7 +12,7 @@ realm: "双生天堂杜希诺，金丘"
 portrait: bytopia/lords/garl-glittergold.webp
 emblem: bytopia/emblems/garl-glittergold.webp
 symbol: "一块金子"
-domains: "善良、保护、诡术"
+domains: "善良、保护、诡术；《完美神力》添团队、创造"
 palette: ["#3a3418", "#ecd06a"]
 tagline: "侏儒、幽默、机智、幻术、切宝石和打首饰的神。他发现了侏儒，把他们领进这个世界。"
 cr: null

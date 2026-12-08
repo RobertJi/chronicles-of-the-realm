@@ -12,7 +12,7 @@ realm: "约瑟园第一层，英勇大厅"
 portrait: ysgard/lords/kord.webp
 emblem: ysgard/emblems/kord.webp
 symbol: "长矛和钉头锤排成的星"
-domains: "混乱、善良、幸运、力量"
+domains: "混乱、善良、幸运、力量；《完美神力》添竞赛"
 palette: ["#3a2420", "#e0603a"]
 tagline: "力量、竞技和勇气的神。碰上体力上的难题就要试一试，只为了好玩。"
 cr: null

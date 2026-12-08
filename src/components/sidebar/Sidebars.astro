@@ -10,12 +10,13 @@ import Zoom from './Zoom.astro';
 import '../../styles/sidebar.css';
 
 interface Props {
-  at: string;
+  at: string | string[]; // 一处，或者几处合在一起列（生物页：这一种加它的族类）
   variant?: 'card' | 'band';
   lede?: string;
+  only?: string[]; // 只列这几篇（生物库首页用：一篇挂在几族上时只在头一族下面列一次）
 }
-const { at, variant = 'card', lede } = Astro.props;
-const list = await getSidebars(at);
+const { at, variant = 'card', lede, only } = Astro.props;
+const list = (await getSidebars(at)).filter((s) => !only || only.includes(s.id));
 const groups = grouped(list);
 // 每篇各用一个链接器：正文里提到的生物和领主，每篇第一次出现时加链接
 const bodies = Object.fromEntries(list.map((s) => [s.id, figureize(createLinker().html(s.rendered?.html ?? ''))]));

@@ -546,6 +546,7 @@ const acheron = hubOf('acheron');
  * 页面上只列题目和一句话，点开从侧面拉出全文。正文是照原文重写的，不照搬。
  * on 写挂在哪里：位面专题写卷名（如 baator），层面写「卷名/层的 slug」（如 baator/nessus），
  * 地理志的三部写 gz/outer、gz/inner、gz/transitive。一篇可以挂几处。
+ * 生物页写 bestiary/<生物的 slug>；一族共有的写 bestiary/family/<族类>，这一族每种生物的页上和生物库首页那一族下面都会列出。
  */
 const sidebars = defineCollection({
   loader: glob({ pattern: '*.md', base: './src/content/sidebars' }),
