@@ -7,6 +7,7 @@ en: "The Shadow Thieves"
 aliases: []
 role: "安姆的地下政府"
 tagline: "从安姆到博德之门，几乎所有的罪案都有他们一份。"
+image: "faerun/orgs/shadow-thieves.webp"
 facts:
   - ["阵营", "邪恶"]
   - ["总部", "阿斯卡特拉。明面上的影屋是幌子，真总部在城另一头镀金玫瑰酒家的地下"]

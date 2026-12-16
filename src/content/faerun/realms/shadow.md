@@ -7,6 +7,7 @@ en: "The Plane of Shadow"
 aliases: []
 role: "也住着两位神"
 tagline: "托瑞尔的阴影位面不只是条路，还是马斯克和莎尔的家。"
+image: "faerun/realms/shadow.webp"
 facts:
   - ["特性", "魔法塑性；轻微邪恶；轻微信仰；阴影法术增强，光与火的法术受抑阻"]
   - ["联系", "和主物质界重叠，用行影术进出；不和以太位面相连，可以通别的主物质界"]

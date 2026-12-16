@@ -7,6 +7,7 @@ en: "The Scarlet Brotherhood"
 aliases: ["伟大而隐秘的猩红兄弟会帝国"]
 role: "红袍僧侣的帝国"
 tagline: "南方提凡诺特半岛上的僧侣之国，灰鹰战争里当间谍、勒索、暗杀，暴露以后人们才发现它的手伸得有多长。"
+image: "worlds/greyhawk/orgs/scarlet-brotherhood.webp"
 facts:
   - ["统治者", "顺从之父，真实身份无人知晓"]
   - ["政体", "本土由封建大农场主管，红袍僧侣轮流管理；被征服的地方由一位宣誓效忠的僧侣全权统治"]

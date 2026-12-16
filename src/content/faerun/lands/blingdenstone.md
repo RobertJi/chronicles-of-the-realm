@@ -7,6 +7,7 @@ en: "Blingdenstone"
 aliases: ["会说话的石头", "眩目石城"]
 role: "地底侏儒的城"
 tagline: "魔索布莱城西南四十五里的地底侏儒城邦，自给自足地过了两千年，直到一个叛逃的卓尔敲了门。"
+image: "faerun/lands/blingdenstone.webp"
 facts:
   - ["位置", "幽暗地域上层，魔索布莱城西南约 45 里"]
   - ["建城", "-690 DR"]

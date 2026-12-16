@@ -31,10 +31,10 @@ const related = (await getChronicles()).filter((c) => c.data.characters.some((r)
           loading="eager"
           reveal
         />
-        <PromptNote prompt={data.portraitPrompt} />
       </div>
 
       <div class="title-block">
+        <p class="back"><a href="/characters/#originals">人物志</a>　/　自创人物</p>
         {data.epithet && <p class="epithet">{data.epithet}</p>}
         <h1>{data.name}</h1>
         {data.nameEn && <p class="name-en latin">{data.nameEn}</p>}
@@ -42,6 +42,12 @@ const related = (await getChronicles()).filter((c) => c.data.characters.some((r)
           {data.race}　{classLine(data.classes)}　{data.alignment}
         </p>
         <p class="summary">{data.summary}</p>
+        <nav class="sections" aria-label="人物目录">
+          <a href="#sheet-title">数据卡</a>
+          {data.phases.length > 0 && <a href="#phases-title">人物变迁</a>}
+          <a href="#lore-title">传记与设定</a>
+          {related.length > 0 && <a href="#related-title">相关篇章</a>}
+        </nav>
         {
           data.phases.length > 0 && (
             <nav class="phase-jump" aria-label="人物变迁">
@@ -86,6 +92,11 @@ const related = (await getChronicles()).filter((c) => c.data.characters.some((r)
         </section>
       )
     }
+    {data.portraitPrompt && (
+      <aside class="wrap credits">
+        <PromptNote prompt={data.portraitPrompt} label="创作附记 · 画像提示词" />
+      </aside>
+    )}
   </article>
 </Base>
 
@@ -101,6 +112,23 @@ const related = (await getChronicles()).filter((c) => c.data.characters.some((r)
     position: sticky;
     top: 6.5rem;
   }
+  .back {
+    font-size: var(--step--1);
+    color: var(--vellum-dim);
+    margin: 0 0 1.25rem;
+  }
+  .sections {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .25rem 1.25rem;
+    margin: 1.5rem 0 1rem;
+    border-block: 1px solid var(--gilt-soft);
+    padding-block: .65rem;
+    font-size: 1rem;
+    color: var(--gold-ink);
+  }
+  .sections a { text-decoration: none; }
+  .credits { max-width: 52rem; }
   .epithet {
     margin: 0 0 0.6rem;
     color: var(--gilt);
@@ -108,6 +136,7 @@ const related = (await getChronicles()).filter((c) => c.data.characters.some((r)
     font-size: var(--step-0);
   }
   h1 {
+    font-weight: 700;
     font-size: var(--step-5);
     line-height: 1.05;
     letter-spacing: 0.06em;
@@ -153,12 +182,18 @@ const related = (await getChronicles()).filter((c) => c.data.characters.some((r)
 
   @media (max-width: 860px) {
     .hero {
-      grid-template-columns: 1fr;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 0;
+      padding-top: 1.75rem;
     }
+    .title-block { display: contents; }
+    .title-block > :is(.back, .epithet, h1, .name-en) { order: -1; }
+    .summary { font-size: 1.1rem; }
+    .sections { font-size: .92rem; column-gap: 1rem; }
     .portrait {
       position: static;
-      max-width: 24rem;
-      margin-inline: auto;
+      max-width: 18rem;
+      margin: 2rem auto 0;
       width: 100%;
     }
   }

@@ -7,6 +7,7 @@ en: "The Gates of the Moon"
 aliases: []
 role: "永夜的岩岛"
 tagline: "一片像液态极光的光海围着一座岩岛，岛顶是银色的厅堂。"
+image: "faerun/realms/gates-of-the-moon.webp"
 facts:
   - ["特性", "可变塑性（各神的领地为神力塑性）；轻微善良、轻微混乱；轻微信仰"]
   - ["联系", "爱刺天族的门通精灵国度；世界树的顶枝伸进来；银厅里的无尽阶梯通别的位面，去向不大说得准"]

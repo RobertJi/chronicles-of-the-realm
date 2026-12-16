@@ -7,6 +7,7 @@ en: "The Core"
 aliases: []
 role: "迷雾大陆"
 tagline: "最大最老的簇，三十多块领地，被巴利诺克山脉一分为二，四面是狂暴的海。"
+image: "worlds/ravenloft/lands/the-core.webp"
 facts:
   - ["领地", "至少三十块，加上两片海里的孤岛更多"]
   - ["中心", "巴罗维亚"]

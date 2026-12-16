@@ -7,6 +7,7 @@ en: "The Valley of the Mage"
 aliases: []
 role: "屏障峰里的禁地"
 tagline: "一座被山围住的谷，只有一条路进去，路口有精灵和侏儒巡逻；莫登凯宁和拉瑞派人去查过，死伤惨重，所获无几。"
+image: "worlds/greyhawk/lands/valley-of-the-mage.webp"
 facts:
   - ["统治者", "谷中的黑法师，领地的主人"]
   - ["政体", "魔法统治"]

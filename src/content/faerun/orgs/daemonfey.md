@@ -7,6 +7,7 @@ en: "The Daemonfey"
 aliases: []
 role: "恶魔血脉的日精灵"
 tagline: "一个和恶魔通婚来强化血统的精灵家族，如今只剩两个人，还想着报复。"
+image: "faerun/orgs/daemonfey.webp"
 facts:
   - ["阵营", "邪恶"]
   - ["总部", "北地，四鬼之厅附近的一处地下巢穴"]

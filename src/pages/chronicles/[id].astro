@@ -53,7 +53,6 @@ const lexBody = entry.rendered?.html ? createLinker().html(entry.rendered.html) 
             decoding="async"
           />
           {data.coverCaption && <figcaption>{data.coverCaption}</figcaption>}
-          <PromptNote prompt={data.coverPrompt} label="插图提示词" />
         </figure>
       )
     }
@@ -82,6 +81,9 @@ const lexBody = entry.rendered?.html ? createLinker().html(entry.rendered.html) 
         )
       }
     </nav>
+    {data.cover && data.coverPrompt && (
+      <aside class="credits"><PromptNote prompt={data.coverPrompt} label="创作附记 · 插图提示词" /></aside>
+    )}
   </article>
 </Base>
 
@@ -104,6 +106,7 @@ const lexBody = entry.rendered?.html ? createLinker().html(entry.rendered.html) 
     font-size: 0.9rem;
   }
   h1 {
+    font-weight: 700;
     font-size: var(--step-4);
     letter-spacing: 0.12em;
   }
@@ -143,8 +146,9 @@ const lexBody = entry.rendered?.html ? createLinker().html(entry.rendered.html) 
     font-size: 0.85rem;
     margin-top: 0.75rem;
   }
-  .body {
+  .body, .credits {
     margin-inline: auto;
+    max-width: var(--measure);
   }
   .pager {
     max-width: var(--measure);

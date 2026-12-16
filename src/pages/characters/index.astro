@@ -1,150 +1,179 @@
 ---
 import Base from '../../layouts/Base.astro';
-import { getCollection } from 'astro:content';
 import ArchFrame from '../../components/ArchFrame.astro';
-import LordArch from '../../components/abyss/LordArch.astro';
-import { getCharacters, getLegends } from '../../lib/content';
+import VolumeHead from '../../components/VolumeHead.astro';
+import { getCharacters, getChronicles, getLegends } from '../../lib/content';
+import { legendHref } from '../../lib/legends';
 import { classLine } from '../../lib/dnd';
-import { legendHref, legendShelf } from '../../lib/legends';
 
-const characters = await getCharacters();
-
-// 传奇人物：神明和传奇里写了传记的，按条目的顺序排
-const bioIds = new Set((await getCollection('bios')).map((b) => b.id));
-const legends = (await getLegends()).filter((e) => bioIds.has(e.id));
-const fact = (e: (typeof legends)[number], key: string) => e.data.facts.find(([k]) => k === key)?.[1];
+const [characters, figures, chronicles] = await Promise.all([getCharacters(), getLegends('figures'), getChronicles()]);
+const originals = characters.map(({ id, data: c }) => ({
+  href: `/characters/${id}/`,
+  name: c.name,
+  en: c.nameEn,
+  title: c.epithet,
+  portrait: c.portrait,
+  summary: c.summary,
+  identity: [c.race, classLine(c.classes)].join(' · '),
+  aliases: [] as string[],
+  chapters: chronicles.filter(ch => ch.data.characters.some(person => person.id === id)),
+}));
+const famous = figures.map(({ data: f }) => ({
+  href: legendHref(f.section, f.slug),
+  name: f.name,
+  en: f.en,
+  title: f.role,
+  portrait: f.image,
+  summary: f.tagline,
+  identity: '',
+  aliases: f.aliases,
+  chapters: [],
+}));
+const groups = [
+  { id: 'originals', name: '自创人物', en: 'Original Characters', people: originals },
+  { id: 'figures', name: '知名人物', en: 'Figures of Legend', people: famous },
+].filter(g => g.people.length);
 ---
 
-<Base title="人物" description="国度里的人物卡与立绘。">
-  <section class="wrap page">
-    <header class="page-head">
-      <h1>人物</h1>
-      <p>每一张人物卡，都记着一个人走过的岁月。</p>
-    </header>
-
-    {
-      characters.length === 0 ? (
-        <p class="empty">还没有人物。在 src/content/characters/ 下新建一个 Markdown 文件，就会出现在这里。</p>
-      ) : (
-        <ul class="grid">
-          {characters.map((c) => (
-            <li>
-              <a href={`/characters/${c.id}/`}>
-                <ArchFrame
-                  image={c.data.portrait}
-                  alt={`${c.data.name}立绘`}
-                  initial={c.data.nameEn?.[0] ?? c.data.name[0]}
-                />
-                <span class="epithet">{c.data.epithet}</span>
-                <span class="name">{c.data.name}</span>
-                <span class="cls">
-                  {c.data.race}　{classLine(c.data.classes)}
-                </span>
+<Base title="人物志" description="人物志收录自创人物与诸界知名人物的画像、传记、冒险故事和数据卡。">
+  <VolumeHead title="人物志" en="Dramatis Personae">每一张画像，都记着一个人走过的岁月。</VolumeHead>
+  <div class="wrap directory">
+    <nav class="contents" aria-label="人物分卷">
+      {groups.map(g => <a data-jump href={`#${g.id}`}>{g.name}<span>{g.people.length}</span></a>)}
+      <label hidden data-catalog-search>
+        <span class="visually-hidden">查找人物</span>
+        <input type="search" placeholder="姓名、称号或英文名" autocomplete="off" />
+      </label>
+    </nav>
+    <p class="matches" role="status" aria-live="polite"></p>
+    {groups.map(g => (
+      <section id={g.id} aria-labelledby={`heading-${g.id}`} data-group>
+        <h2 id={`heading-${g.id}`}>{g.name}<span class="latin" lang="en">{g.en}</span></h2>
+        <ul class:list={['roster', { solo: g.id === 'originals' && g.people.length === 1 }]}>
+          {g.people.map((p, i) => (
+            <li data-names={[p.name, p.en, p.title, ...p.aliases].join(' ')}>
+              <a class="person" href={p.href}>
+                <ArchFrame image={p.portrait} alt={`${p.name}立绘`} initial={p.en?.[0] ?? p.name[0]}
+                  loading={g.id === 'originals' && i < 2 ? 'eager' : 'lazy'} />
+                <div class="bio">
+                  {p.title && <span class="title">{p.title}</span>}
+                  <h3>{p.name}</h3>
+                  {p.en && <span class="latin" lang="en">{p.en}</span>}
+                  {p.identity && <span class="identity">{p.identity}</span>}
+                  {g.id === 'originals' && originals.length === 1 && (
+                    <>
+                      <p>{p.summary}</p>
+                      <span class="read">翻阅人物卡 →</span>
+                    </>
+                  )}
+                </div>
               </a>
+              {p.chapters.length > 0 && (
+                <div class="stories">
+                  {g.people.length === 1
+                    ? p.chapters.map(ch => <a href={`/chronicles/${ch.id}/`}>{ch.data.title}</a>)
+                    : <a href={`${p.href}#related-title`}>相关篇章 · {p.chapters.length}</a>}
+                </div>
+              )}
             </li>
           ))}
         </ul>
-      )
-    }
-
-    {
-      legends.length > 0 && (
-        <section class="legends" aria-labelledby="legends-title">
-          <header class="sub-head">
-            <h2 id="legends-title">传奇人物</h2>
-            <p>各个世界里有名有姓的大人物，也按阶段写成了传记。</p>
-          </header>
-          <ul class="grid">
-            {legends.map((e) => (
-              <li>
-                <a href={legendHref(e.data.section, e.data.slug)}>
-                  <LordArch
-                    slug={e.data.slug}
-                    image={e.data.image}
-                    palette={legendShelf(e.data.section).palette}
-                    mark={e.data.section}
-                    alt={e.data.image ? e.data.name : `${e.data.name}的图位`}
-                  />
-                  <span class="epithet">{e.data.role}</span>
-                  <span class="name">{e.data.name}</span>
-                  {fact(e, '身份') && <span class="cls">{fact(e, '身份')}</span>}
-                </a>
-              </li>
-            ))}
-          </ul>
-        </section>
-      )
-    }
-  </section>
+      </section>
+    ))}
+    {!groups.length && <p>人物志尚待开卷。</p>}
+  </div>
 </Base>
 
+<script>
+  import { setupCatalog } from '../../scripts/catalog';
+  setupCatalog(document.querySelector<HTMLElement>('.directory')!, '条人物记录');
+</script>
+
 <style>
-  .page {
-    padding-top: clamp(2.5rem, 6vw, 5rem);
+  .contents, h2, .stories { display: flex; align-items: center; flex-wrap: wrap; }
+  .contents {
+    justify-content: center;
+    gap: .5rem clamp(1.4rem, 4vw, 3rem);
+    border-block: 1px solid var(--gilt-soft);
+    padding: .875rem 0;
   }
-  .page-head {
-    margin-bottom: 3.5rem;
+  a { text-decoration: none; }
+  .contents a { letter-spacing: .12em; padding: .4rem 0; }
+  .contents a span { margin-left: .7rem; color: var(--gold-ink); font-size: 1rem; }
+  input { width: 16rem; }
+  .matches { text-align: center; color: var(--gold-ink); }
+  .matches:empty { margin: 0; }
+  section { margin-top: clamp(1.75rem, 3.5vw, 3rem); }
+  h2 {
+    margin: 0 0 1.65rem;
+    gap: .625rem 1rem;
+    font-size: clamp(1.45rem, 3vw, 1.9rem);
+    font-weight: 700;
+    letter-spacing: .13em;
+    color: var(--gold-ink);
   }
-  h1 {
-    font-size: var(--step-4);
-    letter-spacing: 0.3em;
-  }
-  .page-head p {
-    color: var(--vellum-dim);
-    margin: 0.75rem 0 0;
-  }
-  .grid {
+  h2::before { content: ''; width: 1.2rem; height: 1.2rem; background: var(--gilt); clip-path: var(--star); }
+  h2::after { content: ''; height: 1px; flex: 1; background: linear-gradient(90deg, var(--gilt-soft), transparent); }
+  h2 span { font-size: 1.1rem; font-weight: 400; color: var(--vellum-dim); font-style: italic; }
+  .roster {
+    display: grid;
     list-style: none;
     margin: 0;
     padding: 0;
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
-    gap: 3.5rem clamp(1.5rem, 4vw, 3rem);
-  }
-  a {
-    display: grid;
-    gap: 0.3rem;
-    text-decoration: none;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 15.5rem), 1fr));
+    gap: 2.8rem clamp(1.5rem, 3vw, 2.5rem);
     text-align: center;
   }
-  a :global(.arch) {
-    margin: 0 0.5rem 1.25rem;
+  #figures .roster { grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr)); }
+  li { min-width: 0; }
+  .person { display: block; overflow-wrap: anywhere; }
+  .person :global(.arch) { width: min(100%, 18rem); margin: 0 auto 1.5rem; }
+  .bio { line-height: 1.55; }
+  .bio span { display: block; }
+  .title { color: var(--gold-ink); font-size: .875rem; letter-spacing: .14em; }
+  h3 { font-size: 1.4rem; margin: .4rem 0; font-weight: 700; }
+  .bio .latin { font-size: 1.05rem; font-style: italic; color: #c2bba9; }
+  .identity { color: var(--verdigris); margin-top: .8rem; font-size: .92rem; }
+  .bio p { text-align: left; font-size: 1rem; line-height: 1.85; color: var(--vellum); max-width: 30em; margin: 1rem auto; }
+  .read { font-size: .94rem; color: var(--gold-ink); letter-spacing: .1em; }
+  .stories { margin-top: 1rem; gap: .4rem 1rem; justify-content: center; }
+  .stories a { color: #d5cab3; border-bottom: 1px solid var(--gilt-soft); font-size: .92rem; }
+  .stories a:hover, .person:hover .read { color: var(--gilt); }
+  @media (min-width: 761px) {
+    .solo li {
+      max-width: 58rem;
+      width: 100%;
+      margin: 0 auto;
+      text-align: left;
+      --portrait-width: max(14rem, 34%);
+      --gap: min(6vw, 4.5rem);
+    }
+    .solo .person {
+      display: grid;
+      grid-template-columns: minmax(14rem, 34%) minmax(0, 1fr);
+      column-gap: var(--gap);
+    }
+    .solo .person :global(.arch) { margin: auto; }
+    .solo .bio { align-self: center; }
+    .solo li:has(.stories) .bio { padding-bottom: 4rem; }
+    .solo h3 { font-size: var(--step-3); }
+    .solo .bio .latin { font-size: 1.3rem; }
+    .solo .bio p { font-size: 1.1rem; margin-inline: 0; }
+    .solo .stories {
+      position: relative;
+      justify-content: start;
+      margin: -3.6rem 0 1rem calc(var(--portrait-width) + var(--gap));
+    }
   }
-  .epithet {
-    color: var(--gilt);
-    font-size: 0.85rem;
-    letter-spacing: 0.25em;
-    min-height: 1.4em;
-  }
-  .name {
-    font-size: var(--step-2);
-    font-weight: 900;
-    letter-spacing: 0.08em;
-  }
-  .cls {
-    color: var(--vellum-dim);
-    font-size: 0.9rem;
-  }
-  a:hover .name {
-    color: var(--gilt);
-  }
-  .empty {
-    color: var(--vellum-dim);
-  }
-  .legends {
-    margin-top: 6rem;
-  }
-  .sub-head {
-    margin-bottom: 3rem;
-    padding-top: 2.5rem;
-    border-top: 1px solid var(--gilt-soft);
-  }
-  .sub-head h2 {
-    font-size: var(--step-3);
-    letter-spacing: 0.3em;
-  }
-  .sub-head p {
-    color: var(--vellum-dim);
-    margin: 0.75rem 0 0;
+  @media (max-width: 650px) {
+    .contents label, input { width: 100%; }
+    .roster:not(.solo), #figures .roster { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem 1.25rem; }
+    .roster:not(.solo) h3 { font-size: 1.1rem; }
+    .roster:not(.solo) .title { letter-spacing: .05em; }
+    .roster:not(.solo) .identity { display: none; }
+    .solo .person :global(.arch) { width: min(72%, 17rem); }
+    .person :global(.arch) { margin-bottom: 1.15rem; }
+    h2 span { font-size: 1rem; }
+    h2 { column-gap: .6rem; }
   }
 </style>

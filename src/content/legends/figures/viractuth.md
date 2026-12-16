@@ -7,6 +7,7 @@ en: "Viractuth"
 aliases: []
 role: "影魔女王的副手"
 tagline: "一位学了术士本事的六臂蛇魔，替影魔女王管着一座只有她自己读得懂的图书馆。"
+image: "legends/figures/viractuth.webp"
 cr: 22
 facts:
   - ["身份", "六臂蛇魔，术士 5 级，女性"]

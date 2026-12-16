@@ -7,6 +7,7 @@ en: "Church of Shar"
 aliases: []
 role: "夜之女的信徒"
 tagline: "暗地里腐蚀政府、教会和个人，一点一点把人引向失落。"
+image: "faerun/orgs/church-of-shar.webp"
 facts:
   - ["阵营", "邪恶"]
   - ["盟友", "几乎没有长久的"]

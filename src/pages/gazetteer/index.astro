@@ -4,6 +4,7 @@
  * 一卷属于哪一部看 src/content/gazetteer/ 里的 kind；三部的定义在 src/lib/cosmos.ts。
  */
 import Base from '../../layouts/Base.astro';
+import VolumeHead from '../../components/VolumeHead.astro';
 import CosmosMap from '../../components/gazetteer/CosmosMap.astro';
 import Emblem from '../../components/gazetteer/Emblem.astro';
 import { getGazetteer } from '../../lib/content';
@@ -35,11 +36,9 @@ const others = all.filter((e) => !SECTIONS.some((s) => s.kind === e.data.kind)).
 
 <Base title="地理志" description={lede}>
   <div class="gz gz-home">
-    <header class="wrap gz-home-head">
-      <h1>地理志</h1>
-      <p class="gz-head-en latin">A Gazetteer of the Planes</p>
-      <p class="gz-lede">{lede}</p>
-    </header>
+    <VolumeHead title="地理志" en="A Gazetteer of the Planes">
+      从凡人居住的主物质界，穿过三重帷幕，去往元素的故乡和诸神的国度。
+    </VolumeHead>
 
     <figure class="wrap gz-home-map">
       <CosmosMap mode="overview" entries={all} />

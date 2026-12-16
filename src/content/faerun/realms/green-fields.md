@@ -7,6 +7,7 @@ en: "Green Fields"
 aliases: []
 role: "半身人神系的家"
 tagline: "缓坡和田地之间散着半身人的住处，一处安稳歇脚的地方。"
+image: "faerun/realms/green-fields.webp"
 facts:
   - ["特性", "神力塑性；轻微信仰"]
   - ["联系", "某处有一道门通明水之殿泰摩拉的领地，只有布兰多巴李斯知道在哪；世界树的低枝伸进来"]

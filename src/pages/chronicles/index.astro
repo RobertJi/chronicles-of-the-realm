@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import VolumeHead from '../../components/VolumeHead.astro';
 import ChronicleList from '../../components/ChronicleList.astro';
 import { getChronicles } from '../../lib/content';
 
@@ -13,11 +14,8 @@ for (const c of chronicles) {
 ---
 
 <Base title="编年史" description="按时间先后排列的故事与冒险记录。">
-  <section class="wrap page">
-    <header class="page-head">
-      <h1>编年史</h1>
-      <p>故事按世界内的时间先后排列。</p>
-    </header>
+  <VolumeHead title="编年史" en="The Chronicles">从第一段旅程开始，沿着年表重访他们的故事。</VolumeHead>
+  <section class="wrap">
     {
       chronicles.length === 0 ? (
         <p class="empty">还没有故事。在 src/content/chronicles/ 下新建一个 Markdown 文件即可。</p>
@@ -34,17 +32,6 @@ for (const c of chronicles) {
 </Base>
 
 <style>
-  .page {
-    padding-top: clamp(2.5rem, 6vw, 5rem);
-  }
-  .page-head {
-    margin-bottom: 3rem;
-  }
-  h1 {
-    font-size: var(--step-4);
-    letter-spacing: 0.3em;
-  }
-  .page-head p,
   .empty {
     color: var(--vellum-dim);
     margin: 0.75rem 0 0;

@@ -7,6 +7,7 @@ en: "The Circle of Eight"
 aliases: ["八叶"]
 role: "法兰尼斯的平衡"
 tagline: "莫登凯宁拉起来的法师集团，信条是「强制中立」：不让任何一方吞掉法兰尼斯。"
+image: "worlds/greyhawk/orgs/circle-of-eight.webp"
 facts:
   - ["创立者", "莫登凯宁，中立的人类大法师，议会之外的「第九人」"]
   - ["信条", "积极地维持力量的平衡"]

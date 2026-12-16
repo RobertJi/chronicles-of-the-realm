@@ -7,6 +7,7 @@ en: "The Demon Wastes"
 aliases: []
 role: "邪兽鬼文明的残骸"
 tagline: "埃鲁登以北的死地：火坑、活火山、沸泥，古老恶魔的废墟散在黑沙上，一群战士守在山谷里不让任何东西出来。"
+image: "worlds/eberron/lands/demon-wastes.webp"
 facts:
   - ["首都", "无"]
   - ["人口", "约六十万：人类、兽人，还有四分之一是邪兽鬼一类的恶魔"]

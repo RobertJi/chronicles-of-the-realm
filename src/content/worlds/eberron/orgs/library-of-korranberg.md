@@ -7,6 +7,7 @@ en: "The Library of Korranberg"
 aliases: []
 role: "科瓦雷的学术中心"
 tagline: "一个侏儒想读遍天下的书，好取代知识之神；他死了，图书馆还在长。"
+image: "worlds/eberron/orgs/library-of-korranberg.webp"
 facts:
   - ["位置", "吉拉哥东南的港城柯兰堡，各国大城有分部"]
   - ["学院", "八所，各管一门学问"]

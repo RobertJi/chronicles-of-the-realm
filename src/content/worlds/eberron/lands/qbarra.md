@@ -7,6 +7,7 @@ en: "Q'barra"
 aliases: []
 role: "丛林里的新伽利法"
 tagline: "一位公爵带着不愿同族相残的人逃到东方丛林，想重建理想中的伽利法；他们以为那里没人，错了。"
+image: "worlds/eberron/lands/qbarra.webp"
 facts:
   - ["首都", "新王座堡"]
   - ["人口", "约三十万，蜥蜴人占四成，人类三成"]

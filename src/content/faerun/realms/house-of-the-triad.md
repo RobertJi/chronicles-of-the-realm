@@ -7,6 +7,7 @@ en: "The House of the Triad"
 aliases: []
 role: "最像天堂的地方"
 tagline: "三座大山围着一座更大的山，大理石厅、宫殿和神圣的光。"
+image: "faerun/realms/house-of-the-triad.webp"
 facts:
   - ["特性", "可变塑性；强烈守序；轻微善良"]
   - ["联系", "没有已知的门。世界树的低枝伸进来"]

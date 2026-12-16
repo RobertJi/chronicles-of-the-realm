@@ -7,6 +7,7 @@ en: "Karrnath"
 aliases: []
 role: "军人的国度"
 tagline: "五国中军事传统最强的一国，伽利法一世的故乡；现任国王在和约上第一个签字，其实是他自己的祖父。"
+image: "worlds/eberron/lands/karrnath.webp"
 facts:
   - ["首都", "寇斯"]
   - ["人口", "约两百五十万，人类过半，矮人近两成"]

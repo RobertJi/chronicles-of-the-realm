@@ -7,6 +7,7 @@ en: "The Underdark"
 aliases: []
 role: "地表之下"
 tagline: "几个大得没边的洞窟系统连成的网，一层比一层深，一层比一层难活。"
+image: "faerun/lands/underdark.webp"
 facts:
   - ["分层", "上层、中层、下层"]
   - ["上层的住民", "蛛化人、卓尔、矮人、地精类、兽人、地底侏儒、鼠人、石巨人、牛头怪、战蜥人"]

@@ -7,6 +7,7 @@ en: "The Eclipse Alliance"
 aliases: []
 role: "异世界的阴谋"
 tagline: "一个远方世界里的吸血鬼和他的同伙，等着三个月亮一起遮住太阳。"
+image: "faerun/orgs/eclipse-alliance.webp"
 facts:
   - ["阵营", "邪恶"]
   - ["首领", "吸血鬼鲍可金；巫妖赫尔瑟夫是领导者之一"]

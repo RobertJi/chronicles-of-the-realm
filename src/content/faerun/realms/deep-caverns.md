@@ -7,6 +7,7 @@ en: "Deep Caverns"
 aliases: []
 role: "没有天的位面"
 tagline: "整块硬岩里的隧道、裂口和大洞，像一个没有尽头的幽暗地域。"
+image: "faerun/realms/deep-caverns.webp"
 facts:
   - ["特性", "可变塑性（各神的领地为神力塑性）；强烈邪恶"]
   - ["联系", "散着通别界的门，多半通无底深渊"]

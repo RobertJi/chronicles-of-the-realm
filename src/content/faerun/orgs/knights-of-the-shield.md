@@ -7,6 +7,7 @@ en: "Knights of the Shield"
 aliases: []
 role: "藏在贵族里的密社"
 tagline: "泰瑟尔和安姆一带的商人贵族结成的秘密团体，操纵生意和政局。"
+image: "faerun/orgs/knights-of-the-shield.webp"
 facts:
   - ["阵营", "邪恶、中立"]
   - ["首领", "坚盾议会七人：首席领主、次席领主、首席夫人，和四位高级骑士"]

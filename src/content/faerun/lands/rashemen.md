@@ -7,6 +7,7 @@ en: "Rashemen"
 aliases: []
 role: "女巫和狂战士的山国"
 tagline: "藏在幕后的女巫治国，狂战士打仗，隔壁就是塞尔。"
+image: "faerun/lands/rashemen.webp"
 facts:
   - ["首都", "依米尔玛"]
   - ["统治", "女巫；明面上有一位铁王"]

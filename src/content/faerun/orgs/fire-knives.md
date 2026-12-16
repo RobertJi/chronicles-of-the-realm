@@ -7,6 +7,7 @@ en: "The Fire Knives"
 aliases: []
 role: "记仇的刺客"
 tagline: "一心要杀光科米尔贵族的刺客公会。"
+image: "faerun/orgs/fire-knives.webp"
 facts:
   - ["阵营", "邪恶"]
   - ["总部", "西门，科梅瑞尔城堡地下"]

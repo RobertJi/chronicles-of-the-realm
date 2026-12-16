@@ -7,6 +7,7 @@ en: "The Twelve"
 aliases: []
 role: "龙纹家族的魔法研究院"
 tagline: "浮在寇斯上空的一座十三层要塞，十二种龙纹的家族一起出钱研究魔法；为什么是十三层，没人敢问。"
+image: "worlds/eberron/orgs/the-twelve.webp"
 facts:
   - ["位置", "坎纳斯都城寇斯的上空"]
   - ["成立", "龙纹战争结束时的协议之一"]

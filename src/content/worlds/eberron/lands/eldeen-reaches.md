@@ -7,6 +7,7 @@ en: "The Eldeen Reaches"
 aliases: []
 role: "德鲁伊的原野"
 tagline: "科瓦雷最古老的森林，德鲁伊宗师化身为一棵大松树在这里住了四千年；战时它脱离安黛尔自立。"
+image: "worlds/eberron/lands/eldeen-reaches.webp"
 facts:
   - ["首都", "碧心城"]
   - ["人口", "约五十万：人类、半精灵、半兽化人为主"]

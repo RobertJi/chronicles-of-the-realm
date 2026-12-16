@@ -7,6 +7,7 @@ en: "Jotunheim"
 aliases: []
 role: "巨人神系的家"
 tagline: "一片什么都大一号的荒野：火山、冰河、云景和洞窟。"
+image: "faerun/realms/jotunheim.webp"
 facts:
   - ["特性", "可变塑性（各神的领地为神力塑性）；轻微信仰"]
   - ["联系", "苏尔特尔在焰土至少有一道门通火元素位面"]

@@ -7,6 +7,7 @@ en: "The Arcane Brotherhood"
 aliases: []
 role: "路斯坎的主人"
 tagline: "住在主塔里的一伙法师，路斯坎明面上的五位船长听他们的。"
+image: "faerun/orgs/arcane-brotherhood.webp"
 facts:
   - ["阵营", "邪恶"]
   - ["总部", "路斯坎，米拉河口岛上的主塔"]

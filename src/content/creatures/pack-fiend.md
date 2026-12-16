@@ -15,6 +15,7 @@ facts:
   habitat: "灰色荒野"
   page: 128
 stats: []
+portrait: "bestiary/pack-fiend.webp"
 ---
 血战的两边都拿它当过猎犬。如今它在灰色荒野上自己游荡，专找落单的。它的头又长又光，脸像枯骨，一身甲壳，尾巴是一根带毒的蝎刺。
 

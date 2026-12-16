@@ -7,6 +7,7 @@ en: "The Empire of Iuz"
 aliases: []
 role: "北方边地"
 tagline: "格拉兹特的儿子、半神伊乌兹从一个小领主做起，把整个法兰尼斯中北部变成了自己的帝国。"
+image: "worlds/greyhawk/lands/empire-of-iuz.webp"
 facts:
   - ["统治者", "伊乌兹，混乱邪恶的半神"]
   - ["疆域", "瓦斯提尔湖以北，西到维斯维森林，东到坦恩"]

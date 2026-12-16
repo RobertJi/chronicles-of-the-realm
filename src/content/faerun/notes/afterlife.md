@@ -7,6 +7,7 @@ en: "The Afterlife"
 aliases: []
 role: "人死以后"
 tagline: "魂先到冥界等着，信谁，谁派人来接；没人接的另有去处。"
+image: "faerun/notes/afterlife.webp"
 ---
 凡人死后，魂被拉到冥界，也就是费伦诸界里的[朦胧之域](/gazetteer/faerun/realms/fugue-plane/)：一片平坦灰暗、望不到头的荒原。魂聚在这里，多半还不知道自己死了。隔一阵子，各位神派代表来接自己的信徒，通常是阵营相同的异界生物。信徒认得出自家神的代表，也只能跟他走。
 

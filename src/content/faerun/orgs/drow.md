@@ -7,6 +7,7 @@ en: "The Dark Elves"
 aliases: []
 role: "黑暗精灵"
 tagline: "被赶进幽暗地域的精灵，一万年里只学会了更狠。"
+image: "faerun/orgs/drow.webp"
 facts:
   - ["阵营", "邪恶"]
   - ["总部", "地表在科曼索，地下是各座城"]

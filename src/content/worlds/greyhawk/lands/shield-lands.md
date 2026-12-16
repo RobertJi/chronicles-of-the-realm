@@ -7,6 +7,7 @@ en: "The Shield Lands"
 aliases: []
 role: "失地的骑士国"
 tagline: "被伊乌兹夺去大半国土的骑士共和国，残部守在一座城里，发誓打回去。"
+image: "worlds/greyhawk/lands/shield-lands.webp"
 facts:
   - ["统治者", "护盾之地的骑士指挥官、瓦尔沃思伯爵卡塔琳娜"]
   - ["政体", "共和国，由瓦尔沃思岛的最高贵族统领，同时是宗教骑士团的指挥官"]

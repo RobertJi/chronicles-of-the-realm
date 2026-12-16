@@ -7,6 +7,7 @@ en: "Aundair"
 aliases: []
 role: "学识之国"
 tagline: "五国之一，以学问和魔法出名，葡萄园和农庄铺满乡间；战后丢了西部三分之二的国土。"
+image: "worlds/eberron/lands/aundair.webp"
 facts:
   - ["首都", "费尔海文"]
   - ["人口", "约两百万，人类过半，半精灵、精灵、侏儒次之"]

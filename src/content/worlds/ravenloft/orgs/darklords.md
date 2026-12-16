@@ -7,6 +7,7 @@ en: "The Darklords"
 aliases: []
 role: "牢房里的囚犯"
 tagline: "每块领地的主人，也是它唯一的囚犯：能随意关上边界，困住别人，却永远困住自己。"
+image: "worlds/ravenloft/orgs/darklords.webp"
 facts:
   - ["第一位", "斯特拉德·冯·扎洛维奇，巴罗维亚"]
   - ["别的例子", "亚扎林，达肯"]

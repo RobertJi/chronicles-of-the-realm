@@ -16,6 +16,7 @@ facts:
   habitat: "地上地下都有"
   crText: "吸血鬼 +3"
 stats: []
+portrait: "bestiary/vampire-lord.webp"
 ---
 这是一个模板，加给已经是吸血鬼、并且有十个生命骰或者十级的类人生物。吸血鬼有的他都有，再往上添。
 

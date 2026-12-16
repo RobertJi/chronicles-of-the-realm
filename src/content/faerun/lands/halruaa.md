@@ -7,6 +7,7 @@ en: "Halruaa"
 aliases: []
 role: "法师之国"
 tagline: "南方一个人人举止像法师的国家，四百位长老管事。"
+image: "faerun/lands/halruaa.webp"
 facts:
   - ["首都", "哈雅赫"]
 figures:

@@ -7,6 +7,7 @@ en: "The Twisted Rune"
 aliases: []
 role: "无死者的密社"
 tagline: "一群无死的法师，要做阴谋之地一切律法背后真正的手。"
+image: "faerun/orgs/twisted-rune.webp"
 facts:
   - ["阵营", "邪恶"]
   - ["创立", "864 年，卡丽珊的老法师黑暗之瑞塞兰"]

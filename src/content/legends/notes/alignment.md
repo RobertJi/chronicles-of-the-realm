@@ -7,6 +7,7 @@ en: "Alignment"
 aliases: []
 role: "两条轴，九种立场"
 tagline: "守序还是混乱，善良还是邪恶。"
+image: "legends/notes/alignment.webp"
 groups:
   - title: "各阵营的关键词"
     lede: "Notion 里记了七个阵营，缺混乱中立和混乱邪恶。"

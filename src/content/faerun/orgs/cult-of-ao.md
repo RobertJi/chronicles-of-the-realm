@@ -7,6 +7,7 @@ en: "The Cult of Ao"
 aliases: []
 role: "拜至高神的人"
 tagline: "动荡之年以后冒出来的一阵宗教热，拜的是不回应任何人的艾欧。"
+image: "faerun/orgs/cult-of-ao.webp"
 facts:
   - ["阵营", "中立"]
 ---

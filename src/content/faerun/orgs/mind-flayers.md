@@ -7,6 +7,7 @@ en: "Mind Flayers"
 aliases: []
 role: "灵吸怪"
 tagline: "想把整个世界变成牧场的吃脑子的东西。"
+image: "faerun/orgs/mind-flayers.webp"
 facts:
   - ["阵营", "邪恶"]
   - ["首领", "每座城一个主脑"]

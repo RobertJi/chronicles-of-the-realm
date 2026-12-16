@@ -7,6 +7,7 @@ en: "Sembia"
 aliases: ["山比亚"]
 role: "商人的国度"
 tagline: "陨星海西北岸的富豪之国，谈判是艺术，钱是一切的尺子。"
+image: "faerun/lands/sembia.webp"
 facts:
   - ["首都", "欧杜林"]
   - ["人口", "约二百四十六万，人类占九成六"]

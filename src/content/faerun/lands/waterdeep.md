@@ -7,6 +7,7 @@ en: "Waterdeep"
 aliases: []
 role: "光辉之城"
 tagline: "剑湾上最大的港城，北地的王冠，由一群不露面的领主管着。"
+image: "faerun/lands/waterdeep.webp"
 facts:
   - ["位置", "费伦西海岸，安姆以北"]
   - ["统治", "深水领主"]

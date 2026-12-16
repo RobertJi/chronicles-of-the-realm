@@ -7,6 +7,7 @@ en: "The Remains of Vecna"
 aliases: []
 role: "次级神器"
 tagline: "手和眼之外，维克那身上还留下来的那些零碎。"
+image: "legends/relics/remains-of-vecna.webp"
 facts:
   - ["等级", "次级神器"]
 groups:

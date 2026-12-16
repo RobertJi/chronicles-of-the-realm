@@ -7,6 +7,7 @@ en: "The House of Nature"
 aliases: []
 role: "没有建筑的荒野"
 tagline: "一片不见人工的天然野地，动物和祈并者平分物产。"
+image: "faerun/realms/house-of-nature.webp"
 facts:
   - ["特性", "可变塑性；增强魔法"]
   - ["联系", "诸神合力维持一道通精灵国度的门；诺巴恩的领地有一道永久的门，通巨龙海岸的古斯弥尔森林"]

@@ -7,6 +7,7 @@ en: "Argonnessen"
 aliases: []
 role: "龙的大陆"
 tagline: "艾伯伦最神秘的大陆。去找龙城的探险队都没回来。"
+image: "worlds/eberron/lands/argonnessen.webp"
 facts:
   - ["住民", "龙；海边的塞壬野蛮人"]
 groups:

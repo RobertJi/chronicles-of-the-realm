@@ -7,6 +7,7 @@ en: "Dragon Eyrie"
 aliases: []
 role: "龙的山"
 tagline: "一座云雾缭绕、终年积雪的巨峰，死去的龙魂各自绕着它飞。"
+image: "faerun/realms/dragon-eyrie.webp"
 facts:
   - ["特性", "可变塑性（各神的领地为神力塑性）；轻微信仰"]
   - ["联系", "赫拉尔的门通精灵国度艾勒万的领地"]

@@ -7,6 +7,7 @@ en: "The Free City of Greyhawk"
 aliases: ["自由都市灰鹰", "万城之珠"]
 role: "法兰尼斯的中心"
 tagline: "一个曾经无人在意的贸易站，如今是法兰尼斯最富、最热闹的自由都市，淘金的人从四面八方涌来。"
+image: "worlds/greyhawk/lands/city-of-greyhawk.webp"
 facts:
   - ["位置", "法兰尼斯中部，奈尔戴夫湖南岸，塞林坦河畔"]
   - ["盟友", "维鲁纳、护盾之地、尤尔恩斯特公国等"]

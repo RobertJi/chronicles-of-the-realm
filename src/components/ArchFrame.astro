@@ -73,11 +73,30 @@ const {
       var(--lapis);
   }
   .arch-empty span {
+    width: 65%;
+    aspect-ratio: 1;
+    display: grid;
+    place-items: center;
     font-family: var(--fell);
-    font-size: clamp(4rem, 12vw, 7rem);
-    color: var(--gilt);
-    opacity: 0.8;
+    font-size: clamp(2.8rem, 9vw, 6rem);
+    line-height: 1;
+    color: var(--gold-ink);
+    border: 1px solid var(--gilt-soft);
+    border-radius: 50%;
+    outline: 1px solid var(--gilt-soft);
+    outline-offset: 5px;
+    position: relative;
   }
+  .arch-empty span::before, .arch-empty span::after {
+    content: '';
+    position: absolute;
+    width: 18%;
+    aspect-ratio: 1;
+    background: currentColor;
+    clip-path: var(--star);
+  }
+  .arch-empty span::before { top: -10%; }
+  .arch-empty span::after { bottom: -10%; }
   .arch-line {
     position: absolute;
     inset: -6px;

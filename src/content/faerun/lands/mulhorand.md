@@ -7,6 +7,7 @@ en: "Mulhorand"
 aliases: []
 role: "法老的帝国"
 tagline: "东方最老的人类帝国之一，法老、祭司和法师三股力量互相掣肘。"
+image: "faerun/lands/mulhorand.webp"
 facts:
   - ["首都", "史卡德"]
   - ["统治", "法老荷鲁斯坦三世"]

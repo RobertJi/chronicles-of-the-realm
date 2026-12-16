@@ -7,6 +7,7 @@ en: "Dweomerheart"
 aliases: []
 role: "魔法的位面"
 tagline: "高原上一座用纯魔法能量筑成的城，费伦的魔法诸神住在这里。"
+image: "faerun/realms/dweomerheart.webp"
 facts:
   - ["特性", "可变塑性（各神的领地为神力塑性）；轻微信仰；增强魔法"]
   - ["联系", "没有已知的门。世界树低处的一根分枝伸进来"]

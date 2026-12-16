@@ -7,6 +7,7 @@ en: "The Tower of Daltigoth"
 aliases: ["绯红要塞"]
 role: "红袍的塔"
 tagline: "和周围的人相处最融洽的一座塔，却是第一座倒下的，只因为一个贵族的傲慢。"
+image: "worlds/dragonlance/lands/tower-of-daltigoth.webp"
 facts:
   - ["位置", "亚茍斯帝国的帝都达提茍斯"]
   - ["主人", "红袍法师"]

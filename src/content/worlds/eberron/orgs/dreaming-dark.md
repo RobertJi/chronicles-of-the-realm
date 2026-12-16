@@ -7,6 +7,7 @@ en: "The Dreaming Dark"
 aliases: []
 role: "梦境里的眼睛"
 tagline: "灵能间谍和刺客的秘密组织，梦境异界达拉库尔的魇灵在这个世界的眼睛和手脚。"
+image: "worlds/eberron/orgs/dreaming-dark.webp"
 facts:
   - ["阵营", "守序邪恶"]
   - ["总部", "瑞依卓尔的达·金城"]

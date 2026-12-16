@@ -7,6 +7,7 @@ en: "Unther"
 aliases: []
 role: "暴政下的古国"
 tagline: "贵族穷奢极欲，平民重税，奴隶的命只值一笔罚金。眼下还被邻国打了进来。"
+image: "faerun/lands/unther.webp"
 facts:
   - ["首都", "马山普拉（原为巫瑟拉斯）"]
 groups:

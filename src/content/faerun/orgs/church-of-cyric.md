@@ -7,6 +7,7 @@ en: "Church of Cyric"
 aliases: []
 role: "黯日"
 tagline: "谋杀、背叛和诡计之神的信徒，连自己人也信不过。"
+image: "faerun/orgs/church-of-cyric.webp"
 facts:
   - ["阵营", "邪恶"]
   - ["总部", "没有。几处前哨正为这个名头互相斗"]

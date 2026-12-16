@@ -7,6 +7,7 @@ en: "The Empire of the Pomarj"
 aliases: []
 role: "半兽人的帝国"
 tagline: "南方半岛上兽人、地精和大地精的国家，奴隶遍地，独裁者还想跨海去打。"
+image: "worlds/greyhawk/lands/pomarj.webp"
 facts:
   - ["统治者", "暴君图罗什·马克，中立邪恶的半兽人"]
   - ["政体", "独裁，下面是各部落的首领和萨满；暴君的亲兵是他本部落的兽人"]

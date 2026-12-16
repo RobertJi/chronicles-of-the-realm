@@ -7,6 +7,7 @@ en: "Menzoberranzan"
 aliases: ["蜘蛛之城"]
 role: "幽暗地域上层，罗丝的城"
 tagline: "瑟布林河底下一座箭头形的卓尔城，石笋被雕成城堡，权力属于家族，家族属于蜘蛛神后。"
+image: "faerun/lands/menzoberranzan.webp"
 facts:
   - ["位置", "幽暗地域上层，瑟布林河之下"]
   - ["统治", "执政议会：排名前八的家族的主母"]

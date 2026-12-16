@@ -7,6 +7,7 @@ en: "The Silver Marches"
 aliases: ["卢路尔", "银色联盟"]
 role: "北地的盟约"
 tagline: "银月城的至高夫人艾拉斯卓拉起来的一个联盟，人类、矮人和精灵的城约好一起挡兽人。"
+image: "faerun/lands/silver-marches.webp"
 facts:
   - ["成立", "1369 DR 前后"]
   - ["主要成员", "银月城、伊文路德、桑达巴、阿德巴堡、费尔巴堡、秘银厅"]

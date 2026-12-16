@@ -7,6 +7,7 @@ en: "Warrior's Rest"
 aliases: []
 role: "没有阵营的战场"
 tagline: "打不完的仗，说变就变的地形，同样说变就变的忠诚。"
+image: "faerun/realms/warriors-rest.webp"
 facts:
   - ["特性", "高等塑性；轻微混乱；狂乱魔法"]
   - ["联系", "没有已知的门"]

@@ -7,6 +7,7 @@ en: "The Order of the Emerald Claw"
 aliases: ["翡翠利爪会"]
 role: "死者皇后的手"
 tagline: "看着像一群想让坎纳斯更强的狂热爱国者，其实只为一个自封死者皇后的巫妖卖命。"
+image: "worlds/eberron/orgs/emerald-claw.webp"
 facts:
   - ["真正的主人", "沃尔，自封的死者皇后"]
   - ["装束", "半遮面的头盔，锁甲外罩绣着利爪的外衣，手持链枷"]

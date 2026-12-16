@@ -7,6 +7,7 @@ en: "The Western Heartlands"
 aliases: []
 role: "路遥遥，水迢迢"
 tagline: "科米尔的山到剑湾之间一大片荒原，散着有墙的城、农镇、修道院和要塞，没有谁统一过它。"
+image: "faerun/lands/western-heartlands.webp"
 facts:
   - ["首府", "没有，各城自治"]
   - ["人口", "约一百六十四万，人类近八成"]

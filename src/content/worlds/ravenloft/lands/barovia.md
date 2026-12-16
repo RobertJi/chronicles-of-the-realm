@@ -7,6 +7,7 @@ en: "Barovia"
 aliases: []
 role: "第一块领地"
 tagline: "一位老将军为了弟弟的未婚妻和死亡订了血契，婚礼那天迷雾升起，恐惧国度就此诞生。"
+image: "worlds/ravenloft/lands/barovia.webp"
 facts:
   - ["黑暗领主", "斯特拉德·冯·扎洛维奇伯爵，吸血鬼"]
   - ["城堡", "魔域古堡"]

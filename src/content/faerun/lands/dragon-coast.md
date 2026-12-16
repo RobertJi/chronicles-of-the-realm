@@ -7,6 +7,7 @@ en: "The Dragon Coast"
 aliases: []
 role: "没有国家的海岸"
 tagline: "星坠海南岸一串各管各的城，商路绕不开，海盗也绕不开。"
+image: "faerun/lands/dragon-coast.webp"
 facts:
   - ["首都", "没有。这里不成一个国家"]
 groups:

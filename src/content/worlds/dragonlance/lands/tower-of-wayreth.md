@@ -7,6 +7,7 @@ en: "The Tower of Wayreth"
 aliases: ["初始之塔"]
 role: "法师的圣地"
 tagline: "「不是你找到威莱斯，是威莱斯找到你。」唯一几乎完好留到第五纪元的大法师之塔。"
+image: "worlds/dragonlance/lands/tower-of-wayreth.webp"
 facts:
   - ["位置", "威莱斯附法森林深处，会自己移动"]
   - ["用途", "高阶法师议会开会、学徒参加试炼的地方"]

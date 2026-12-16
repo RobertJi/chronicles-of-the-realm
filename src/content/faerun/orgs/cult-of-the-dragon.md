@@ -7,6 +7,7 @@ en: "The Cult of the Dragon"
 aliases: []
 role: "龙巫教"
 tagline: "一个秘密社团，认定亡灵龙迟早要统治费伦，并且动手促成这件事。"
+image: "faerun/orgs/cult-of-the-dragon.webp"
 facts:
   - ["阵营", "邪恶"]
   - ["创立者", "疯法师（后来的巫妖）撒曼士德"]

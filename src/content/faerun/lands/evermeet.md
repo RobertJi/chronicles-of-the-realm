@@ -7,6 +7,7 @@ en: "Evermeet"
 aliases: []
 role: "精灵的岛"
 tagline: "西方海上的精灵王国，日子跟着季节走，极少有人类踏得上去。"
+image: "faerun/lands/evermeet.webp"
 facts:
   - ["首都", "琉希帕"]
   - ["统治", "安拉瑞儿女王"]

@@ -35,7 +35,7 @@ const { s, list } = Astro.props;
           list.map(({ data: d }) => (
             <li>
               <a href={faerunHref(s.id, d.slug)}>
-                <LordArch slug={d.slug} palette={s.palette} mark={s.id} alt={`${d.name}的图位`} />
+                <LordArch slug={d.slug} image={d.image} palette={s.palette} mark={s.id} alt={d.image ? d.name : `${d.name}的图位`} />
                 <span class="g-epithet">{d.role}</span>
                 <span class="g-name">{d.name}</span>
                 <span class="g-en latin">{d.en}</span>

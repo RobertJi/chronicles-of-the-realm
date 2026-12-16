@@ -7,6 +7,7 @@ en: "Beholders"
 aliases: []
 role: "各自为王"
 tagline: "每一只都认定自己最聪明、最强，所以永远凑不成一个眼魔王国。"
+image: "faerun/orgs/beholders.webp"
 facts:
   - ["阵营", "邪恶"]
   - ["分布", "卡丽珊和蒸汽湖一带最多，幽暗地域也有，常把巢设在要道旁边"]

@@ -7,6 +7,7 @@ en: "Monks of the Dark Moon"
 aliases: []
 role: "莎尔的拳头"
 tagline: "莎尔为了侦察、渗透和暗杀专门养的一支武僧。"
+image: "faerun/orgs/dark-moon-monks.webp"
 facts:
   - ["阵营", "中立（Notion 所记）"]
   - ["总部", "无"]

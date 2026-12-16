@@ -147,7 +147,15 @@ assets.config.mjs    图片网址前缀（R2）
 - 同好写的文章不算旧版出处，留着，来源行里写明是同好的写法。
 - 希腊、北欧、埃及三个神系只留 3 版《神祇与半神》里有数据卡或长文的神，神力和阵营照数据卡。
 
-## 新增一个人物
+## 人物志与首页扉页
+
+人物志按来源分为两卷，均可按中英文名或称号检索。
+
+- [自创人物](/characters/#originals) 读取 `src/content/characters/`，按 `order` 从小到大排列，同序按中文名排序。一位时显示传略和各章入口，两位起自动排成肖像名录，首页下方选录前四位。编年史里的 `characters` 决定人物卡上关联的篇章。
+- [知名人物](/characters/#figures) 直接读取 `src/content/legends/figures/`，与神明和传奇共用条目、画像和网址。群像算一条记录。这里的别名也可以检索。
+- 首页扉页使用 `src/site.ts` 里的 `SITE.opening.chapter` 和 `lines` 选定首章与引文。立绘跟随该章的第一位关联人物，增添自创人物或调整名录顺序不会更换首章。
+
+## 新增一个自创人物
 
 1. 在 `art/tasks.json` 里为这个人物的每张图加一条任务，交给美术 agent 生成并上传到 R2。
 2. 新建 `src/content/characters/<人物名>.md`，可以复制 `aurelia.md` 改，图片字段填任务里的 key。

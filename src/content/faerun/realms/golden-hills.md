@@ -7,6 +7,7 @@ en: "The Golden Hills"
 aliases: []
 role: "侏儒神系的家"
 tagline: "七座丘陵，每座住一位侏儒的神，样样东西都带一点金色。"
+image: "faerun/realms/golden-hills.webp"
 facts:
   - ["特性", "可变塑性（各神的领地为神力塑性）；轻微善良；轻微信仰"]
   - ["联系", "弗兰多的门通知识之殿贡德的领地；连着世界树的主干"]

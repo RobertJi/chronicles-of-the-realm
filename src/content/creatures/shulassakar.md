@@ -14,6 +14,7 @@ facts:
   alignment: "译稿没有记"
   habitat: "艾伯伦"
 stats: []
+portrait: "bestiary/shulassakar.webp"
 ---
 和蛇人一样，他们分三等：血誓者、触火者、超然者，依次对着蛇人的纯血种、混血种、憎恶种，本事也大致照着来。
 

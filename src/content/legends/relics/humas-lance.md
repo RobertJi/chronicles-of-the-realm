@@ -11,6 +11,7 @@ facts:
   - ["类型", "+5 神圣锋利高等龙枪"]
   - ["持有者", "守序善良者才能发挥全部力量；在别人手里只是 +4 神圣高等龙枪"]
 source: "《龙枪战役设定》（Dragonlance Campaign Setting，2003），中文载于「最深的地下城」"
+image: "legends/relics/humas-lance.webp"
 ---
 它是同类之首，骑士修玛靠它直面黑暗之后和她的龙群，在梦幻之年代用它击败了塔克西斯。
 

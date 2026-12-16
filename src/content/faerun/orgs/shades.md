@@ -7,6 +7,7 @@ en: "The Shades"
 aliases: []
 role: "归来的耐瑟浮城"
 tagline: "在阴影位面待了很久的一座耐瑟瑞尔浮空城，带着满城变了种的人回来了。"
+image: "faerun/orgs/shades.webp"
 facts:
   - ["阵营", "邪恶"]
   - ["首领", "至高王子泰拉蒙特，一位阴魂奥术师；下面是他的十二个儿子"]

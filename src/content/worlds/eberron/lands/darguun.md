@@ -7,6 +7,7 @@ en: "Darguun"
 aliases: []
 role: "地精的回归"
 tagline: "一个地精佣兵头子趁终末战争调转枪口，在塞尔西南建起的大地精王国。"
+image: "worlds/eberron/lands/darguun.webp"
 facts:
   - ["首都", "路坎卓尔"]
   - ["人口", "约八十万，地精、大地精、熊地精占八成"]

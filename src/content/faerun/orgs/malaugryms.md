@@ -7,6 +7,7 @@ en: "The Malaugryms"
 aliases: []
 role: "阴影里的变形者"
 tagline: "法师玛劳格的后代，住在阴影位面，能变成你最亲的人。"
+image: "faerun/orgs/malaugryms.webp"
 facts:
   - ["阵营", "邪恶"]
   - ["首领", "影主，住在阴影位面的一座要塞里。其余成员地位平等"]

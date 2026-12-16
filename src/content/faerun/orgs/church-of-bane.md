@@ -7,6 +7,7 @@ en: "Church of Bane"
 aliases: []
 role: "黑手"
 tagline: "组织得像军队的教会，要所有人都跪在暴政之神面前。"
+image: "faerun/orgs/church-of-bane.webp"
 facts:
   - ["阵营", "邪恶"]
   - ["首领", "费佐·切布瑞，总部在散提尔堡"]

@@ -7,6 +7,7 @@ en: "Xen'drik"
 aliases: []
 role: "巨人的废墟"
 tagline: "科瓦雷南方雾后面的大陆：一个仿佛一瞬间消失的巨人文明，丛林里的废墟，和住在废墟深处的卓尔。"
+image: "worlds/eberron/lands/xendrik.webp"
 facts:
   - ["门户", "暴风湾，北方半岛上的贸易城，原是海盗窝"]
   - ["特产", "西伯瑞斯龙晶"]

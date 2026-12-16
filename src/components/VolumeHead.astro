@@ -1,0 +1,50 @@
+---
+interface Props {
+  title: string;
+  en: string;
+}
+const { title, en } = Astro.props;
+---
+<header class="wrap volume-head">
+  <h1>{title}</h1>
+  <p class="latin" lang="en">{en}</p>
+  <div class="intro"><slot /></div>
+</header>
+<style>
+  .volume-head {
+    padding-block: clamp(1.65rem, 3.8vw, 3.1rem) clamp(1.45rem, 3vw, 2.25rem);
+    text-align: center;
+  }
+  .volume-head::before {
+    content: '';
+    display: block;
+    width: 1.3rem;
+    height: 1.3rem;
+    margin: 0 auto 0.625rem;
+    clip-path: var(--star);
+    background: var(--gilt);
+  }
+  h1 {
+    color: var(--vellum);
+    font-size: clamp(2.25rem, 6vw, 4.5rem);
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: .16em;
+    text-indent: .16em;
+  }
+  .volume-head .latin {
+    margin: .35rem 0 0;
+    font-style: italic;
+    color: var(--gold-ink);
+    font-size: clamp(1.3rem, 2vw, 1.65rem);
+    line-height: 1.35;
+  }
+  .intro {
+    max-width: 34em;
+    margin: .85rem auto 0;
+    color: #c2bba9;
+    line-height: 1.85;
+    text-wrap: balance;
+  }
+  .intro > :global(span) { display: inline-block; }
+</style>

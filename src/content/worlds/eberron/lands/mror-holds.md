@@ -7,6 +7,7 @@ en: "The Mror Holds"
 aliases: []
 role: "矮人的金库"
 tagline: "铁根山脉里的矮人联合国：曾经互相厮杀的野蛮部落，如今是科瓦雷的银行家。"
+image: "worlds/eberron/lands/mror-holds.webp"
 facts:
   - ["首都", "科洛那山城"]
   - ["人口", "约七十万，矮人占六成五"]

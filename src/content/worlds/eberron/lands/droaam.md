@@ -7,6 +7,7 @@ en: "Droaam"
 aliases: []
 role: "怪物的国家"
 tagline: "灰墙山脉以西，布鲁兰放手不管的那片地；三个鬼婆宣布它独立，怪物们第一次有了一个国家。"
+image: "worlds/eberron/lands/droaam.webp"
 facts:
   - ["首都", "峭岩山城"]
   - ["人口", "约五十万：豺狼人、兽人、地精为主，还有鸟妖、山丘巨人、美杜莎、牛头人、食人魔、巨魔"]

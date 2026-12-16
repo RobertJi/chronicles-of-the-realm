@@ -7,6 +7,7 @@ en: "Concatenated Cantons of Perrenland"
 aliases: []
 role: "卖雇佣兵的山国"
 tagline: "一个由各州组成的山国，和伊乌兹订了约保住中立，结果没什么朋友，也没多少敌人。"
+image: "worlds/greyhawk/lands/perrenland.webp"
 facts:
   - ["统治者", "全珀伦兰的沃曼，卡列宁，守序中立的人类"]
   - ["政体", "议会共和：各州议会立法，每八年选一位沃曼掌外交和兵权；部族首领世袭"]

@@ -8,8 +8,8 @@
   --ember: #c9682e;
   --pit: #12141f;
 }
-html:has(.abyss) {
-  scroll-padding-top: 8rem;
+html:has(.abyss .subnav) {
+  scroll-padding-top: calc(var(--header-height) + 4.2rem);
 }
 body:has(.abyss) {
   background:
@@ -153,8 +153,8 @@ body:has(.abyss) {
 }
 .abyss .subnav {
   position:sticky;
-  top:4.25rem;
-  z-index:5;
+  top:var(--header-height);
+  z-index:4;
   margin-top:3rem;
   border-block:1px solid var(--lapis-line);
   background:#1b1f33e6;
@@ -287,14 +287,17 @@ body:has(.abyss) {
   font-size:.85rem;
 }
 .abyss .ab-score {
-  font-family:var(--fell);
+  font-weight:700;
+  font-variant-numeric:lining-nums tabular-nums;
+  color:var(--gold-ink);
   margin-top:.3rem;
-  font-size:2.1rem;
+  font-size:1.8rem;
 }
 .abyss .ab-mod {
-  font-family:var(--fell);
-  color:var(--vellum-dim);
-  font-size:1.05rem;
+  font-variant-numeric:lining-nums tabular-nums;
+  color:var(--vellum);
+  font-size:1rem;
+  margin-top:.25rem;
 }
 .abyss .combat {
   grid-template-columns:repeat(auto-fill,minmax(11rem,1fr));
@@ -951,6 +954,8 @@ body:has(.abyss) {
 }
 .abyss .lord-text h1 {
   font-size:var(--step-5);
+  font-weight:700;
+  text-wrap:balance;
   letter-spacing:.06em;
   line-height:1.1;
 }
@@ -1018,12 +1023,19 @@ body:has(.abyss) {
   .abyss .hero, .abyss .split, .abyss .layer-body, .abyss .lord-hero {
     grid-template-columns:minmax(0,1fr);
   }
-  .abyss .lord-portrait {
-    position:static;
-    max-width:22rem;
-    margin-inline:auto;
-    width:100%;
+  /* 小屏按题名、简介、插图、资料、边栏阅读，保留原来的桌面双栏。 */
+  .abyss .lord-hero { gap: 0; }
+  .abyss .lord-portrait, .abyss .lord-text { display: contents; }
+  .abyss .lord-text > :is(.epithet, h1, .name-en, .titles, .summary) { order: -1; }
+  .abyss .lord-text h1 { font-size: clamp(2rem, 9vw, 3rem); }
+  .abyss .lord-text .name-en { font-size: 1.35rem; overflow-wrap: anywhere; }
+  .abyss .lord-text .summary { font-size: 1.13rem; }
+  .abyss .lord-portrait > :is(.arch, .god-frame) {
+    width: min(100%, 19rem);
+    margin-inline: auto;
+    margin-top: 2rem;
   }
+  .abyss .lord-portrait > :is(.sb, .sb-figs) { order: 1; }
   .abyss .events li, .abyss .events li.has-img {
     grid-template-columns:minmax(0,1fr);
     gap:.75rem;
@@ -1109,21 +1121,6 @@ body:has(.abyss) {
 }
 
 /* ───────── 生物库 ───────── */
-.abyss .bestiary-head {
-  text-align: center;
-  padding: clamp(2.5rem, 6vw, 4.5rem) 0 1rem;
-}
-.abyss .bestiary-head h1 {
-  font-size: var(--step-5);
-  letter-spacing: 0.3em;
-  line-height: 1.1;
-}
-.abyss .bestiary-head .lede {
-  margin: 1.5rem auto 0;
-  max-width: 34em;
-  font-size: var(--step-0);
-  color: var(--vellum-dim);
-}
 .abyss .family {
   display: flex;
   align-items: baseline;
@@ -1144,6 +1141,17 @@ body:has(.abyss) {
 .abyss .gallery.small {
   grid-template-columns: repeat(auto-fill, minmax(9.5rem, 1fr));
   gap: 2rem 1.5rem;
+}
+@media (width<=640px) {
+  .abyss .family { flex-direction: column; gap: .55rem; }
+  .abyss .gallery.small a {
+    grid-template-columns: minmax(0, 1fr);
+    overflow-wrap: anywhere;
+  }
+  .abyss .gallery.small {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 1.25rem;
+  }
 }
 .abyss .gallery .g-tag {
   color: var(--vellum-dim);

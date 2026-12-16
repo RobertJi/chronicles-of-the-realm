@@ -815,25 +815,8 @@ a:hover .gz-emblem .e-fill {
 
 /* ---------- 地理志首页 ---------- */
 
-.gz-home-head {
-  padding: clamp(2.5rem, 6vw, 4rem) 0 0;
-  text-align: center;
-}
-.gz-home-head h1 {
-  font-size: var(--step-5);
-  letter-spacing: 0.3em;
-  padding-left: 0.3em;
-  line-height: 1.1;
-}
-.gz-home-head .gz-head-en {
-  font-size: var(--step-1);
-}
-.gz-home-head .gz-lede {
-  max-width: 28em;
-  margin: 1rem auto 0;
-}
 .gz-home-map {
-  margin-top: clamp(1rem, 3vw, 2rem);
+  margin-top: 0;
   margin-bottom: 0;
 }
 .gz-home-map svg {
@@ -962,6 +945,30 @@ a:hover .gz-emblem .e-fill {
   }
 }
 @media (max-width: 640px) {
+  /* 在罗盘正下方直接显示当前位面与入口。 */
+  .gz-outer .gz-latin, .gz-outer .gz-align text, .gz-outer .gz-figure-name { display: none; }
+  .gz-outer .gz-sector-name { font-size: 30px; }
+  .gz-outer .gz-ihead { padding-bottom: .5rem; }
+  .gz-outer .gz-panels { margin-top: 1rem; }
+  .gz-outer .gz-panel:not([hidden]) {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+  }
+  .gz-outer .gz-panel > * { grid-column: 1 / -1; }
+  .gz-outer .gz-panel .gz-panel-name {
+    grid-area: 1 / 1;
+    margin: 0;
+    font-size: 1.45rem;
+  }
+  .gz-outer .gz-panel .gz-open {
+    grid-area: 1 / 2;
+    margin: 0;
+    padding: .55rem .75rem;
+    font-size: .9rem;
+    letter-spacing: .1em;
+  }
+  .gz-outer .gz-panel-align { margin-top: 1rem; }
   /* 总图在手机上缩得很小，字放大一些 */
   .gz-cosmos .cm-label {
     font-size: 50px;

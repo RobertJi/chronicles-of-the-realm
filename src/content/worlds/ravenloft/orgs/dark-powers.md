@@ -7,6 +7,7 @@ en: "The Dark Powers"
 aliases: []
 role: "造出这个国度的东西"
 tagline: "没人知道它们是谁。它们用无数世界的恐惧造了这座监狱，挑选罪人关进去，看着他们受苦。"
+image: "worlds/ravenloft/orgs/dark-powers.webp"
 facts:
   - ["本性", "未知"]
 source: "《魔域战役设定》(2001) 第一章与历史一章，中文载于「最深的地下城」。"

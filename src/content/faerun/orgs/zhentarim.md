@@ -7,6 +7,7 @@ en: "The Zhentarim"
 aliases: []
 role: "暗黑情报网"
 tagline: "从一个商会长成的小国：有刺客、间谍、一支军队，背后站着班恩的教会。"
+image: "faerun/orgs/zhentarim.webp"
 facts:
   - ["阵营", "邪恶"]
   - ["首领", "费佐·切布瑞（班恩的选民）；创立者是大法师曼松"]

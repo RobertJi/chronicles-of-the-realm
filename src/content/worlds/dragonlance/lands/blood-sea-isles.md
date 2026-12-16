@@ -7,6 +7,7 @@ en: "The Blood Sea Isles"
 aliases: []
 role: "伊斯塔沉没的地方"
 tagline: "大灾变把伊斯塔帝国的心脏砸成一片红色的海，留下四座岛：海盗的、牛头人的，和一座没人摸清的。"
+image: "worlds/dragonlance/lands/blood-sea-isles.webp"
 facts:
   - ["首府", "沿海城（塞弗赫姆）、拉契诺斯（米沙斯）、卡庇瑟斯（寇沙斯）"]
   - ["住民", "人类、牛头人、克瑞尔"]

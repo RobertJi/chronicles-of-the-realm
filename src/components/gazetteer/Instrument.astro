@@ -36,7 +36,8 @@ const { name, hint, initial, wide = false } = Astro.props;
     const needle = root.querySelector<SVGGElement>('[data-needle]');
     const latin = [...root.querySelectorAll<SVGTextElement>('[data-latin]')];
     let current = root.dataset.current ?? '';
-    let pointer = 'mouse';
+    // 触屏合成的 focus 和 click 可能晚于 pointerup，按下时就记住是否需要预览。
+    let preview: string | undefined;
     let turn = 0; // 指针累计转过的角度，好走最短的路
 
     const degOf = (slug: string) => {
@@ -86,23 +87,22 @@ const { name, hint, initial, wide = false } = Astro.props;
       needle.classList.toggle('is-rest', startDeg === undefined);
     }
 
-    let pressing = false; // 按下到松开之间获得的焦点不算「指向」，交给 click 判断
-    root.addEventListener('pointerdown', (e) => {
-      pointer = e.pointerType;
-      pressing = true;
-    });
-    root.addEventListener('pointerup', () => setTimeout(() => (pressing = false), 0));
-    root.addEventListener('pointercancel', () => (pressing = false));
+    root.addEventListener('pointercancel', () => { preview = undefined; });
+    root.addEventListener('keydown', () => { preview = undefined; });
     for (const t of targets) {
       const slug = t.dataset.plane ?? '';
+      t.addEventListener('pointerdown', (e) => {
+        preview = e.pointerType !== 'mouse' && slug !== current ? slug : undefined;
+      });
       t.addEventListener('pointerenter', (e) => {
         if (e.pointerType === 'mouse') activate(slug);
       });
       t.addEventListener('focus', () => {
-        if (!pressing) activate(slug);
+        if (preview !== slug) activate(slug);
       });
       t.addEventListener('click', (e) => {
-        if (pointer !== 'mouse' && slug !== current) {
+        if (preview === slug) {
+          preview = undefined;
           e.preventDefault();
           activate(slug);
         }

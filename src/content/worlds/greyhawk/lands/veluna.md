@@ -7,6 +7,7 @@ en: "Archclericy of Veluna"
 aliases: []
 role: "拉奥的神权国"
 tagline: "各族和睦相处的模范之国，由和平之神拉奥的教会治理，主教们却得了一种治不好的怪病。"
+image: "worlds/greyhawk/lands/veluna.webp"
 facts:
   - ["统治者", "信念的守护者哈森，守序善良的人类"]
   - ["政体", "神权国：维鲁纳大主教听取主教团和月之天序会的意见"]

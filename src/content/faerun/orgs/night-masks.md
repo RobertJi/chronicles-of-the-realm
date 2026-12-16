@@ -7,6 +7,7 @@ en: "The Night Masks"
 aliases: []
 role: "西门的黑帮"
 tagline: "西门城的地下世界归他们。"
+image: "faerun/orgs/night-masks.webp"
 facts:
   - ["阵营", "邪恶"]
   - ["总部", "没有公会大厅，据点散在西门各处，白天多是正经商行；紫夫人酒家最像他们的会所"]

@@ -7,6 +7,7 @@ en: "Thrane"
 aliases: []
 role: "银焰的神权国"
 tagline: "五国之一，七百年来银焰教会是这里的精神支柱，终末战争把它变成了神权国。"
+image: "worlds/eberron/lands/thrane.webp"
 facts:
   - ["首都", "银焰堡"]
   - ["人口", "约两百三十万，人类占七成"]

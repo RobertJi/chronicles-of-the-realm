@@ -7,6 +7,7 @@ en: "The Yeomanry League"
 aliases: []
 role: "扛过长矛才有选票"
 tagline: "法兰尼斯少有的民主国，自由农夫当家，可想投票先得服过兵役。"
+image: "worlds/greyhawk/lands/yeomanry.webp"
 facts:
   - ["统治者", "联盟发言人、自由持有者马里乌斯·林登，中立善良的人类"]
   - ["政体", "选出的自由持有者管外交、条约和军务；议会成员从服过役或有稳定收入的成年人里选"]

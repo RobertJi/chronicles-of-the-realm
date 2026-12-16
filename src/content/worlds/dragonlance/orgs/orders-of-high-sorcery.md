@@ -7,6 +7,7 @@ en: "The Orders of High Sorcery"
 aliases: ["三袍", "法师议会"]
 role: "白袍、红袍、黑袍"
 tagline: "比索兰尼亚骑士还老的组织：三种袍色，阵营各异，忠诚只属于魔法。"
+image: "worlds/dragonlance/orgs/orders-of-high-sorcery.webp"
 facts:
   - ["成立", "梦幻之年代早期"]
   - ["三袍", "白袍善良，红袍中立，黑袍邪恶"]

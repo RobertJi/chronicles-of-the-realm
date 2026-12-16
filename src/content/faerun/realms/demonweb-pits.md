@@ -7,6 +7,7 @@ en: "The Demonweb Pits"
 aliases: []
 role: "罗丝的网"
 tagline: "一张用位面的质料织成的大蛛网，丝和丝之间是没有底的虚空。"
+image: "faerun/realms/demonweb-pits.webp"
 facts:
   - ["特性", "可变塑性（各神的领地为神力塑性）；轻微混乱、强烈邪恶；强烈信仰"]
   - ["联系", "时不时随机生出几道门，通无底深渊的各层"]

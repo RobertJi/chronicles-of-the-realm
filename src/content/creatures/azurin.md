@@ -14,6 +14,7 @@ facts:
   alignment: "不定"
   habitat: "和人类相同"
 stats: []
+portrait: "bestiary/azurin.webp"
 ---
 他们是人类的孩子，长相随父母，高矮胖瘦和人类一样杂。认得出来的只有眼睛：眼白带一层天蓝色的光。法术把他们当人类看。
 

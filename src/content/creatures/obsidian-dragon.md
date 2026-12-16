@@ -15,6 +15,7 @@ facts:
   habitat: "温暖的山地和地底，半位面"
   crText: "随年龄"
 stats: []
+portrait: "bestiary/obsidian-dragon.webp"
 ---
 它不在五种宝石龙的名单里，是官网专栏后添的第六种。它是宝石龙里最聪明的，也是最歹毒的：极傲慢，容易发火，爱把猎物玩弄一阵再了结。它喷的是一道锥形的火。
 

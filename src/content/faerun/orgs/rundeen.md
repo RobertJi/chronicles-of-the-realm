@@ -7,6 +7,7 @@ en: "The Rundeen"
 aliases: []
 role: "收保护费的商会"
 tagline: "看着像正经的商人网络，谁挡路就派海盗去。"
+image: "faerun/orgs/rundeen.webp"
 facts:
   - ["阵营", "中立（Notion 所记）"]
   - ["首领", "大议事五人，各管一摊；下面十五位一等议事"]

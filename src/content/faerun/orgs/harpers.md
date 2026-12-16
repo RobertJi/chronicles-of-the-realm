@@ -7,6 +7,7 @@ en: "The Harpers"
 aliases: []
 role: "松散的善良同盟"
 tagline: "没有章程、没有军队的一群人，靠的就是没人说得清他们有多少人。"
+image: "faerun/orgs/harpers.webp"
 facts:
   - ["阵营", "中立（Notion 所记）"]
   - ["成员", "半精灵、精灵、一些半身人和矮人，还有林中的智慧生灵；吟游诗人和巡林客最多"]

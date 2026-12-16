@@ -7,6 +7,7 @@ en: "Szass Tam"
 aliases: []
 role: "塞尔的首席死灵师"
 tagline: "两百多岁的巫妖，躲在幕后，想让整个塞尔围着他一个人转。"
+image: "legends/figures/szass-tam.webp"
 facts:
   - ["身份", "人类巫妖，死灵师 10 级 / 红袍法师 17 级 / 大法师 2 级，男性"]
   - ["阵营", "中立邪恶"]

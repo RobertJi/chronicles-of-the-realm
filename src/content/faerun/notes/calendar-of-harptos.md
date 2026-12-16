@@ -7,6 +7,7 @@ en: "The Calendar of Harptos"
 aliases: []
 role: "费伦的日历"
 tagline: "十二个月，每月三十天，另加五个不属于任何月份的节日。"
+image: "faerun/notes/calendar-of-harptos.webp"
 facts:
   - ["一年", "365 天；每四年多一天「盾会」"]
   - ["一旬", "十天。每月三旬"]

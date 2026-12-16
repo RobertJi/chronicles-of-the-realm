@@ -7,6 +7,7 @@ en: "The Horned Society"
 aliases: ["长角社"]
 role: "十三位主教"
 tagline: "伊乌兹不在时冒出来的一群人，有人说是机会主义者，有人说是古代「有角者」的后裔。"
+image: "worlds/greyhawk/orgs/horned-society.webp"
 facts:
   - ["首领", "十三位主教，有战士、牧师、巫师"]
   - ["理念", "掌控恐惧与权力，带着人类至上的意味"]

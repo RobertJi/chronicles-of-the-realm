@@ -7,6 +7,7 @@ en: "Red Wizards of Thay"
 aliases: []
 role: "法师治国"
 tagline: "东费伦的老祸害，近些年改做魔法买卖，在几十座城里开了有高墙的据点。"
+image: "faerun/orgs/red-wizards.webp"
 facts:
   - ["阵营", "邪恶"]
   - ["首领", "八位学派首席（祖尔基尔）；十一位总督各管一省，听首席的"]

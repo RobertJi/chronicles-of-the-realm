@@ -7,6 +7,7 @@ en: "Huersefful"
 aliases: []
 role: "尸衣之蚀"
 tagline: "日蚀联盟的头领之一，一位术士出身的巫妖，打不过就走。"
+image: "legends/figures/huersefful.webp"
 cr: 29
 facts:
   - ["身份", "人类巫妖，术士 22 级 / 大法师 5 级，男性"]

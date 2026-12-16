@@ -1,191 +1,262 @@
 ---
 import Base from '../layouts/Base.astro';
 import ArchFrame from '../components/ArchFrame.astro';
+import StarChart from '../components/StarChart.astro';
 import ChronicleList from '../components/ChronicleList.astro';
 import { getCharacters, getChronicles } from '../lib/content';
-import { classLine } from '../lib/dnd';
 import { SITE } from '../site';
 
 const characters = await getCharacters();
 const chronicles = await getChronicles();
-const featured = characters[0];
+const opening = chronicles.find(c => c.id === SITE.opening.chapter);
+const featured = characters.find(c => c.id === opening?.data.characters[0]?.id) ?? characters[0];
+const series = opening?.data.series;
+const stories = series ? chronicles.filter(c => c.data.series === series) : chronicles;
 ---
 
 <Base>
-  <section class="wrap hero">
+  <section class:list={['wrap', 'hero', { 'no-portrait': !featured }]}>
     <div class="hero-text">
+      <p class="imprint"><span class="latin">D&amp;D 3E</span><i aria-hidden="true"></i>诸界设定集</p>
       <h1>{SITE.title}</h1>
-      <p class="hero-en latin">{SITE.titleEn}</p>
-      <p class="lede">{SITE.description}</p>
-      <p class="links">
-        <a href="/characters/">翻阅人物</a>
-        <a href="/chronicles/">阅读编年史</a>
-        <a href="/gazetteer/">翻开地理志</a>
+      <p class="hero-en latin" lang="en">{SITE.titleEn}</p>
+      <p class="lede">
+        {opening ? SITE.opening.lines.map(line => <span>{line}</span>) : SITE.description}
       </p>
-    </div>
-    {
-      featured && (
-        <a class="featured" href={`/characters/${featured.id}/`}>
-          <ArchFrame
-            image={featured.data.portrait}
-            alt={`${featured.data.name}立绘`}
-            initial={featured.data.nameEn?.[0] ?? featured.data.name[0]}
-            loading="eager"
-            reveal
-          />
-          <span class="f-epithet">{featured.data.epithet}</span>
-          <span class="f-name">{featured.data.name}</span>
-          <span class="f-cls">{classLine(featured.data.classes)}</span>
+      <div class="links">
+        <a class="begin" href={opening ? `/chronicles/${opening.id}/` : '/chronicles/'}>
+          <svg viewBox="0 0 24 24" stroke-width="1.6" aria-hidden="true">
+            <path d="M12 6Q7 2 2 4v15q5-2 10 2 5-4 10-2V4q-5-2-10 2V21" />
+          </svg>
+          {opening ? '翻开第一章' : '阅读编年史'}
         </a>
-      )
-    }
+        <a href="/gazetteer/outer/">
+          <svg viewBox="-15 -15 30 30" stroke-width="1.25" aria-hidden="true">
+            <circle r="11" /><path d="M0-14V-9M0 14V9M-14 0H-9M14 0H9M-6 6-2-2 6-6 2 2Z" />
+            <path d="M-2-2 6-6 2 2Z" fill="currentColor" />
+          </svg>
+          探索诸界
+        </a>
+      </div>
+    </div>
+    {featured && (
+      <a class="featured" href={`/characters/${featured.id}/`}>
+        <div class="portrait">
+          <StarChart />
+          <ArchFrame image={featured.data.portrait} alt={`${featured.data.name}立绘`}
+            initial={featured.data.nameEn?.[0] ?? featured.data.name[0]} loading="eager" reveal />
+        </div>
+        <div class="signature">
+          {featured.data.epithet && <span>{featured.data.epithet}</span>}
+          <strong>{featured.data.name}</strong>
+        </div>
+      </a>
+    )}
   </section>
 
-  {
-    characters.length > 1 && (
-      <section class="wrap block">
-        <div class="gilt-rule" aria-hidden="true">
-          <span />
-        </div>
-        <h2 class="block-title">人物</h2>
-        <ul class="roster">
-          {characters.map((c) => (
-            <li>
-              <a href={`/characters/${c.id}/`}>
-                <span class="r-name">{c.data.name}</span>
-                <span class="r-meta">{c.data.epithet ?? classLine(c.data.classes)}</span>
-              </a>
-            </li>
-          ))}
-        </ul>
-      </section>
-    )
-  }
+  {stories.length > 0 && (
+    <section class="wrap block">
+      <div class="gilt-rule" aria-hidden="true"><span /></div>
+      <h2>{series ?? '编年史'}</h2>
+      <ChronicleList items={stories} />
+      <a class="more" href="/chronicles/">全部编年史 →</a>
+    </section>
+  )}
 
-  {
-    chronicles.length > 0 && (
-      <section class="wrap block">
-        <div class="gilt-rule" aria-hidden="true">
-          <span />
-        </div>
-        <h2 class="block-title">编年史</h2>
-        <ChronicleList items={chronicles} />
-      </section>
-    )
-  }
+  <nav class="wrap block" aria-label="人物名录">
+    <div class="gilt-rule" aria-hidden="true"><span /></div>
+    <h2>人物志</h2>
+    {characters.length > 1 && (
+      <ul class="portraits" aria-label="自创人物选录">
+        {characters.slice(0, 4).map(({ id, data }) => (
+          <li>
+            <a href={`/characters/${id}/`}>
+              <ArchFrame image={data.portrait} alt="" initial={data.nameEn?.[0] ?? data.name[0]} />
+              {data.name}
+            </a>
+          </li>
+        ))}
+      </ul>
+    )}
+    <div class="shelves">
+      {characters.length > 0 && <a href="/characters/#originals">自创人物</a>}
+      <a href="/characters/#figures">知名人物</a>
+    </div>
+  </nav>
 </Base>
 
 <style>
+  :global(body:has(.hero-text .imprint)) {
+    background:
+      radial-gradient(ellipse 55% 62% at 72% 38%, #29324b, #1c233b 56%, transparent),
+      radial-gradient(ellipse 45% 67% at 18% 26%, #28283575, transparent), #151b30;
+    background-attachment: fixed;
+  }
+  :global(main) { overflow: clip; }
+  .wrap { width: min(88%, 70rem); }
   .hero {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 24rem);
-    gap: clamp(2rem, 6vw, 6rem);
+    grid-template-columns: minmax(0, 1fr) min(29.4vw, 22.75rem);
     align-items: center;
-    padding-top: clamp(3rem, 8vw, 6rem);
+    gap: 5.4vw;
+    padding: clamp(4rem, 6.4vw, 5.75rem) 3.65% 0 0;
   }
+  @media (min-width: 1321px) {
+    .hero { padding-right: 1.75rem; gap: min(6vw, 5.625rem); }
+  }
+  .hero-text { padding-bottom: min(3vw, 3rem); z-index: 1; }
+  .imprint {
+    display: flex;
+    align-items: center;
+    gap: .875rem;
+    margin: 0 0 1.625rem;
+    font-size: .9375rem;
+    line-height: 1.5;
+    color: #d9b873;
+    letter-spacing: .23em;
+  }
+  .imprint .latin { font: 1.125rem/1.5 var(--fell-sc); letter-spacing: .09em; }
+  .imprint i { width: 1rem; height: 1.125rem; background: currentColor; clip-path: var(--star); }
+  .imprint::after, .imprint::before {
+    width: 4.25rem;
+    height: 1px;
+    background: linear-gradient(90deg, #d6b3729c, transparent);
+  }
+  .imprint::after { content: ''; }
   h1 {
-    font-size: clamp(2.6rem, 12vw, 7.5rem);
-    line-height: 1;
-    letter-spacing: 0.08em;
-    white-space: nowrap;
-    /* 金箔字：纵向渐变模拟受光 */
-    background: linear-gradient(180deg, #f3dc9a 0%, var(--gilt) 55%, #8f6f25 100%);
-    -webkit-background-clip: text;
-    background-clip: text;
-    color: transparent;
+    font-weight: 700;
+    font-size: min(7.95vw, 6.125rem);
+    letter-spacing: .055em;
+    line-height: 1.15;
+    margin-left: -.045em;
+    color: #ecc87b;
+  }
+  @supports (background-clip: text) {
+    h1 {
+      background: linear-gradient(166deg, #fff2cb 3%, #ecc87b 53%, #c19a56 95%);
+      background-clip: text;
+      color: transparent;
+    }
   }
   .hero-en {
+    font-size: clamp(1.5rem, 2.6vw, 2rem);
     font-style: italic;
-    font-size: var(--step-3);
-    color: var(--vellum-dim);
-    margin: 0.75rem 0 0;
+    letter-spacing: .02em;
+    color: #d9caa9;
+    margin: .32rem 0 0;
+    line-height: 1.3;
   }
   .lede {
-    font-size: var(--step-1);
-    max-width: 24em;
-    margin: 2rem 0 0;
+    font-size: clamp(1.0625rem, 1.7vw, 1.31rem);
+    margin: 2.125rem 0 0;
+    line-height: 1.96;
+    letter-spacing: .055em;
   }
-  .links {
+  .lede span { display: block; }
+  .links, .links a {
     display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: .7rem;
+  }
+  .links { gap: clamp(1.3rem, 2.9vw, 2.7rem); margin-top: 2.25rem; }
+  .links a {
+    min-height: 3.25rem;
+    text-decoration: none;
+    color: var(--gold-ink);
+    letter-spacing: .09em;
+    font-weight: 700;
+  }
+  .links svg { width: 1.35rem; height: 1.35rem; fill: none; stroke: currentColor; stroke-linejoin: round; }
+  .links .begin {
+    background: linear-gradient(145deg, #f2d89a, #dbb66f);
+    color: var(--lapis-night);
+    padding-inline: 1.6rem;
+    border: 1px solid #d6af68;
+    box-shadow: inset 0 0 0 3px #e5c381, inset 0 0 0 4px #967645;
+    clip-path: polygon(6px 0,calc(100% - 6px) 0,100% 6px,100% calc(100% - 6px),calc(100% - 6px) 100%,6px 100%,0 calc(100% - 6px),0 6px);
+  }
+  .begin:focus-visible { outline: 3px solid #372540; outline-offset: -5px; }
+  .links a:hover { filter: brightness(1.15); }
+  .featured { text-decoration: none; text-align: center; }
+  .portrait {
+    position: relative;
+    isolation: isolate;
+    outline: 1px solid #b8914f;
+    outline-offset: 6px;
+    box-shadow: 0 14px 46px #050b1c69;
+  }
+  .signature {
+    margin-top: 2.55rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
     gap: 1rem;
-    margin: 2.25rem 0 0;
     flex-wrap: wrap;
   }
-  .links a {
-    text-decoration: none;
+  .signature strong { letter-spacing: .12em; font-size: 1.25rem; }
+  .signature span {
+    color: var(--gold-ink);
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    font-size: .9375rem;
+    letter-spacing: .21em;
+  }
+  .signature span::after {
+    content: '';
+    width: 6px;
+    height: 6px;
+    transform: rotate(45deg);
     border: 1px solid var(--gilt);
-    padding: 0.55rem 1.5rem;
-    letter-spacing: 0.2em;
   }
-  .links a:first-child {
-    background: var(--gilt);
-    color: var(--lapis-night);
-    font-weight: 700;
-  }
-  .links a:first-child:hover {
-    background: #e2bf62;
-  }
-  .featured {
-    display: grid;
-    gap: 0.25rem;
-    text-align: center;
-    text-decoration: none;
-  }
-  .featured :global(.arch) {
-    margin-bottom: 1.25rem;
-  }
-  .f-epithet {
-    color: var(--gilt);
-    letter-spacing: 0.3em;
-    font-size: 0.85rem;
-  }
-  .f-name {
-    font-size: var(--step-2);
-    font-weight: 900;
-  }
-  .f-cls {
-    color: var(--vellum-dim);
-    font-size: 0.9rem;
-  }
-  .featured:hover .f-name {
-    color: var(--gilt);
-  }
-  .block-title {
-    text-align: center;
-    font-size: var(--step-3);
-    letter-spacing: 0.4em;
-    margin: -1rem 0 2rem;
-  }
-  .roster {
-    list-style: none;
+  .block .gilt-rule { margin: clamp(2.5rem, 4.1vw, 3.38rem) auto 3rem; max-width: none; }
+  .block .gilt-rule span { width: 1.5rem; height: 1.5rem; }
+  h2 { text-align: center; font-size: 1.875rem; font-weight: 700; letter-spacing: .27em; text-indent: .27em; margin-bottom: 1.5rem; }
+  .more, .shelves a { color: var(--gold-ink); text-decoration: none; letter-spacing: .12em; padding-block: .55rem; }
+  .more { display: block; width: fit-content; margin: 1rem auto 0; }
+  .portraits {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5rem;
     padding: 0;
-    margin: 0 auto;
-    max-width: 52rem;
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr));
-    gap: 1rem 2rem;
+    margin: 2.5rem 0 1rem;
+    list-style: none;
   }
-  .roster a {
+  .portraits li { width: min(12rem, calc(25% - 1.125rem)); }
+  .portraits a {
     display: grid;
-    text-decoration: none;
-    padding: 0.75rem 0;
-    border-bottom: 1px solid var(--lapis-line);
-  }
-  .r-name {
+    text-align: center;
+    gap: 1rem;
     font-weight: 700;
+    text-decoration: none;
+    overflow-wrap: anywhere;
   }
-  .r-meta {
-    color: var(--vellum-dim);
-    font-size: 0.85rem;
+  .shelves { display: flex; justify-content: center; gap: 2rem; }
+  .block a:hover { color: var(--vellum); }
+  .no-portrait { display: block; }
+  @media (max-width: 860px) {
+    .hero { grid-template-columns: 1fr; gap: 2.5rem; padding: 2rem 0 0; }
+    .hero-text { padding: 0; text-align: center; }
+    .featured { width: min(68%, 19.5rem); margin: 0 auto; }
+    .imprint { gap: .625rem; justify-content: center; font-size: .875rem; margin-bottom: .875rem; }
+    .imprint .latin { font-size: 1rem; }
+    .imprint::after, .imprint::before { width: 2.25rem; }
+    .imprint::before { content: ''; transform: rotate(180deg); }
+    h1 { font-size: clamp(2.65rem, 12.65vw, 4.5rem); margin: 0; letter-spacing: .075em; text-indent: .075em; }
+    .hero-en { font-size: clamp(1.31rem, 5.9vw, 1.75rem); margin-top: .25rem; }
+    .lede { margin-top: 1.375rem; font-size: clamp(.9375rem, 4.3vw, 1.19rem); letter-spacing: .025em; line-height: 1.85; }
+    .links { justify-content: center; margin-top: 1.45rem; gap: clamp(1rem, 6vw, 1.875rem); }
+    .links a { font-size: clamp(.875rem, 3.85vw, .97rem); min-height: 2.875rem; gap: .5rem; letter-spacing: .05em; }
+    .links .begin { padding-inline: 1rem; }
+    .links svg { width: 1.18rem; height: 1.18rem; }
+    .signature { margin-top: 1.95rem; }
+    .signature span { font-size: .84rem; }
+    .signature strong { font-size: 1.08rem; }
   }
-  @media (max-width: 1279px) {
-    .hero {
-      grid-template-columns: 1fr;
-    }
-    .featured {
-      max-width: 22rem;
-      margin-inline: auto;
-      width: 100%;
-    }
+  @media (max-width: 720px) {
+    .wrap { width: calc(100% - 2 * var(--gutter)); }
+    .portraits li { width: min(12rem, calc(50% - .75rem)); }
   }
 </style>

@@ -7,6 +7,7 @@ en: "Mythals"
 aliases: []
 role: "魔法结界"
 tagline: "精灵高等魔法织成的活结界，罩住一座城，一罩几百上千年。"
+image: "legends/relics/mythals.webp"
 facts:
   - ["等级", "魔法结界"]
 groups:

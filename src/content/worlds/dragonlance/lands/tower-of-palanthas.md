@@ -7,6 +7,7 @@ en: "The Tower of Palanthas"
 aliases: ["学识之峰"]
 role: "最伟大的塔，最黑暗的塔"
 tagline: "三袍合建的学识之塔，被诅咒空了四百年，又成了雷斯林想进深渊成神的地方。"
+image: "worlds/dragonlance/lands/tower-of-palanthas.webp"
 facts:
   - ["位置", "原在帕兰萨斯城西区，如今在别处重现，叫奈德兰之塔"]
   - ["魔法语名", "特桑铎·兰，学识之峰"]

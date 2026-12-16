@@ -7,6 +7,7 @@ en: "Cormyr"
 aliases: ["森林王国"]
 role: "紫龙旗下的森林王国"
 tagline: "立国一千多年的君主国，王室、贵族和战法师撑起它，最近几年连遭兵灾。"
+image: "faerun/lands/cormyr.webp"
 facts:
   - ["首都", "苏萨尔"]
   - ["人口", "约一千一百万，人类占八成五"]

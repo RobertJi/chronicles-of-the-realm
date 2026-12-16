@@ -7,6 +7,7 @@ en: "The Seekers"
 aliases: []
 role: "诸神不在时的伪信仰"
 tagline: "大灾变后几个前牧师为了帮老百姓组织起来的运动，找不到神，就编了一个神系，用奥术假装神迹。"
+image: "worlds/dragonlance/orgs/seekers.webp"
 facts:
   - ["兴起", "第一次大灾变之后"]
   - ["据点", "阿班尼西亚"]

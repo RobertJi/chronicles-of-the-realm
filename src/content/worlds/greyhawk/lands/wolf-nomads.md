@@ -7,6 +7,7 @@ en: "The Wegwiur"
 aliases: ["威格维尔"]
 role: "北方的游牧民"
 tagline: "坚韧克己的游牧联盟，绝好的向导，从不向伊乌兹低头。"
+image: "worlds/greyhawk/lands/wolf-nomads.webp"
 facts:
   - ["统治者", "全威格维尔的塔尔汗，巴格鲁，混乱中立的人类"]
   - ["政体", "松散的部落联盟；世袭的首领得在各部落中都镇得住"]

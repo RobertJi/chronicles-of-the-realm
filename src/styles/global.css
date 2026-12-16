@@ -29,7 +29,17 @@
 
   --measure: 36em;
   --gutter: clamp(1.25rem, 4vw, 3rem);
+  --header-height: 4.5625rem;
+  --gold-ink: #e2c485;
+  --star: polygon(50% 0, 57% 36%, 80% 20%, 64% 43%, 96% 50%, 64% 57%, 80% 80%, 57% 64%, 50% 100%, 43% 64%, 20% 80%, 36% 57%, 4% 50%, 36% 43%, 20% 20%, 43% 36%);
   color-scheme: dark;
+}
+
+@media (max-width: 720px) {
+  :root {
+    --header-height: 4.875rem;
+    --gutter: clamp(0.875rem, 4.6vw, 1.25rem);
+  }
 }
 
 *,
@@ -40,6 +50,7 @@
 
 html {
   background: var(--lapis-night);
+  scroll-padding-top: calc(var(--header-height) + 1rem);
   -webkit-text-size-adjust: 100%;
 }
 
@@ -63,6 +74,21 @@ img {
   height: auto;
   display: block;
 }
+
+/* 人物志和生物库共用的书目检索控件 */
+input[type='search'],
+select {
+  min-height: 2.85rem;
+  max-width: 100%;
+  padding: .45rem .85rem;
+  border: 1px solid var(--gilt-soft);
+  border-radius: 2px;
+  background: #151a2e;
+  color: var(--vellum);
+  font: 1rem/1.5 var(--serif);
+}
+input[type='search']::placeholder { color: var(--vellum-dim); }
+input[type='search']:hover, select:hover { border-color: var(--gilt); }
 
 a {
   color: inherit;
@@ -110,7 +136,7 @@ h4 {
   white-space: nowrap;
 }
 
-/* 金箔分隔线：中间一枚菱形 */
+/* 卷间金线与站徽共用的八芒星 */
 .gilt-rule {
   display: flex;
   align-items: center;
@@ -130,10 +156,10 @@ h4 {
   background: linear-gradient(90deg, var(--gilt-soft), transparent);
 }
 .gilt-rule span {
-  width: 7px;
-  height: 7px;
-  transform: rotate(45deg);
-  border: 1px solid var(--gilt);
+  width: 1.15rem;
+  height: 1.15rem;
+  clip-path: var(--star);
+  background: currentColor;
 }
 
 /* ---------- 正文排版（故事） ---------- */

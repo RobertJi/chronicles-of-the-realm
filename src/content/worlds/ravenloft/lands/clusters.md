@@ -7,6 +7,7 @@ en: "The Clusters"
 aliases: []
 role: "大汇合以后连起来的岛"
 tagline: "十几座恐惧之岛合在一起长成的五片新地方：沙漠、冰原、沼泽、雨林和一座雾里的城。"
+image: "worlds/ravenloft/lands/clusters.webp"
 facts:
   - ["数目", "五个"]
 groups:

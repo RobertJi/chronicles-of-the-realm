@@ -7,6 +7,7 @@ en: "Monks of the Long Death"
 aliases: []
 role: "求死的武僧"
 tagline: "想弄明白死亡、求一场完美的死，办法是赤手把别人打死。"
+image: "faerun/orgs/monks-of-the-long-death.webp"
 facts:
   - ["阵营", "中立（Notion 所记）"]
   - ["首领", "三位要紧的僧侣管事；每年月亮庆典比武，胜者领导僧院一年"]

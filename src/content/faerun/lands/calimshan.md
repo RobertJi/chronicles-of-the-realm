@@ -7,6 +7,7 @@ en: "Calimshan"
 aliases: []
 role: "阴谋之地"
 tagline: "费伦西南的老帝国，商人的国度，暗杀和谗言是从政的本钱。"
+image: "faerun/lands/calimshan.webp"
 facts:
   - ["首都", "卡林港"]
   - ["统治", "现任帕夏靠谎言、谋杀和敲诈上位"]

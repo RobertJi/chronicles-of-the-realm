@@ -7,6 +7,7 @@ en: "Heliopolis"
 aliases: []
 role: "穆罕瑞德神系的家"
 tagline: "一条河穿过荒漠，河岸青翠，远处是金字塔、方尖碑和陵墓。"
+image: "faerun/realms/heliopolis.webp"
 facts:
   - ["特性", "可变塑性；轻微信仰；增强魔法"]
   - ["联系", "没有已知的门"]

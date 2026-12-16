@@ -7,6 +7,7 @@ en: "Qualinesti"
 aliases: []
 role: "失去主人的精灵森林"
 tagline: "精灵守了几千年的森林，灵魂之战后主人被赶走，首都沉成了「死之湖」，如今是土匪和一支来历不明的地精大军的地盘。"
+image: "worlds/dragonlance/lands/qualinesti.webp"
 facts:
   - ["首都", "无（旧都奎灵诺斯已沉入湖底）"]
   - ["住民", "人类、地精"]

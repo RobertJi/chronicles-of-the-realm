@@ -7,6 +7,7 @@ en: "People of the Black Blood"
 aliases: []
 role: "马拉的兽化人"
 tagline: "散在各大森林里的兽化人部落，信狩猎之神马拉。"
+image: "faerun/orgs/people-of-the-black-blood.webp"
 facts:
   - ["阵营", "邪恶、中立"]
   - ["规模", "多数大森林里至少有一个部落，合起来估计三千以上"]

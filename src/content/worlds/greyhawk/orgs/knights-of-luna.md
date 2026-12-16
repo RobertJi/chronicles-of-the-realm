@@ -7,6 +7,7 @@ en: "The Knights of Luna"
 aliases: []
 role: "精灵的骑士"
 tagline: "全是精灵的骑士团，守着塞莱涅和法兰尼斯中部精灵社会的老传统，正和自家朝廷闹别扭。"
+image: "worlds/greyhawk/orgs/knights-of-luna.webp"
 facts:
   - ["领袖", "塞莱涅的炽焰王子马尔夫，精灵法师兼战士"]
   - ["人数", "两百出头，多是灰精灵，也有高精灵和半精灵"]

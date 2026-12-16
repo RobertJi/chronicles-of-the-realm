@@ -7,6 +7,7 @@ en: "The Barrens of Doom and Despair"
 aliases: []
 role: "毁灭与绝望之荒原"
 tagline: "黑沙、花岗岩的大平原和黑曜石的峡谷，没有太阳却闷热，寸草不生。"
+image: "faerun/realms/barrens-of-doom-and-despair.webp"
 facts:
   - ["特性", "可变塑性（各神的领地为神力塑性）；轻微邪恶；轻微信仰"]
   - ["联系", "有门通严厉之锤，阿凯莱鸟定期过去打猎；血之裂隙定期和它相交，血战就涌进来；贝莎巴的鲜血突岩有一道永久的门通无底深渊；血之河流过"]

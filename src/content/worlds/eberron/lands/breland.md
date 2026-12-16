@@ -7,6 +7,7 @@ en: "Breland"
 aliases: []
 role: "科瓦雷最强的国家"
 tagline: "五国之一，农业老国加上越来越工业化的城市；终末战争是它挑起的，签和约它也最积极。"
+image: "worlds/eberron/lands/breland.webp"
 facts:
   - ["首都", "沃奥特"]
   - ["人口", "约三百七十万，人类不到一半，侏儒、半精灵、精灵、矮人都不少"]

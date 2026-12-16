@@ -1,6 +1,8 @@
 ---
 /** 神明和传奇首页：神系的目录，下面是人物和器物 */
 import Base from '../../layouts/Base.astro';
+import VolumeHead from '../../components/VolumeHead.astro';
+import PantheonMark from '../../components/legends/PantheonMark.astro';
 import LordArch from '../../components/abyss/LordArch.astro';
 import { getLegends } from '../../lib/content';
 import { PANTHEON_GROUPS, LEGEND_SHELVES, getPantheons, legendHref } from '../../lib/legends';
@@ -18,12 +20,9 @@ const lede = '诸神按神系排，点一个神系进去看里面的神。后面
 
 <Base title="神明和传奇" description={lede}>
   <div class="abyss legends">
-    <header class="wrap bestiary-head">
-      <p class="kicker">神系 · 人物 · 器物</p>
-      <h1>神明和传奇</h1>
-      <p class="hero-en latin">Gods &amp; Legends</p>
-      <p class="lede">{`${lede}目前有 ${pantheons.length} 个神系，${total} 位神。`}</p>
-    </header>
+    <VolumeHead title="神明和传奇" en={'Gods & Legends'}>
+      <span>{pantheons.length} 个神系，{total} 位神。</span><span>另收<a href="/characters/#figures">知名人物</a>与<a href="#relics">传奇器物</a>。</span>
+    </VolumeHead>
 
     {
       groups.map((g) => (
@@ -33,7 +32,7 @@ const lede = '诸神按神系排，点一个神系进去看里面的神。后面
             {g.list.map((p) => (
               <li>
                 <a href={`/legends/pantheons/${p.id}/`}>
-                  <span class="p-name">{p.name}</span>
+                  <span class="p-name"><PantheonMark id={p.id} />{p.name}</span>
                   <span class="p-en latin">{p.en}</span>
                   <span class="p-count">{p.gods.length} 位</span>
                   <span class="p-gods">
@@ -55,7 +54,7 @@ const lede = '诸神按神系排，点一个神系进去看里面的神。后面
       shelves.map(
         (s) =>
           s.list.length > 0 && (
-            <section class="wrap block">
+            <section class="wrap block" id={s.id}>
               <div class="gilt-rule" aria-hidden="true">
                 <span />
               </div>
@@ -65,7 +64,7 @@ const lede = '诸神按神系排，点一个神系进去看里面的神。后面
                 {s.list.map(({ data: d }) => (
                   <li>
                     <a href={legendHref(s.id, d.slug)}>
-                      <LordArch slug={d.slug} palette={s.palette} mark={s.id} alt={`${d.name}的图位`} />
+                      <LordArch slug={d.slug} image={d.image} palette={s.palette} mark={s.id} alt={d.image ? d.name : `${d.name}的图位`} />
                       <span class="g-epithet">{d.role}</span>
                       <span class="g-name">{d.name}</span>
                       <span class="g-en latin">{d.en}</span>
@@ -119,13 +118,13 @@ const lede = '诸神按神系排，点一个神系进去看里面的神。后面
     margin: 0;
     padding: 0;
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
     gap: 1rem;
   }
   .pantheons a {
     display: grid;
     grid-template-columns: 1fr auto;
-    gap: 0.15rem 1rem;
+    gap: 0.4rem 0.6rem;
     height: 100%;
     padding: 1.1rem 1.2rem 1.2rem;
     text-decoration: none;
@@ -138,11 +137,16 @@ const lede = '诸神按神系排，点一个神系进去看里面的神。后面
     background: rgba(255, 255, 255, 0.06);
   }
   .p-name {
-    font-size: 1.35rem;
-    font-weight: 900;
+    display: flex;
+    align-items: center;
+    gap: .7rem;
+    font-size: 1.22rem;
+    font-weight: 700;
+    text-wrap: balance;
   }
   .p-count {
     align-self: center;
+    grid-area: 1 / 2;
     font-size: 0.85rem;
     color: var(--gilt, #c9a86a);
   }
@@ -150,7 +154,7 @@ const lede = '诸神按神系排，点一个神系进去看里面的神。后面
     grid-column: 1 / -1;
     font-style: italic;
     font-size: 0.9rem;
-    opacity: 0.6;
+    color: var(--vellum-dim);
   }
   .p-gods {
     grid-column: 1 / -1;

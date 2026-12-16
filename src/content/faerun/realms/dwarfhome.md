@@ -7,6 +7,7 @@ en: "Dwarfhome"
 aliases: []
 role: "矮人神系的家"
 tagline: "一座装得下整个世界的大山，里外都是矮人的厅堂和工坊。"
+image: "faerun/realms/dwarfhome.webp"
 facts:
   - ["特性", "可变塑性（各神的领地为神力塑性）；轻微善良；轻微信仰"]
   - ["联系", "没有已知的门。世界树的一条根从杜马松垠的深井之厅穿过伊莱基诺，通别的善良位面"]

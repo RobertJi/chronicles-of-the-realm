@@ -7,6 +7,7 @@ en: "Thay"
 aliases: []
 role: "红袍法师的国度"
 tagline: "费伦人心里那个抽奴隶鞭子的黑暗帝国，实情相去不远。"
+image: "faerun/lands/thay.webp"
 facts:
   - ["首都", "艾尔塔柏"]
   - ["统治", "红袍法师会，全国分十一省，各有一位总督"]

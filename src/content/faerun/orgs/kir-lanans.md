@@ -7,6 +7,7 @@ en: "The Kir-Lanans"
 aliases: []
 role: "无神者"
 tagline: "三位恶神死时迸出的神力里生出来的有翼种族，恨一切神和信神的人。"
+image: "faerun/orgs/kir-lanans.webp"
 facts:
   - ["阵营", "邪恶"]
   - ["别称", "黑石像鬼、暗黑猎杀者、长翅膀的卓尔"]

@@ -1,6 +1,7 @@
 ---
-import { crText } from '../../lib/cr';
+import { crText, crBands, bandsForCreature } from '../../lib/cr';
 import Base from '../../layouts/Base.astro';
+import VolumeHead from '../../components/VolumeHead.astro';
 import LordArch from '../../components/abyss/LordArch.astro';
 import { getCreatures } from '../../lib/content';
 import Sidebars from '../../components/sidebar/Sidebars.astro';
@@ -53,27 +54,43 @@ for (const f of families) {
 ---
 
 <Base title="生物库" description="全站统一的生物名录：每种生物一个标准称谓、一页介绍、一张数据卡。">
-  <div class="abyss">
-    <header class="wrap bestiary-head">
-      <p class="kicker">名录</p>
-      <h1>生物库</h1>
-      <p class="hero-en latin">Bestiary</p>
-      <p class="lede">
-        每种生物在这里有一个标准称谓。站内正文提到它们的时候，名字会连到对应的这一页。目前收录 {all.length} 种。标「简介」的条目只有几项基本信息和几句介绍，不配数据卡。各卷的统治者另见地理志：<a href="/abyss/#lords">深渊的领主</a>、<a href="/baator/#lords">九狱的大公</a>、<a href="/celestia/#lords">天堂山的七贤</a>。类型各自的底子见<a href="/bestiary/types/">生物类型</a>。
-      </p>
-    </header>
+  <div class="abyss bestiary">
+    <VolumeHead title="生物库" en="Bestiary">
+      <span>{families.length} 个族类，{all.length} 种生物。</span><span>族内按挑战等级排列。</span>
+    </VolumeHead>
+    <div class="wrap">
+      <div class="filters" role="search" aria-label="检索生物" data-catalog-search hidden>
+        <input type="search" placeholder="中文名、英文名或别名" aria-label="生物名称" />
+        <select name="family" aria-label="族类">
+          <option value="">全部族类</option>
+          {families.map(f => <option value={f.name}>{f.name}（{f.list.length}）</option>)}
+        </select>
+        <select name="cr" aria-label="挑战等级">
+          <option value="">全部挑战等级</option>
+          {crBands.map(b => <option value={b.id}>{b.label}</option>)}
+          <option value="variable">可变或未注明</option>
+        </select>
+        <button type="button">清除筛选</button>
+      </div>
+      <details class="guide">
+        <summary>查阅说明与相关卷册</summary>
+        <p>标「简介」的条目只收基本资料。跨多个挑战等级的生物会出现在对应的各档中。各类特性见<a href="/bestiary/types/">生物类型</a>。</p>
+        <p>各卷的统治者另见地理志的<a href="/abyss/#lords">深渊领主</a>、<a href="/baator/#lords">九狱大公</a>、<a href="/celestia/#lords">天堂山七贤</a>。</p>
+      </details>
+      <p class="matches" role="status" aria-live="polite"></p>
+    </div>
 
     {
       families.map((f) => (
-        <section class="wrap">
+        <section class="wrap" data-group={f.name}>
           <h2 class="family">
             {f.name}
-            <small>{NOTE[f.name] ?? ''}</small>
+            {NOTE[f.name] && <small>{NOTE[f.name]}</small>}
           </h2>
           {famSb[f.name].length > 0 && <Sidebars at={`bestiary/family/${f.name}`} only={famSb[f.name]} variant="band" lede="这一族共有的几篇。点一篇，从右边拉出来读；这一族每种生物的页上也挂着。" />}
           <ul class="gallery small">
             {f.list.map(({ id, data: d }) => (
-              <li>
+              <li data-names={[d.name, d.en, ...d.aliases].join(' ')} data-bands={bandsForCreature(d.cr, d.facts?.crText).join(' ')}>
                 <a href={`/bestiary/${id}/`}>
                   <LordArch slug={d.slug} image={d.portrait} palette={d.palette} alt={`${d.name}画像`} />
                   <span class="g-epithet">{d.role}</span>
@@ -93,3 +110,43 @@ for (const f of families) {
     }
   </div>
 </Base>
+
+<script>
+  import { setupCatalog } from '../../scripts/catalog';
+  setupCatalog(document.querySelector<HTMLElement>('.bestiary')!, '种生物');
+</script>
+
+<style>
+  .filters:not([hidden]) {
+    display: grid;
+    grid-template-columns: minmax(12rem, 2fr) 1fr 1fr auto;
+    gap: .85rem;
+    padding-block: 1rem;
+    border-block: 1px solid var(--gilt-soft);
+  }
+  button {
+    border: none;
+    color: var(--gold-ink);
+    background: transparent;
+    font: 1rem var(--serif);
+    min-height: 2.75rem;
+    cursor: pointer;
+  }
+  button:hover { color: var(--vellum); }
+  button:disabled { color: var(--vellum-dim); cursor: default; }
+  .guide {
+    margin-top: .85rem;
+    font-size: .9rem;
+    color: var(--vellum-dim);
+  }
+  summary { width: fit-content; cursor: pointer; padding-block: .3rem; }
+  .guide a, .matches { color: var(--gold-ink); }
+  .matches:not(:empty) { margin-top: 1rem; }
+  .bestiary .family { margin-top: 2rem; }
+  @media (max-width: 790px) {
+    .filters:not([hidden]) { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .55rem; }
+    .filters input { grid-column: 1 / -1; }
+    .filters select { width: 100%; min-width: 0; padding-inline: .35rem; }
+    .filters button { grid-column: 1 / -1; justify-self: center; }
+  }
+</style>

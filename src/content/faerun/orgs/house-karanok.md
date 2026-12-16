@@ -7,6 +7,7 @@ en: "House Karanok"
 aliases: []
 role: "烧法师的人"
 tagline: "统治卢斯切克城的疯家族，拜一个叫「熵」的东西，要杀尽天下法师。"
+image: "faerun/orgs/house-karanok.webp"
 facts:
   - ["阵营", "邪恶"]
   - ["总部", "阙森塔的卢斯切克城"]

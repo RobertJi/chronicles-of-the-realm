@@ -7,6 +7,7 @@ en: "The Vistani"
 aliases: []
 role: "在迷雾里来去的流浪民"
 tagline: "吉普赛式的游牧民族，有极强的第六感，能操纵迷雾，是这个国度里唯一看得准未来的人。"
+image: "worlds/ravenloft/orgs/vistani.webp"
 facts:
   - ["到来", "巴罗维亚历 469 年与 470 年之间的午夜钟声里"]
   - ["首领", "伊娃夫人"]

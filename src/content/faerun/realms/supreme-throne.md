@@ -7,6 +7,7 @@ en: "The Supreme Throne"
 aliases: []
 role: "希瑞克的疯城堡"
 tagline: "荒地上立着一座城堡的残骸，风声能把人吹疯。"
+image: "faerun/realms/supreme-throne.webp"
 facts:
   - ["特性", "神力塑性；强烈混乱、轻微邪恶；狂乱魔法；强烈信仰"]
   - ["联系", "没有已知的门"]

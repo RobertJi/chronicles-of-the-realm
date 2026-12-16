@@ -7,6 +7,7 @@ en: "The House of Knowledge"
 aliases: []
 role: "藏书的荒野"
 tagline: "名字叫殿，其实是一片古橡和清池的野地，夜里满天星座，林间有竖琴声。"
+image: "faerun/realms/house-of-knowledge.webp"
 facts:
   - ["特性", "神力塑性；轻微善良；增强魔法"]
   - ["联系", "贡德的门从奇迹之家通金色丘陵的秘银锻炉；连着世界树的主干"]

@@ -7,6 +7,7 @@ en: "The Knights of the Hart"
 aliases: []
 role: "边境上的守卫"
 tagline: "法兰尼斯最不好战的骑士团，分三支守着法利昂迪、高民和维鲁纳三国的门。"
+image: "worlds/greyhawk/orgs/knights-of-the-hart.webp"
 facts:
   - ["分支", "法利昂迪、高民、维鲁纳各一支"]
   - ["誓言", "危急时打头阵、守城、扶持政府、巡视荒野与边地，在法庭管不到的地方主持公道"]

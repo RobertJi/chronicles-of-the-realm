@@ -15,7 +15,7 @@ const initial = HUB;
 ---
 
 <SectionShell id="outer">
-  <Instrument name={S.instrument} hint={S.hint} initial={initial}>
+  <Instrument name={S.instrument} hint="选中位面，镜中显出彼方。再点一次进入。" initial={initial}>
     <SectionHead slot="head" id="outer" count={entries.filter((e) => e.data.href).length} />
     <Wheel slot="figure" entries={entries} initial={initial} />
     {entries.map((e) => <Panel entry={e} show={e.data.slug === initial} />)}

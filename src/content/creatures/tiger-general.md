@@ -15,6 +15,7 @@ facts:
   alignment: "守序邪恶"
   habitat: "亚热带的密林"
 stats: []
+portrait: "bestiary/tiger-general.webp"
 ---
 他是所有老虎的兽王，样子是一个披着虎皮的人，长着老虎的头和手。据说许多门拳脚功夫是他创的，他自己是「虎式」的大师，本事抵得上一个十二级的武僧。他常骑一头巨大的白象，爱待在丛林里。
 

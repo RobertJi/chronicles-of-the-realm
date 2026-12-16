@@ -7,6 +7,7 @@ en: "The Fugue Plane"
 aliases: []
 role: "亡魂候审的地方"
 tagline: "一片平坦灰暗的荒原，凡人死后先到这里。"
+image: "faerun/realms/fugue-plane.webp"
 facts:
   - ["特性", "稳定；抑阻魔法"]
   - ["联系", "在托瑞尔的宇宙之外。神的仆役可以从自家领地过来接魂；九狱有门通这里，是魔鬼和克蓝沃订过约的；深渊的领主有时自己开门过来"]

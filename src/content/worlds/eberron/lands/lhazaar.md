@@ -7,6 +7,7 @@ en: "The Lhazaar Principalities"
 aliases: []
 role: "海盗的邦联"
 tagline: "海盗头目、商会领主和海上霸主组成的松散联盟，比伽利法帝国还早一千年。"
+image: "worlds/eberron/lands/lhazaar.webp"
 facts:
   - ["首都", "帝王港"]
   - ["人口", "约五十万"]

@@ -7,6 +7,7 @@ en: "The Kraken Society"
 aliases: []
 role: "海底的情报网"
 tagline: "一只想成神的深海巨乌贼，和替它在岸上打听消息的人。"
+image: "faerun/orgs/kraken-society.webp"
 facts:
   - ["阵营", "中立、邪恶"]
   - ["首领", "深海巨乌贼斯拉克瑞索；管着阿斯卡尔遗迹的是一只被洗过脑的夺心魔"]

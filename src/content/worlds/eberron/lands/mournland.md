@@ -7,6 +7,7 @@ en: "The Mournland"
 aliases: []
 role: "塞尔的坟场"
 tagline: "五国中最璀璨的塞尔，在一天之内消失，只剩一片被灰雾围住、尸体都不会腐烂的土地。"
+image: "worlds/eberron/lands/mournland.webp"
 facts:
   - ["首都", "无"]
   - ["人口", "约一千（估计），几乎全是战俑"]

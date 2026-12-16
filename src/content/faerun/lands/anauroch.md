@@ -7,6 +7,7 @@ en: "Anauroch"
 aliases: ["大沙漠", "大沙海"]
 role: "耐色瑞尔的坟场"
 tagline: "费伦最大的沙漠，把北方劈成东西两半；底下埋着一个帝国，头上停着一座浮空城。"
+image: "faerun/lands/anauroch.webp"
 facts:
   - ["首都", "阴魂城（贝戴人没有首都）"]
   - ["人口", "约十一万四千，不算阴魂城"]
