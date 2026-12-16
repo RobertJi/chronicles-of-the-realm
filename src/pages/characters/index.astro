@@ -1,10 +1,18 @@
 ---
 import Base from '../../layouts/Base.astro';
+import { getCollection } from 'astro:content';
 import ArchFrame from '../../components/ArchFrame.astro';
-import { getCharacters } from '../../lib/content';
+import LordArch from '../../components/abyss/LordArch.astro';
+import { getCharacters, getLegends } from '../../lib/content';
 import { classLine } from '../../lib/dnd';
+import { legendHref, legendShelf } from '../../lib/legends';
 
 const characters = await getCharacters();
+
+// 传奇人物：神明和传奇里写了传记的，按条目的顺序排
+const bioIds = new Set((await getCollection('bios')).map((b) => b.id));
+const legends = (await getLegends()).filter((e) => bioIds.has(e.id));
+const fact = (e: (typeof legends)[number], key: string) => e.data.facts.find(([k]) => k === key)?.[1];
 ---
 
 <Base title="人物" description="国度里的人物卡与立绘。">
@@ -36,6 +44,35 @@ const characters = await getCharacters();
             </li>
           ))}
         </ul>
+      )
+    }
+
+    {
+      legends.length > 0 && (
+        <section class="legends" aria-labelledby="legends-title">
+          <header class="sub-head">
+            <h2 id="legends-title">传奇人物</h2>
+            <p>各个世界里有名有姓的大人物，也按阶段写成了传记。</p>
+          </header>
+          <ul class="grid">
+            {legends.map((e) => (
+              <li>
+                <a href={legendHref(e.data.section, e.data.slug)}>
+                  <LordArch
+                    slug={e.data.slug}
+                    image={e.data.image}
+                    palette={legendShelf(e.data.section).palette}
+                    mark={e.data.section}
+                    alt={e.data.image ? e.data.name : `${e.data.name}的图位`}
+                  />
+                  <span class="epithet">{e.data.role}</span>
+                  <span class="name">{e.data.name}</span>
+                  {fact(e, '身份') && <span class="cls">{fact(e, '身份')}</span>}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </section>
       )
     }
   </section>
@@ -93,5 +130,21 @@ const characters = await getCharacters();
   }
   .empty {
     color: var(--vellum-dim);
+  }
+  .legends {
+    margin-top: 6rem;
+  }
+  .sub-head {
+    margin-bottom: 3rem;
+    padding-top: 2.5rem;
+    border-top: 1px solid var(--gilt-soft);
+  }
+  .sub-head h2 {
+    font-size: var(--step-3);
+    letter-spacing: 0.3em;
+  }
+  .sub-head p {
+    color: var(--vellum-dim);
+    margin: 0.75rem 0 0;
   }
 </style>
