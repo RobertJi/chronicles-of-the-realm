@@ -4,6 +4,7 @@ section: figures
 order: 31.5
 name: "达拉马"
 en: "Dalamar Argent"
+image: "legends/figures/dalamar.webp"
 aliases: ["达拉玛"]
 role: "帕兰萨斯之塔的主人"
 tagline: "西瓦纳斯提仆役出身的精灵，偷学黑魔法被逐出族人，做了雷斯林的学徒和议会的眼线，后来成了帕兰萨斯之塔的主人。"

@@ -4,6 +4,7 @@ section: figures
 order: 14
 name: "海拉斯特·黑斗篷"
 en: "Halaster Blackcloak"
+image: "legends/figures/halaster.webp"
 aliases: ["哈拉斯特·黑袍"]
 role: "山下迷宫的疯法师"
 tagline: "伊玛斯卡帝国活下来的法师，在深水山底下挖了一千二百年，挖出一座和他自己长在一起的迷宫。"

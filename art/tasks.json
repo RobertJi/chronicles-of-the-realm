@@ -50791,7 +50791,7 @@
     },
     {
       "key": "legends/figures/halaster.webp",
-      "status": "todo",
+      "status": "done",
       "kind": "entry",
       "size": [
         1080,
@@ -50806,8 +50806,14 @@
         "aurelia/portrait.webp"
       ],
       "priority": 1,
-      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Halaster Blackcloak, the Mad Mage of Undermountain: a very tall thin old man with long white hair and beard, a sweeping black cloak over a robe covered in watchful eyes, a horned ring on his finger, muttering to himself, glowing gates in a dark dungeon hall behind him. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: black, deep violet, muted gold, cold stone grey. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
-      "notes": "完成后在 src/content/legends/figures/halaster.md 的 frontmatter 加 image: \"legends/figures/halaster.webp\""
+      "source": "imagegen:exec-4aa26b85-3b24-4e6d-ad66-d328b673c2e0",
+      "visualPlan": {
+        "colors": "charcoal, oxblood, stone grey, aged brass and spectral violet",
+        "style": "Art Nouveau colour lithograph with engraved masonry and ink folds",
+        "light": "lilac portal light on wild white hair and the edge of a black cloak",
+        "scene": "skewed doorways and interlocking stairs deep in Undermountain",
+        "composition": "full length elder descending a stair, turning toward us, embroidered eyes and horned ring visible"
+      }
     },
     {
       "key": "legends/figures/halaster/phase-1.webp",
@@ -51415,7 +51421,7 @@
     },
     {
       "key": "legends/figures/dalamar.webp",
-      "status": "todo",
+      "status": "done",
       "kind": "entry",
       "size": [
         1080,
@@ -51430,8 +51436,14 @@
         "aurelia/portrait.webp"
       ],
       "priority": 1,
-      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Dalamar the Dark, a Silvanesti elf wizard of the Black Robes: handsome, fair skin, long straight black hair, dark eyes, black robes with silver embroidery open at the chest showing five small round scars in the shape of a hand, lightning gathering in one hand, a twisted black tower behind him. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: black, deep slate blue, silver, muted violet, ivory. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
-      "notes": "完成后在 src/content/legends/figures/dalamar.md 的 frontmatter 加 image: \"legends/figures/dalamar.webp\""
+      "source": "imagegen:exec-65206451-4f29-488a-8669-f73d11dad3dc",
+      "visualPlan": {
+        "colors": "pearl, mauve, slate, charcoal, silver and touches of garnet",
+        "style": "translucent watercolour and gouache over fine ink drawing",
+        "light": "white lightning reflected in the face against a bright coastal sky",
+        "scene": "the twisted tower of Palanthas seen in the mist above the sea",
+        "composition": "full length elf on the left, five dark marks above his black neckline, distant tower on the right"
+      }
     },
     {
       "key": "legends/figures/dalamar/phase-1.webp",
