@@ -34,6 +34,56 @@ const statFields = {
 };
 
 
+/** 人物变迁：按时间顺序记录每个阶段。人物卡和传奇人物的传记共用 */
+const phaseList = z
+  .array(
+    z.object({
+      title: z.string(),
+      period: z.string(), // 世界内时间，如「卓尔战争后第三年」
+      level: z.string().optional(), // 如「法师 3」
+      text: z.string(),
+      portrait: z.string().optional(), // R2 路径
+      /** 这一阶段结束时的数据卡；页面会自动和上一阶段对比 */
+      stats: z.object({ classes: classes.optional(), ...statFields }).optional(),
+      /** 年表：这一阶段按时间顺序发生的事 */
+      events: z
+        .array(
+          z.object({
+            when: z.string(), // 如「1241 DR 秋」
+            title: z.string(),
+            text: z.string(),
+            image: z.string().optional(), // R2 路径
+          }),
+        )
+        .default([]),
+      /** 装备图鉴：这一阶段的主武器与重要装备，每件可配一张图 */
+      items: z
+        .array(
+          z.object({
+            name: z.string(),
+            nameEn: z.string().optional(),
+            kind: z.string(), // 主武器 / 护甲 / 饰品 / 奇物……
+            image: z.string().optional(), // R2 路径
+            properties: z.array(z.string()).default([]), // 规则数据，一条一行
+            price: z.string().optional(), // 市价
+            text: z.string(), // 来历与故事
+          }),
+        )
+        .default([]),
+      /** 这一阶段具体强化了什么 */
+      gains: z
+        .array(
+          z.object({
+            kind: z.enum(GAIN_KINDS),
+            title: z.string(),
+            detail: z.string().optional(),
+          }),
+        )
+        .default([]),
+    }),
+  )
+  .default([]);
+
 /** 人物卡：一个 Markdown 文件 = 一个人物，正文写人物故事 */
 const characters = defineCollection({
   loader: glob({ pattern: '**/*.{md,mdx}', base: './src/content/characters' }),
@@ -75,54 +125,7 @@ const characters = defineCollection({
       notes: z.array(z.string()).default([]),
 
       /** 人物变迁：按时间顺序记录每个阶段 */
-      phases: z
-        .array(
-          z.object({
-            title: z.string(),
-            period: z.string(), // 世界内时间，如「卓尔战争后第三年」
-            level: z.string().optional(), // 如「法师 3」
-            text: z.string(),
-            portrait: z.string().optional(), // R2 路径
-            /** 这一阶段结束时的数据卡；页面会自动和上一阶段对比 */
-            stats: z.object({ classes: classes.optional(), ...statFields }).optional(),
-            /** 年表：这一阶段按时间顺序发生的事 */
-            events: z
-              .array(
-                z.object({
-                  when: z.string(), // 如「1241 DR 秋」
-                  title: z.string(),
-                  text: z.string(),
-                  image: z.string().optional(), // R2 路径
-                }),
-              )
-              .default([]),
-            /** 装备图鉴：这一阶段的主武器与重要装备，每件可配一张图 */
-            items: z
-              .array(
-                z.object({
-                  name: z.string(),
-                  nameEn: z.string().optional(),
-                  kind: z.string(), // 主武器 / 护甲 / 饰品 / 奇物……
-                  image: z.string().optional(), // R2 路径
-                  properties: z.array(z.string()).default([]), // 规则数据，一条一行
-                  price: z.string().optional(), // 市价
-                  text: z.string(), // 来历与故事
-                }),
-              )
-              .default([]),
-            /** 这一阶段具体强化了什么 */
-            gains: z
-              .array(
-                z.object({
-                  kind: z.enum(GAIN_KINDS),
-                  title: z.string(),
-                  detail: z.string().optional(),
-                }),
-              )
-              .default([]),
-          }),
-        )
-        .default([]),
+      phases: phaseList,
       tags: z.array(z.string()).default([]),
     }),
 });
@@ -145,6 +148,20 @@ const chronicles = defineCollection({
       characters: z.array(reference('characters')).default([]),
       draft: z.boolean().default(false),
     }),
+});
+
+/**
+ * 传奇人物的传记：和艾瑞莉娅一样按阶段写，每阶段有年表、装备、成长和数据卡。
+ * 文件在 src/content/bios/<栏>/<slug>.md，id 和神明和传奇里的条目一样是「栏/slug」，
+ * 条目页见到同 id 的传记就加上「人物变迁」一节。正文是传记后面的补记，可以空着。
+ */
+const bios = defineCollection({
+  loader: glob({ pattern: '*/*.md', base: './src/content/bios', generateId: ({ entry }) => entry.replace(/\.md$/, '') }),
+  schema: z.object({
+    lede: z.string().optional(), // 「人物变迁」标题下的一段说明
+    notes: z.array(z.string()).default([]), // 数据卡怎么推算的
+    phases: phaseList,
+  }),
 });
 
 /* ───────── 地理志 ───────── */
@@ -563,4 +580,4 @@ const sidebars = defineCollection({
   }),
 });
 
-export const collections = { sidebars, worlds, worldEntries, characters, chronicles, gazetteer, abyss, abyssLayers, abyssLords, baator, baatorLayers, baatorLords, celestia, celestiaLayers, celestiaLords, elysium, elysiumLayers, elysiumLords, arborea, arboreaLayers, arboreaLords, ysgard, ysgardLayers, ysgardLords, arcadia, arcadiaLayers, arcadiaLords, bytopia, bytopiaLayers, bytopiaLords, beastlands, beastlandsLayers, beastlandsLords, air, airLayers, airLords, earth, earthLayers, earthLords, fire, fireLayers, fireLords, water, waterLayers, waterLords, negative, negativeLayers, negativeLords, positive, positiveLayers, positiveLords, astral, astralLayers, astralLords, ethereal, etherealLayers, etherealLords, shadow, shadowLayers, shadowLords, outlands, outlandsLayers, outlandsLords, limbo, limboLayers, limboLords, mechanus, mechanusLayers, mechanusLords, pandemonium, pandemoniumLayers, pandemoniumLords, carceri, carceriLayers, carceriLords, hades, hadesLayers, hadesLords, gehenna, gehennaLayers, gehennaLords, acheron, acheronLayers, acheronLords, creatures, faerun, legends, godArt };
+export const collections = { sidebars, worlds, worldEntries, characters, chronicles, bios, gazetteer, abyss, abyssLayers, abyssLords, baator, baatorLayers, baatorLords, celestia, celestiaLayers, celestiaLords, elysium, elysiumLayers, elysiumLords, arborea, arboreaLayers, arboreaLords, ysgard, ysgardLayers, ysgardLords, arcadia, arcadiaLayers, arcadiaLords, bytopia, bytopiaLayers, bytopiaLords, beastlands, beastlandsLayers, beastlandsLords, air, airLayers, airLords, earth, earthLayers, earthLords, fire, fireLayers, fireLords, water, waterLayers, waterLords, negative, negativeLayers, negativeLords, positive, positiveLayers, positiveLords, astral, astralLayers, astralLords, ethereal, etherealLayers, etherealLords, shadow, shadowLayers, shadowLords, outlands, outlandsLayers, outlandsLords, limbo, limboLayers, limboLords, mechanus, mechanusLayers, mechanusLords, pandemonium, pandemoniumLayers, pandemoniumLords, carceri, carceriLayers, carceriLords, hades, hadesLayers, hadesLords, gehenna, gehennaLayers, gehennaLords, acheron, acheronLayers, acheronLords, creatures, faerun, legends, godArt };

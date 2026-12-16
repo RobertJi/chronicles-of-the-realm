@@ -12,6 +12,7 @@ import { crText } from '../../lib/cr';
 import { createLinker } from '../../lib/lexicon.mjs';
 import Sidebars from '../sidebar/Sidebars.astro';
 import Figures from '../sidebar/Figures.astro';
+import PhaseTimeline from '../PhaseTimeline.astro';
 import '../../styles/abyss.css';
 import '../../styles/sidebar.css';
 
@@ -25,12 +26,15 @@ interface Props {
   next?: { href: string; name: string };
   up: { href: string; label: string };
   sidebarAt?: string; // 边栏挂点，如 faerun/lands/cormyr
+  bio?: CollectionEntry<'bios'>; // 传奇人物的传记：有就加「人物变迁」一节
 }
-const { entry, shelf: s, href, crumbs, prev, next, up, sidebarAt } = Astro.props;
+const { entry, shelf: s, href, crumbs, prev, next, up, sidebarAt, bio } = Astro.props;
 const d = entry.data;
 const lk = createLinker({ self: href });
 const body = entry.rendered?.html ?? '';
 const paras = (t: string) => t.split(/\n\s*\n/).filter(Boolean);
+const phases = bio?.data.phases ?? [];
+const bioBody = bio?.rendered?.html ?? '';
 ---
 
 <Base title={`${d.name} · ${up.label}`} description={d.tagline}>
@@ -85,8 +89,54 @@ const paras = (t: string) => t.split(/\n\s*\n/).filter(Boolean);
           </div>
         </dl>
         <div class="prose"><Fragment set:html={lk.html(body)} /></div>
+        {
+          phases.length > 0 && (
+            <nav class="phase-jump" aria-label="人物变迁">
+              {phases.map((p, i) => (
+                <a href={`#phase-${i + 1}`}>{p.title}</a>
+              ))}
+            </nav>
+          )
+        }
       </div>
     </div>
+
+    {
+      bio && phases.length > 0 && (
+        <section class="wrap block bio" aria-labelledby="phases-title">
+          <div class="gilt-rule" aria-hidden="true">
+            <span />
+          </div>
+          <h2 id="phases-title" class="block-title">人物变迁</h2>
+          {bio.data.lede && <p class="block-lede" set:html={createLinker({ self: href }).text(bio.data.lede)} />}
+          <PhaseTimeline name={d.name} phases={phases} />
+          {bio.data.notes.length > 0 && (
+            <div class="bio-notes">
+              <h3>说明</h3>
+              <ul>
+                {bio.data.notes.map((n) => (
+                  <li>{n}</li>
+                ))}
+              </ul>
+            </div>
+          )}
+        </section>
+      )
+    }
+
+    {
+      bioBody && (
+        <section class="wrap block" aria-labelledby="bio-more">
+          <div class="gilt-rule" aria-hidden="true">
+            <span />
+          </div>
+          <h2 id="bio-more" class="block-title">传记补记</h2>
+          <div class="prose bio-more">
+            <Fragment set:html={createLinker({ self: href }).html(bioBody)} />
+          </div>
+        </section>
+      )
+    }
 
     {
       d.groups.map((g) => {
@@ -129,3 +179,43 @@ const paras = (t: string) => t.split(/\n\s*\n/).filter(Boolean);
     </nav>
   </article>
 </Base>
+
+<style>
+  .phase-jump {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.5rem;
+    margin: 2rem 0 0;
+    font-size: 0.9rem;
+  }
+  .phase-jump a {
+    color: var(--vellum-dim);
+  }
+  .bio .block-lede {
+    max-width: 44em;
+    margin: -1.5rem auto 3.5rem;
+    text-align: center;
+  }
+  .bio-notes {
+    max-width: 44em;
+    margin: 0 auto;
+    color: var(--vellum-dim);
+    font-size: 0.88rem;
+    line-height: 1.8;
+  }
+  .bio-notes h3 {
+    margin: 0 0 0.6rem;
+    font-size: 0.95rem;
+    letter-spacing: 0.3em;
+    color: var(--gilt);
+  }
+  .bio-notes ul {
+    margin: 0;
+    padding-left: 1.2em;
+    list-style: disc;
+  }
+  .bio-more {
+    max-width: 44em;
+    margin-inline: auto;
+  }
+</style>

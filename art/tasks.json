@@ -49954,6 +49954,2237 @@
       "source": "undertopia:showimg iid=1030",
       "contentFile": "src/content/worlds/eberron/orgs/house-vadalis.md",
       "notes": "原书图，已处理好放在本机 art-output/worlds/eberron/houses/vadalis.webp。直接上传，不要重画。上传用 npm run art:upload。"
+    },
+    {
+      "key": "legends/figures/elminster/phase-1.webp",
+      "status": "todo",
+      "kind": "phase",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "传奇人物「伊尔明斯特」传记 · 阶段 I「鹿王之孙」立绘",
+      "contentFile": "src/content/bios/figures/elminster.md",
+      "brief": "他是鹿王乌斯格雷尔的孙子，生在边远的海尔顿村。十二岁那年，一个骑红龙的法师领主烧了村子，父母都死在火里。他捡起父亲的狮剑，先进山林当了亡命徒，又去王都哈斯塔尔做……",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/elminster.webp"
+      ],
+      "priority": 1,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Three-quarter portrait. Elminster as a lean human boy of about fourteen, tousled dark brown hair, sharp grey eyes, a ragged grey hooded cloak, leather armor, a broken longsword with a roaring lion-head pommel strapped across his back, standing on a hillside above a burned village. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: deep lapis, muted gold, ivory, sage green, a touch of silver. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/elminster.md 的 phases[0] 加 portrait: legends/figures/elminster/phase-1.webp"
+    },
+    {
+      "key": "legends/figures/elminster/events/1-1.webp",
+      "status": "todo",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "传奇人物「伊尔明斯特」传记 · 阶段 I 年表「210—212 DR 退居海尔顿的王子」",
+      "contentFile": "src/content/bios/figures/elminster.md",
+      "brief": "鹿王的几个儿子在宫里明争暗斗，三王子艾尔斯林不愿掺和，退到边远的海尔顿村住下。老国王把从不离手的狮剑给了这个最安静的儿子……",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/elminster.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide 3:2 scene illustration. A quiet prince and his young wife in front of a modest stone manor in a green village, an old king in the distance handing over a longsword with a lion-head pommel. Simple decorative background, Art Nouveau composition. Palette: deep lapis, muted gold, ivory, sage green, a touch of silver. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/elminster.md 的 phases[0].events[0] 加 image: legends/figures/elminster/events/1-1.webp"
+    },
+    {
+      "key": "legends/figures/elminster/events/1-2.webp",
+      "status": "todo",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "传奇人物「伊尔明斯特」传记 · 阶段 I 年表「215—223 DR 山坡上的孩子」",
+      "contentFile": "src/content/bios/figures/elminster.md",
+      "brief": "他在海尔顿长大，跟村里的孩子一样满山跑。王族的身份在这个小村子里不值什么，他会的是认路、爬树和躲大人。祖父死后，叔父们开……",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/elminster.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide 3:2 scene illustration. A dark-haired boy running across sunny hills above a small village of thatched roofs. Simple decorative background, Art Nouveau composition. Palette: deep lapis, muted gold, ivory, sage green, a touch of silver. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/elminster.md 的 phases[0].events[1] 加 image: legends/figures/elminster/events/1-2.webp"
+    },
+    {
+      "key": "legends/figures/elminster/events/1-3.webp",
+      "status": "todo",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "传奇人物「伊尔明斯特」传记 · 阶段 I 年表「224 DR 龙背上的法师」",
+      "contentFile": "src/content/bios/figures/elminster.md",
+      "brief": "那天他在村外的山坡上。法师领主乌达尔骑着红龙从天上下来，火落在海尔顿的屋顶上，一个时辰后村子只剩焦土。他回到家门口，父亲……",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/elminster.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide 3:2 scene illustration. A wizard riding a red dragon over a burning village while a boy watches from a hillside; stylized flames, no gore. Simple decorative background, Art Nouveau composition. Palette: deep lapis, muted gold, ivory, sage green, a touch of silver. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/elminster.md 的 phases[0].events[2] 加 image: legends/figures/elminster/events/1-3.webp"
+    },
+    {
+      "key": "legends/figures/elminster/events/1-4.webp",
+      "status": "todo",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "传奇人物「伊尔明斯特」传记 · 阶段 I 年表「224—约 227 DR 山林里的亡命徒」",
+      "contentFile": "src/content/bios/figures/elminster.md",
+      "brief": "他跟一伙在林子里劫道的亡命徒混了几年，学会了用剑、扎营、在追兵面前散开。他报仇的念头很硬，杀人的胃口却没有；第一次见同伙……",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/elminster.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide 3:2 scene illustration. A boy among a band of rough forest outlaws around a campfire, a broken lion-hilted sword on his back. Simple decorative background, Art Nouveau composition. Palette: deep lapis, muted gold, ivory, sage green, a touch of silver. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/elminster.md 的 phases[0].events[3] 加 image: legends/figures/elminster/events/1-4.webp"
+    },
+    {
+      "key": "legends/figures/elminster/events/1-5.webp",
+      "status": "todo",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "传奇人物「伊尔明斯特」传记 · 阶段 I 年表「约 227—229 DR 黑暗的埃拉达」",
+      "contentFile": "src/content/bios/figures/elminster.md",
+      "brief": "他离开山林，去了王都哈斯塔尔，在城里当飞贼，自称「黑暗的埃拉达」。他交了一个叫法尔的小贼做朋友，两个人在屋顶上跑，在法师……",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/elminster.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide 3:2 scene illustration. Two young thieves running across moonlit rooftops of a walled city, one in a dark hooded cloak. Simple decorative background, Art Nouveau composition. Palette: deep lapis, muted gold, ivory, sage green, a touch of silver. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/elminster.md 的 phases[0].events[4] 加 image: legends/figures/elminster/events/1-5.webp"
+    },
+    {
+      "key": "legends/figures/elminster/phase-2.webp",
+      "status": "todo",
+      "kind": "phase",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "传奇人物「伊尔明斯特」传记 · 阶段 II「艾尔玛拉」立绘",
+      "contentFile": "src/content/bios/figures/elminster.md",
+      "brief": "他溜进密斯特拉的神殿，女神回应了他。她把他变成了一个女人，名叫艾尔玛拉。法师领主们在找最后一个王子，没人会多看一个四处行医的女祭司一眼。",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/elminster.webp"
+      ],
+      "priority": 1,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Three-quarter portrait. Elmara, a young human woman priestess with dark brown hair in a long braid and the same sharp grey eyes, travel-worn blue and ivory robes, a small silver holy symbol of a star on her chest, walking a forest road with a healer's satchel. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: deep lapis, muted gold, ivory, sage green, a touch of silver. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/elminster.md 的 phases[1] 加 portrait: legends/figures/elminster/phase-2.webp"
+    },
+    {
+      "key": "legends/figures/elminster/events/2-1.webp",
+      "status": "todo",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "传奇人物「伊尔明斯特」传记 · 阶段 II 年表「约 229 DR 魔法女神的神殿」",
+      "contentFile": "src/content/bios/figures/elminster.md",
+      "brief": "他恨法师领主，所以一度也恨所有的法术。可他在哈斯塔尔的屋顶上见过太多次法术的光，心里清楚，要扳倒那些人，剑和撬锁的铁丝都……",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/elminster.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide 3:2 scene illustration. A young man alone in a dim temple of the goddess of magic, a column of blue-white starlight descending toward him. Simple decorative background, Art Nouveau composition. Palette: deep lapis, muted gold, ivory, sage green, a touch of silver. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/elminster.md 的 phases[1].events[0] 加 image: legends/figures/elminster/events/2-1.webp"
+    },
+    {
+      "key": "legends/figures/elminster/events/2-2.webp",
+      "status": "todo",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "传奇人物「伊尔明斯特」传记 · 阶段 II 年表「约 229 DR 变成女人」",
+      "contentFile": "src/content/bios/figures/elminster.md",
+      "brief": "女神把他变成了一个年轻女人，名叫艾尔玛拉。她给的理由有三条：让他和魔法结得更紧；让他知道做一个女人是什么滋味；还有，法师……",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/elminster.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide 3:2 scene illustration. A young man transforming into a young woman inside a swirl of starlight, looking at her own hands in wonder. Simple decorative background, Art Nouveau composition. Palette: deep lapis, muted gold, ivory, sage green, a touch of silver. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/elminster.md 的 phases[1].events[1] 加 image: legends/figures/elminster/events/2-2.webp"
+    },
+    {
+      "key": "legends/figures/elminster/events/2-3.webp",
+      "status": "todo",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "传奇人物「伊尔明斯特」传记 · 阶段 II 年表「230 年代初 女祭司的路」",
+      "contentFile": "src/content/bios/figures/elminster.md",
+      "brief": "艾尔玛拉成了密斯特拉的祭司，走村串镇，给人治伤，替人看护魔法的遗物。她在路上见了法师领主治下的样子：赋税、徭役，任何会一……",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/elminster.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide 3:2 scene illustration. A young priestess healing a farmer's wounded arm in a poor village, soldiers of a wizard tyrant watching from afar. Simple decorative background, Art Nouveau composition. Palette: deep lapis, muted gold, ivory, sage green, a touch of silver. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/elminster.md 的 phases[1].events[2] 加 image: legends/figures/elminster/events/2-3.webp"
+    },
+    {
+      "key": "legends/figures/elminster/events/2-4.webp",
+      "status": "todo",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "传奇人物「伊尔明斯特」传记 · 阶段 II 年表「230 年代 不认得她的熟人」",
+      "contentFile": "src/content/bios/figures/elminster.md",
+      "brief": "她回过一次哈斯塔尔，在市集上和法尔擦肩而过，对方没认出她。她没有叫住他。这是她第一次觉得，换一个样子活着，比藏起来更安全……",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/elminster.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide 3:2 scene illustration. A young priestess passing a young thief in a crowded market; he does not recognize her. Simple decorative background, Art Nouveau composition. Palette: deep lapis, muted gold, ivory, sage green, a touch of silver. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/elminster.md 的 phases[1].events[3] 加 image: legends/figures/elminster/events/2-4.webp"
+    },
+    {
+      "key": "legends/figures/elminster/phase-3.webp",
+      "status": "todo",
+      "kind": "phase",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "传奇人物「伊尔明斯特」传记 · 阶段 III「黑眸的学徒」立绘",
+      "contentFile": "src/content/bios/figures/elminster.md",
+      "brief": "一个叫米尔嘉拉·黑眸的女术士开始教艾尔玛拉奥术，又带她去见一位耐色瑞尔的古法师，学回了变回男人的法术。伊尔明斯特和米尔嘉拉一个一个地除掉法师领主，夺回了鹿座，又……",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/elminster.webp"
+      ],
+      "priority": 1,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Three-quarter portrait. Elminster as a young man of about twenty-eight, dark brown hair, clean-shaven, deep blue mage robes, silver fire flickering around one raised hand, a dark-eyed sorceress with long black hair half-visible behind him. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: deep lapis, muted gold, ivory, sage green, a touch of silver. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/elminster.md 的 phases[2] 加 portrait: legends/figures/elminster/phase-3.webp"
+    },
+    {
+      "key": "legends/figures/elminster/events/3-1.webp",
+      "status": "todo",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "传奇人物「伊尔明斯特」传记 · 阶段 III 年表「230 年代 米尔嘉拉·黑眸」",
+      "contentFile": "src/content/bios/figures/elminster.md",
+      "brief": "一个眼睛黑得看不见底的女术士找上了艾尔玛拉，说要教她奥术。她叫米尔嘉拉，从不说自己从哪来。她教法术的样子很怪：不先讲规矩……",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/elminster.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide 3:2 scene illustration. A sorceress with deep black eyes teaching a young priestess to shape glowing runes in the air, at night in a forest clearing. Simple decorative background, Art Nouveau composition. Palette: deep lapis, muted gold, ivory, sage green, a touch of silver. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/elminster.md 的 phases[2].events[0] 加 image: legends/figures/elminster/events/3-1.webp"
+    },
+    {
+      "key": "legends/figures/elminster/events/3-2.webp",
+      "status": "todo",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "传奇人物「伊尔明斯特」传记 · 阶段 III 年表「230 年代 耐色瑞尔的古法师」",
+      "contentFile": "src/content/bios/figures/elminster.md",
+      "brief": "米尔嘉拉带她去见一位活了不知多少年的耐色瑞尔法师。老人教了她一道变形的法术，她念完，镜子里又是伊尔明斯特。他已经习惯了做……",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/elminster.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide 3:2 scene illustration. An ancient robed wizard in a lamplit tomb-library teaching a spell; a young woman turns back into a young man in a mirror. Simple decorative background, Art Nouveau composition. Palette: deep lapis, muted gold, ivory, sage green, a touch of silver. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/elminster.md 的 phases[2].events[1] 加 image: legends/figures/elminster/events/3-2.webp"
+    },
+    {
+      "key": "legends/figures/elminster/events/3-3.webp",
+      "status": "todo",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "传奇人物「伊尔明斯特」传记 · 阶段 III 年表「230 年代末 一个一个地」",
+      "contentFile": "src/content/bios/figures/elminster.md",
+      "brief": "他和米尔嘉拉在艾萨兰塔各地找法师领主。有的在塔里，有的在宴席上，有的在王宫的侧殿里。法师领主们起初以为是哪个对手在作乱，……",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/elminster.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide 3:2 scene illustration. A young mage and a dark-eyed sorceress dueling a cabal of wizard lords in a burning palace hall at night, beams of light and shields of force. Simple decorative background, Art Nouveau composition. Palette: deep lapis, muted gold, ivory, sage green, a touch of silver. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/elminster.md 的 phases[2].events[2] 加 image: legends/figures/elminster/events/3-3.webp"
+    },
+    {
+      "key": "legends/figures/elminster/events/3-4.webp",
+      "status": "todo",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "传奇人物「伊尔明斯特」传记 · 阶段 III 年表「240 DR 一天的国王」",
+      "contentFile": "src/content/bios/figures/elminster.md",
+      "brief": "他坐上了鹿座，戴上了祖父的王冠。第二天，他把王位让给了一路跟着他的骑士赫姆·石刃。有人问他为什么，他说：他要的是给家人报……",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/elminster.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide 3:2 scene illustration. A young man in a plain cloak placing a crown on a knight's head before a stag-antlered throne. Simple decorative background, Art Nouveau composition. Palette: deep lapis, muted gold, ivory, sage green, a touch of silver. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/elminster.md 的 phases[2].events[3] 加 image: legends/figures/elminster/events/3-4.webp"
+    },
+    {
+      "key": "legends/figures/elminster/events/3-5.webp",
+      "status": "todo",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "传奇人物「伊尔明斯特」传记 · 阶段 III 年表「240 DR 女神的选民」",
+      "contentFile": "src/content/bios/figures/elminster.md",
+      "brief": "两人离开王都时，自称王室法师的乌达尔追了上来。那一战里，米尔嘉拉不再掩饰，露出了真身：她就是密斯特拉。女神问他愿不愿意做……",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/elminster.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide 3:2 scene illustration. A dark-eyed sorceress revealing herself as a radiant goddess of magic made of stars, a young mage kneeling, silver fire rising from his hands. Simple decorative background, Art Nouveau composition. Palette: deep lapis, muted gold, ivory, sage green, a touch of silver. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/elminster.md 的 phases[2].events[4] 加 image: legends/figures/elminster/events/3-5.webp"
+    },
+    {
+      "key": "legends/figures/elminster/phase-4.webp",
+      "status": "todo",
+      "kind": "phase",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "传奇人物「伊尔明斯特」传记 · 阶段 IV「柯曼迪尔的人类」立绘",
+      "contentFile": "src/content/bios/figures/elminster.md",
+      "brief": "密斯特拉让他去精灵的国度柯曼迪尔。那里的精灵贵族多半看不起人类，他却在那里一待九十年，看着林中之城向各族敞开，变成米斯·扎诺尔，还亲手参与升起了护城的迷锁。",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/elminster.webp"
+      ],
+      "priority": 1,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Three-quarter portrait. Elminster as an ageless human mage who looks about thirty, short dark beard, flowing green and silver elven-cut robes, a pale gem glowing in his palm, white elven towers and giant trees of an elven forest city behind him. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: deep lapis, muted gold, ivory, sage green, a touch of silver. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/elminster.md 的 phases[3] 加 portrait: legends/figures/elminster/phase-4.webp"
+    },
+    {
+      "key": "legends/figures/elminster/events/4-1.webp",
+      "status": "todo",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "传奇人物「伊尔明斯特」传记 · 阶段 IV 年表「241 DR 奉命入林」",
+      "contentFile": "src/content/bios/figures/elminster.md",
+      "brief": "女神只说了一句：去柯曼迪尔。他走进那片古老的森林时，身上带着一颗知识宝石，心里没有底。精灵的守卫、贵族和法师都在打量这个……",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/elminster.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide 3:2 scene illustration. A lone human traveler stepping into an ancient elven forest of giant trees, elf guards watching from branches. Simple decorative background, Art Nouveau composition. Palette: deep lapis, muted gold, ivory, sage green, a touch of silver. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/elminster.md 的 phases[3].events[0] 加 image: legends/figures/elminster/events/4-1.webp"
+    },
+    {
+      "key": "legends/figures/elminster/events/4-2.webp",
+      "status": "todo",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "传奇人物「伊尔明斯特」传记 · 阶段 IV 年表「240 年代 席琳希」",
+      "contentFile": "src/content/bios/figures/elminster.md",
+      "brief": "柯曼迪尔最年长的女法师之一，人称席琳希，是第一个认真对待他的精灵。她不教他法术，教他怎么在精灵中间活下去：什么话不能说，……",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/elminster.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide 3:2 scene illustration. An ancient elf sorceress with long silver hair talking with a young human mage in a moonlit elven garden. Simple decorative background, Art Nouveau composition. Palette: deep lapis, muted gold, ivory, sage green, a touch of silver. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/elminster.md 的 phases[3].events[1] 加 image: legends/figures/elminster/events/4-2.webp"
+    },
+    {
+      "key": "legends/figures/elminster/events/4-3.webp",
+      "status": "todo",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "传奇人物「伊尔明斯特」传记 · 阶段 IV 年表「240—250 年代 野心的女法师」",
+      "contentFile": "src/content/bios/figures/elminster.md",
+      "brief": "一个出身大家族的年轻女法师看上了他，或者说，看上了他身上密斯特拉的气息。她美丽、聪明、野心很大，几次想借他接近更大的力量……",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/elminster.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide 3:2 scene illustration. A beautiful ambitious elf noblewoman enchantress offering her hand to a wary human mage in a glittering ballroom of an elven palace. Simple decorative background, Art Nouveau composition. Palette: deep lapis, muted gold, ivory, sage green, a touch of silver. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/elminster.md 的 phases[3].events[2] 加 image: legends/figures/elminster/events/4-3.webp"
+    },
+    {
+      "key": "legends/figures/elminster/events/4-4.webp",
+      "status": "todo",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "传奇人物「伊尔明斯特」传记 · 阶段 IV 年表「261 DR 升起迷锁」",
+      "contentFile": "src/content/bios/figures/elminster.md",
+      "brief": "柯曼迪尔向人类、矮人和别的种族敞开，改名米斯·扎诺尔。城中的法师合力升起了一道迷锁，伊尔明斯特是施法的人之一。那一夜，整……",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/elminster.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide 3:2 scene illustration. Many elf and human wizards raising a vast shimmering net of light over an elven city of white towers among giant trees. Simple decorative background, Art Nouveau composition. Palette: deep lapis, muted gold, ivory, sage green, a touch of silver. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/elminster.md 的 phases[3].events[3] 加 image: legends/figures/elminster/events/4-4.webp"
+    },
+    {
+      "key": "legends/figures/elminster/events/4-5.webp",
+      "status": "todo",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "传奇人物「伊尔明斯特」传记 · 阶段 IV 年表「331 DR 离城」",
+      "contentFile": "src/content/bios/figures/elminster.md",
+      "brief": "密斯特拉又一次召唤他。他离开了米斯·扎诺尔，走上了漫长的游历。这时他已经是那个时代最强的人类法师之一，在精灵眼里，也不再……",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/elminster.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide 3:2 scene illustration. A human mage walking away from a shining elven city at dawn, looking back once. Simple decorative background, Art Nouveau composition. Palette: deep lapis, muted gold, ivory, sage green, a touch of silver. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/elminster.md 的 phases[3].events[4] 加 image: legends/figures/elminster/events/4-5.webp"
+    },
+    {
+      "key": "legends/figures/elminster/phase-5.webp",
+      "status": "todo",
+      "kind": "phase",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "传奇人物「伊尔明斯特」传记 · 阶段 V「千年行旅」立绘",
+      "contentFile": "src/content/bios/figures/elminster.md",
+      "brief": "这一千年他很少在一个地方久留。他看着米斯·扎诺尔陷落，看着深水城长大，收过许多学徒，留下的只有几个。很多大事背后都有人说看见过他，他自己从不承认。",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/elminster.webp"
+      ],
+      "priority": 1,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Three-quarter portrait. Elminster as an ageless wanderer with a long dark grey beard and a battered wide-brimmed traveler's hat, plain grey robes, a carved meerschaum pipe in his mouth, a staff in hand, a winding road and distant cities behind him. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: deep lapis, muted gold, ivory, sage green, a touch of silver. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/elminster.md 的 phases[4] 加 portrait: legends/figures/elminster/phase-5.webp"
+    },
+    {
+      "key": "legends/figures/elminster/events/5-1.webp",
+      "status": "todo",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "传奇人物「伊尔明斯特」传记 · 阶段 V 年表「331 DR 以后 隐居」",
+      "contentFile": "src/content/bios/figures/elminster.md",
+      "brief": "离开米斯·扎诺尔后，他有很长一段时间不见人。有人说他在某个半位面里读书，有人说他跟着女神去了别的世界。他自己后来只说：那……",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/elminster.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide 3:2 scene illustration. A bearded mage reading among floating books in a quiet otherworldly library between stars. Simple decorative background, Art Nouveau composition. Palette: deep lapis, muted gold, ivory, sage green, a touch of silver. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/elminster.md 的 phases[4].events[0] 加 image: legends/figures/elminster/events/5-1.webp"
+    },
+    {
+      "key": "legends/figures/elminster/events/5-2.webp",
+      "status": "todo",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "传奇人物「伊尔明斯特」传记 · 阶段 V 年表「714 DR 城陷」",
+      "contentFile": "src/content/bios/figures/elminster.md",
+      "brief": "米斯·扎诺尔陷落了，迷锁没能挡住从下层位面涌来的魔物。他参与升起的那张网还在，网里的城已经空了。他很少谈这件事。",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/elminster.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide 3:2 scene illustration. The ruins of a fallen elven city overgrown by the forest, a faint broken net of light above it, a lone figure among the ruins. Simple decorative background, Art Nouveau composition. Palette: deep lapis, muted gold, ivory, sage green, a touch of silver. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/elminster.md 的 phases[4].events[1] 加 image: legends/figures/elminster/events/5-2.webp"
+    },
+    {
+      "key": "legends/figures/elminster/events/5-3.webp",
+      "status": "todo",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "传奇人物「伊尔明斯特」传记 · 阶段 V 年表「深水城的年代 领主的顾问」",
+      "contentFile": "src/content/bios/figures/elminster.md",
+      "brief": "他在深水城住过很久，替城里的领主出主意，也开始收徒。来求学的人很多，被他留下的只有少数几个，拉瑞儿和风暴·银手都在其中。……",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/elminster.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide 3:2 scene illustration. A bearded mage advising cloaked lords in a candlelit council chamber of a great port city, apprentices behind him. Simple decorative background, Art Nouveau composition. Palette: deep lapis, muted gold, ivory, sage green, a touch of silver. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/elminster.md 的 phases[4].events[2] 加 image: legends/figures/elminster/events/5-3.webp"
+    },
+    {
+      "key": "legends/figures/elminster/events/5-4.webp",
+      "status": "todo",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "传奇人物「伊尔明斯特」传记 · 阶段 V 年表「诸国度 竖琴手的影子」",
+      "contentFile": "src/content/bios/figures/elminster.md",
+      "brief": "竖琴手同盟起起落落，重建过不止一次，每次都有人说看见了一个白胡子老头。他不承认，也不否认。他更爱借年轻冒险者的手办事，自……",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/elminster.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide 3:2 scene illustration. A white-bearded old man with a pipe in the shadows of a tavern, handing a small silver harp pin to young adventurers. Simple decorative background, Art Nouveau composition. Palette: deep lapis, muted gold, ivory, sage green, a touch of silver. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/elminster.md 的 phases[4].events[3] 加 image: legends/figures/elminster/events/5-4.webp"
+    },
+    {
+      "key": "legends/figures/elminster/events/5-5.webp",
+      "status": "todo",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "传奇人物「伊尔明斯特」传记 · 阶段 V 年表「1350 DR 落脚阴影谷」",
+      "contentFile": "src/content/bios/figures/elminster.md",
+      "brief": "他在谷地的阴影谷住了下来，住处是老头骨镇南边俯瞰鱼池的一栋两层小楼。《被遗忘国度战役设定》的年表把这一年记作他隐居阴影谷……",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/elminster.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide 3:2 scene illustration. A small two-storey stone house on a granite outcrop above a fish pond, a dale village and woods around it, an old man arriving with a staff. Simple decorative background, Art Nouveau composition. Palette: deep lapis, muted gold, ivory, sage green, a touch of silver. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/elminster.md 的 phases[4].events[4] 加 image: legends/figures/elminster/events/5-5.webp"
+    },
+    {
+      "key": "legends/figures/elminster/phase-6.webp",
+      "status": "todo",
+      "kind": "phase",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "传奇人物「伊尔明斯特」传记 · 阶段 VI「阴影谷的老贤者」立绘",
+      "contentFile": "src/content/bios/figures/elminster.md",
+      "brief": "他在阴影谷的小楼里接待王侯和冒险者，替人看古物，也骂人。动乱之年，他把密斯特拉失控的力量封进了自己体内。野魔之年，他被拖进九狱，女神找了一个疯子去救他。",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/elminster.webp"
+      ],
+      "priority": 1,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Three-quarter portrait. Elminster as the famous old Sage: white hair, a long grey-white beard, keen twinkling eyes, plain well-worn robes, a meerschaum pipe floating beside his mouth, a longsword at his hip, a small two-storey stone house above a pond behind him. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: deep lapis, muted gold, ivory, sage green, a touch of silver. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/elminster.md 的 phases[5] 加 portrait: legends/figures/elminster/phase-6.webp"
+    },
+    {
+      "key": "legends/figures/elminster/events/6-1.webp",
+      "status": "todo",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "传奇人物「伊尔明斯特」传记 · 阶段 VI 年表「1350 年代 小楼里的书房」",
+      "contentFile": "src/content/bios/figures/elminster.md",
+      "brief": "小楼只有两层，书却堆满了每一个房间，也许是诸国度最好的私人图书馆。他的书记官罗伊欧替他挡掉大半的访客。邻居风暴·银手常来……",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/elminster.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide 3:2 scene illustration. A cluttered study full of books and curios, an old white-bearded mage with a floating pipe, a young scribe at a writing desk, a silver-haired woman bard leaning in the doorway. Simple decorative background, Art Nouveau composition. Palette: deep lapis, muted gold, ivory, sage green, a touch of silver. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/elminster.md 的 phases[5].events[0] 加 image: legends/figures/elminster/events/6-1.webp"
+    },
+    {
+      "key": "legends/figures/elminster/events/6-2.webp",
+      "status": "todo",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "传奇人物「伊尔明斯特」传记 · 阶段 VI 年表「1358 DR 动乱之年」",
+      "contentFile": "src/content/bios/figures/elminster.md",
+      "brief": "众神被罚下凡间，魔法乱了套。密斯特拉死了，她的力量四处奔涌，眼看要毁掉托瑞尔的魔法。他把那股失控的力量封进了自己体内，硬……",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/elminster.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide 3:2 scene illustration. An old mage holding a storm of wild silver-blue magic inside his own body during a chaotic night of falling stars, the land around him calm. Simple decorative background, Art Nouveau composition. Palette: deep lapis, muted gold, ivory, sage green, a touch of silver. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/elminster.md 的 phases[5].events[1] 加 image: legends/figures/elminster/events/6-2.webp"
+    },
+    {
+      "key": "legends/figures/elminster/events/6-3.webp",
+      "status": "todo",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "传奇人物「伊尔明斯特」传记 · 阶段 VI 年表「1371 DR 前后 深水城的女儿」",
+      "contentFile": "src/content/bios/figures/elminster.md",
+      "brief": "深水城一个叫娜恩拉·夏莱丝的女贼，发现自己是伊尔明斯特的女儿。父女相认的过程一点也不温柔：她恨他缺席了她的一生，他笨拙得……",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/elminster.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide 3:2 scene illustration. A young red-haired woman thief and an old white-bearded mage facing each other awkwardly on a rainy city street. Simple decorative background, Art Nouveau composition. Palette: deep lapis, muted gold, ivory, sage green, a touch of silver. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/elminster.md 的 phases[5].events[2] 加 image: legends/figures/elminster/events/6-3.webp"
+    },
+    {
+      "key": "legends/figures/elminster/events/6-4.webp",
+      "status": "todo",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "传奇人物「伊尔明斯特」传记 · 阶段 VI 年表「1372 DR 九狱」",
+      "contentFile": "src/content/bios/figures/elminster.md",
+      "brief": "他被一个想夺回地位的魔鬼拖进了九狱，关在不见天日的牢里，对方一页一页地剥他的记忆，想从他脑子里挖出密斯特拉的秘密。他撑了……",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/elminster.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide 3:2 scene illustration. A white-bearded old mage chained in a dark infernal prison of red stone and iron, a towering devil looming in the shadows; stylized, not gory. Simple decorative background, Art Nouveau composition. Palette: deep lapis, muted gold, ivory, sage green, a touch of silver. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/elminster.md 的 phases[5].events[3] 加 image: legends/figures/elminster/events/6-4.webp"
+    },
+    {
+      "key": "legends/figures/elminster/items/lion-sword.webp",
+      "status": "todo",
+      "kind": "item",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "传奇人物「伊尔明斯特」传记 · 阶段 I 装备图鉴「狮剑」",
+      "contentFile": "src/content/bios/figures/elminster.md",
+      "brief": "鹿王乌斯格雷尔一辈子不离手的剑，传位之争开始前给了退居海尔顿的三王子。大火那天它在艾尔斯林手边断成两截。伊尔明斯特把它裹……",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman or anything she holds): clean Art Nouveau illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture. The Lion Sword: a royal longsword with a roaring golden lion-head pommel, its blade broken in two pieces lying crossed. Centered object on a deep blue background (#1b2a5a) with one large pale gold circle behind it. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/elminster.md 的 phases[0].items[0] 加 image: legends/figures/elminster/items/lion-sword.webp"
+    },
+    {
+      "key": "legends/figures/elminster/items/mystra-symbol.webp",
+      "status": "todo",
+      "kind": "item",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "传奇人物「伊尔明斯特」传记 · 阶段 II 装备图鉴「密斯特拉的圣徽」",
+      "contentFile": "src/content/bios/figures/elminster.md",
+      "brief": "神殿给每个新祭司一枚。艾尔玛拉的那一枚一直挂在胸前，被汗和雨磨得发亮。后来她变回伊尔明斯特、改学法师，圣徽仍然戴着，那是……",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman or anything she holds): clean Art Nouveau illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture. A small worn silver holy symbol of the goddess of magic: a simple star in a circle, on a leather cord. Centered object on a deep blue background (#1b2a5a) with one large pale gold circle behind it. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/elminster.md 的 phases[1].items[0] 加 image: legends/figures/elminster/items/mystra-symbol.webp"
+    },
+    {
+      "key": "legends/figures/elminster/items/myrjala-spellbook.webp",
+      "status": "todo",
+      "kind": "item",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "传奇人物「伊尔明斯特」传记 · 阶段 III 装备图鉴「米尔嘉拉的法术书」",
+      "contentFile": "src/content/bios/figures/elminster.md",
+      "brief": "米尔嘉拉给他的第一本法术书。前面的法术是她亲手抄的，字迹细长，墨色总是像刚干。后来他知道了她是谁，翻开这本书时会停一停。",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman or anything she holds): clean Art Nouveau illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture. A slim black leather spellbook with no title, open to pages in two different handwritings, faint starlight rising from the ink. Centered object on a deep blue background (#1b2a5a) with one large pale gold circle behind it. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/elminster.md 的 phases[2].items[0] 加 image: legends/figures/elminster/items/myrjala-spellbook.webp"
+    },
+    {
+      "key": "legends/figures/elminster/items/knowledge-gem.webp",
+      "status": "todo",
+      "kind": "item",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "传奇人物「伊尔明斯特」传记 · 阶段 IV 装备图鉴「知识宝石」",
+      "contentFile": "src/content/bios/figures/elminster.md",
+      "brief": "他进柯曼迪尔时带着的一颗宝石，里面存着他和前人攒下的法术与学识。在精灵的城里，一个人类法师拿得出这样一件东西，比任何介绍……",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman or anything she holds): clean Art Nouveau illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture. A large faceted pale blue gem with tiny glowing runes and diagrams floating inside it. Centered object on a deep blue background (#1b2a5a) with one large pale gold circle behind it. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/elminster.md 的 phases[3].items[0] 加 image: legends/figures/elminster/items/knowledge-gem.webp"
+    },
+    {
+      "key": "legends/figures/elminster/items/meerschaum-pipe.webp",
+      "status": "todo",
+      "kind": "item",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "传奇人物「伊尔明斯特」传记 · 阶段 V 装备图鉴「海泡石烟斗」",
+      "contentFile": "src/content/bios/figures/elminster.md",
+      "brief": "他那根总叼着的海泡石烟斗，几百年下来成了他的招牌。主人施法时腾不出手，烟斗就自己浮在半空，等他忙完再落回嘴里。有人说烟斗……",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman or anything she holds): clean Art Nouveau illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture. A carved white meerschaum pipe floating in the air, a thin curl of smoke forming a tiny star. Centered object on a deep blue background (#1b2a5a) with one large pale gold circle behind it. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/elminster.md 的 phases[4].items[0] 加 image: legends/figures/elminster/items/meerschaum-pipe.webp"
+    },
+    {
+      "key": "legends/figures/elminster/items/thundering-longsword.webp",
+      "status": "todo",
+      "kind": "item",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "传奇人物「伊尔明斯特」传记 · 阶段 VI 装备图鉴「+5 雷霆长剑」",
+      "contentFile": "src/content/bios/figures/elminster.md",
+      "brief": "原书卡上写的武器。一个老法师腰上挂一把剑，看上去有点滑稽，可他做过的第一份营生就是用剑，而这把剑每次出鞘都像打雷。",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman or anything she holds): clean Art Nouveau illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture. A plain but perfectly made longsword, small arcs of thunder and rippling sound waves along the blade. Centered object on a deep blue background (#1b2a5a) with one large pale gold circle behind it. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/elminster.md 的 phases[5].items[0] 加 image: legends/figures/elminster/items/thundering-longsword.webp"
+    },
+    {
+      "key": "legends/figures/halaster.webp",
+      "status": "todo",
+      "kind": "entry",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "传奇条目「海拉斯特」主插画；传记页首图",
+      "contentFile": "src/content/legends/figures/halaster.md",
+      "brief": "海拉斯特的主插画，先画这一张，传记里各阶段的立绘拿它当人物参考",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "priority": 1,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Halaster Blackcloak, the Mad Mage of Undermountain: a very tall thin old man with long white hair and beard, a sweeping black cloak over a robe covered in watchful eyes, a horned ring on his finger, muttering to himself, glowing gates in a dark dungeon hall behind him. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: black, deep violet, muted gold, cold stone grey. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/legends/figures/halaster.md 的 frontmatter 加 image: \"legends/figures/halaster.webp\""
+    },
+    {
+      "key": "legends/figures/halaster/phase-1.webp",
+      "status": "todo",
+      "kind": "phase",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "传奇人物「海拉斯特」传记 · 阶段 I「劳林的希拉瑟」立绘",
+      "contentFile": "src/content/bios/figures/halaster.md",
+      "brief": "他生在伊玛斯卡帝国晚期的劳林，本名希拉瑟。他打败了法师「黑焰」马德里奥克，把对方封进了禁锢半位面，从此被称作希拉瑟大人。帝国覆灭那年，他让自己停在了时间里。",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/halaster.webp"
+      ],
+      "priority": 1,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Three-quarter portrait. Hilather, a young Imaskari wizard: olive skin, short black hair, intense dark eyes, robes of deep red and gold with geometric Imaskari patterns, a glowing circular portal arch behind him. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: black, deep violet, muted gold, cold stone grey. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/halaster.md 的 phases[0] 加 portrait: legends/figures/halaster/phase-1.webp"
+    },
+    {
+      "key": "legends/figures/halaster/events/1-1.webp",
+      "status": "todo",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "传奇人物「海拉斯特」传记 · 阶段 I 年表「伊玛斯卡晚期 劳林的少年」",
+      "contentFile": "src/content/bios/figures/halaster.md",
+      "brief": "伊玛斯卡是一个法师统治的帝国，最擅长造门：把两个地方、甚至两个世界接在一起的传送门。他在劳林长大，学的第一样东西就是门。……",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/halaster.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide 3:2 scene illustration. A young olive-skinned apprentice studying a glowing portal arch in a tiled hall of an ancient empire of wizards. Simple decorative background, Art Nouveau composition. Palette: black, deep violet, muted gold, cold stone grey. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/halaster.md 的 phases[0].events[0] 加 image: legends/figures/halaster/events/1-1.webp"
+    },
+    {
+      "key": "legends/figures/halaster/events/1-2.webp",
+      "status": "todo",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "传奇人物「海拉斯特」传记 · 阶段 I 年表「伊玛斯卡晚期 黑焰马德里奥克」",
+      "contentFile": "src/content/bios/figures/halaster.md",
+      "brief": "他和一个叫马德里奥克、人称「黑焰」的法师结了仇。两人斗了很久，最后他赢了，没有杀对方，而是把马德里奥克封进了禁锢半位面。……",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/halaster.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide 3:2 scene illustration. A young wizard sealing a rival wizard wreathed in black flame into a shrinking sphere of light. Simple decorative background, Art Nouveau composition. Palette: black, deep violet, muted gold, cold stone grey. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/halaster.md 的 phases[0].events[1] 加 image: legends/figures/halaster/events/1-2.webp"
+    },
+    {
+      "key": "legends/figures/halaster/events/1-3.webp",
+      "status": "todo",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "传奇人物「海拉斯特」传记 · 阶段 I 年表「前 2488 DR 帝国的覆灭」",
+      "contentFile": "src/content/bios/figures/halaster.md",
+      "brief": "被伊玛斯卡人从别的世界抓来的奴隶，他们的神找了过来，帝国一夜之间崩了。法师贵族们死的死、逃的逃。",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/halaster.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide 3:2 scene illustration. An ancient imperial city of domes falling as rebel slaves led by radiant gods storm its gates. Simple decorative background, Art Nouveau composition. Palette: black, deep violet, muted gold, cold stone grey. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/halaster.md 的 phases[0].events[2] 加 image: legends/figures/halaster/events/1-3.webp"
+    },
+    {
+      "key": "legends/figures/halaster/events/1-4.webp",
+      "status": "todo",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "传奇人物「海拉斯特」传记 · 阶段 I 年表「前 2488 DR 停在时间里」",
+      "contentFile": "src/content/bios/figures/halaster.md",
+      "brief": "他没有逃，也没有战。他找了一个地方，让自己停在了时间里。等他醒来，外面已经过去了两千多年，伊玛斯卡只剩下废墟和传说。",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/halaster.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide 3:2 scene illustration. A young wizard standing frozen inside a crystal of stopped time in a hidden vault, dust settling around him. Simple decorative background, Art Nouveau composition. Palette: black, deep violet, muted gold, cold stone grey. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/halaster.md 的 phases[0].events[3] 加 image: legends/figures/halaster/events/1-4.webp"
+    },
+    {
+      "key": "legends/figures/halaster/phase-2.webp",
+      "status": "todo",
+      "kind": "phase",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "传奇人物「海拉斯特」传记 · 阶段 II「绍恩的雇工」立绘",
+      "contentFile": "src/content/bios/figures/halaster.md",
+      "brief": "他醒在一个陌生的世界里，学了新的语言，换了新的名字。南方的绍恩帝国花重金请他研究怎么绑缚魔物。四年后，他交出了十三面魔盾，然后不见了。",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/halaster.webp"
+      ],
+      "priority": 1,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Three-quarter portrait. Halaster as a lean middle-aged wizard with greying black hair and beard, plain dark traveling clothes, standing in a stone workshop full of shields etched with binding runes. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: black, deep violet, muted gold, cold stone grey. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/halaster.md 的 phases[1] 加 portrait: legends/figures/halaster/phase-2.webp"
+    },
+    {
+      "key": "legends/figures/halaster/events/2-1.webp",
+      "status": "todo",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "传奇人物「海拉斯特」传记 · 阶段 II 年表「128 DR 以前 醒来」",
+      "contentFile": "src/content/bios/figures/halaster.md",
+      "brief": "他醒来时，伊玛斯卡已经被人忘了。他用了一段时间学会新的语言，看懂新的地图。他也换了名字：希拉瑟改成了海拉斯特。学者们猜，……",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/halaster.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide 3:2 scene illustration. A man awakening in a dusty vault, the crystal around him shattering, an unfamiliar world beyond a doorway. Simple decorative background, Art Nouveau composition. Palette: black, deep violet, muted gold, cold stone grey. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/halaster.md 的 phases[1].events[0] 加 image: legends/figures/halaster/events/2-1.webp"
+    },
+    {
+      "key": "legends/figures/halaster/events/2-2.webp",
+      "status": "todo",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "传奇人物「海拉斯特」传记 · 阶段 II 年表「128 DR 托西尔的工坊」",
+      "contentFile": "src/content/bios/figures/halaster.md",
+      "brief": "绍恩帝国的人找到他，开了一个高价：研究怎么绑缚魔物。他在托西尔住下，一住四年。帝国给钱给人，从不过问他在工坊里做什么。",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/halaster.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide 3:2 scene illustration. A wizard's workshop in a southern desert town, shields engraved with binding runes hanging on the walls, a bound fiend glowing inside a circle. Simple decorative background, Art Nouveau composition. Palette: black, deep violet, muted gold, cold stone grey. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/halaster.md 的 phases[1].events[1] 加 image: legends/figures/halaster/events/2-2.webp"
+    },
+    {
+      "key": "legends/figures/halaster/events/2-3.webp",
+      "status": "todo",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "传奇人物「海拉斯特」传记 · 阶段 II 年表「132 DR 十三面魔盾」",
+      "contentFile": "src/content/bios/figures/halaster.md",
+      "brief": "四年期满，他把十三面魔盾交给了绍恩的皇帝阿马尔·绍恩四世，钱货两清，然后就消失了。帝国派人去托西尔找过他，工坊里只剩空架……",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/halaster.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide 3:2 scene illustration. A wizard presenting thirteen rune-engraved shields to a richly dressed emperor in a hot southern throne room. Simple decorative background, Art Nouveau composition. Palette: black, deep violet, muted gold, cold stone grey. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/halaster.md 的 phases[1].events[2] 加 image: legends/figures/halaster/events/2-3.webp"
+    },
+    {
+      "key": "legends/figures/halaster/phase-3.webp",
+      "status": "todo",
+      "kind": "phase",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "传奇人物「海拉斯特」传记 · 阶段 III「深水山的黑斗篷」立绘",
+      "contentFile": "src/content/bios/figures/halaster.md",
+      "brief": "他带着七个学徒来到深水山，召来异界的生物替他建起要塞。要塞建好了，那些生物他一个也没放走，它们就往山底下挖。一百多年后，学徒们走了，山上的人说要塞受了诅咒，他开……",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/halaster.webp"
+      ],
+      "priority": 1,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Three-quarter portrait. Halaster Blackcloak, a tall thin man with long white-streaked hair and beard, a sweeping black cloak, raising both hands as a castle rises from a hillside by the sea, shadowy summoned creatures hauling stone. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: black, deep violet, muted gold, cold stone grey. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/halaster.md 的 phases[2] 加 portrait: legends/figures/halaster/phase-3.webp"
+    },
+    {
+      "key": "legends/figures/halaster/events/3-1.webp",
+      "status": "todo",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "传奇人物「海拉斯特」传记 · 阶段 III 年表「168 DR 七人」",
+      "contentFile": "src/content/bios/figures/halaster.md",
+      "brief": "他带着七个学徒在深水山的山坡上落脚，那时深水城还只是几片农场和一个小渔港。他召来异界的生物，让它们替他建起要塞。农夫们远……",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/halaster.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide 3:2 scene illustration. A tall wizard in a black cloak and seven apprentices on a grassy mountainside above a small fishing harbor. Simple decorative background, Art Nouveau composition. Palette: black, deep violet, muted gold, cold stone grey. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/halaster.md 的 phases[2].events[0] 加 image: legends/figures/halaster/events/3-1.webp"
+    },
+    {
+      "key": "legends/figures/halaster/events/3-2.webp",
+      "status": "todo",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "传奇人物「海拉斯特」传记 · 阶段 III 年表「168 DR 以后 不放走的工匠」",
+      "contentFile": "src/content/bios/figures/halaster.md",
+      "brief": "要塞建好以后，那些被召来的生物求他放它们回去。他没有放。它们被困在山里，只好往下挖，挖出了要塞底下一层又一层的洞窟。",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/halaster.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide 3:2 scene illustration. Summoned otherworldly creatures digging deeper tunnels beneath a castle, chained by glowing runes. Simple decorative background, Art Nouveau composition. Palette: black, deep violet, muted gold, cold stone grey. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/halaster.md 的 phases[2].events[1] 加 image: legends/figures/halaster/events/3-2.webp"
+    },
+    {
+      "key": "legends/figures/halaster/events/3-3.webp",
+      "status": "todo",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "传奇人物「海拉斯特」传记 · 阶段 III 年表「307 DR 学徒们走了」",
+      "contentFile": "src/content/bios/figures/halaster.md",
+      "brief": "七个学徒离开了他，各走各的路。山上的人开始绕着要塞走，说那里受了诅咒，晚上会有东西从地底下爬出来。",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/halaster.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide 3:2 scene illustration. Seven apprentices walking away down the mountain at dusk, villagers watching the dark castle with fear. Simple decorative background, Art Nouveau composition. Palette: black, deep violet, muted gold, cold stone grey. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/halaster.md 的 phases[2].events[2] 加 image: legends/figures/halaster/events/3-3.webp"
+    },
+    {
+      "key": "legends/figures/halaster/events/3-4.webp",
+      "status": "todo",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "传奇人物「海拉斯特」传记 · 阶段 III 年表「309 DR 往下挖」",
+      "contentFile": "src/content/bios/figures/halaster.md",
+      "brief": "他清空了要塞底下的地底厅堂，开始建山下迷宫。从这一年起，他把大半辈子都花在了往下挖上。",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/halaster.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide 3:2 scene illustration. A wizard descending a spiral stair into the dark beneath his castle, a lantern in hand. Simple decorative background, Art Nouveau composition. Palette: black, deep violet, muted gold, cold stone grey. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/halaster.md 的 phases[2].events[3] 加 image: legends/figures/halaster/events/3-4.webp"
+    },
+    {
+      "key": "legends/figures/halaster/phase-4.webp",
+      "status": "todo",
+      "kind": "phase",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "传奇人物「海拉斯特」传记 · 阶段 IV「山下的疯法师」立绘",
+      "contentFile": "src/content/bios/figures/halaster.md",
+      "brief": "一千年里，山下迷宫越挖越深，他越来越疯。他从别处绑来法师，收了一批又一批学徒，把迷宫的魔法和自己缠在了一起。深水城在他头顶上长成了一座大城。",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/halaster.webp"
+      ],
+      "priority": 1,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Three-quarter portrait. Halaster the Mad Mage, very tall and thin, long white hair and beard, a black cloak over a robe covered in watching eyes, muttering, standing in a vast underground hall with many glowing gates, a horned ring on one finger. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: black, deep violet, muted gold, cold stone grey. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/halaster.md 的 phases[3] 加 portrait: legends/figures/halaster/phase-4.webp"
+    },
+    {
+      "key": "legends/figures/halaster/events/4-1.webp",
+      "status": "todo",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "传奇人物「海拉斯特」传记 · 阶段 IV 年表「309 DR 以后 一层又一层」",
+      "contentFile": "src/content/bios/figures/halaster.md",
+      "brief": "迷宫往下挖了一层又一层，每一层都布满了他的魔法：挡住探知和传送的结界，死魔法的区域，会自己移动的传送门。这些魔法和他本人……",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/halaster.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide 3:2 scene illustration. A cross-section of an immense multi-level dungeon beneath a mountain and a city, glowing gates on every level. Simple decorative background, Art Nouveau composition. Palette: black, deep violet, muted gold, cold stone grey. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/halaster.md 的 phases[3].events[0] 加 image: legends/figures/halaster/events/4-1.webp"
+    },
+    {
+      "key": "legends/figures/halaster/events/4-2.webp",
+      "status": "todo",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "传奇人物「海拉斯特」传记 · 阶段 IV 年表「668 DR 偷来的法师」",
+      "contentFile": "src/content/bios/figures/halaster.md",
+      "brief": "他开始暗中从米斯·扎诺尔绑架法师，关进迷宫里。博物学者公会派人下去救，没能把人救回来。",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/halaster.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide 3:2 scene illustration. Kidnapped elf wizards being led through a dark corridor by strange creatures, a mad wizard watching. Simple decorative background, Art Nouveau composition. Palette: black, deep violet, muted gold, cold stone grey. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/halaster.md 的 phases[3].events[1] 加 image: legends/figures/halaster/events/4-2.webp"
+    },
+    {
+      "key": "legends/figures/halaster/events/4-3.webp",
+      "status": "todo",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "传奇人物「海拉斯特」传记 · 阶段 IV 年表「诸世纪 学徒们」",
+      "contentFile": "src/content/bios/figures/halaster.md",
+      "brief": "他收过很多学徒，多半没有好下场。特罗布里安成了「金属法师」，穆伊拉尔把自己接在了一只巨蝎身上，阿克图丽娅迷上了变形，杰希……",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/halaster.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide 3:2 scene illustration. A gallery of strange apprentices: a man of living metal, a man grafted onto a giant scorpion, a woman mid-transformation, a woman made of pure wish-light. Simple decorative background, Art Nouveau composition. Palette: black, deep violet, muted gold, cold stone grey. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/halaster.md 的 phases[3].events[2] 加 image: legends/figures/halaster/events/4-3.webp"
+    },
+    {
+      "key": "legends/figures/halaster/events/4-4.webp",
+      "status": "todo",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "传奇人物「海拉斯特」传记 · 阶段 IV 年表「1007 DR 废墟上的结界」",
+      "contentFile": "src/content/bios/figures/halaster.md",
+      "brief": "深水城的第一位法师领主阿格海伦给海拉斯特要塞的废墟设下了结界。后来有人在废墟上开了一间酒馆，叫「呵欠之门」，店里的一口井……",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/halaster.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide 3:2 scene illustration. A city wizard weaving a ward over castle ruins on a hill; later an inn built on the ruins with a great well in its common room. Simple decorative background, Art Nouveau composition. Palette: black, deep violet, muted gold, cold stone grey. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/halaster.md 的 phases[3].events[3] 加 image: legends/figures/halaster/events/4-4.webp"
+    },
+    {
+      "key": "legends/figures/halaster/phase-5.webp",
+      "status": "todo",
+      "kind": "phase",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "传奇人物「海拉斯特」传记 · 阶段 V「最后的十年」立绘",
+      "contentFile": "src/content/bios/figures/halaster.md",
+      "brief": "他被人从迷宫里绑走过一次，迷宫的魔法立刻乱成一团。莎尔在他身上留了印记，他想偷银火，被七姐妹挡了下来。密斯特拉找他做了一笔交易，让他去九狱救伊尔明斯特，也治好了……",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/halaster.webp"
+      ],
+      "priority": 1,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Three-quarter portrait. Halaster in his last years: gaunt, white-bearded, black cloak, a ring of silver flying daggers circling him, a calmer and more lucid expression, deep tunnels branching away behind him. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: black, deep violet, muted gold, cold stone grey. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/halaster.md 的 phases[4] 加 portrait: legends/figures/halaster/phase-5.webp"
+    },
+    {
+      "key": "legends/figures/halaster/events/5-1.webp",
+      "status": "todo",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "传奇人物「海拉斯特」传记 · 阶段 V 年表「1369 DR 丰收节 被绑走的疯法师」",
+      "contentFile": "src/content/bios/figures/halaster.md",
+      "brief": "两个扭曲符文的成员从迷宫里绑走了他，带到了星港。主人一走，迷宫的传送门开始乱跳，把迷宫里的怪物随机送到诸国度各地。深水城……",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/halaster.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide 3:2 scene illustration. Two masked wizards dragging an old white-bearded mage through a portal, monsters spilling out of random gates around a city. Simple decorative background, Art Nouveau composition. Palette: black, deep violet, muted gold, cold stone grey. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/halaster.md 的 phases[4].events[0] 加 image: legends/figures/halaster/events/5-1.webp"
+    },
+    {
+      "key": "legends/figures/halaster/events/5-2.webp",
+      "status": "todo",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "传奇人物「海拉斯特」传记 · 阶段 V 年表「1369 DR 莎尔的印记和银火」",
+      "contentFile": "src/content/bios/figures/halaster.md",
+      "brief": "同一年，暗夜女神莎尔在他身上留下了污染。他打起了密斯特拉选民体内银火的主意，计划被七姐妹挫败。",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/halaster.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide 3:2 scene illustration. A shadowy goddess of night leaving a dark mark on an old wizard, seven silver-haired women blocking his reach toward silver fire. Simple decorative background, Art Nouveau composition. Palette: black, deep violet, muted gold, cold stone grey. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/halaster.md 的 phases[4].events[1] 加 image: legends/figures/halaster/events/5-2.webp"
+    },
+    {
+      "key": "legends/figures/halaster/events/5-3.webp",
+      "status": "todo",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "传奇人物「海拉斯特」传记 · 阶段 V 年表「1372 DR 女神的交易」",
+      "contentFile": "src/content/bios/figures/halaster.md",
+      "brief": "密斯特拉找到他，要他去九狱，把被魔鬼关着的伊尔明斯特救出来。作为交换，女神治好了他一部分的疯病。这是他一千多年来，头脑最……",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/halaster.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide 3:2 scene illustration. A radiant goddess of magic bargaining with a gaunt old wizard in a dark tunnel, a gate to a fiery hell opening behind them. Simple decorative background, Art Nouveau composition. Palette: black, deep violet, muted gold, cold stone grey. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/halaster.md 的 phases[4].events[2] 加 image: legends/figures/halaster/events/5-3.webp"
+    },
+    {
+      "key": "legends/figures/halaster/events/5-4.webp",
+      "status": "todo",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "传奇人物「海拉斯特」传记 · 阶段 V 年表「1375 DR 九月 30 日 最后的仪式」",
+      "contentFile": "src/content/bios/figures/halaster.md",
+      "brief": "他在迷宫深处开始一场仪式，没人知道他想做什么，只知道那股力量大得惊人。仪式出了错，深水城发生了地震，迷宫的几处坍塌了。许……",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/halaster.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide 3:2 scene illustration. A vast ritual circle deep underground erupting in blinding light, tunnels collapsing, a city above shaking. Simple decorative background, Art Nouveau composition. Palette: black, deep violet, muted gold, cold stone grey. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/halaster.md 的 phases[4].events[3] 加 image: legends/figures/halaster/events/5-4.webp"
+    },
+    {
+      "key": "legends/figures/halaster/items/demonshield.webp",
+      "status": "todo",
+      "kind": "item",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "传奇人物「海拉斯特」传记 · 阶段 II 装备图鉴「魔盾」",
+      "contentFile": "src/content/bios/figures/halaster.md",
+      "brief": "他在托西尔四年的成果，交给了绍恩四世。盾面上没有纹章，只有一圈细密的符文。帝国想要的是一支不怕魔物的军队，海拉斯特想要的……",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman or anything she holds): clean Art Nouveau illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture. A round shield engraved with a dense ring of binding runes, a faint fiendish face glowing beneath its surface. Centered object on a deep blue background (#1b2a5a) with one large pale gold circle behind it. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/halaster.md 的 phases[1].items[0] 加 image: legends/figures/halaster/items/demonshield.webp"
+    },
+    {
+      "key": "legends/figures/halaster/items/robe-of-eyes.webp",
+      "status": "todo",
+      "kind": "item",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "传奇人物「海拉斯特」传记 · 阶段 IV 装备图鉴「眼之袍」",
+      "contentFile": "src/content/bios/figures/halaster.md",
+      "brief": "他在迷宫里最常穿的一件。一个总在自言自语、四面八方都长着眼睛的老人，在黑暗的走廊尽头慢慢转过身来：这是许多冒险者对他唯一……",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman or anything she holds): clean Art Nouveau illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture. A long dark robe covered in dozens of open, watchful eyes embroidered and alive. Centered object on a deep blue background (#1b2a5a) with one large pale gold circle behind it. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/halaster.md 的 phases[3].items[0] 加 image: legends/figures/halaster/items/robe-of-eyes.webp"
+    },
+    {
+      "key": "legends/figures/halaster/items/horned-ring.webp",
+      "status": "todo",
+      "kind": "item",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "传奇人物「海拉斯特」传记 · 阶段 IV 装备图鉴「角戒」",
+      "contentFile": "src/content/bios/figures/halaster.md",
+      "brief": "山下迷宫挡住了一切探知和传送，只有戴角戒的人例外。哪个学徒手上有一枚角戒，就说明海拉斯特还没有对他失去耐心。",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman or anything she holds): clean Art Nouveau illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture. A dark metal ring with two small curving horns, a tiny glowing gate inside its band. Centered object on a deep blue background (#1b2a5a) with one large pale gold circle behind it. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/halaster.md 的 phases[3].items[1] 加 image: legends/figures/halaster/items/horned-ring.webp"
+    },
+    {
+      "key": "legends/figures/halaster/items/flying-daggers.webp",
+      "status": "todo",
+      "kind": "item",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "传奇人物「海拉斯特」传记 · 阶段 V 装备图鉴「二十把飞匕首」",
+      "contentFile": "src/content/bios/figures/halaster.md",
+      "brief": "资料里说他身边可以有多达二十把会飞的 +1 匕首。他从不亲手拿刀，匕首们像一群银色的鱼，绕着他转。",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman or anything she holds): clean Art Nouveau illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture. A ring of twenty silver daggers floating in a circle like a school of fish. Centered object on a deep blue background (#1b2a5a) with one large pale gold circle behind it. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/halaster.md 的 phases[4].items[0] 加 image: legends/figures/halaster/items/flying-daggers.webp"
+    },
+    {
+      "key": "legends/figures/halaster/items/ring-of-regeneration.webp",
+      "status": "todo",
+      "kind": "item",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "传奇人物「海拉斯特」传记 · 阶段 V 装备图鉴「再生戒指」",
+      "contentFile": "src/content/bios/figures/halaster.md",
+      "brief": "资料里记着的戒指之一。一个法师在迷宫里待了一千年还没死，总得有点原因。",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman or anything she holds): clean Art Nouveau illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture. A green-gold ring wrapped in a living vine, a single new leaf unfurling. Centered object on a deep blue background (#1b2a5a) with one large pale gold circle behind it. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/halaster.md 的 phases[4].items[1] 加 image: legends/figures/halaster/items/ring-of-regeneration.webp"
+    },
+    {
+      "key": "legends/figures/dalamar.webp",
+      "status": "todo",
+      "kind": "entry",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "传奇条目「达拉马」主插画；传记页首图",
+      "contentFile": "src/content/legends/figures/dalamar.md",
+      "brief": "达拉马的主插画，先画这一张，传记里各阶段的立绘拿它当人物参考",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "priority": 1,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Full-body portrait of Dalamar the Dark, a Silvanesti elf wizard of the Black Robes: handsome, fair skin, long straight black hair, dark eyes, black robes with silver embroidery open at the chest showing five small round scars in the shape of a hand, lightning gathering in one hand, a twisted black tower behind him. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: black, deep slate blue, silver, muted violet, ivory. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/legends/figures/dalamar.md 的 frontmatter 加 image: \"legends/figures/dalamar.webp\""
+    },
+    {
+      "key": "legends/figures/dalamar/phase-1.webp",
+      "status": "todo",
+      "kind": "phase",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "传奇人物「达拉马」传记 · 阶段 I「仆役之子」立绘",
+      "contentFile": "src/content/bios/figures/dalamar.md",
+      "brief": "他生在西瓦纳斯提最低的仆役之家，学的魔法只够补衣服、擦银器。在边境的一个山洞里，他找到了一批黑魔法书，开始偷偷地读，偷偷地向黑月祈祷。",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/dalamar.webp"
+      ],
+      "priority": 1,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Three-quarter portrait. Dalamar as a young Silvanesti elf servant: fair skin, long straight black hair tied back, dark eyes, plain grey servant's clothes, holding a needle and a mended cloak, faint violet sparks on his fingertips. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: black, deep slate blue, silver, muted violet, ivory. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/dalamar.md 的 phases[0] 加 portrait: legends/figures/dalamar/phase-1.webp"
+    },
+    {
+      "key": "legends/figures/dalamar/events/1-1.webp",
+      "status": "todo",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "传奇人物「达拉马」传记 · 阶段 I 年表「少年 仆役之家」",
+      "contentFile": "src/content/bios/figures/dalamar.md",
+      "brief": "西瓦纳斯提的精灵按家分等，仆役之家排在最底下。他小时候学的几道法术都是干活用的：补好撕破的衣服，擦亮蒙尘的银器，让一盆冷……",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/dalamar.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide 3:2 scene illustration. Elf servants in grey cleaning and mending in a graceful elven mansion of living trees and white stone. Simple decorative background, Art Nouveau composition. Palette: black, deep slate blue, silver, muted violet, ivory. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/dalamar.md 的 phases[0].events[0] 加 image: legends/figures/dalamar/events/1-1.webp"
+    },
+    {
+      "key": "legends/figures/dalamar/events/1-2.webp",
+      "status": "todo",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "传奇人物「达拉马」传记 · 阶段 I 年表「少年 边境的山洞」",
+      "contentFile": "src/content/bios/figures/dalamar.md",
+      "brief": "他在西瓦纳斯提的边境找到一个隐秘的山洞，洞里藏着几本黑魔法的书。他一次又一次偷偷跑去读。书里的法术让他第一次觉得，自己可……",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/dalamar.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide 3:2 scene illustration. A young elf reading ancient black-bound books by candlelight in a hidden cave at the forest edge. Simple decorative background, Art Nouveau composition. Palette: black, deep slate blue, silver, muted violet, ivory. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/dalamar.md 的 phases[0].events[1] 加 image: legends/figures/dalamar/events/1-2.webp"
+    },
+    {
+      "key": "legends/figures/dalamar/events/1-3.webp",
+      "status": "todo",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "传奇人物「达拉马」传记 · 阶段 I 年表「长枪战争前夕 塑木之家」",
+      "contentFile": "src/content/bios/figures/dalamar.md",
+      "brief": "他往山洞跑得太勤，惹了麻烦。塑木之家的拉兰大人收留了他，让他住在仆役的屋里。后来，祭司之家的泰林·风辉接纳了他。泰林是第……",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/dalamar.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide 3:2 scene illustration. A young elf servant being welcomed by a kind elf noble cleric in a moonlit elven house. Simple decorative background, Art Nouveau composition. Palette: black, deep slate blue, silver, muted violet, ivory. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/dalamar.md 的 phases[0].events[2] 加 image: legends/figures/dalamar/events/1-3.webp"
+    },
+    {
+      "key": "legends/figures/dalamar/phase-2.webp",
+      "status": "todo",
+      "kind": "phase",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "传奇人物「达拉马」传记 · 阶段 II「战火里的西瓦纳斯提」立绘",
+      "contentFile": "src/content/bios/figures/dalamar.md",
+      "brief": "龙骑将的大军压境，他想出一个用幻术迷惑敌军的计划，管用了，西瓦纳斯提还是陷落了，泰林也死了。他跟着难民去了南厄加斯，在那里遇到了一个卡贡纳斯提女人，她叫他「夜之……",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/dalamar.webp"
+      ],
+      "priority": 1,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Three-quarter portrait. Dalamar as a young elf in a dark green hooded cloak, long black hair, pale face, weaving an illusion of a false army among tall twisted trees of an elven forest. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: black, deep slate blue, silver, muted violet, ivory. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/dalamar.md 的 phases[1] 加 portrait: legends/figures/dalamar/phase-2.webp"
+    },
+    {
+      "key": "legends/figures/dalamar/events/2-1.webp",
+      "status": "todo",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "传奇人物「达拉马」传记 · 阶段 II 年表「长枪战争 幻术的计划」",
+      "contentFile": "src/content/bios/figures/dalamar.md",
+      "brief": "龙骑将的军队打到了西瓦纳斯提的边境。他向泰林献了一个计：用幻术迷惑入侵的大军。计划管用了，敌人在森林里绕了很久。可西瓦纳……",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/dalamar.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide 3:2 scene illustration. A young elf weaving an illusion of a vast phantom army among twisted forest trees to confuse invading dragonarmy soldiers. Simple decorative background, Art Nouveau composition. Palette: black, deep slate blue, silver, muted violet, ivory. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/dalamar.md 的 phases[1].events[0] 加 image: legends/figures/dalamar/events/2-1.webp"
+    },
+    {
+      "key": "legends/figures/dalamar/events/2-2.webp",
+      "status": "todo",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "传奇人物「达拉马」传记 · 阶段 II 年表「长枪战争 泰林之死」",
+      "contentFile": "src/content/bios/figures/dalamar.md",
+      "brief": "泰林·风辉被一个叫特兰姆德的人杀了。那是唯一一个把他当人看的贵族。他记住了这个名字。",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/dalamar.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide 3:2 scene illustration. An elf noble falling in a burning forest, a young elf servant reaching for him too late; stylized, no gore. Simple decorative background, Art Nouveau composition. Palette: black, deep slate blue, silver, muted violet, ivory. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/dalamar.md 的 phases[1].events[1] 加 image: legends/figures/dalamar/events/2-2.webp"
+    },
+    {
+      "key": "legends/figures/dalamar/events/2-3.webp",
+      "status": "todo",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "传奇人物「达拉马」传记 · 阶段 II 年表「长枪战争 南厄加斯」",
+      "contentFile": "src/content/bios/figures/dalamar.md",
+      "brief": "西瓦纳斯提的精灵逃到了南厄加斯。他也在难民里。没有家族的庇护，一个仆役出身的精灵在难民营里过的是什么日子，不难想象。",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/dalamar.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide 3:2 scene illustration. Elven refugees on a cold windswept island coast, a young elf among them. Simple decorative background, Art Nouveau composition. Palette: black, deep slate blue, silver, muted violet, ivory. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/dalamar.md 的 phases[1].events[2] 加 image: legends/figures/dalamar/events/2-3.webp"
+    },
+    {
+      "key": "legends/figures/dalamar/events/2-4.webp",
+      "status": "todo",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "传奇人物「达拉马」传记 · 阶段 II 年表「长枪战争 夜之子」",
+      "contentFile": "src/content/bios/figures/dalamar.md",
+      "brief": "他在南厄加斯爱上了一个卡贡纳斯提女人，她叫卡加莎拉。卡贡纳斯提的精灵会用一件事给人取名字，她给他取的名字是「夜之子」。",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/dalamar.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide 3:2 scene illustration. A young elf and a wild Kagonesti elf woman with painted tattoos sitting by a night fire under the stars. Simple decorative background, Art Nouveau composition. Palette: black, deep slate blue, silver, muted violet, ivory. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/dalamar.md 的 phases[1].events[3] 加 image: legends/figures/dalamar/events/2-4.webp"
+    },
+    {
+      "key": "legends/figures/dalamar/phase-3.webp",
+      "status": "todo",
+      "kind": "phase",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "传奇人物「达拉马」传记 · 阶段 III「黯精灵」立绘",
+      "contentFile": "src/content/bios/figures/dalamar.md",
+      "brief": "回到西瓦纳斯提后，他在山洞里正式向努塔瑞立誓，被人发现了。阿尔瀚娜把他定为黯精灵，族谱上划掉了他的名字。他流浪到塔西斯，又去威莱斯参加了大法师试炼，穿上了黑袍。",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/dalamar.webp"
+      ],
+      "priority": 1,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Three-quarter portrait. Dalamar as a dark elf exile: long black hair, pale face, fresh black hooded robes of a wizard, a black moon (Nuitari) as a dark disc in the sky behind him. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: black, deep slate blue, silver, muted violet, ivory. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/dalamar.md 的 phases[2] 加 portrait: legends/figures/dalamar/phase-3.webp"
+    },
+    {
+      "key": "legends/figures/dalamar/events/3-1.webp",
+      "status": "todo",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "传奇人物「达拉马」传记 · 阶段 III 年表「长枪战争以后 立誓」",
+      "contentFile": "src/content/bios/figures/dalamar.md",
+      "brief": "精灵们回到西瓦纳斯提，重建被噩梦扭曲的森林。他回到那个山洞，正式向努塔瑞立了誓。这一次，有人看见了。",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/dalamar.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide 3:2 scene illustration. A young elf kneeling in a cave, swearing an oath to a black moon visible only as a dark disc in the night sky. Simple decorative background, Art Nouveau composition. Palette: black, deep slate blue, silver, muted violet, ivory. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/dalamar.md 的 phases[2].events[0] 加 image: legends/figures/dalamar/events/3-1.webp"
+    },
+    {
+      "key": "legends/figures/dalamar/events/3-2.webp",
+      "status": "todo",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "传奇人物「达拉马」传记 · 阶段 III 年表「长枪战争以后 黑暗仪式」",
+      "contentFile": "src/content/bios/figures/dalamar.md",
+      "brief": "西瓦纳斯提审问罪人的方式叫黑暗仪式：犯人被带进一间四壁都是镜子的屋子，站进一圈白金的链子，镜子里一件一件放出他的罪，链子……",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/dalamar.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide 3:2 scene illustration. An elf standing in a room walled with mirrors, a circle of platinum chains tightening around him, his crimes glowing in the mirrors. Simple decorative background, Art Nouveau composition. Palette: black, deep slate blue, silver, muted violet, ivory. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/dalamar.md 的 phases[2].events[1] 加 image: legends/figures/dalamar/events/3-2.webp"
+    },
+    {
+      "key": "legends/figures/dalamar/events/3-3.webp",
+      "status": "todo",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "传奇人物「达拉马」传记 · 阶段 III 年表「流浪 塔西斯」",
+      "contentFile": "src/content/bios/figures/dalamar.md",
+      "brief": "他流浪到了塔西斯，在那里继续学魔法。他听说了一个叫雷斯林·马哲理的人类法师，一个从红袍改穿黑袍、据说在长枪战争里一个人扭……",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/dalamar.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide 3:2 scene illustration. A lone elf in a hooded cloak studying in a dusty library of a ruined trading city. Simple decorative background, Art Nouveau composition. Palette: black, deep slate blue, silver, muted violet, ivory. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/dalamar.md 的 phases[2].events[2] 加 image: legends/figures/dalamar/events/3-3.webp"
+    },
+    {
+      "key": "legends/figures/dalamar/events/3-4.webp",
+      "status": "todo",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "传奇人物「达拉马」传记 · 阶段 III 年表「流浪 威莱斯的试炼」",
+      "contentFile": "src/content/bios/figures/dalamar.md",
+      "brief": "他去威莱斯之塔参加了大法师试炼。试炼里，一个穿黑袍的女法师把他带进了伊斯塔的高塔，让他看见罗拉克去拿那颗龙珠。只要拦下罗……",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/dalamar.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide 3:2 scene illustration. A young elf inside a dreamlike vision of an ancient tower, a black-robed woman beside him, an elf king reaching for a glowing dragon orb. Simple decorative background, Art Nouveau composition. Palette: black, deep slate blue, silver, muted violet, ivory. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/dalamar.md 的 phases[2].events[3] 加 image: legends/figures/dalamar/events/3-4.webp"
+    },
+    {
+      "key": "legends/figures/dalamar/events/3-5.webp",
+      "status": "todo",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "传奇人物「达拉马」传记 · 阶段 III 年表「流浪 特兰姆德」",
+      "contentFile": "src/content/bios/figures/dalamar.md",
+      "brief": "他找到了杀死泰林的特兰姆德。对方想拉他进蓝夫人的军队，他拒绝了，然后杀了他。",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/dalamar.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide 3:2 scene illustration. A black-robed elf wizard facing a soldier in blue dragonarmy armor in a dark alley, lightning in his hand. Simple decorative background, Art Nouveau composition. Palette: black, deep slate blue, silver, muted violet, ivory. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/dalamar.md 的 phases[2].events[4] 加 image: legends/figures/dalamar/events/3-5.webp"
+    },
+    {
+      "key": "legends/figures/dalamar/phase-4.webp",
+      "status": "todo",
+      "kind": "phase",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "传奇人物「达拉马」传记 · 阶段 IV「夏拉非的学徒」立绘",
+      "contentFile": "src/content/bios/figures/dalamar.md",
+      "brief": "议会派他去做雷斯林的学徒，替议会监视他。雷斯林知道，还是收下了他，在他胸口按下五根手指作为警告。他做了奇蒂拉的情人。雷斯林去了过去，又进了深渊，议会要他守住塔里……",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/dalamar.webp"
+      ],
+      "priority": 1,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Three-quarter portrait. Dalamar as Raistlin's apprentice: handsome elf with long black hair, black robes open at the chest showing five small round burn scars in the shape of a hand, standing in a dark tower laboratory. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: black, deep slate blue, silver, muted violet, ivory. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/dalamar.md 的 phases[3] 加 portrait: legends/figures/dalamar/phase-4.webp"
+    },
+    {
+      "key": "legends/figures/dalamar/events/4-1.webp",
+      "status": "todo",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "传奇人物「达拉马」传记 · 阶段 IV 年表「约 355 AC 议会的眼线」",
+      "contentFile": "src/content/bios/figures/dalamar.md",
+      "brief": "高阶法师议会找到他：去帕兰萨斯之塔，做雷斯林的学徒，把看到的一切报回来。他想做当世最伟大的法师的学徒，也想要议会许诺的东……",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/dalamar.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide 3:2 scene illustration. Robed wizards of three colors (white, red, black) instructing a black-robed elf in a council chamber. Simple decorative background, Art Nouveau composition. Palette: black, deep slate blue, silver, muted violet, ivory. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/dalamar.md 的 phases[3].events[0] 加 image: legends/figures/dalamar/events/4-1.webp"
+    },
+    {
+      "key": "legends/figures/dalamar/events/4-2.webp",
+      "status": "todo",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "传奇人物「达拉马」传记 · 阶段 IV 年表「356 AC 五根手指」",
+      "contentFile": "src/content/bios/figures/dalamar.md",
+      "brief": "雷斯林早就知道他是议会派来的。有一天，雷斯林把手按在他赤裸的胸口上，五根手指留下了五个烧穿的伤口。伤口从此再也没有愈合，……",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/dalamar.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide 3:2 scene illustration. A frail golden-skinned mage in black robes pressing his hand on an elf apprentice's bare chest, five glowing fingerprints burning. Simple decorative background, Art Nouveau composition. Palette: black, deep slate blue, silver, muted violet, ivory. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/dalamar.md 的 phases[3].events[1] 加 image: legends/figures/dalamar/events/4-2.webp"
+    },
+    {
+      "key": "legends/figures/dalamar/events/4-3.webp",
+      "status": "todo",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "传奇人物「达拉马」传记 · 阶段 IV 年表「356—358 AC 奇蒂拉」",
+      "contentFile": "src/content/bios/figures/dalamar.md",
+      "brief": "雷斯林同母异父的姐姐、龙骑将奇蒂拉·乌斯·玛塔常来塔里，他成了她的情人。他知道她是什么样的人，她也知道他是什么样的人。",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/dalamar.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide 3:2 scene illustration. A black-robed elf and a dark-haired warrior woman in blue dragon-scale armor sharing a tense embrace on a tower balcony. Simple decorative background, Art Nouveau composition. Palette: black, deep slate blue, silver, muted violet, ivory. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/dalamar.md 的 phases[3].events[2] 加 image: legends/figures/dalamar/events/4-3.webp"
+    },
+    {
+      "key": "legends/figures/dalamar/events/4-4.webp",
+      "status": "todo",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "传奇人物「达拉马」传记 · 阶段 IV 年表「356—358 AC 门」",
+      "contentFile": "src/content/bios/figures/dalamar.md",
+      "brief": "雷斯林带着女祭司克丽珊娜回到了过去，打算从塔里那道门进深渊，挑战黑暗之后，自己成神。议会交给他一件事：守住这道门，不让雷……",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/dalamar.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide 3:2 scene illustration. A black-robed elf guarding a great glowing portal framed by five dragon heads in a dark chamber. Simple decorative background, Art Nouveau composition. Palette: black, deep slate blue, silver, muted violet, ivory. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/dalamar.md 的 phases[3].events[3] 加 image: legends/figures/dalamar/events/4-4.webp"
+    },
+    {
+      "key": "legends/figures/dalamar/events/4-5.webp",
+      "status": "todo",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "传奇人物「达拉马」传记 · 阶段 IV 年表「358 AC 蓝夫人之战」",
+      "contentFile": "src/content/bios/figures/dalamar.md",
+      "brief": "奇蒂拉带着军队和索思爵士攻进了帕兰萨斯，为了帮弟弟打开那道门，她闯进了塔。她刺伤了他，他用魔法杀了她。泰索何夫的一次插手……",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/dalamar.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide 3:2 scene illustration. A battle in a tower hall: a warrior woman in blue armor with a bloodied sword and a black-robed elf casting lightning at her, a kender in the doorway; stylized, not gory. Simple decorative background, Art Nouveau composition. Palette: black, deep slate blue, silver, muted violet, ivory. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/dalamar.md 的 phases[3].events[4] 加 image: legends/figures/dalamar/events/4-5.webp"
+    },
+    {
+      "key": "legends/figures/dalamar/phase-5.webp",
+      "status": "todo",
+      "kind": "phase",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "传奇人物「达拉马」传记 · 阶段 V「学识之峰」立绘",
+      "contentFile": "src/content/bios/figures/dalamar.md",
+      "brief": "他成了帕兰萨斯之塔的主人和黑袍之首。他解除了塔上的诅咒，法师们又回来了，帕兰萨斯又开始办试炼。贾斯塔里斯死后，他做过一阵议会之首。混沌战争来了，魔法开始从世上消……",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/dalamar.webp"
+      ],
+      "priority": 1,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Three-quarter portrait. Dalamar as Master of the Tower: elegant elf with long black hair, rich black robes with silver embroidery, standing before a twisted black tower with blood-red minarets, a cypress grove at its foot. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: black, deep slate blue, silver, muted violet, ivory. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/dalamar.md 的 phases[4] 加 portrait: legends/figures/dalamar/phase-5.webp"
+    },
+    {
+      "key": "legends/figures/dalamar/events/5-1.webp",
+      "status": "todo",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "传奇人物「达拉马」传记 · 阶段 V 年表「358 AC 塔的主人」",
+      "contentFile": "src/content/bios/figures/dalamar.md",
+      "brief": "雷斯林留在了深渊里，议会兑现了承诺。他成了帕兰萨斯之塔的主人，也成了黑袍之首。",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/dalamar.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide 3:2 scene illustration. A black-robed elf standing alone at the top of a dark twisted tower, receiving its keys at dawn. Simple decorative background, Art Nouveau composition. Palette: black, deep slate blue, silver, muted violet, ivory. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/dalamar.md 的 phases[4].events[0] 加 image: legends/figures/dalamar/events/5-1.webp"
+    },
+    {
+      "key": "legends/figures/dalamar/events/5-2.webp",
+      "status": "todo",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "传奇人物「达拉马」传记 · 阶段 V 年表「358 AC 以后 解除诅咒」",
+      "contentFile": "src/content/bios/figures/dalamar.md",
+      "brief": "和雷斯林不同，他没有把塔关起来。他解除了大门上的诅咒，塔还是扭曲黑暗，修肯树林还是拦着凡人，可法师们又来了。许多黑袍、几……",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/dalamar.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide 3:2 scene illustration. Wizards in black and red robes walking up to a twisted black tower through a cursed grove, its gate opening. Simple decorative background, Art Nouveau composition. Palette: black, deep slate blue, silver, muted violet, ivory. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/dalamar.md 的 phases[4].events[1] 加 image: legends/figures/dalamar/events/5-2.webp"
+    },
+    {
+      "key": "legends/figures/dalamar/events/5-3.webp",
+      "status": "todo",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "传奇人物「达拉马」传记 · 阶段 V 年表「383 AC 前后 帕林的试炼」",
+      "contentFile": "src/content/bios/figures/dalamar.md",
+      "brief": "卡拉蒙的小儿子帕林在帕兰萨斯之塔参加了大法师试炼。雷斯林实验室的门不为达拉马开，却为帕林开了。",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/dalamar.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide 3:2 scene illustration. A young human wizard in white robes at a laboratory door that opens for him, a black-robed elf watching. Simple decorative background, Art Nouveau composition. Palette: black, deep slate blue, silver, muted violet, ivory. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/dalamar.md 的 phases[4].events[2] 加 image: legends/figures/dalamar/events/5-3.webp"
+    },
+    {
+      "key": "legends/figures/dalamar/events/5-4.webp",
+      "status": "todo",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "传奇人物「达拉马」传记 · 阶段 V 年表「混沌战争前后 议会之首」",
+      "contentFile": "src/content/bios/figures/dalamar.md",
+      "brief": "议会之首贾斯塔里斯死后，他做了一阵议会之首。他也卷进了精灵的政治，波修士和阿尔瀚娜被放逐，他在其中出过力。",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/dalamar.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide 3:2 scene illustration. A black-robed elf presiding over a council table of white, red and black robed wizards. Simple decorative background, Art Nouveau composition. Palette: black, deep slate blue, silver, muted violet, ivory. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/dalamar.md 的 phases[4].events[3] 加 image: legends/figures/dalamar/events/5-4.webp"
+    },
+    {
+      "key": "legends/figures/dalamar/events/5-5.webp",
+      "status": "todo",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "传奇人物「达拉马」传记 · 阶段 V 年表「383 AC 混沌战争」",
+      "contentFile": "src/content/bios/figures/dalamar.md",
+      "brief": "塔克西斯骑士占领了帕兰萨斯。混沌战争结束时，诸神离开了克莱恩，三颗魔法之月一起消失了。他身上的魔法，一天天地弱了下去。",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/dalamar.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide 3:2 scene illustration. Three moons (white, red, black) fading from the sky over a city occupied by black-armored knights. Simple decorative background, Art Nouveau composition. Palette: black, deep slate blue, silver, muted violet, ivory. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/dalamar.md 的 phases[4].events[4] 加 image: legends/figures/dalamar/events/5-5.webp"
+    },
+    {
+      "key": "legends/figures/dalamar/phase-6.webp",
+      "status": "todo",
+      "kind": "phase",
+      "size": [
+        1080,
+        1440
+      ],
+      "aspect": "3:4",
+      "format": "webp",
+      "usedBy": "传奇人物「达拉马」传记 · 阶段 VI「死冥术」立绘",
+      "contentFile": "src/content/bios/figures/dalamar.md",
+      "brief": "魔法消退，他守不住塔，就跟一个神秘的影术士学了死冥术，把塔连夜挪到了奈德兰。等他发现影术士就是黑暗之后，已经成了死者的囚徒。灵魂之战结束后，魔法诸神放过了他，条……",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/dalamar.webp"
+      ],
+      "priority": 1,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Three-quarter portrait. Dalamar in the Age of Mortals: the same elf with long black hair now with a few scars on his face, black robes, pale ghostly souls drifting around him, a dark tower in a misty haunted forest behind him. Plain background with one large circle behind the figure, Art Nouveau poster composition. Palette: black, deep slate blue, silver, muted violet, ivory. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/dalamar.md 的 phases[5] 加 portrait: legends/figures/dalamar/phase-6.webp"
+    },
+    {
+      "key": "legends/figures/dalamar/events/6-1.webp",
+      "status": "todo",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "传奇人物「达拉马」传记 · 阶段 VI 年表「凡人年代初 影术士」",
+      "contentFile": "src/content/bios/figures/dalamar.md",
+      "brief": "魔法从世上消退，塔有了破绽。塔克西斯骑士想进塔，盘踞在城外的蓝龙也想。他自己的力量不够，就去找新的魔法。一个神秘的影术士……",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/dalamar.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide 3:2 scene illustration. A black-robed elf learning death magic from a faceless shadowy sorcerer, ghostly souls swirling. Simple decorative background, Art Nouveau composition. Palette: black, deep slate blue, silver, muted violet, ivory. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/dalamar.md 的 phases[5].events[0] 加 image: legends/figures/dalamar/events/6-1.webp"
+    },
+    {
+      "key": "legends/figures/dalamar/events/6-2.webp",
+      "status": "todo",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "传奇人物「达拉马」传记 · 阶段 VI 年表「凡人年代初 一池黑玻璃」",
+      "contentFile": "src/content/bios/figures/dalamar.md",
+      "brief": "某一夜，帕兰萨斯之塔从城里消失了，原地只剩一池黑玻璃似的水，至今还映着塔的倒影。人人都以为塔毁了。其实是他用死冥术把塔挪……",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/dalamar.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide 3:2 scene illustration. A city square at night where a tower has vanished, leaving a pool of black glass reflecting the tower that is no longer there. Simple decorative background, Art Nouveau composition. Palette: black, deep slate blue, silver, muted violet, ivory. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/dalamar.md 的 phases[5].events[1] 加 image: legends/figures/dalamar/events/6-2.webp"
+    },
+    {
+      "key": "legends/figures/dalamar/events/6-3.webp",
+      "status": "todo",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "传奇人物「达拉马」传记 · 阶段 VI 年表「灵魂之战 死者的囚徒」",
+      "contentFile": "src/content/bios/figures/dalamar.md",
+      "brief": "他以为自己成了死者的主人，其实成了他们的囚徒。影术士就是塔克西斯：她在第二次大灾变里偷走了克莱恩，借着召来的死者，在塔里……",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/dalamar.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide 3:2 scene illustration. A black-robed elf surrounded and held by pale chained spirits of the dead inside a tower, a dark queen's shadow behind them. Simple decorative background, Art Nouveau composition. Palette: black, deep slate blue, silver, muted violet, ivory. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/dalamar.md 的 phases[5].events[2] 加 image: legends/figures/dalamar/events/6-3.webp"
+    },
+    {
+      "key": "legends/figures/dalamar/events/6-4.webp",
+      "status": "todo",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "传奇人物「达拉马」传记 · 阶段 VI 年表「灵魂之战 金月」",
+      "contentFile": "src/content/bios/figures/dalamar.md",
+      "brief": "唯一神的先知米娜来到了塔里，身边带着金月。那道门又一次动了起来。金月用自己的命挡住了它，黑暗之后从此败亡，灵魂之战结束了……",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/dalamar.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide 3:2 scene illustration. An old white-haired woman priestess stepping in front of a great portal to block it, a young girl prophet in armor watching. Simple decorative background, Art Nouveau composition. Palette: black, deep slate blue, silver, muted violet, ivory. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/dalamar.md 的 phases[5].events[3] 加 image: legends/figures/dalamar/events/6-4.webp"
+    },
+    {
+      "key": "legends/figures/dalamar/events/6-5.webp",
+      "status": "todo",
+      "kind": "event",
+      "size": [
+        1200,
+        800
+      ],
+      "aspect": "3:2",
+      "format": "webp",
+      "usedBy": "传奇人物「达拉马」传记 · 阶段 VI 年表「灵魂之战以后 魔法诸神的条件」",
+      "contentFile": "src/content/bios/figures/dalamar.md",
+      "brief": "魔法诸神回到了克莱恩，把命和魔法还给了他，条件只有一个：他永远不许再进那座塔。后来他加入了寻找威莱斯之塔的队伍，在和野法……",
+      "reference": [
+        "aurelia/portrait.webp",
+        "legends/figures/dalamar.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman, her outfit or her bow; use the second reference only for the man's face and identity, and change his age as described): clean Art Nouveau poster illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture, generous empty space. Wide 3:2 scene illustration. Three gods of magic (white, red, black) appearing to a black-robed elf outside a cypress-wrapped tower he may never enter again. Simple decorative background, Art Nouveau composition. Palette: black, deep slate blue, silver, muted violet, ivory. Stylized and elegant, never gory, no blood. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/dalamar.md 的 phases[5].events[4] 加 image: legends/figures/dalamar/events/6-5.webp"
+    },
+    {
+      "key": "legends/figures/dalamar/items/cave-books.webp",
+      "status": "todo",
+      "kind": "item",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "传奇人物「达拉马」传记 · 阶段 I 装备图鉴「山洞里的书」",
+      "contentFile": "src/content/bios/figures/dalamar.md",
+      "brief": "他从没把这几本书带出山洞，只敢把读懂的部分一点点抄进自己的笔记。山洞成了他一个人的学院，后来也成了他背叛族人的证据。",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman or anything she holds): clean Art Nouveau illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture. A stack of old black-bound spellbooks on a rock ledge in a cave, a guttering candle beside them. Centered object on a deep blue background (#1b2a5a) with one large pale gold circle behind it. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/dalamar.md 的 phases[0].items[0] 加 image: legends/figures/dalamar/items/cave-books.webp"
+    },
+    {
+      "key": "legends/figures/dalamar/items/black-robes.webp",
+      "status": "todo",
+      "kind": "item",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "传奇人物「达拉马」传记 · 阶段 III 装备图鉴「黑袍」",
+      "contentFile": "src/content/bios/figures/dalamar.md",
+      "brief": "试炼结束时，他自己选了黑色。在克莱恩，袍色不是衣服的颜色，是一个法师对诸神、对魔法的誓言。从这一天起，他是黑袍里唯一的精……",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman or anything she holds): clean Art Nouveau illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture. Simple black wizard's robes with a hood, folded neatly, a dark disc of a black moon behind them. Centered object on a deep blue background (#1b2a5a) with one large pale gold circle behind it. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/dalamar.md 的 phases[2].items[0] 加 image: legends/figures/dalamar/items/black-robes.webp"
+    },
+    {
+      "key": "legends/figures/dalamar/items/archmagi-robe.webp",
+      "status": "todo",
+      "kind": "item",
+      "size": [
+        800,
+        800
+      ],
+      "aspect": "1:1",
+      "format": "webp",
+      "usedBy": "传奇人物「达拉马」传记 · 阶段 V 装备图鉴「黑色大法师长袍」",
+      "contentFile": "src/content/bios/figures/dalamar.md",
+      "brief": "规则书里的黑色大法师长袍（自设：书里没说他穿的是这一件）。做了塔的主人以后，他不再是那个擦银器的仆役，也不再是谁的学徒。",
+      "reference": [
+        "aurelia/portrait.webp"
+      ],
+      "priority": 2,
+      "prompt": "Match the reference's art style only (do not copy the woman or anything she holds): clean Art Nouveau illustration, smooth confident outlines, flat colors with subtle gradients, minimal texture. Rich black robes of an archmage embroidered with silver runes, hanging upright as if worn by an invisible man. Centered object on a deep blue background (#1b2a5a) with one large pale gold circle behind it. No text, no letters, no border frame, no watermark.",
+      "notes": "完成后在 src/content/bios/figures/dalamar.md 的 phases[4].items[0] 加 image: legends/figures/dalamar/items/archmagi-robe.webp"
     }
   ]
 }
