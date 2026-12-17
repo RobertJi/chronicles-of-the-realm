@@ -1,4 +1,5 @@
 ---
+worlds: [faerun]
 slug: szass-tam
 section: figures
 order: 2

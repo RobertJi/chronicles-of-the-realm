@@ -1,4 +1,5 @@
 ---
+worlds: [faerun]
 slug: halruaa-relics
 section: relics
 order: 24

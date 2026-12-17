@@ -1,4 +1,5 @@
 ---
+worlds: []
 slug: ashardalon
 section: figures
 order: 40

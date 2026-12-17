@@ -1,4 +1,6 @@
 ---
+worlds: [faerun]
+common: true
 slug: brass-dragon
 name: 黄铜龙
 en: "Brass Dragon"

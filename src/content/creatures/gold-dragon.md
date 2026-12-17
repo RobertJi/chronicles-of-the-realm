@@ -1,4 +1,6 @@
 ---
+worlds: [dragonlance]
+common: true
 slug: gold-dragon
 name: 金龙
 en: "Gold Dragon"

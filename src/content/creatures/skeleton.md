@@ -1,4 +1,6 @@
 ---
+worlds: [greyhawk]
+common: true
 slug: skeleton
 name: 骷髅
 en: "Skeleton"

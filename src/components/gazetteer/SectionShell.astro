@@ -14,7 +14,7 @@ const S = SECTIONS.find((s) => s.id === id)!;
 const others = PARTS.filter((s) => s.id !== id);
 ---
 
-<Base title={`${S.name}｜地理志`} description={S.lede}>
+<Base title={`${S.name}｜地理志`} description={S.lede} worlds={['greyhawk']} common>
   <div class:list={['gz', `gz-${id}`]}>
     <div class="wrap gz-crumb"><a href="/gazetteer/">地理志</a><span aria-hidden="true">/</span>{S.name}</div>
 

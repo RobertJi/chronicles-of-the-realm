@@ -1,4 +1,6 @@
 ---
+worlds: [faerun, eberron]
+common: true
 slug: orc
 name: 兽人
 en: "Orc"

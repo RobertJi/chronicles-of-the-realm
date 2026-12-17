@@ -1,4 +1,6 @@
 ---
+worlds: [faerun]
+common: true
 slug: succubus
 name: 魅魔
 en: Succubus

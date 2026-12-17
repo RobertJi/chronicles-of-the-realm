@@ -1,4 +1,5 @@
 ---
+worlds: [faerun]
 slug: divine-rank
 section: notes
 order: 5

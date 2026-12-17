@@ -1,4 +1,6 @@
 ---
+worlds: [eberron]
+common: true
 slug: doppelganger
 name: 变形怪
 en: "Doppelganger"

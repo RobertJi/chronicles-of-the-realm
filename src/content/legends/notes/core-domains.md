@@ -1,4 +1,5 @@
 ---
+worlds: [greyhawk]
 slug: core-domains
 section: notes
 order: 7

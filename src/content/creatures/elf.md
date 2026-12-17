@@ -1,4 +1,6 @@
 ---
+worlds: [faerun, dragonlance, eberron, ravenloft]
+common: true
 slug: elf
 name: 精灵
 en: "Elf"

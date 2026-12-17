@@ -1,4 +1,6 @@
 ---
+worlds: [faerun]
+common: true
 slug: dragon-turtle
 name: 龙龟
 en: "Dragon Turtle"

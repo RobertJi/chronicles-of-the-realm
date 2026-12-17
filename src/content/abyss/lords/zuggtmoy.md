@@ -1,4 +1,5 @@
 ---
+worlds: [greyhawk]
 order: 14
 slug: zuggtmoy
 name: 祖格莫伊

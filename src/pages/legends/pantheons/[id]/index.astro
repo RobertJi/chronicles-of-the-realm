@@ -3,6 +3,7 @@
 import Base from '../../../../layouts/Base.astro';
 import GodFrame from '../../../../components/legends/GodFrame.astro';
 import { getPantheons } from '../../../../lib/legends';
+import { godWorlds } from '../../../../lib/settings';
 import '../../../../styles/abyss.css';
 
 export async function getStaticPaths() {
@@ -24,14 +25,15 @@ const { p, prev, next } = Astro.props;
       <p class="kicker">{p.group}</p>
       <h1>{p.name}</h1>
       <p class="hero-en latin">{p.en}</p>
-      <p class="lede">{`${p.lede}共 ${p.gods.length} 位。`}</p>
+      <p class="lede">{p.lede}</p>
     </header>
 
-    <section class="wrap">
+    <section class="wrap" data-scope-group>
+      <p>共 <span data-group-count>{p.gods.length}</span> 位</p>
       <ul class="gallery small gods">
         {
           p.gods.map((g) => (
-            <li id={g.key}>
+            <li id={g.key} data-worlds={godWorlds(g).join(' ')}>
               <a href={g.href}>
                 <GodFrame god={g} />
                 <span class="g-epithet">{g.rankName || ' '}</span>
@@ -46,9 +48,9 @@ const { p, prev, next } = Astro.props;
     </section>
 
     <nav class="wrap pager" aria-label="翻页">
-      <a href={`/legends/pantheons/${prev.id}/`}><span>上一个神系</span>{prev.name}</a>
+      <a data-all-worlds href={`/legends/pantheons/${prev.id}/`}><span>上一个神系</span>{prev.name}</a>
       <a href="/legends/" class="mid">神明和传奇</a>
-      <a href={`/legends/pantheons/${next.id}/`}><span>下一个神系</span>{next.name}</a>
+      <a data-all-worlds href={`/legends/pantheons/${next.id}/`}><span>下一个神系</span>{next.name}</a>
     </nav>
   </div>
 </Base>

@@ -1,4 +1,6 @@
 ---
+worlds: [faerun]
+common: true
 slug: water-elemental
 name: 水元素
 en: "Water Elemental"

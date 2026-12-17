@@ -1,4 +1,6 @@
 ---
+worlds: [eberron]
+common: true
 slug: poison-dusk-lizardfolk
 name: 毒暮蜥蜴人
 en: "Poison Dusk Lizardfolk"

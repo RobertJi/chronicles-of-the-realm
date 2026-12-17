@@ -1,15 +1,15 @@
 ---
 /**
- * 地理志首页：一张诸界总图，下面是大轮三部的目录，再下面是主物质界一部（里面是费伦一卷）。
+ * 地理志首页：一张诸界总图，下面是大轮三部的目录，再下面是主物质界一部（各世界的地理卷）。
  * 一卷属于哪一部看 src/content/gazetteer/ 里的 kind；三部的定义在 src/lib/cosmos.ts。
  */
 import Base from '../../layouts/Base.astro';
 import VolumeHead from '../../components/VolumeHead.astro';
+import WorldDirectory from '../../components/gazetteer/WorldDirectory.astro';
 import CosmosMap from '../../components/gazetteer/CosmosMap.astro';
 import Emblem from '../../components/gazetteer/Emblem.astro';
-import { getGazetteer } from '../../lib/content';
+import { getGazetteer, getFaerun, getWorlds } from '../../lib/content';
 import { SECTIONS, MATERIAL, WHEEL, HUB, ARMILLARY } from '../../lib/cosmos';
-import { getFaerun, getWorlds } from '../../lib/content';
 import { worldHref } from '../../lib/worlds';
 import { FAERUN, FAERUN_SHELVES, faerunHref } from '../../lib/faerun';
 import '../../styles/gazetteer.css';
@@ -40,6 +40,8 @@ const others = all.filter((e) => !SECTIONS.some((s) => s.kind === e.data.kind)).
       从凡人居住的主物质界，穿过三重帷幕，去往元素的故乡和诸神的国度。
     </VolumeHead>
 
+    <WorldDirectory />
+    <div data-worlds="greyhawk" data-common>
     <figure class="wrap gz-home-map">
       <CosmosMap mode="overview" entries={all} />
       <figcaption>诸界总图：点一部进去。</figcaption>
@@ -83,7 +85,8 @@ const others = all.filter((e) => !SECTIONS.some((s) => s.kind === e.data.kind)).
       )
     }
 
-    <section class="wrap gz-parts gz-parts-single" aria-label="主物质界">
+    </div>
+    <section class="wrap gz-parts gz-parts-single" aria-label="主物质界" data-all-worlds>
       <article class="gz-part">
         <a class="gz-part-head" href={MATERIAL.href}>
           <Emblem id="material" />

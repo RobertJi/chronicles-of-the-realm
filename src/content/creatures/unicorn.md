@@ -1,4 +1,6 @@
 ---
+worlds: [faerun]
+common: true
 slug: unicorn
 name: 独角兽
 en: "Unicorn"

@@ -4,6 +4,7 @@ import Base from '../../../../layouts/Base.astro';
 import GodFrame from '../../../../components/legends/GodFrame.astro';
 import StatCards from '../../../../components/abyss/StatCards.astro';
 import { getPantheons } from '../../../../lib/legends';
+import { godWorlds } from '../../../../lib/settings';
 import { createLinker } from '../../../../lib/lexicon.mjs';
 import '../../../../styles/abyss.css';
 
@@ -30,7 +31,7 @@ const facts: [string, string][] = [
 const frames: Record<string, string> = { '3 版': '3 版《神祇与半神》', 费伦: '费伦诸界', 地理志: '地理志', 龙枪: '《龙枪战役设定》' };
 ---
 
-<Base title={`${g.name} · ${p.name}`} description={summary || `${p.name}的一位神。`}>
+<Base title={`${g.name} · ${p.name}`} description={summary || `${p.name}的一位神。`} worlds={godWorlds(g)}>
   <article class="abyss god">
     <div class="wrap">
       <p class="crumb"><a href="/legends/">神明和传奇</a><span>/</span><a href={up}>{p.name}</a></p>
@@ -116,9 +117,9 @@ const frames: Record<string, string> = { '3 版': '3 版《神祇与半神》', 
     }
 
     <nav class="wrap pager" aria-label="翻页">
-      {prev !== g ? <a href={prev.href}><span>上一位</span>{prev.name}</a> : <span />}
+      {prev !== g ? <a data-worlds={godWorlds(prev).join(' ')} href={prev.href}><span>上一位</span>{prev.name}</a> : <span />}
       <a href={up} class="mid">{p.name}</a>
-      {next !== g ? <a href={next.href}><span>下一位</span>{next.name}</a> : <span />}
+      {next !== g ? <a data-worlds={godWorlds(next).join(' ')} href={next.href}><span>下一位</span>{next.name}</a> : <span />}
     </nav>
   </article>
 </Base>

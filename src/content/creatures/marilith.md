@@ -1,4 +1,6 @@
 ---
+worlds: [faerun]
+common: true
 slug: marilith
 name: 六臂蛇魔
 en: Marilith

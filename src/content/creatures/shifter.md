@@ -1,4 +1,5 @@
 ---
+worlds: [eberron]
 slug: shifter
 name: 兽裔
 en: "Shifter"

@@ -932,6 +932,7 @@ body:has(.abyss) {
   text-align:right;
 }
 .abyss .pager .mid {
+  grid-column:2;
   font-weight:400;
   font-size:.9rem;
   letter-spacing:.2em;
@@ -1087,6 +1088,12 @@ body:has(.abyss) {
   }
   .abyss .pager .mid {
     display:none;
+  }
+  .abyss .pager:has([hidden]) .mid {
+    display:block;
+    grid-row:2;
+    grid-column:1 / -1;
+    text-align:center;
   }
 }
 

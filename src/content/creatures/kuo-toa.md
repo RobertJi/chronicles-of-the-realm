@@ -1,4 +1,6 @@
 ---
+worlds: [faerun]
+common: true
 slug: kuo-toa
 name: 寇涛鱼人
 en: "Kuo-Toa"

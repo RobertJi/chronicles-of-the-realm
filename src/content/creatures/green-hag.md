@@ -1,4 +1,6 @@
 ---
+worlds: [eberron]
+common: true
 slug: green-hag
 name: 绿鬼婆
 en: "Green Hag"

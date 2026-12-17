@@ -1,4 +1,5 @@
 ---
+worlds: [dragonlance]
 slug: gilthas-kerianseray
 section: figures
 order: 36

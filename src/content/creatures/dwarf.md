@@ -1,4 +1,6 @@
 ---
+worlds: [faerun, dragonlance, eberron, ravenloft]
+common: true
 slug: dwarf
 name: 矮人
 en: "Dwarf"

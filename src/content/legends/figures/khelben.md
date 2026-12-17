@@ -1,4 +1,5 @@
 ---
+worlds: [faerun]
 slug: khelben
 section: figures
 order: 10

@@ -1,4 +1,5 @@
 ---
+worlds: [eberron]
 slug: changeling
 name: 幻身灵
 en: "Changeling"

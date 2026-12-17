@@ -1,4 +1,6 @@
 ---
+worlds: [faerun]
+common: true
 slug: vaporighu
 name: 毒雾魔
 en: "Vaporighu"

@@ -1,4 +1,5 @@
 ---
+worlds: [faerun]
 slug: storm
 section: figures
 order: 4

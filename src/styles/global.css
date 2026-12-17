@@ -35,7 +35,7 @@
   color-scheme: dark;
 }
 
-@media (max-width: 720px) {
+@media (max-width: 820px) {
   :root {
     --header-height: 4.875rem;
     --gutter: clamp(0.875rem, 4.6vw, 1.25rem);
@@ -47,6 +47,8 @@
 *::after {
   box-sizing: border-box;
 }
+
+[hidden] { display: none !important; }
 
 html {
   background: var(--lapis-night);

@@ -1,0 +1,78 @@
+---
+import { overview, SETTINGS, type World } from '../lib/settings';
+import { asset } from '../lib/assets';
+
+interface Props { world: World; compact?: boolean }
+const { world, compact } = Astro.props;
+const w = SETTINGS[world];
+---
+<div class:list={['panorama', world, { compact }]}>
+  <img src={asset(w.cover)} alt="" width="1080" height="1440" loading={compact ? 'lazy' : 'eager'} />
+  <div class:list={['caption', { wrap: !compact }]}>
+    <span class="imprint">{w.setting}</span>
+    {compact ? (
+      <h2><a href={overview(world)}>{w.name}<i class="latin">{w.en}</i></a></h2>
+    ) : (
+      <h1>{w.name}<i class="latin">{w.en}</i></h1>
+    )}
+    <p>{w.place}</p>
+    {compact ? <span class="turn" aria-hidden="true">→</span> : <a class="return" href="/worlds/" data-unscoped>← 全部世界</a>}
+  </div>
+</div>
+
+<style>
+  .panorama {
+    position: relative;
+    isolation: isolate;
+    background: #11192a;
+    border-block-end: 1px solid var(--gilt-soft);
+    display: grid;
+    align-items: center;
+    min-height: clamp(16rem, 24vw, 23rem);
+    overflow: hidden;
+  }
+  .panorama img {
+    position: absolute;
+    inset: 0 0 0 auto;
+    z-index: -2;
+    width: min(100%, 86rem);
+    height: 100%;
+    object-fit: cover;
+    object-position: 50% 36%;
+    transition: transform .6s ease;
+  }
+  .athas img { object-position: 50% 21%; }
+  .panorama::before {
+    position: absolute;
+    z-index: -1;
+    content: '';
+    inset: 0;
+    background: linear-gradient(90deg, #121928 0%, #131a2bf2 20%, #151c2dba 38%, transparent 78%),
+                linear-gradient(0deg, #13192b75, transparent 60%);
+  }
+  .caption { padding-block: 1.8rem; }
+  .imprint, .return, .turn { color: var(--gold-ink); font-size: .93rem; letter-spacing: .13em; }
+  .imprint::before { content: ''; display: inline-block; background: var(--gilt); clip-path: var(--star); width: 1em; height: 1em; margin-right: .7rem; vertical-align: -.06em; }
+  h1, h2 { letter-spacing: .1em; margin: .4rem 0; font-weight: 700; line-height: 1.28; text-shadow: 0 2px 12px #11182770; }
+  h1 { font-size: clamp(2.6rem, 5.2vw, 4rem); }
+  i { color: var(--gold-ink); font-size: .54em; margin-left: .65em; font-weight: 400; display: inline-block; }
+  a { text-decoration: none; }
+  p { margin: 0; color: #e3dac8; font-size: 1.02rem; letter-spacing: .055em; }
+  .return { display: inline-block; margin-top: 1.4rem; }
+  .compact { min-height: clamp(12rem, 18vw, 15rem); border: 1px solid var(--gilt-soft); }
+  .compact .caption { padding: clamp(1.1rem, 3vw, 2rem); }
+  .compact::before { background: linear-gradient(90deg, #101724f5, #151c2db5 38%, #141b2d10 92%),linear-gradient(0deg,#1017247a,transparent); }
+  h2 { font-size: clamp(1.85rem, 3.2vw, 2.5rem); }
+  h2 a::after { content: ''; position: absolute; inset: 0; }
+  .compact:focus-within { outline: 2px solid var(--gold-ink); outline-offset: 3px; }
+  .turn { font: 1.6rem/1.3 var(--fell); }
+  .compact p { font-size: .91rem; }
+  @media (prefers-reduced-motion: no-preference) {
+    .compact:hover img { transform: scale(1.045); }
+  }
+  @media (max-width: 640px) {
+    .panorama::before { background: linear-gradient(90deg, #101624e8, #151c2d36),linear-gradient(0deg,#101624bf,transparent 95%); }
+    h1 i { font-size: 1.18rem; }
+    p { font-size: .94rem; }
+  }
+</style>

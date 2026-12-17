@@ -1,4 +1,6 @@
 ---
+worlds: [faerun]
+common: true
 slug: kobold
 name: 狗头人
 en: "Kobold"

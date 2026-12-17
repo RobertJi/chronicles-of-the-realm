@@ -1,4 +1,6 @@
 ---
+worlds: [faerun]
+common: true
 slug: glabrezu
 name: 迷诱魔
 en: Glabrezu

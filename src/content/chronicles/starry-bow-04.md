@@ -1,4 +1,5 @@
 ---
+worlds: [faerun]
 title: 暮风之战
 series: 星穹之矢传
 chapter: 第四章

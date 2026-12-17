@@ -1,4 +1,6 @@
 ---
+worlds: [eberron]
+common: true
 slug: medusa
 name: 美杜莎
 en: "Medusa"

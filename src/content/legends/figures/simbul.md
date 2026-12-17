@@ -1,4 +1,5 @@
 ---
+worlds: [faerun]
 slug: simbul
 section: figures
 order: 2

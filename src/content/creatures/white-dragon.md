@@ -1,4 +1,6 @@
 ---
+worlds: [faerun, dragonlance]
+common: true
 slug: white-dragon
 name: 白龙
 en: "White Dragon"

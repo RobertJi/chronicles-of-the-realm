@@ -1,4 +1,5 @@
 ---
+worlds: [dragonlance]
 slug: mishakal-relics
 section: relics
 order: 31

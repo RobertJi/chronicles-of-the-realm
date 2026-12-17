@@ -1,4 +1,6 @@
 ---
+worlds: [faerun]
+common: true
 slug: fire-elemental
 name: 火元素
 en: "Fire Elemental"

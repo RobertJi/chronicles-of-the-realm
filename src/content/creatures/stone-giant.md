@@ -1,4 +1,6 @@
 ---
+worlds: [faerun]
+common: true
 slug: stone-giant
 name: 石巨人
 en: "Stone Giant"

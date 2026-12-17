@@ -1,4 +1,5 @@
 ---
+worlds: [dragonlance]
 slug: tas-items
 section: relics
 order: 32

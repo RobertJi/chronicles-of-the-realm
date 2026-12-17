@@ -1,4 +1,5 @@
 ---
+worlds: [faerun]
 title: 星穹之矢
 series: 星穹之矢传
 chapter: 第五章

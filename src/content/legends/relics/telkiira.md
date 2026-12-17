@@ -1,4 +1,5 @@
 ---
+worlds: [faerun]
 slug: telkiira
 section: relics
 order: 21

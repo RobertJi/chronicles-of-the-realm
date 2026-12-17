@@ -18,8 +18,8 @@ const { items, title = '原书插图' } = Astro.props;
         {title}
         <span class="latin">Plates</span>
       </h2>
-      {items.map((f) => (
-        <figure class="zfig" data-zfig>
+      {items.map((f, i) => (
+        <figure class="zfig" data-zfig id={`plate-${i + 1}`}>
           <button type="button" class="zfig-btn" data-zoom={asset(f.image)} data-zoom-cap={f.caption} aria-label={`看大图：${f.alt}`}>
             <img src={asset(f.image)} alt={f.alt} loading="lazy" decoding="async" onerror="const s=this.closest('[data-figs]');this.closest('[data-zfig]').remove();if(s&&!s.querySelector('[data-zfig]'))s.remove()" />
           </button>

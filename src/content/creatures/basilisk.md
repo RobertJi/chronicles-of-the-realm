@@ -1,4 +1,6 @@
 ---
+worlds: [eberron]
+common: true
 slug: basilisk
 name: 石化蜥蜴
 en: "Basilisk"

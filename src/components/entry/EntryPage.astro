@@ -22,8 +22,8 @@ interface Props {
   shelf: Shelf;
   href: string; // 这一页自己的网址
   crumbs: { href: string; label: string }[];
-  prev?: { href: string; name: string };
-  next?: { href: string; name: string };
+  prev?: { href: string; name: string; worlds?: string[] };
+  next?: { href: string; name: string; worlds?: string[] };
   up: { href: string; label: string };
   sidebarAt?: string; // 边栏挂点，如 faerun/lands/cormyr
   bio?: CollectionEntry<'bios'>; // 传奇人物的传记：有就加「人物变迁」一节
@@ -37,7 +37,7 @@ const phases = bio?.data.phases ?? [];
 const bioBody = bio?.rendered?.html ?? '';
 ---
 
-<Base title={`${d.name} · ${up.label}`} description={d.tagline}>
+<Base title={`${d.name} · ${up.label}`} description={d.tagline} worlds={d.worlds}>
   <article class="abyss entry">
     <div class="wrap">
       <p class="crumb">
@@ -173,9 +173,9 @@ const bioBody = bio?.rendered?.html ?? '';
     }
 
     <nav class="wrap pager" aria-label="翻页">
-      {prev ? <a href={prev.href}><span>上一条</span>{prev.name}</a> : <span />}
+      {prev ? <a data-worlds={prev.worlds?.join(' ')} href={prev.href}><span>上一条</span>{prev.name}</a> : <span />}
       <a href={up.href} class="mid">{up.label}</a>
-      {next ? <a href={next.href}><span>下一条</span>{next.name}</a> : <span />}
+      {next ? <a data-worlds={next.worlds?.join(' ')} href={next.href}><span>下一条</span>{next.name}</a> : <span />}
     </nav>
   </article>
 </Base>

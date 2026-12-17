@@ -1,4 +1,6 @@
 ---
+worlds: [faerun]
+common: true
 slug: bladeling
 name: 刃民
 en: "Bladeling"

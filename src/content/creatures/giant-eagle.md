@@ -1,4 +1,6 @@
 ---
+worlds: [faerun]
+common: true
 slug: giant-eagle
 name: 巨鹰
 en: "Giant Eagle"

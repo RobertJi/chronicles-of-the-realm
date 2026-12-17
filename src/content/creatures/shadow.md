@@ -1,4 +1,6 @@
 ---
+worlds: [faerun]
+common: true
 slug: shadow
 name: 影怪
 en: "Shadow"

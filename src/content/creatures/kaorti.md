@@ -1,4 +1,6 @@
 ---
+worlds: [faerun]
+common: true
 slug: kaorti
 name: 弄体怪
 en: "Kaorti"

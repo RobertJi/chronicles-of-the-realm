@@ -1,4 +1,6 @@
 ---
+worlds: [faerun, eberron]
+common: true
 slug: gnome
 name: 侏儒
 en: "Gnome"

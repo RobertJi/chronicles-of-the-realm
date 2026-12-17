@@ -1,4 +1,5 @@
 ---
+worlds: []
 slug: regalia-of-might
 section: relics
 order: 15

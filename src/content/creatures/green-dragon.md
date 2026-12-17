@@ -1,4 +1,6 @@
 ---
+worlds: [faerun, dragonlance]
+common: true
 slug: green-dragon
 name: 绿龙
 en: "Green Dragon"

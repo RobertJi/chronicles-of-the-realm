@@ -1,4 +1,5 @@
 ---
+worlds: [eberron]
 slug: living-spell
 name: 活化法术
 en: "Living Spell"

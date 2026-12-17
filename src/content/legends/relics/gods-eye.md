@@ -1,4 +1,5 @@
 ---
+worlds: [dragonlance]
 slug: gods-eye
 section: relics
 order: 28

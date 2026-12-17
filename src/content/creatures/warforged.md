@@ -1,4 +1,5 @@
 ---
+worlds: [eberron]
 slug: warforged
 name: 战铸人
 en: "Warforged"

@@ -1,4 +1,5 @@
 ---
+worlds: [faerun]
 slug: elminster
 section: figures
 order: 1

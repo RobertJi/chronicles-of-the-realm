@@ -1,4 +1,6 @@
 ---
+worlds: [faerun, dragonlance]
+common: true
 slug: red-dragon
 name: 红龙
 en: "Red Dragon"

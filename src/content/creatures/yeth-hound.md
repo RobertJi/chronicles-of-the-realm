@@ -1,4 +1,6 @@
 ---
+worlds: [faerun]
+common: true
 slug: yeth-hound
 name: 叶斯猎犬
 en: "Yeth Hound"

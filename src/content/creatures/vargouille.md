@@ -1,4 +1,6 @@
 ---
+worlds: [faerun]
+common: true
 slug: vargouille
 name: 飞头蝠
 en: "Vargouille"

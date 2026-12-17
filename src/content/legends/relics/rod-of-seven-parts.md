@@ -1,4 +1,5 @@
 ---
+worlds: []
 slug: rod-of-seven-parts
 section: relics
 order: 16

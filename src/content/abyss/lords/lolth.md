@@ -1,4 +1,5 @@
 ---
+worlds: [faerun]
 order: 15
 slug: lolth
 name: 罗丝

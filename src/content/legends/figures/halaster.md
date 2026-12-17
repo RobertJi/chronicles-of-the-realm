@@ -1,4 +1,5 @@
 ---
+worlds: [faerun]
 slug: halaster
 section: figures
 order: 14

@@ -1,4 +1,5 @@
 ---
+worlds: [faerun]
 slug: imaskarcana
 section: relics
 order: 20

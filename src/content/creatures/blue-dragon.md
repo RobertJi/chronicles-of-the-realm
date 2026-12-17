@@ -1,4 +1,6 @@
 ---
+worlds: [faerun, dragonlance]
+common: true
 slug: blue-dragon
 name: 蓝龙
 en: "Blue Dragon"

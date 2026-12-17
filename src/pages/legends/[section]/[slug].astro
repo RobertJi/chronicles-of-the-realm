@@ -27,7 +27,7 @@ const s = legendShelf(entry.data.section);
 const up = s.id === 'figures'
   ? { href: '/characters/#figures', label: '知名人物' }
   : { href: '/legends/', label: '神明和传奇' };
-const at = (e: typeof entry) => ({ href: legendHref(s.id, e.data.slug), name: e.data.name });
+const at = (e: typeof entry) => ({ href: legendHref(s.id, e.data.slug), name: e.data.name, worlds: e.data.worlds });
 ---
 
 <EntryPage

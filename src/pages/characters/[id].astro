@@ -20,7 +20,7 @@ const { Content } = await render(entry);
 const related = (await getChronicles()).filter((c) => c.data.characters.some((r) => r.id === entry.id));
 ---
 
-<Base title={data.name} description={data.summary}>
+<Base title={data.name} description={data.summary} worlds={data.worlds}>
   <article>
     <header class="wrap hero">
       <div class="portrait">

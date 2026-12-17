@@ -1,4 +1,5 @@
 ---
+worlds: [faerun]
 title: 灰烬之弦
 series: 星穹之矢传
 chapter: 第二章

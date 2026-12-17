@@ -1,4 +1,5 @@
 ---
+worlds: [ravenloft]
 slug: strahd
 section: figures
 order: 20

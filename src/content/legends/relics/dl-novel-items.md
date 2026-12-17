@@ -1,4 +1,5 @@
 ---
+worlds: [dragonlance]
 slug: dl-novel-items
 section: relics
 order: 33

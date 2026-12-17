@@ -1,4 +1,6 @@
 ---
+worlds: [dragonlance]
+common: true
 slug: griffon
 name: 狮鹫
 en: "Griffon"

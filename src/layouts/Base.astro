@@ -8,17 +8,25 @@ import '@fontsource/im-fell-english-sc/400.css';
 import '../styles/global.css';
 import { SITE } from '../site';
 import { getGazetteer } from '../lib/content';
+import { isWorld, overview, SETTINGS, WORLD_IDS, type World } from '../lib/settings';
 
 interface Props {
   title?: string;
   description?: string;
+  worlds?: readonly World[];
+  common?: boolean;
 }
 const { title, description = SITE.description } = Astro.props;
 const fullTitle = title ? `${title}｜${SITE.title}` : `${SITE.title} · ${SITE.titleEn}`;
-const path = Astro.url.pathname;
+const path = Astro.url.pathname.replace(/\/?$/, '/');
+const [, section, slug] = path.split('/');
+const geography = section === 'gazetteer' && isWorld(slug) ? slug : null;
+const affiliations = geography ? [geography] : Astro.props.worlds;
+const volume = section === 'worlds' && isWorld(slug) ? slug : null;
 // 地理志下面的各个专题（无底深渊等）有自己的路径，打开它们时导航里亮的是「地理志」
 const regions = (await getGazetteer()).flatMap((r) => (r.data.href ? [r.data.href] : []));
 const nav: { href: string; label: string; also?: string[] }[] = [
+  { href: '/worlds/', label: '世界志' },
   { href: '/characters/', label: '人物', also: ['/legends/figures/'] },
   { href: '/chronicles/', label: '编年史' },
   { href: '/gazetteer/', label: '地理志', also: regions },
@@ -26,6 +34,8 @@ const nav: { href: string; label: string; also?: string[] }[] = [
   { href: '/legends/', label: '神明和传奇' },
 ];
 const current = nav.find(item => [item.href, ...(item.also ?? [])].some(p => path.startsWith(p)));
+const category = current?.href ?? '/worlds/';
+const directory = path === category || path === '/gazetteer/material/' || /^\/legends\/pantheons\/[^/]+\/$/.test(path);
 ---
 
 <!doctype html>
@@ -41,7 +51,7 @@ const current = nav.find(item => [item.href, ...(item.also ?? [])].some(p => pat
   </head>
   <body>
     <a class="skip" href="#main">跳到正文</a>
-    <header class="site-header">
+    <header class="site-header" data-category={category} data-directory={directory ? 'true' : undefined}>
       <div class="wrap bar">
         <a class="brand" href="/" aria-label="返回首页">
           <img class="brand-mark" src="/favicon.svg" alt="" width="30" height="30" />
@@ -63,11 +73,40 @@ const current = nav.find(item => [item.href, ...(item.also ?? [])].some(p => pat
             }
           </ul>
         </nav>
+        <label class="world-switch" hidden>
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="19" height="19" stroke="currentColor" fill="none" stroke-width="1.4">
+            <circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2C5 6 5 18 12 22C19 18 19 6 12 2"/>
+          </svg>
+          <select aria-label="切换设定世界">
+            <option value="">全部世界</option>
+            {WORLD_IDS.map(id => <option value={id} selected={id === volume}>{SETTINGS[id].name}</option>)}
+          </select>
+          <svg aria-hidden="true" viewBox="0 0 12 12" width="12" height="12" stroke="currentColor" fill="none"><path d="m1 4 5 5 5-5"/></svg>
+        </label>
       </div>
     </header>
 
     <main id="main">
+      {directory && section !== 'worlds' && (
+        <div class="wrap scope" data-scope-bar hidden>
+          <a href="/worlds/" data-scope-back></a>
+          <label><input type="checkbox" data-shared /> 包含通用资料</label>
+          <a href={category} data-unscoped>全部世界</a>
+        </div>
+      )}
+      {affiliations && (
+        <div class="wrap scope affiliation" aria-label="所属世界">
+          <span>✧</span>
+          {Astro.props.common && affiliations.length > 0 && <span>通用 · 见于</span>}
+          {affiliations.length ? affiliations.map(id => <a href={overview(id)}>{SETTINGS[id].name}</a>)
+            : <a href="/worlds/" data-unscoped>通用资料</a>}
+          <a data-scope-back href="/worlds/" hidden></a>
+        </div>
+      )}
       <slot />
+      {directory && section !== 'worlds' && (
+        <p class="wrap scope-empty" data-scope-empty hidden>本卷暂未收录这类资料。<a href={category} data-unscoped>查看全部世界的{current?.label}</a></p>
+      )}
     </main>
 
     <footer class="site-footer">
@@ -76,6 +115,10 @@ const current = nav.find(item => [item.href, ...(item.also ?? [])].some(p => pat
         <p>{SITE.footer}</p>
       </div>
     </footer>
+    <script>
+      import { setupWorlds } from '../scripts/worlds';
+      setupWorlds();
+    </script>
   </body>
 </html>
 
@@ -135,7 +178,7 @@ const current = nav.find(item => [item.href, ...(item.also ?? [])].some(p => pat
   }
   nav ul {
     display: flex;
-    gap: clamp(1rem, 3vw, 2.25rem);
+    gap: clamp(.7rem, 2.25vw, 2.1rem);
     list-style: none;
     margin: 0;
     padding: 0;
@@ -155,12 +198,59 @@ const current = nav.find(item => [item.href, ...(item.also ?? [])].some(p => pat
   nav a {
     white-space: nowrap;
   }
-  @media (max-width: 720px) {
+  .world-switch {
+    position: relative;
+    display: flex;
+    align-items: center;
+    color: var(--gold-ink);
+    flex: none;
+  }
+  .world-switch svg { position: absolute; pointer-events: none; }
+  .world-switch svg:last-child { right: 0; }
+  .world-switch select {
+    min-height: 2.5rem;
+    appearance: none;
+    border: 0;
+    padding: .25rem 1.05rem .25rem 1.5rem;
+    color: inherit;
+    text-align: center;
+    background: transparent;
+    cursor: pointer;
+  }
+  .world-switch option { color: var(--vellum); background: var(--lapis-night); }
+  .scope {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: .4rem 1.35rem;
+    padding-top: 1rem;
+    color: var(--gold-ink);
+    font-size: .94rem;
+    letter-spacing: .035em;
+  }
+  .scope a { text-decoration: none; }
+  .scope a:hover { text-decoration: underline; }
+  .scope [data-scope-back]:first-child { margin-right: auto; }
+  .scope label { color: var(--vellum); cursor: pointer; }
+  .scope input { accent-color: var(--gilt); vertical-align: middle; }
+  .affiliation { gap: .4rem .9rem; }
+  .affiliation [data-scope-back] { margin-left: auto; }
+  .scope-empty { text-align: center; padding: 2rem 0; }
+  .scope-empty a { display: block; color: var(--gold-ink); padding: .65rem; }
+  @media (max-width: 960px) {
+    nav ul { gap: 1.45vw; }
+    nav a { letter-spacing: .02em; font-size: .95rem; }
+    .brand-en { display: none; }
+  }
+  @media (max-width: 820px) {
     .bar {
-      flex-direction: column;
-      justify-content: end;
+      flex-wrap: wrap;
+      justify-content: space-between;
       gap: 0;
     }
+    .world-switch select { min-height: 2rem; font-size: .95rem; }
+    .scope { gap: .3rem .7rem; font-size: .86rem; }
+    .scope [data-scope-back]:first-child { margin-right: 0; }
     .brand {
       gap: 0.55rem;
       flex: 1;
@@ -172,17 +262,18 @@ const current = nav.find(item => [item.href, ...(item.also ?? [])].some(p => pat
       display: none;
     }
     nav {
+      order: 3;
       width: 100%;
       overflow-x: auto;
     }
     nav ul {
-      gap: 0.375rem;
+      gap: .25rem;
       justify-content: space-between;
     }
     nav a {
       display: block;
-      letter-spacing: 0.048em;
-      font-size: clamp(0.875rem, 3.92vw, 1rem);
+      letter-spacing: .01em;
+      font-size: clamp(.79rem, 3.75vw, 1rem);
       line-height: 2.7rem;
       padding: 0;
     }

@@ -1,4 +1,5 @@
 ---
+worlds: [dragonlance]
 slug: dalamar
 section: figures
 order: 31.5

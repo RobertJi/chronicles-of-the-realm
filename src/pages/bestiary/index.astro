@@ -56,7 +56,7 @@ for (const f of families) {
 <Base title="生物库" description="全站统一的生物名录：每种生物一个标准称谓、一页介绍、一张数据卡。">
   <div class="abyss bestiary">
     <VolumeHead title="生物库" en="Bestiary">
-      <span>{families.length} 个族类，{all.length} 种生物。</span><span>族内按挑战等级排列。</span>
+      <span data-catalog-total>{families.length} 个族类，{all.length} 种生物。</span><span>族内按挑战等级排列。</span>
     </VolumeHead>
     <div class="wrap">
       <div class="filters" role="search" aria-label="检索生物" data-catalog-search hidden>
@@ -90,7 +90,8 @@ for (const f of families) {
           {famSb[f.name].length > 0 && <Sidebars at={`bestiary/family/${f.name}`} only={famSb[f.name]} variant="band" lede="这一族共有的几篇。点一篇，从右边拉出来读；这一族每种生物的页上也挂着。" />}
           <ul class="gallery small">
             {f.list.map(({ id, data: d }) => (
-              <li data-names={[d.name, d.en, ...d.aliases].join(' ')} data-bands={bandsForCreature(d.cr, d.facts?.crText).join(' ')}>
+              <li data-worlds={d.worlds.join(' ')} data-common={d.common || undefined}
+                data-names={[d.name, d.en, ...d.aliases].join(' ')} data-bands={bandsForCreature(d.cr, d.facts?.crText).join(' ')}>
                 <a href={`/bestiary/${id}/`}>
                   <LordArch slug={d.slug} image={d.portrait} palette={d.palette} alt={`${d.name}画像`} />
                   <span class="g-epithet">{d.role}</span>

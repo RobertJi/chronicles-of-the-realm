@@ -21,7 +21,7 @@ for (const c of chronicles) {
         <p class="empty">还没有故事。在 src/content/chronicles/ 下新建一个 Markdown 文件即可。</p>
       ) : (
         [...groups].map(([series, items]) => (
-          <section class="series">
+          <section class="series" data-scope-group>
             <h2>{series}</h2>
             <ChronicleList items={items} />
           </section>

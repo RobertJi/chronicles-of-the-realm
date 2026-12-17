@@ -1,4 +1,6 @@
 ---
+worlds: [faerun, eberron]
+common: true
 slug: hill-giant
 name: 山丘巨人
 en: "Hill Giant"

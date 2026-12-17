@@ -1,4 +1,5 @@
 ---
+worlds: [greyhawk]
 order: 176
 number: "176"
 slug: hollows-heart

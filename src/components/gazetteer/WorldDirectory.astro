@@ -1,0 +1,44 @@
+---
+import { WORLD_IDS, SETTINGS } from '../../lib/settings';
+import { geography, planeLinks } from '../../lib/world-index';
+import { worldHref } from '../../lib/worlds';
+
+const planes = await planeLinks();
+const volumes = await Promise.all(WORLD_IDS.map(async world => ({
+  world,
+  shelves: await geography(world),
+  // 灰鹰页的三部目录已完整列出大轮诸界。
+  links: planes.filter(p => p.worlds.includes(world) && !(p.hub && world === 'greyhawk')),
+})));
+---
+{volumes.map(({world, shelves, links}) => (
+  <section class="wrap book" hidden data-scope-only={world}>
+    {shelves.length ? (
+      <>
+        <h2><a href={worldHref(world)}>{SETTINGS[world].name}地理卷 →</a></h2>
+        <p>{SETTINGS[world].intro}</p>
+        {shelves.map(s => (
+          <div class="part">
+            <h3>{s.href ? <a href={s.href}>{s.title} · {s.list.length}</a> : `${s.title} · ${s.list.length}`}</h3>
+            <ul>{s.list.map(link => <li><a href={link.href}>{link.name}</a></li>)}</ul>
+          </div>
+        ))}
+      </>
+    ) : <p>本卷尚未收录地理条目。<a href="/bestiary/">查阅{SETTINGS[world].name}的生物 →</a></p>}
+    {links.length > 0 && (
+      <div class="part">
+        <h3>相关位面与领主</h3>
+        <ul>{links.map(link => <li><a href={link.href}>{link.name}</a></li>)}</ul>
+      </div>
+    )}
+  </section>
+))}
+<style>
+  .book { margin-block: 1.6rem 3rem; }
+  .book a { text-decoration: none; }
+  .book h2, .book h3 { color: var(--gold-ink); font-weight: 600; }
+  .book h2 { font-size: var(--step-2); letter-spacing: .12em; }
+  .part { padding-block: 1.2rem; border-top: 1px solid var(--gilt-soft); }
+  .part ul { display: flex; gap: .5rem 1.6rem; flex-wrap: wrap; margin: .85rem 0 0; padding: 0; list-style: none; font-size: .96rem; }
+  .part h3 { font-size: var(--step-1); }
+</style>

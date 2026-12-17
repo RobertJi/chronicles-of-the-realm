@@ -1,4 +1,6 @@
 ---
+worlds: [faerun]
+common: true
 slug: gargoyle
 name: 石像鬼
 en: "Gargoyle"

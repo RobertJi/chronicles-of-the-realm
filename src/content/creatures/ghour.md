@@ -1,4 +1,5 @@
 ---
+worlds: [faerun]
 slug: ghour
 name: 牛魔
 en: Ghour

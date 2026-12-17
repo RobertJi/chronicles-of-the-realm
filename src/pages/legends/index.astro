@@ -5,6 +5,8 @@ import VolumeHead from '../../components/VolumeHead.astro';
 import PantheonMark from '../../components/legends/PantheonMark.astro';
 import LordArch from '../../components/abyss/LordArch.astro';
 import { getLegends } from '../../lib/content';
+import { godWorlds } from '../../lib/settings';
+import { worldSidebars } from '../../lib/world-index';
 import { PANTHEON_GROUPS, LEGEND_SHELVES, getPantheons, legendHref } from '../../lib/legends';
 import { crText } from '../../lib/cr';
 import '../../styles/abyss.css';
@@ -15,32 +17,31 @@ const total = pantheons.reduce((n, p) => n + p.gods.length, 0);
 const entries = await getLegends();
 const shelves = LEGEND_SHELVES.filter((s) => s.id !== 'notes').map((s) => ({ ...s, list: entries.filter((e) => e.data.section === s.id) }));
 const notes = entries.filter((e) => e.data.section === 'notes');
+const faiths = (await worldSidebars()).filter(s => s.subject === '信仰');
 const lede = '诸神按神系排，点一个神系进去看里面的神。后面是几位有名有姓的人物，和几件说得出来历的器物。';
 ---
 
 <Base title="神明和传奇" description={lede}>
   <div class="abyss legends">
     <VolumeHead title="神明和传奇" en={'Gods & Legends'}>
-      <span>{pantheons.length} 个神系，{total} 位神。</span><span>另收<a href="/characters/#figures">知名人物</a>与<a href="#relics">传奇器物</a>。</span>
+      <span data-god-summary>{pantheons.length} 个神系，{total} 位神。</span>
+      <span data-all-worlds>另收<a href="/characters/#figures">知名人物</a>与<a href="#relics">传奇器物</a>。</span>
     </VolumeHead>
 
     {
       groups.map((g) => (
-        <section class="wrap pantheon-group">
+        <section class="wrap pantheon-group" data-scope-group data-pantheon-group>
           <h2>{g.name}</h2>
           <ul class="pantheons">
             {g.list.map((p) => (
-              <li>
+              <li data-pantheon>
                 <a href={`/legends/pantheons/${p.id}/`}>
                   <span class="p-name"><PantheonMark id={p.id} />{p.name}</span>
                   <span class="p-en latin">{p.en}</span>
-                  <span class="p-count">{p.gods.length} 位</span>
+                  <span class="p-count"><span data-total>{p.gods.length}</span> 位</span>
                   <span class="p-gods">
-                    {p.gods
-                      .slice(0, 5)
-                      .map((x) => x.name)
-                      .join('、')}
-                    {p.gods.length > 5 && ' ……'}
+                    {p.gods.map((god, i) => <span hidden={i >= 5} data-worlds={godWorlds(god).join(' ')}>{god.name}</span>)}
+                    <span data-more hidden={p.gods.length <= 5}> ……</span>
                   </span>
                 </a>
               </li>
@@ -54,7 +55,7 @@ const lede = '诸神按神系排，点一个神系进去看里面的神。后面
       shelves.map(
         (s) =>
           s.list.length > 0 && (
-            <section class="wrap block" id={s.id}>
+            <section class="wrap block" id={s.id} data-scope-group>
               <div class="gilt-rule" aria-hidden="true">
                 <span />
               </div>
@@ -62,7 +63,7 @@ const lede = '诸神按神系排，点一个神系进去看里面的神。后面
               <p class="block-lede">{s.lede}</p>
               <ul class="gallery small">
                 {s.list.map(({ data: d }) => (
-                  <li>
+                  <li data-worlds={d.worlds.join(' ')}>
                     <a href={legendHref(s.id, d.slug)}>
                       <LordArch slug={d.slug} image={d.image} palette={s.palette} mark={s.id} alt={d.image ? d.name : `${d.name}的图位`} />
                       <span class="g-epithet">{d.role}</span>
@@ -83,16 +84,14 @@ const lede = '诸神按神系排，点一个神系进去看里面的神。后面
     }
 
     {
-      notes.length > 0 && (
-        <div class="wrap">
+      (notes.length > 0 || faiths.length > 0) && (
+        <div class="wrap" data-scope-group>
           <p class="legend-notes">
           附：
-          {notes.map((e, i) => (
-            <>
-              {i > 0 && '、'}
-              <a href={legendHref('notes', e.data.slug)}>{e.data.name}</a>
-            </>
+          {notes.map((e) => (
+            <a data-worlds={e.data.worlds.join(' ')} href={legendHref('notes', e.data.slug)}>{e.data.name}</a>
           ))}
+          {faiths.map(s => <a data-worlds={s.world} href={s.href}>{s.name}</a>)}
           </p>
         </div>
       )
@@ -168,6 +167,8 @@ const lede = '诸神按神系排，点一个神系进去看里面的神。后面
     padding-bottom: 3rem;
     opacity: 0.75;
   }
+  .p-gods [data-worlds]:not([hidden]) ~ [data-worlds]::before,
+  .legend-notes a:not([hidden]) ~ a::before { content: '、'; }
   .legend-notes a {
     color: inherit;
   }

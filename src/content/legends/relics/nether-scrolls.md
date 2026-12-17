@@ -1,4 +1,5 @@
 ---
+worlds: [faerun]
 slug: nether-scrolls
 section: relics
 order: 22

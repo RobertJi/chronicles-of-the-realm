@@ -1,4 +1,6 @@
 ---
+worlds: [faerun]
+common: true
 slug: copper-dragon
 name: 赤铜龙
 en: "Copper Dragon"

@@ -1,4 +1,6 @@
 ---
+worlds: [faerun]
+common: true
 slug: night-hag
 name: 夜鬼婆
 en: "Night Hag"

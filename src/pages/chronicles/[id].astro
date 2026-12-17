@@ -22,7 +22,7 @@ const people = await getEntries(data.characters);
 const lexBody = entry.rendered?.html ? createLinker().html(entry.rendered.html) : undefined;
 ---
 
-<Base title={data.title} description={data.summary}>
+<Base title={data.title} description={data.summary} worlds={data.worlds}>
   <article class="wrap chronicle">
     <header class="head">
       <p class="kicker">
@@ -64,7 +64,7 @@ const lexBody = entry.rendered?.html ? createLinker().html(entry.rendered.html) 
     <nav class="pager" aria-label="上一章与下一章">
       {
         prev ? (
-          <a href={`/chronicles/${prev.id}/`} class="prev">
+          <a data-worlds={prev.data.worlds.join(' ')} href={`/chronicles/${prev.id}/`} class="prev">
             <span>上一章</span>
             {prev.data.title}
           </a>
@@ -74,7 +74,7 @@ const lexBody = entry.rendered?.html ? createLinker().html(entry.rendered.html) 
       }
       {
         next && (
-          <a href={`/chronicles/${next.id}/`} class="next">
+          <a data-worlds={next.data.worlds.join(' ')} href={`/chronicles/${next.id}/`} class="next">
             <span>下一章</span>
             {next.data.title}
           </a>

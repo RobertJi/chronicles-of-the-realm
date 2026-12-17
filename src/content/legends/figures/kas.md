@@ -1,4 +1,5 @@
 ---
+worlds: [greyhawk]
 slug: kas
 section: figures
 order: 22

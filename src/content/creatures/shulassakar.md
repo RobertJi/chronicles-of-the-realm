@@ -1,4 +1,5 @@
 ---
+worlds: [eberron]
 slug: shulassakar
 name: 羽蛇人
 en: "Shulassakar"

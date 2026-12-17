@@ -1,4 +1,6 @@
 ---
+worlds: [faerun]
+common: true
 slug: retriever
 name: 猎魔蛛
 en: Retriever

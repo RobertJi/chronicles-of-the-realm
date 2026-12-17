@@ -1,4 +1,5 @@
 ---
+worlds: [dragonlance]
 slug: raistlin
 section: figures
 order: 31

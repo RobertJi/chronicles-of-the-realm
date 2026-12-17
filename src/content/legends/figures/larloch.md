@@ -1,4 +1,5 @@
 ---
+worlds: [faerun]
 slug: larloch
 section: figures
 order: 12

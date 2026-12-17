@@ -1,4 +1,5 @@
 ---
+worlds: [dragonlance]
 slug: staff-of-magius
 section: relics
 order: 30

@@ -1,4 +1,6 @@
 ---
+worlds: [eberron]
+common: true
 slug: gnoll
 name: 豺狼人
 en: "Gnoll"

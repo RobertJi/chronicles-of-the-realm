@@ -1,4 +1,5 @@
 ---
+worlds: [dragonlance]
 slug: dl-module-items
 section: relics
 order: 34

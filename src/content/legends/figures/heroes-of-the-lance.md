@@ -1,4 +1,5 @@
 ---
+worlds: [dragonlance]
 slug: heroes-of-the-lance
 section: figures
 order: 32

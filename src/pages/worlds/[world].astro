@@ -1,0 +1,102 @@
+---
+import Base from '../../layouts/Base.astro';
+import WorldBanner from '../../components/WorldBanner.astro';
+import ArchFrame from '../../components/ArchFrame.astro';
+import { scoped, SETTINGS, WORLD_IDS } from '../../lib/settings';
+import { planeLinks, worldIndex } from '../../lib/world-index';
+
+export async function getStaticPaths() {
+  const planes = await planeLinks();
+  return Promise.all(WORLD_IDS.map(async world => ({
+    params: { world }, props: { world, ...await worldIndex(world, planes) },
+  })));
+}
+const { world, people, sections } = Astro.props;
+const w = SETTINGS[world];
+const index = (href: string) => scoped(href, world);
+const selected = people.slice(0, 3);
+---
+<Base title={`${w.name} · 世界志`} description={w.intro}>
+  <WorldBanner world={world} />
+  <div class="wrap">
+    <div class:list={['selection', { sparse: selected.length < 3 }]}>
+      {selected.length > 0 && (
+        <section>
+          <h2><a href={index('/characters/')}>人物志 →</a><small>本卷选录</small></h2>
+          <div class="people">
+            {selected.map(person => (
+              <a href={index(person.href)}>
+                <ArchFrame image={person.image} alt={person.name} initial={person.name[0]} loading="eager" />
+                <b>{person.name}</b>
+                <span>{person.kind}</span>
+              </a>
+            ))}
+          </div>
+        </section>
+      )}
+      <nav aria-label="本卷目录">
+        <p>{w.intro}</p>
+        {sections.filter(s => s.id !== 'people' || s.count > selected.length).map(s => (
+          <a href={'#' + s.id}>
+            <b>{s.name}</b>
+            <span>{s.groups.length > 1 ? s.groups.slice(0, 3).map(g => g.title).join('、') : s.groups[0].list.slice(0, 3).map(l => l.name).join('、')}</span>
+            <small>{s.count} <i aria-hidden="true">↓</i></small>
+          </a>
+        ))}
+      </nav>
+    </div>
+    {sections.map(s => (
+      <section id={s.id} class="shelf">
+        <h2><a href={index(s.href)}>{s.name} →</a><small>{s.count} 条</small></h2>
+        {s.groups.map(g => (
+          <div class="group">
+            <h3>{g.href ? <a href={index(g.href)}>{g.title}</a> : g.title}</h3>
+            <ul>
+              {g.list.map(link => <li><a href={index(link.href)}>{link.name}</a></li>)}
+            </ul>
+          </div>
+        ))}
+      </section>
+    ))}
+    <div class="foot">
+      <a href="/worlds/" data-unscoped>← 全部世界</a>
+      <a href="#main">回到卷首 ↑</a>
+    </div>
+  </div>
+</Base>
+<style>
+  a { text-decoration: none; }
+  .selection { display: grid; grid-template-columns: 1.04fr 1fr; gap: clamp(1.7rem,5vw,4rem); margin-block: clamp(1.8rem,4vw,3.2rem); }
+  .selection.sparse { grid-template-columns: minmax(12rem, 1fr) 2fr; }
+  .selection nav:only-child { grid-column: 1 / -1; }
+  h2 { display: flex; align-items: center; gap: 1rem; font-size: var(--step-1); font-weight: 700; letter-spacing: .12em; color: var(--gold-ink); margin-bottom: 1.6rem; }
+  h2::after { content: ''; flex: 1; height: 1px; background: linear-gradient(90deg, var(--gilt-soft), transparent); }
+  h2 small, .people span, nav span, nav small { font-size: .89rem; color: #c8c0af; font-weight: 400; letter-spacing: .03em; }
+  .people { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: clamp(1.1rem,2.2vw,2rem); margin: 0 6px; }
+  .sparse .people { grid-template-columns: repeat(auto-fit,minmax(min(100%,8rem),1fr)); }
+  .people a { text-align: center; max-width: 14rem; }
+  .people b { display: block; font-size: 1.04rem; font-weight: 700; margin-top: 1rem; line-height: 1.5; }
+  nav p { margin: -.25rem 0 1rem; font-size: 1rem; line-height: 1.9; }
+  nav a { display: grid; grid-template-columns: 6.1em 1fr auto; gap: .75rem; align-items: center; padding: .95rem 0; border-top: 1px solid var(--gilt-soft); }
+  nav b, nav i { color: var(--gold-ink); font-style: normal; font-weight: 500; }
+  nav i { margin-left: .45rem; }
+  nav a:hover span, nav a:hover b { color: var(--gilt); }
+  .shelf { margin-block: 3rem; }
+  .shelf h2 { margin-bottom: 1.1rem; }
+  .group { display: grid; grid-template-columns: minmax(8.75rem, 16%) 1fr; gap: 1rem; padding: .85rem 0; }
+  .group + .group { border-top: 1px solid #c1b69529; }
+  h3 { font-size: 1rem; font-weight: 500; color: var(--gold-ink); line-height: 2; }
+  ul { display: flex; flex-wrap: wrap; gap: .25rem 1.6rem; list-style: none; margin: 0; padding: 0; font-size: .98rem; line-height: 2; }
+  .foot { display: flex; justify-content: space-between; margin: 3rem 0; color: var(--gold-ink); font-size: .94rem; }
+  @media (max-width: 800px) {
+    .selection, .selection.sparse { grid-template-columns: 1fr; }
+    .people b { font-size: .98rem; }
+    .sparse .people a { max-width: 10rem; }
+    nav a { font-size: .95rem; gap: .55rem; grid-template-columns: 5.1em 1fr auto; }
+    nav span { font-size: .86rem; }
+    nav i { margin-left: .2rem; }
+    .group { grid-template-columns: 1fr; gap: .25rem; }
+    ul { gap: .35rem 1.25rem; }
+    .group li a { display: inline-block; padding: .2rem 0; }
+  }
+</style>

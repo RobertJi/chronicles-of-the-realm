@@ -1,4 +1,5 @@
 ---
+worlds: [faerun]
 name: 艾瑞莉娅
 nameEn: Aurelia, Lady of the Starry Bow
 epithet: 星穹之矢

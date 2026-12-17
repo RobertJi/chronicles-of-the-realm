@@ -1,4 +1,5 @@
 ---
+worlds: [eberron]
 slug: lord-of-blades
 section: figures
 order: 30

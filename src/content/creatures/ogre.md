@@ -1,4 +1,6 @@
 ---
+worlds: [faerun, eberron]
+common: true
 slug: ogre
 name: 食人魔
 en: "Ogre"

@@ -1,4 +1,6 @@
 ---
+worlds: [faerun, greyhawk, ravenloft]
+common: true
 slug: vampire
 name: 吸血鬼
 en: "Vampire"

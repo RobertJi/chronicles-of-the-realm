@@ -1,4 +1,6 @@
 ---
+worlds: [faerun]
+common: true
 slug: hell-hound
 name: 地狱犬
 en: "Hell Hound"

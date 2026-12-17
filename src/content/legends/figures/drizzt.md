@@ -1,4 +1,5 @@
 ---
+worlds: [faerun]
 slug: drizzt
 section: figures
 order: 13

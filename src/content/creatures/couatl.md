@@ -1,4 +1,6 @@
 ---
+worlds: [eberron]
+common: true
 slug: couatl
 name: 羽蛇
 en: "Couatl"

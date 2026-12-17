@@ -1,4 +1,5 @@
 ---
+worlds: [greyhawk]
 slug: mordenkainen
 section: figures
 order: 11

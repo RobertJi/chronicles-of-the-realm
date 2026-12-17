@@ -1,4 +1,6 @@
 ---
+worlds: [dragonlance, eberron]
+common: true
 slug: black-dragon
 name: 黑龙
 en: "Black Dragon"

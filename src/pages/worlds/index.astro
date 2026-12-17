@@ -1,0 +1,21 @@
+---
+import Base from '../../layouts/Base.astro';
+import WorldBanner from '../../components/WorldBanner.astro';
+import VolumeHead from '../../components/VolumeHead.astro';
+import { WORLD_IDS } from '../../lib/settings';
+import { checkWorlds } from '../../lib/world-index';
+await checkWorlds();
+---
+<Base title="世界志" description="从费伦到克莱恩，按战役世界查阅人物、故事、地方、势力、神明、器物与生物。">
+  <VolumeHead title="世界志" en="Worlds of Adventure">翻开一卷，遇见这片土地上的人、神与故事。</VolumeHead>
+  <div class="wrap volumes">
+    {WORLD_IDS.map(world => <WorldBanner world={world} compact />)}
+  </div>
+  <p class="wrap common">诸界共用的位面与规则　<a href="/gazetteer/outer/">大轮诸界</a>　<a href="/bestiary/types/">生物类型</a>　<a href="/legends/notes/alignment/">阵营</a></p>
+</Base>
+<style>
+  .volumes { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: clamp(1rem, 2.5vw, 2rem); }
+  .common { font-size: .94rem; text-align: center; margin-block: 2.5rem; color: var(--vellum-dim); }
+  .common a { white-space: nowrap; color: var(--gold-ink); }
+  @media(max-width: 740px) { .volumes { grid-template-columns: 1fr; } }
+</style>

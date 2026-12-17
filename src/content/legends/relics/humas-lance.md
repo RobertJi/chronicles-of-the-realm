@@ -1,4 +1,5 @@
 ---
+worlds: [dragonlance]
 slug: humas-lance
 section: relics
 order: 18

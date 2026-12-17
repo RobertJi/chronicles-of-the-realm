@@ -1,4 +1,6 @@
 ---
+worlds: [faerun]
+common: true
 slug: barghest
 name: 巴格斯特
 en: "Barghest"

@@ -1,4 +1,5 @@
 ---
+worlds: [greyhawk]
 order: 6
 slug: fraz-urbluu
 name: 弗拉兹厄鲁

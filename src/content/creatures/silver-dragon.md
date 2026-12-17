@@ -1,4 +1,6 @@
 ---
+worlds: [faerun, dragonlance]
+common: true
 slug: silver-dragon
 name: 银龙
 en: "Silver Dragon"

@@ -1,4 +1,6 @@
 ---
+worlds: [dragonlance, eberron]
+common: true
 slug: minotaur
 name: 牛头人
 en: "Minotaur"

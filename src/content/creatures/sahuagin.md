@@ -1,4 +1,6 @@
 ---
+worlds: [faerun, eberron]
+common: true
 slug: sahuagin
 name: 沙华鱼人
 en: "Sahuagin"

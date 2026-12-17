@@ -1,4 +1,5 @@
 ---
+worlds: [faerun]
 slug: archlich
 name: 大巫妖
 en: "Archlich"

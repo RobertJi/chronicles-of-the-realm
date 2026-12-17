@@ -1,4 +1,6 @@
 ---
+worlds: [faerun]
+common: true
 slug: marid
 name: 水巨灵
 en: "Marid"

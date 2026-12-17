@@ -35,16 +35,16 @@ const gods = (await getGods()).filter((g) => g.homes.some((h) => h.plane === MAT
     </header>
     <div class="wrap">
       <div class="mp-intro">
-      <p class="gz-lede">{MATERIAL.lede}已成 {1 + worlds.length} 卷。</p>
-      <p class="gz-lede">
+      <p class="gz-lede" data-all-worlds>{MATERIAL.lede}已成 {1 + worlds.length} 卷。</p>
+      <p class="gz-lede" data-show-shared>
         照 3 版的说法，一个战役世界有它自己的一个主物质界，各带一套外层位面：核心规则书和灰鹰用<a href="/gazetteer/outer/">大轮</a
         >，费伦用世界树，艾伯伦有十三个绕着它转的位面，克莱恩有自己的一套。两个主物质界不直接相通，要借<a href="/shadow/">阴影位面</a>过去。魔域不是主物质界，是以太迷雾里的一个半位面，因为它从各个世界抓人，也放在这一部。
       </p>
       </div>
     </div>
 
-    <section class="wrap mp-worlds" aria-label="各个世界">
-      <article class="mp-world">
+    <section class="wrap mp-worlds" aria-label="各个世界" data-scope-group>
+      <article class="mp-world" data-worlds="faerun">
         <a class="gz-part-head" href={FAERUN.href}>
           <Emblem id="faerun" />
           <span>
@@ -69,7 +69,7 @@ const gods = (await getGods()).filter((g) => g.homes.some((h) => h.plane === MAT
       </article>
       {
         worlds.map(({ w, shelves: ws }) => (
-          <article class="mp-world">
+          <article class="mp-world" data-worlds={w.id}>
             <a class="gz-part-head" href={worldHref(w.id)}>
               <Emblem id="material" />
               <span>
@@ -98,7 +98,7 @@ const gods = (await getGods()).filter((g) => g.homes.some((h) => h.plane === MAT
 
     {
       gods.length > 0 && (
-        <section class="wrap mp-gods" aria-label="住在主物质界的神">
+      <section class="wrap mp-gods" aria-label="住在主物质界的神" data-show-shared>
           <h2>住在主物质界的神</h2>
           <p class="gz-lede">多数神住在外层位面，这几位照 3 版《神祇与半神》住在主物质界。那本书用的是大轮，说的不是托瑞尔。</p>
           <ul class="gz-part-list">
@@ -112,7 +112,7 @@ const gods = (await getGods()).filter((g) => g.homes.some((h) => h.plane === MAT
       )
     }
 
-    <nav class="wrap gz-others" aria-label="地理志别的几部">
+    <nav class="wrap gz-others" aria-label="地理志别的几部" data-show-shared>
       {
         others.map((o) => (
           <a href={o.href}>

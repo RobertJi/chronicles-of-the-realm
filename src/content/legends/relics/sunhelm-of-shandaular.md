@@ -1,4 +1,5 @@
 ---
+worlds: [faerun]
 slug: sunhelm-of-shandaular
 section: relics
 order: 25

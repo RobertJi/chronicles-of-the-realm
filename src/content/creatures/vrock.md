@@ -1,4 +1,6 @@
 ---
+worlds: [faerun]
+common: true
 slug: vrock
 name: 弗洛魔
 en: Vrock

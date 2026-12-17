@@ -1,4 +1,5 @@
 ---
+worlds: [faerun]
 slug: crown-of-horns
 section: relics
 order: 17

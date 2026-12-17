@@ -1,4 +1,6 @@
 ---
+worlds: [faerun]
+common: true
 slug: githzerai
 name: 吉斯泽莱人
 en: "Githzerai"

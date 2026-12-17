@@ -1,4 +1,5 @@
 ---
+worlds: [faerun]
 order: 66
 number: "66"
 slug: demonweb

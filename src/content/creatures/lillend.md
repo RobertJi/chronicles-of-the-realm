@@ -1,4 +1,6 @@
 ---
+worlds: [faerun]
+common: true
 slug: lillend
 name: 翼蛇人
 en: "Lillend"

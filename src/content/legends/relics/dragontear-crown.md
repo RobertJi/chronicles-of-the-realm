@@ -1,4 +1,5 @@
 ---
+worlds: [faerun]
 slug: dragontear-crown
 section: relics
 order: 27

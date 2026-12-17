@@ -1,4 +1,6 @@
 ---
+worlds: [faerun]
+common: true
 slug: titan
 name: 泰坦
 en: "Titan"

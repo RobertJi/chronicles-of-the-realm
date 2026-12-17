@@ -10,6 +10,7 @@ const [characters, figures, chronicles] = await Promise.all([getCharacters(), ge
 const originals = characters.map(({ id, data: c }) => ({
   href: `/characters/${id}/`,
   name: c.name,
+  worlds: c.worlds,
   en: c.nameEn,
   title: c.epithet,
   portrait: c.portrait,
@@ -21,6 +22,7 @@ const originals = characters.map(({ id, data: c }) => ({
 const famous = figures.map(({ data: f }) => ({
   href: legendHref(f.section, f.slug),
   name: f.name,
+  worlds: f.worlds,
   en: f.en,
   title: f.role,
   portrait: f.image,
@@ -51,7 +53,7 @@ const groups = [
         <h2 id={`heading-${g.id}`}>{g.name}<span class="latin" lang="en">{g.en}</span></h2>
         <ul class:list={['roster', { solo: g.id === 'originals' && g.people.length === 1 }]}>
           {g.people.map((p, i) => (
-            <li data-names={[p.name, p.en, p.title, ...p.aliases].join(' ')}>
+            <li data-worlds={p.worlds.join(' ')} data-names={[p.name, p.en, p.title, ...p.aliases].join(' ')}>
               <a class="person" href={p.href}>
                 <ArchFrame image={p.portrait} alt={`${p.name}立绘`} initial={p.en?.[0] ?? p.name[0]}
                   loading={g.id === 'originals' && i < 2 ? 'eager' : 'lazy'} />
@@ -71,7 +73,7 @@ const groups = [
               {p.chapters.length > 0 && (
                 <div class="stories">
                   {g.people.length === 1
-                    ? p.chapters.map(ch => <a href={`/chronicles/${ch.id}/`}>{ch.data.title}</a>)
+                    ? p.chapters.map(ch => <a data-worlds={ch.data.worlds.join(' ')} href={`/chronicles/${ch.id}/`}>{ch.data.title}</a>)
                     : <a href={`${p.href}#related-title`}>相关篇章 · {p.chapters.length}</a>}
                 </div>
               )}

@@ -1,4 +1,6 @@
 ---
+worlds: [faerun]
+common: true
 slug: achaierai
 name: 阿凯莱鸟
 en: "Achaierai"

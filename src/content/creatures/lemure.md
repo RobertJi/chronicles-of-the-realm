@@ -1,4 +1,6 @@
 ---
+worlds: [faerun]
+common: true
 slug: lemure
 name: 劣魔
 en: "Lemure"

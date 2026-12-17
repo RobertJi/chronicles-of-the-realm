@@ -1,4 +1,5 @@
 ---
+worlds: [faerun]
 slug: huersefful
 section: figures
 order: 3

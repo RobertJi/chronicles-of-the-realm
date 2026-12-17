@@ -1,4 +1,6 @@
 ---
+worlds: [faerun]
+common: true
 slug: beholder
 name: 眼魔
 en: "Beholder"

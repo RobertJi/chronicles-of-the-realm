@@ -1,4 +1,6 @@
 ---
+worlds: [faerun]
+common: true
 slug: durzagon
 name: 杜札贡
 en: "Durzagon"

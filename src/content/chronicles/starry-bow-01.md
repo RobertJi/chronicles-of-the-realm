@@ -1,4 +1,5 @@
 ---
+worlds: [faerun]
 title: 林梢之女
 series: 星穹之矢传
 chapter: 第一章

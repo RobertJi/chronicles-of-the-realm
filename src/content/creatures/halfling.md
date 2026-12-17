@@ -1,4 +1,6 @@
 ---
+worlds: [faerun, eberron]
+common: true
 slug: halfling
 name: 半身人
 en: "Halfling"

@@ -3,6 +3,7 @@ import Base from '../../layouts/Base.astro';
 import Plate from '../../components/abyss/Plate.astro';
 import LordArch from '../../components/abyss/LordArch.astro';
 import { layerArt, scene, type Motif } from '../../lib/abyss-art';
+import { wheelWorlds } from '../../lib/settings';
 import { getPlane } from '../../lib/content';
 import { PLANES, type Plane } from '../../lib/planes';
 import { SECTIONS, sectionOfKind } from '../../lib/cosmos';
@@ -57,7 +58,7 @@ const RACE = [
 const KIND: Record<string, string> = { 敌: 'foe', 盟: 'ally', 谋: 'ally', 情: 'love', 邻: 'near' };
 ---
 
-<Base title={P.name} description={hub.lede}>
+<Base title={P.name} description={hub.lede} worlds={wheelWorlds(hub.worlds)} common>
   <div class:list={['abyss', P.theme]}>
     <div class="wrap">
       <p class="crumb"><a href="/gazetteer/">地理志</a><span>/</span><a href={section.href}>{section.name}</a></p>

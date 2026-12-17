@@ -1,4 +1,5 @@
 ---
+worlds: [dragonlance]
 slug: dragon-overlords
 section: figures
 order: 33

@@ -1,6 +1,9 @@
 import { defineCollection, reference, z } from 'astro:content';
 import { file, glob } from 'astro/loaders';
 import { GAIN_KINDS } from './lib/dnd';
+import { WORLD_IDS } from './lib/settings';
+
+const affiliations = z.array(z.enum(WORLD_IDS)).transform(ids => [...new Set(ids)]).default([]);
 
 /** 3E 六项属性 */
 const abilities = z.object({
@@ -89,6 +92,7 @@ const characters = defineCollection({
   loader: glob({ pattern: '**/*.{md,mdx}', base: './src/content/characters' }),
   schema: () =>
     z.object({
+      worlds: affiliations,
       name: z.string(),
       nameEn: z.string().optional(),
       epithet: z.string().optional(), // 称号，如「灰烬之手」
@@ -135,6 +139,7 @@ const chronicles = defineCollection({
   loader: glob({ pattern: '**/*.{md,mdx}', base: './src/content/chronicles' }),
   schema: () =>
     z.object({
+      worlds: affiliations,
       title: z.string(),
       series: z.string().optional(), // 所属传记，如「星穹之矢传」
       chapter: z.string().optional(), // 如「第一章」
@@ -200,6 +205,7 @@ const figure = z.object({ image: z.string(), alt: z.string(), caption: z.string(
 
 /** 层面：一个 Markdown 文件 = 一层，正文写这一层的样子。各卷共用 */
 const layerSchema = z.object({
+    worlds: affiliations,
     slug: z.string(),
     order: z.number(), // 排序用的层号
     number: z.string(), // 显示用的层号，如「45–47」
@@ -300,6 +306,7 @@ const statCard = demonStat.extend({
 
 /** 领主：一个 Markdown 文件 = 一位，正文写来历。各卷共用 */
 const lordSchema = z.object({
+    worlds: affiliations,
     slug: z.string(),
     aliases: z.array(z.string()).default([]), // 其他译名，正文里出现时同样会链接到这一页
     order: z.number(),
@@ -363,6 +370,8 @@ const acheronLords = lordsOf('acheron');
 const creatures = defineCollection({
   loader: glob({ pattern: '*.md', base: './src/content/creatures' }),
   schema: z.object({
+    worlds: affiliations,
+    common: z.boolean().default(false), // 有世界记载的通用物种仍可由「包含通用资料」找到
     slug: z.string(),
     name: z.string(),
     en: z.string(),
@@ -398,6 +407,7 @@ const creatures = defineCollection({
  * - 神明和传奇里的人物、器物，文件在 src/content/legends/<栏>/ 下，栏在 src/lib/legends.ts 登记
  */
 const entrySchema = z.object({
+  worlds: affiliations,
   slug: z.string(),
   section: z.string(), // 栏的 id，和目录名一样
   order: z.number().default(100),
@@ -479,6 +489,7 @@ const godArt = defineCollection({
 
 /** 专题首页：综述、历史、血战等，都在 hub.yaml 一个文件里。各卷共用 */
 const hubSchema = z.object({
+    worlds: affiliations,
     title: z.string(),
     en: z.string(),
     sub: z.string(),

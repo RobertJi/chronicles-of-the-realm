@@ -1,4 +1,6 @@
 ---
+worlds: [faerun]
+common: true
 slug: howler
 name: 嚎叫兽
 en: "Howler"

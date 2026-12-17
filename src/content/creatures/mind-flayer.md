@@ -1,4 +1,6 @@
 ---
+worlds: [faerun]
+common: true
 slug: mind-flayer
 name: 夺心魔
 en: "Mind Flayer"

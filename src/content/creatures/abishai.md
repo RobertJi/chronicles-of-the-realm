@@ -1,4 +1,6 @@
 ---
+worlds: [faerun]
+common: true
 slug: abishai
 name: 阿比沙魔
 en: "Abishai"

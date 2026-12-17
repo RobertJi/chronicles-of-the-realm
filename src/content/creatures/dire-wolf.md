@@ -1,4 +1,6 @@
 ---
+worlds: [faerun, eberron]
+common: true
 slug: dire-wolf
 name: 恐狼
 en: "Dire Wolf"

@@ -1,4 +1,6 @@
 ---
+worlds: [dragonlance]
+common: true
 slug: sea-hag
 name: 海鬼婆
 en: "Sea Hag"

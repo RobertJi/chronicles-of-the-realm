@@ -1,4 +1,5 @@
 ---
+worlds: [faerun]
 slug: fallen-gods
 section: notes
 order: 6

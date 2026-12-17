@@ -1,4 +1,5 @@
 ---
+worlds: [faerun]
 slug: mythals
 section: relics
 order: 1

@@ -1,4 +1,5 @@
 ---
+worlds: [faerun]
 slug: jathiman-dagger
 section: relics
 order: 26

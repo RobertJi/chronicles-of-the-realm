@@ -1,4 +1,6 @@
 ---
+worlds: [faerun, greyhawk]
+common: true
 slug: lich
 name: 巫妖
 en: "Lich"

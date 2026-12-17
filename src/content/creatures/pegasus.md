@@ -1,4 +1,6 @@
 ---
+worlds: [faerun, eberron]
+common: true
 slug: pegasus
 name: 飞马
 en: "Pegasus"

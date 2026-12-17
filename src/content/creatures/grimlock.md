@@ -1,4 +1,6 @@
 ---
+worlds: [faerun]
+common: true
 slug: grimlock
 name: 盲蛮族
 en: "Grimlock"

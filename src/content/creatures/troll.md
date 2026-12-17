@@ -1,4 +1,6 @@
 ---
+worlds: [eberron]
+common: true
 slug: troll
 name: 巨魔
 en: "Troll"

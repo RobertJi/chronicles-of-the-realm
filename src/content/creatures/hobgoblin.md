@@ -1,4 +1,6 @@
 ---
+worlds: [dragonlance, greyhawk, eberron]
+common: true
 slug: hobgoblin
 name: 大地精
 en: "Hobgoblin"

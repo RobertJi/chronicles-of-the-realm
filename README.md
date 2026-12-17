@@ -47,9 +47,20 @@ assets.config.mjs    图片网址前缀（R2）
 
 图片不放在仓库里，统一托管在 Cloudflare R2。内容文件里只写图片的 R2 路径，例如 `portrait: aurelia/portrait.webp`；Markdown 正文里的插图写完整网址，例如 `![说明](https://chronicles-assets.robertji.com/aurelia/lore/realm.webp)`。
 
+## 世界志与世界归属
+
+`/worlds/` 是总目录，`/worlds/faerun/` 是费伦卷。Astro 构建时按内容生成各卷索引，不需要数据库。栏目通过网址保存筛选，例如 `/characters/?world=faerun`。加上 `&shared=1` 会同时显示通用资料。打开世界志的单卷时，目录只列该卷有记载的资料。
+
+- 自创人物、编年史、生物、传奇人物、器物、杂记、位面层和领主都可以在 Markdown 文件头填写 `worlds: [faerun]`。有多个世界的记载就写成 `worlds: [faerun, eberron]`，共用同一份正文。人物是自创还是知名人物，仍由所在目录决定。
+- 未指定世界或写 `worlds: []` 表示通用。人物、故事和传奇条目请显式填写。通用生物在某卷有记载时，同时写 `worlds` 和 `common: true`，其他卷勾选「包含通用资料」也能找到它。归属依据是本站已有记载，不推断物种的所有可能栖息地。
+- 地理条目、地图、插图沿用地理卷目录，边栏按 `on` 中的世界路径归类。大轮诸界由核心规则与灰鹰共用，位面专题在 `hub.yaml` 的 `worlds` 中补记其他世界。神祇按神系和住所归类，同一位神的地理志专页共用此归属。索引逻辑见 `src/lib/world-index.ts`。
+- 新增世界先在 `src/lib/settings.ts` 的 `WORLD_IDS` 和 `SETTINGS` 登记标识、名称、简介与封面。已有标识为 `faerun`、`dragonlance`、`greyhawk`、`eberron`、`ravenloft`、`athas`。有地理卷时目录名与标识相同。
+
+运行 `node --test scripts/worlds.test.mjs` 校验归属与链接规则。完成 `npm run build` 后，运行 `node scripts/worlds-check.mjs` 检查各卷链接、锚点和详情页归属，找出遗漏的条目。
+
 ## 地理志
 
-页面在 `/gazetteer/`，主导航里的「地理志」。照 3 版的宇宙观分成四部。前三部是大轮的，每部一页、一张图；第四部是主物质界（`/gazetteer/material/`），一个世界一卷，现在只有费伦：
+页面在 `/gazetteer/`，主导航里的「地理志」。照 3 版的宇宙观分成四部。前三部是大轮的，每部一页、一张图。第四部是主物质界（`/gazetteer/material/`），已有费伦、龙枪、灰鹰、艾伯伦和魔域传奇五卷。
 
 - 外层位面 `/gazetteer/outer/`：诸界罗盘。十六个位面按阵营围成一圈，内圈的阵营环标出善恶、守序混乱的偏向，外域在正中做镜子，指向哪个位面就照出它的题图。
 - 内层位面 `/gazetteer/inner/`：元素浑天仪。四元素在赤道上，正负能量在两极；副元素、类元素位面标成暗点。

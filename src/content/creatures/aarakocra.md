@@ -1,4 +1,5 @@
 ---
+worlds: [athas]
 slug: aarakocra
 name: 阿拉柯剌人
 en: "Aarakocra"

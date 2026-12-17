@@ -1,4 +1,6 @@
 ---
+worlds: [faerun, eberron]
+common: true
 slug: lizardfolk
 name: 蜥蜴人
 en: "Lizardfolk"

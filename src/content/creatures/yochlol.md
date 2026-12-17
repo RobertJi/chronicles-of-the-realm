@@ -1,4 +1,6 @@
 ---
+worlds: [faerun]
+common: true
 slug: yochlol
 name: 蜡融妖
 en: Yochlol

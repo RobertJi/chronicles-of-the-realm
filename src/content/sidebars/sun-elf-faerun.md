@@ -3,7 +3,7 @@ title: "费伦的日精灵"
 en: "Sun Elves of Faerûn"
 group: "各支"
 summary: "也叫金精灵，比月精灵少见，多半住在永聚岛。"
-on: [bestiary/elf]
+on: [bestiary/elf, faerun]
 order: 20
 source: "3 版《被遗忘国度战役设定》的种族资料，aland 2007 年摘在纯美苹果园的回帖里。"
 ---

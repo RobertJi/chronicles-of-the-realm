@@ -1,4 +1,6 @@
 ---
+worlds: [faerun]
+common: true
 slug: worg
 name: 座狼
 en: "Worg"

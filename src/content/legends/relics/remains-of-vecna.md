@@ -1,4 +1,5 @@
 ---
+worlds: [greyhawk]
 slug: remains-of-vecna
 section: relics
 order: 2

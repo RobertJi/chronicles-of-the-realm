@@ -1,4 +1,5 @@
 ---
+worlds: [greyhawk]
 order: 3
 slug: grazzt
 name: 格拉兹特

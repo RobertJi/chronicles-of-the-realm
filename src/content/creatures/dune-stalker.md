@@ -1,4 +1,6 @@
 ---
+worlds: [faerun]
+common: true
 slug: dune-stalker
 name: 沙丘潜猎者
 en: "Dune Stalker"

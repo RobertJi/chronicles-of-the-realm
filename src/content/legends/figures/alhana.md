@@ -1,4 +1,5 @@
 ---
+worlds: [dragonlance]
 slug: alhana
 section: figures
 order: 34

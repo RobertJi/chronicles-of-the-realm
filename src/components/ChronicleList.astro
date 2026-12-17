@@ -11,7 +11,7 @@ const { items } = Astro.props;
 <ol class="chron-list">
   {
     items.map((c) => (
-      <li>
+      <li data-worlds={c.data.worlds.join(' ')}>
         <a href={`/chronicles/${c.id}/`}>
           {c.data.cover ? (
             <img src={asset(c.data.cover)} alt="" loading="lazy" decoding="async" class="thumb" />

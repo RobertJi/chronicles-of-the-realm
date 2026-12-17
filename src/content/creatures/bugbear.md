@@ -1,4 +1,6 @@
 ---
+worlds: [faerun, eberron]
+common: true
 slug: bugbear
 name: 熊地精
 en: "Bugbear"

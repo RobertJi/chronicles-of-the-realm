@@ -1,4 +1,6 @@
 ---
+worlds: [faerun]
+common: true
 slug: bebilith
 name: 贝比利斯魔蛛
 en: "Bebilith"

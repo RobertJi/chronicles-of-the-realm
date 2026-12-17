@@ -36,7 +36,7 @@ const bookLine = f && d.source ? (f.page ? `${d.source}，第 ${f.page} 页` : d
 const sourceFull = bookLine ? [bookLine, ...books.filter((b) => b !== d.source)].join('；') : sourceText;
 ---
 
-<Base title={`${d.name} · 生物库`} description={d.tagline}>
+<Base title={`${d.name} · 生物库`} description={d.tagline} worlds={d.worlds} common={d.common}>
   <article class="abyss">
     <div class="wrap">
       <p class="crumb"><a href="/bestiary/">生物库</a><span>/</span>{d.family}</p>
@@ -135,9 +135,9 @@ const sourceFull = bookLine ? [bookLine, ...books.filter((b) => b !== d.source)]
     </div>
 
     <nav class="wrap pager" aria-label="生物翻页">
-      <a href={`/bestiary/${prev.id}/`}><span>上一种</span>{prev.data.name}</a>
+      <a data-worlds={prev.data.worlds.join(' ')} data-common={prev.data.common || undefined} href={`/bestiary/${prev.id}/`}><span>上一种</span>{prev.data.name}</a>
       <a href="/bestiary/" class="mid">全部生物</a>
-      <a href={`/bestiary/${next.id}/`}><span>下一种</span>{next.data.name}</a>
+      <a data-worlds={next.data.worlds.join(' ')} data-common={next.data.common || undefined} href={`/bestiary/${next.id}/`}><span>下一种</span>{next.data.name}</a>
     </nav>
   </article>
 </Base>

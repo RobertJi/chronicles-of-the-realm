@@ -1,4 +1,6 @@
 ---
+worlds: [faerun]
+common: true
 slug: planetar
 name: 异界神侍
 en: "Planetar"

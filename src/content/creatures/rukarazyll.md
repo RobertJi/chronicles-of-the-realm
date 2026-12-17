@@ -1,4 +1,6 @@
 ---
+worlds: [faerun]
+common: true
 slug: rukarazyll
 name: 鲁卡拉齐尔
 en: "Rukarazyll"

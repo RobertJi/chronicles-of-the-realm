@@ -1,4 +1,5 @@
 ---
+worlds: [dragonlance]
 slug: globe-of-present-time
 section: relics
 order: 29

@@ -1,4 +1,5 @@
 ---
+worlds: [faerun]
 slug: alustriel
 section: figures
 order: 3

@@ -1,4 +1,5 @@
 ---
+worlds: [dragonlance]
 slug: linsha-majere
 section: figures
 order: 35

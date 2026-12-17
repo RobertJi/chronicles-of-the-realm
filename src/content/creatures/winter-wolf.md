@@ -1,4 +1,6 @@
 ---
+worlds: [faerun]
+common: true
 slug: winter-wolf
 name: 冬狼
 en: "Winter Wolf"

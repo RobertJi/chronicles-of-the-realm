@@ -1,4 +1,6 @@
 ---
+worlds: [faerun, eberron]
+common: true
 slug: drow
 name: 卓尔
 en: "Drow"

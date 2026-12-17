@@ -1,4 +1,6 @@
 ---
+worlds: [faerun]
+common: true
 slug: chaos-beast
 name: 混沌兽
 en: "Chaos Beast"

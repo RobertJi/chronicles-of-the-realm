@@ -1,4 +1,6 @@
 ---
+worlds: [faerun]
+common: true
 slug: shadow-mastiff
 name: 暗影獒
 en: "Shadow Mastiff"

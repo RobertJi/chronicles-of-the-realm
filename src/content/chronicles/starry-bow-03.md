@@ -1,4 +1,5 @@
 ---
+worlds: [faerun]
 title: 星辉箭术
 series: 星穹之矢传
 chapter: 第三章
