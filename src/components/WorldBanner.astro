@@ -7,7 +7,14 @@ const { world, compact } = Astro.props;
 const w = SETTINGS[world];
 ---
 <div class:list={['panorama', world, { compact }]}>
-  <img src={asset(w.cover)} alt="" width="1080" height="1440" loading={compact ? 'lazy' : 'eager'} />
+  <img
+    src={asset(compact ? w.card : w.cover)}
+    alt={compact ? '' : w.coverAlt}
+    width={compact ? 960 : 1920}
+    height={compact ? 384 : 768}
+    loading={compact ? 'lazy' : 'eager'}
+    fetchpriority={compact ? 'auto' : 'high'}
+  />
   <div class:list={['caption', { wrap: !compact }]}>
     <span class="imprint">{w.setting}</span>
     {compact ? (
@@ -28,27 +35,40 @@ const w = SETTINGS[world];
     border-block-end: 1px solid var(--gilt-soft);
     display: grid;
     align-items: center;
-    min-height: clamp(16rem, 24vw, 23rem);
+    min-height: clamp(16rem, 25vw, 24rem);
     overflow: hidden;
   }
   .panorama img {
     position: absolute;
     inset: 0 0 0 auto;
     z-index: -2;
-    width: min(100%, 86rem);
+    width: 100%;
     height: 100%;
     object-fit: cover;
-    object-position: 50% 36%;
     transition: transform .6s ease;
   }
-  .athas img { object-position: 50% 21%; }
+  /* 保留上沿的三轮月亮和赤日，灰鹰与艾伯伦居中保留近景。 */
+  .faerun img { object-position: 52% 10%; }
+  .dragonlance img { object-position: 27% top; }
+  .athas img { object-position: 56% 26%; }
+  .ravenloft img { object-position: 57% 32%; }
+  .panorama:not(.compact) img {
+    width: min(100%, clamp(48rem, 75vw, 72rem));
+    right: max(0px, (100% - 100rem) / 2);
+    mask-image: linear-gradient(90deg, transparent, black 24%);
+  }
+  @media (min-width: 100rem) {
+    .panorama:not(.compact) img {
+      mask-image: linear-gradient(90deg, transparent, black 24% 91%, transparent);
+    }
+  }
   .panorama::before {
     position: absolute;
     z-index: -1;
     content: '';
     inset: 0;
-    background: linear-gradient(90deg, #121928 0%, #131a2bf2 20%, #151c2dba 38%, transparent 78%),
-                linear-gradient(0deg, #13192b75, transparent 60%);
+    background: linear-gradient(90deg, #121928 0%, #131a2bd6 22%, #151c2d7a 38%, transparent 62%),
+                linear-gradient(0deg, #13192b50, transparent 34%);
   }
   .caption { padding-block: 1.8rem; }
   .imprint, .return, .turn { color: var(--gold-ink); font-size: .93rem; letter-spacing: .13em; }
@@ -59,19 +79,39 @@ const w = SETTINGS[world];
   a { text-decoration: none; }
   p { margin: 0; color: #e3dac8; font-size: 1.02rem; letter-spacing: .055em; }
   .return { display: inline-block; margin-top: 1.4rem; }
-  .compact { min-height: clamp(12rem, 18vw, 15rem); border: 1px solid var(--gilt-soft); }
-  .compact .caption { padding: clamp(1.1rem, 3vw, 2rem); }
-  .compact::before { background: linear-gradient(90deg, #101724f5, #151c2db5 38%, #141b2d10 92%),linear-gradient(0deg,#1017247a,transparent); }
+  .compact {
+    width: 100%;
+    aspect-ratio: 5 / 2;
+    min-height: 12rem;
+    border: 1px solid var(--gilt-soft);
+    container-type: inline-size;
+  }
+  .compact .caption { padding: .6rem clamp(1.1rem, 3vw, 2rem); }
+  .compact::before { background: linear-gradient(90deg, #101724f5, #151c2dc9 26%, #151c2d42 50%, transparent 72%),linear-gradient(0deg,#10172470,transparent 50%); }
   h2 { font-size: clamp(1.85rem, 3.2vw, 2.5rem); }
   h2 a::after { content: ''; position: absolute; inset: 0; }
   .compact:focus-within { outline: 2px solid var(--gold-ink); outline-offset: 3px; }
   .turn { font: 1.6rem/1.3 var(--fell); }
-  .compact p { font-size: .91rem; }
+  .compact p { font-size: .91rem; text-shadow: 0 1px 5px #090d19; }
+  @container (max-width: 29rem) {
+    h2 i { display: block; margin: .15rem 0 0; }
+    .compact .caption { padding-inline: 1.15rem; }
+    h2 { font-size: clamp(1.8rem, 8.5cqi, 2.05rem); }
+    .compact p { max-width: 13em; }
+  }
   @media (prefers-reduced-motion: no-preference) {
     .compact:hover img { transform: scale(1.045); }
   }
   @media (max-width: 640px) {
-    .panorama::before { background: linear-gradient(90deg, #101624e8, #151c2d36),linear-gradient(0deg,#101624bf,transparent 95%); }
+    .panorama:not(.compact) { min-height: auto; }
+    .panorama:not(.compact)::before { background: none; }
+    .panorama:not(.compact) img {
+      position: static;
+      height: auto;
+      mask-image: linear-gradient(black 60%, transparent);
+    }
+    .panorama:not(.compact) .caption { margin-top: -2.5rem; padding-block: .4rem 1.35rem; }
+    .return { margin-top: .85rem; }
     h1 i { font-size: 1.18rem; }
     p { font-size: .94rem; }
   }

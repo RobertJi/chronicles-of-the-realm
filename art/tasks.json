@@ -6,6 +6,306 @@
   "styleReference": "aurelia/portrait.webp",
   "tasks": [
     {
+      "key": "worlds/covers/faerun.webp",
+      "status": "done",
+      "kind": "world-cover",
+      "size": [
+        1920,
+        768
+      ],
+      "aspect": "5:2",
+      "format": "webp",
+      "usedBy": "世界志 · 费伦 · 卷首",
+      "brief": "蓝披风的狮鹫骑士掠过深水城，剑湾的白帆与远山在晨光里展开。",
+      "reference": [],
+      "visualPlan": {
+        "colors": "海蓝、翡翠绿、暖象牙白",
+        "style": "细笔水粉与透明水彩",
+        "light": "朝阳照亮羽尖与港湾",
+        "scene": "深水城与剑湾",
+        "composition": "狮鹫从右向左掠过港湾，城堡居中，左侧松林衬字"
+      },
+      "artDirectionVersion": 2,
+      "source": "imagegen:exec-e321e483-8745-438e-849a-9cc4851366f5",
+      "prompt": "Use case: illustration-story. Create one original, full-bleed panoramic cover painting for a deluxe fantasy tabletop campaign gazetteer. Ultra-wide landscape aspect ratio 5:2 (e.g. 2400 × 960), edge-to-edge art. A single immersive scene, evocative naturalistic draftsmanship, the visual storytelling and deliberate shapes of a treasured hand-painted fantasy book jacket. Stunning at first glance, intricate when enlarged. Art only, no text of any kind, no typography or signs, no emblems, no frame, no logo, no watermark, no UI or vignette. \nArt direction for responsive composition: the LEFT 36 percent is beautifully painted low-contrast darker atmospheric scenery receding into the view, with no primary subject and no bright lights (title added separately later). Strong focal silhouette and light on the RIGHT, centered at 71 percent across the image. The action and important identifying shapes must fit well inside the middle horizontal band, between 24% and 76% of image height, for a very wide banner crop. Continue real scenery into all edges above and below. Don't draw crop guides. No collage, no posterized vector shapes, no CGI, no modern objects.\nFaerûn, the Forgotten Realms — the griffon watch above the Sword Coast. Sweeping aerial view looking down the emerald and turquoise coast to Waterdeep in slanting late-summer morning sun. The hero on the right is a magnificent airborne griffon in profile soaring toward the left over the sunlit harbor. Gracefully banking, the two separate outspread tawny feathered wings catch warm backlight. Noble white eagle head with golden hooked beak, leonine haunches, slender tufted tail. A single small armored human city guard seated astride its back in a windswept sapphire blue cloak. Keep this beautifully drawn griffon patrol prominent but only about one third of the canvas's width and fully inside the frame. Beyond and below it, Mount Waterdeep, a proud high stone castle on the rugged headland above the clustered warm ivory walls and steep slate roofs of the City of Splendors, white-sailed wooden ships on glittering ocean, tiny islands sheltering the bay. Distant high snowcapped mountains beyond green foothills. Foreground shadowed rocky pine cliffs on the far left. Radiant, optimistic, a promise of adventure. Lyrical gouache with subtle watercolor light, crisp delicate brushwork, dashes of gilded sunlight, breezy clouds. No dragons or airships."
+    },
+    {
+      "key": "worlds/covers/faerun-card.webp",
+      "status": "done",
+      "kind": "world-cover",
+      "size": [
+        960,
+        384
+      ],
+      "aspect": "5:2",
+      "format": "webp",
+      "usedBy": "世界志 · 费伦 · 总目录",
+      "brief": "蓝披风的狮鹫骑士掠过深水城，剑湾的白帆与远山在晨光里展开。",
+      "reference": [
+        "worlds/covers/faerun.webp"
+      ],
+      "visualPlan": {
+        "colors": "海蓝、翡翠绿、暖象牙白",
+        "style": "细笔水粉与透明水彩",
+        "light": "朝阳照亮羽尖与港湾",
+        "scene": "深水城与剑湾",
+        "composition": "狮鹫从右向左掠过港湾，城堡居中，左侧松林衬字"
+      },
+      "artDirectionVersion": 2,
+      "source": "imagegen:exec-e321e483-8745-438e-849a-9cc4851366f5",
+      "notes": "由同卷原画等比例缩小导出。"
+    },
+    {
+      "key": "worlds/covers/dragonlance.webp",
+      "status": "done",
+      "kind": "world-cover",
+      "size": [
+        1920,
+        768
+      ],
+      "aspect": "5:2",
+      "format": "webp",
+      "usedBy": "世界志 · 龙枪 · 卷首",
+      "brief": "银月、红月和黑月高悬，持龙枪的骑士驾驭银龙迎向远方的红龙。",
+      "reference": [],
+      "visualPlan": {
+        "colors": "月银、群青、玫红",
+        "style": "古典奇幻油画",
+        "light": "晚霞逆光勾勒龙翼",
+        "scene": "克莱恩的三轮月亮与雪山要塞",
+        "composition": "龙枪横贯画面，保留上缘三月和银龙头部"
+      },
+      "artDirectionVersion": 2,
+      "source": "imagegen:exec-93ff5b81-fcb1-4c6a-bcf7-f03b79f7fcda",
+      "prompt": "Use case: illustration-story. Create one original, full-bleed panoramic cover painting for a deluxe fantasy tabletop campaign gazetteer. Ultra-wide landscape aspect ratio 5:2 (e.g. 2400 × 960), edge-to-edge art. A single immersive scene, evocative naturalistic draftsmanship, the visual storytelling and deliberate shapes of a treasured hand-painted fantasy book jacket. Stunning at first glance, intricate when enlarged. Art only, no text of any kind, no typography or signs, no emblems, no frame, no logo, no watermark, no UI or vignette. \nArt direction for responsive composition: the LEFT 36 percent is beautifully painted low-contrast darker atmospheric scenery receding into the view, with no primary subject and no bright lights (title added separately later). Strong focal silhouette and light on the RIGHT, centered at 71 percent across the image. The action and important identifying shapes must fit well inside the middle horizontal band, between 24% and 76% of image height, for a very wide banner crop. Continue real scenery into all edges above and below. Don't draw crop guides. No collage, no posterized vector shapes, no CGI, no modern objects.\nDragonlance — the skies over Krynn during the War of the Lance. On the right a noble great silver dragon in flight seen in striking side view, soaring towards the left, a living creature with a long curving neck, two horns swept back, chin frill, reflective silver scales, one pair of powerful membranous wings, four tucked taloned legs, a graceful curling tail. A tiny steel-armored Solamnic knight rides astride behind the dragon's neck, bracing an unmistakable very long slender shining silver dragonlance angled horizontally toward the left; small red pennant streams backwards. Dragon is large and dynamic but clearly readable, with its head near 59% across and wings rising at 80%. A MUCH smaller distant red dragon banks out of a blue cloud bank near the center, far from the silver one. Crucial: show the THREE distinct moons of Krynn grouped in the open twilight sky just above and to the left of the silver dragon, around 50-64% across: one larger ivory-white, one smaller ruby red, one small nearly black with the faintest lit rim, separate celestial spheres at slightly different heights, no other moons or suns. Glimpses of the jagged mountains and ruined battlements of a high mountain fortress below. Opulent old-school high fantasy oils, luminous cool silver against deep ultramarine, mauve and wine red thunderclouds, blazing rose sunset light edging the wings. Clean dramatic silhouette, momentum and soaring wonder. Avoid clutter, fire breath, extra heads, tangled dragons, feathered wings."
+    },
+    {
+      "key": "worlds/covers/dragonlance-card.webp",
+      "status": "done",
+      "kind": "world-cover",
+      "size": [
+        960,
+        384
+      ],
+      "aspect": "5:2",
+      "format": "webp",
+      "usedBy": "世界志 · 龙枪 · 总目录",
+      "brief": "银月、红月和黑月高悬，持龙枪的骑士驾驭银龙迎向远方的红龙。",
+      "reference": [
+        "worlds/covers/dragonlance.webp"
+      ],
+      "visualPlan": {
+        "colors": "月银、群青、玫红",
+        "style": "古典奇幻油画",
+        "light": "晚霞逆光勾勒龙翼",
+        "scene": "克莱恩的三轮月亮与雪山要塞",
+        "composition": "龙枪横贯画面，保留上缘三月和银龙头部"
+      },
+      "artDirectionVersion": 2,
+      "source": "imagegen:exec-93ff5b81-fcb1-4c6a-bcf7-f03b79f7fcda",
+      "notes": "由同卷原画等比例缩小导出。"
+    },
+    {
+      "key": "worlds/covers/greyhawk.webp",
+      "status": "done",
+      "kind": "world-cover",
+      "size": [
+        1920,
+        768
+      ],
+      "aspect": "5:2",
+      "format": "webp",
+      "usedBy": "世界志 · 灰鹰 · 卷首",
+      "brief": "三名冒险者沿着荒原小径走向灰鹰城堡的三座残塔，鹰在高空盘旋。",
+      "reference": [],
+      "visualPlan": {
+        "colors": "黄赭、苔绿、赤褐",
+        "style": "钢笔排线与蛋彩",
+        "light": "雨后阳光照亮塔楼",
+        "scene": "塞林坦河谷与灰鹰城堡",
+        "composition": "从石拱门望向险峰，冒险者在右下角引向三塔"
+      },
+      "artDirectionVersion": 2,
+      "source": "imagegen:exec-edb0f981-4c06-42a5-b7ef-fdc011de1ef0",
+      "prompt": "Use case: illustration-story. Create one original, full-bleed panoramic cover painting for a deluxe fantasy tabletop campaign gazetteer. Ultra-wide landscape aspect ratio 5:2 (e.g. 2400 × 960), edge-to-edge art. A single immersive scene, evocative naturalistic draftsmanship, the visual storytelling and deliberate shapes of a treasured hand-painted fantasy book jacket. Stunning at first glance, intricate when enlarged. Art only, no text of any kind, no typography or signs, no emblems, no frame, no logo, no watermark, no UI or vignette. \nArt direction for responsive composition: the LEFT 36 percent is beautifully painted low-contrast darker atmospheric scenery receding into the view, with no primary subject and no bright lights (title added separately later). Strong focal silhouette and light on the RIGHT, centered at 71 percent across the image. The action and important identifying shapes must fit well inside the middle horizontal band, between 24% and 76% of image height, for a very wide banner crop. Continue real scenery into all edges above and below. Don't draw crop guides. No collage, no posterized vector shapes, no CGI, no modern objects.\nGreyhawk — the lure of the legendary megadungeon, a scene of earthy sword-and-sorcery in the Flanaess. As viewed from just inside the shadowed crumbled stone arch of an old trail gate on the LEFT, looking out across tawny moorland to the ruins of Castle Greyhawk. Three unmistakable battered round stone tower keeps on three separate jagged crags linked by narrow, perilous high stone bridges over deep ravines, the largest tower in the center of the cluster. Frame this strong silhouette around 70% of the picture width, against a break of luminous lemon-cream sky. Winding Selintan river, tiny walled trade city on the river further in the distance beyond the hills. In the middle foreground directly below the ruins, a small vivid adventuring party seen from behind, traveling along the descending road: a sturdy mail-clad fighter with round shield and vermilion cloak, a slender wizard with a crooked staff and a short pack-laden dwarf. They are modest figures, only about 15% of image height. A single grey hawk riding the wind in the bright sky. Sun breaks through cool rain clouds, illuminating patches of ochre grass and russet bracken. Textural pen-and-ink hatching under rich tempera, old-school first-edition fantasy wilderness illustration, expressive natural moss, burnt sienna, pewter, flecks of scarlet. A tangible, perilous place. No fairy-tale palace spires, no gothic horror, no giant bird, no dragons."
+    },
+    {
+      "key": "worlds/covers/greyhawk-card.webp",
+      "status": "done",
+      "kind": "world-cover",
+      "size": [
+        960,
+        384
+      ],
+      "aspect": "5:2",
+      "format": "webp",
+      "usedBy": "世界志 · 灰鹰 · 总目录",
+      "brief": "三名冒险者沿着荒原小径走向灰鹰城堡的三座残塔，鹰在高空盘旋。",
+      "reference": [
+        "worlds/covers/greyhawk.webp"
+      ],
+      "visualPlan": {
+        "colors": "黄赭、苔绿、赤褐",
+        "style": "钢笔排线与蛋彩",
+        "light": "雨后阳光照亮塔楼",
+        "scene": "塞林坦河谷与灰鹰城堡",
+        "composition": "从石拱门望向险峰，冒险者在右下角引向三塔"
+      },
+      "artDirectionVersion": 2,
+      "source": "imagegen:exec-edb0f981-4c06-42a5-b7ef-fdc011de1ef0",
+      "notes": "由同卷原画等比例缩小导出。"
+    },
+    {
+      "key": "worlds/covers/eberron.webp",
+      "status": "done",
+      "kind": "world-cover",
+      "size": [
+        1920,
+        768
+      ],
+      "aspect": "5:2",
+      "format": "webp",
+      "usedBy": "世界志 · 艾伯伦 · 卷首",
+      "brief": "一艘带着火元素环的飞空船穿过萨恩的高塔和云桥。",
+      "reference": [],
+      "visualPlan": {
+        "colors": "孔雀绿、青铜、火橙",
+        "style": "建筑水粉画",
+        "light": "火环和灯窗映亮青雾",
+        "scene": "万塔都市萨恩",
+        "composition": "飞空船横穿右侧，群塔与天桥构成垂直纵深"
+      },
+      "artDirectionVersion": 2,
+      "source": "imagegen:exec-cff1ab49-7e24-436b-9d03-891ba4ab0434",
+      "prompt": "Use case: illustration-story. Create one original, full-bleed panoramic cover painting for a deluxe fantasy tabletop campaign gazetteer. Ultra-wide landscape aspect ratio 5:2 (e.g. 2400 × 960), edge-to-edge art. A single immersive scene, evocative naturalistic draftsmanship, the visual storytelling and deliberate shapes of a treasured hand-painted fantasy book jacket. Stunning at first glance, intricate when enlarged. Art only, no text of any kind, no typography or signs, no emblems, no frame, no logo, no watermark, no UI or vignette. \nArt direction for responsive composition: the LEFT 36 percent is beautifully painted low-contrast darker atmospheric scenery receding into the view, with no primary subject and no bright lights (title added separately later). Strong focal silhouette and light on the RIGHT, centered at 71 percent across the image. The action and important identifying shapes must fit well inside the middle horizontal band, between 24% and 76% of image height, for a very wide banner crop. Continue real scenery into all edges above and below. Don't draw crop guides. No collage, no posterized vector shapes, no CGI, no modern objects.\nEberron — an elemental airship threading the heights of Sharn, City of Towers. Dizzying aerial perspective from a dark stone skybridge on the left into an immense chasm between outrageously tall inhabited stone and bronze art-deco fantasy towers, with stepped crowns, arches, minuscule glowing windows, many levels of thin, audacious suspended bridges, in layers above a greenish sea of clouds. The unmistakable focal point center RIGHT is ONE elegant Eberron elemental airship, a sleek dark varnished wooden galleon hull with carved brass reinforcement, a few tiny passengers, no balloon, no sails. Its prow points to the left toward the viewer in a three-quarter view. A single, perfectly legible continuous vertical RING OF LIVING ORANGE FIRE encircles the midsection of the hull perpendicular to its length like a hoop around a pencil, the far arc passes behind the vessel, the near arc in front. Ring is a glowing vertical tilted ellipse with real flame and trailing sparks, fully within the middle half of the picture's height, center at 73% across and 49% down. Ship should be about 33% of frame width, surrounded with breathing room and luminous mist to contrast the hull. Aeronautical magic, bright bound elemental power, urban intrigue and pulp adventure. Painterly cinematic gouache, geometric architecture, petrol green, jade haze, rain-wet charcoal and dazzling orange, copper reflections streaking through mist. Avoid modern skylines, zeppelins, rockets, planets, ocean, conventional sailboats, explosions, no other rings."
+    },
+    {
+      "key": "worlds/covers/eberron-card.webp",
+      "status": "done",
+      "kind": "world-cover",
+      "size": [
+        960,
+        384
+      ],
+      "aspect": "5:2",
+      "format": "webp",
+      "usedBy": "世界志 · 艾伯伦 · 总目录",
+      "brief": "一艘带着火元素环的飞空船穿过萨恩的高塔和云桥。",
+      "reference": [
+        "worlds/covers/eberron.webp"
+      ],
+      "visualPlan": {
+        "colors": "孔雀绿、青铜、火橙",
+        "style": "建筑水粉画",
+        "light": "火环和灯窗映亮青雾",
+        "scene": "万塔都市萨恩",
+        "composition": "飞空船横穿右侧，群塔与天桥构成垂直纵深"
+      },
+      "artDirectionVersion": 2,
+      "source": "imagegen:exec-cff1ab49-7e24-436b-9d03-891ba4ab0434",
+      "notes": "由同卷原画等比例缩小导出。"
+    },
+    {
+      "key": "worlds/covers/ravenloft.webp",
+      "status": "done",
+      "kind": "world-cover",
+      "size": [
+        1920,
+        768
+      ],
+      "aspect": "5:2",
+      "format": "webp",
+      "usedBy": "世界志 · 魔域传奇 · 卷首",
+      "brief": "渡鸦飞过巴罗维亚的林海，闪电照亮断崖上的魔域古堡。",
+      "reference": [],
+      "visualPlan": {
+        "colors": "炭黑、灰紫、银白与暗红",
+        "style": "暗色浪漫主义油画与版画纹理",
+        "light": "冷电光与零星红窗",
+        "scene": "巴罗维亚迷雾与魔域古堡",
+        "composition": "左侧枯树框景，鸦群和高桥引向右侧古堡"
+      },
+      "artDirectionVersion": 2,
+      "source": "imagegen:exec-a515b52a-f052-4a1e-a227-fafa23f0deb7",
+      "prompt": "Use case: illustration-story. Create one original, full-bleed panoramic cover painting for a deluxe fantasy tabletop campaign gazetteer. Ultra-wide landscape aspect ratio 5:2 (e.g. 2400 × 960), edge-to-edge art. A single immersive scene, evocative naturalistic draftsmanship, the visual storytelling and deliberate shapes of a treasured hand-painted fantasy book jacket. Stunning at first glance, intricate when enlarged. Art only, no text of any kind, no typography or signs, no emblems, no frame, no logo, no watermark, no UI or vignette. \nArt direction for responsive composition: the LEFT 36 percent is beautifully painted low-contrast darker atmospheric scenery receding into the view, with no primary subject and no bright lights (title added separately later). Strong focal silhouette and light on the RIGHT, centered at 71 percent across the image. The action and important identifying shapes must fit well inside the middle horizontal band, between 24% and 76% of image height, for a very wide banner crop. Continue real scenery into all edges above and below. Don't draw crop guides. No collage, no posterized vector shapes, no CGI, no modern objects.\nRavenloft — the mists of Barovia. Gothic romantic horror, a night voyage through a haunted valley of dark Transylvanian firs. An impossibly high cliff on the right with the forbidding silhouette of Castle Ravenloft commanding the landscape, its long broken line of gothic, needle-roofed towers and massive black stone curtain walls stark against luminous cold pearl mist and a single crooked fork of distant lightning behind the castle. A handful of tiny blood-red lit windows in a single high tower. Cluster the castle at 74% across so the tallest spire ends about 23% down. A narrow old stone bridge crosses a high chasm to its gates. In the lower middle distance a tiny solitary black horse-drawn coach with a red lantern rounding a bend in a pale dirt road; veils of spectral mist curling between black pines. A few sharply etched ravens in flight across pale sky near the castle; one larger ragged raven silhouette gliding center-right. On the far left a crooked bare tree and receding night forest. Deep charcoal, bruised violet, silver bone-white clouds, restricted crimson accents, chilling chiaroscuro. Classic dark romantic oil painting with fine steel-engraving textures and delicate scumbling in the fog. A sense of ancient sorrow and dread. No visible moon, no people in foreground, no giant faces, no gore."
+    },
+    {
+      "key": "worlds/covers/ravenloft-card.webp",
+      "status": "done",
+      "kind": "world-cover",
+      "size": [
+        960,
+        384
+      ],
+      "aspect": "5:2",
+      "format": "webp",
+      "usedBy": "世界志 · 魔域传奇 · 总目录",
+      "brief": "渡鸦飞过巴罗维亚的林海，闪电照亮断崖上的魔域古堡。",
+      "reference": [
+        "worlds/covers/ravenloft.webp"
+      ],
+      "visualPlan": {
+        "colors": "炭黑、灰紫、银白与暗红",
+        "style": "暗色浪漫主义油画与版画纹理",
+        "light": "冷电光与零星红窗",
+        "scene": "巴罗维亚迷雾与魔域古堡",
+        "composition": "左侧枯树框景，鸦群和高桥引向右侧古堡"
+      },
+      "artDirectionVersion": 2,
+      "source": "imagegen:exec-a515b52a-f052-4a1e-a227-fafa23f0deb7",
+      "notes": "由同卷原画等比例缩小导出。"
+    },
+    {
+      "key": "worlds/covers/athas.webp",
+      "status": "done",
+      "kind": "world-cover",
+      "size": [
+        1920,
+        768
+      ],
+      "aspect": "5:2",
+      "format": "webp",
+      "usedBy": "世界志 · 浩劫残阳 · 卷首",
+      "brief": "一艘骨架帆船穿过阿塔斯的粉砂海，天边悬着暗红的太阳。",
+      "reference": [],
+      "visualPlan": {
+        "colors": "铁锈红、橙黄、骨白",
+        "style": "干笔沙漠油画",
+        "light": "赤日照亮扬起的砂尘",
+        "scene": "阿塔斯粉砂海、台地与阶梯塔",
+        "composition": "船帆偏右与暗红太阳错落，左边峡谷退入阴影"
+      },
+      "artDirectionVersion": 2,
+      "source": "imagegen:exec-0aa05b2c-bb3a-4ca5-b2bf-c85f24366f89",
+      "prompt": "Use case: illustration-story. Create one original, full-bleed panoramic cover painting for a deluxe fantasy tabletop campaign gazetteer. Ultra-wide landscape aspect ratio 5:2 (e.g. 2400 × 960), edge-to-edge art. A single immersive scene, evocative naturalistic draftsmanship, the visual storytelling and deliberate shapes of a treasured hand-painted fantasy book jacket. Stunning at first glance, intricate when enlarged. Art only, no text of any kind, no typography or signs, no emblems, no frame, no logo, no watermark, no UI or vignette. \nArt direction for responsive composition: the LEFT 36 percent is beautifully painted low-contrast darker atmospheric scenery receding into the view, with no primary subject and no bright lights (title added separately later). Strong focal silhouette and light on the RIGHT, centered at 71 percent across the image. The action and important identifying shapes must fit well inside the middle horizontal band, between 24% and 76% of image height, for a very wide banner crop. Continue real scenery into all edges above and below. Don't draw crop guides. No collage, no posterized vector shapes, no CGI, no modern objects.\nDark Sun — a silt skiff crossing the Sea of Silt on Athas. This is a brutal sun-baked sword-and-sandal fantasy desert of fine powder, NOT water. One enormous dying dark crimson sun hangs in a copper sky, entirely visible in the upper-middle right at x=68%, center y=41%, diameter about 32% of the image height. Wisps of horizontal dust streak across its lower edge. Against the sun a single wind-powered desert silt skimmer with a skeletal ribbed chitin and weathered timber hull and a great tattered, leaning triangular ochre hide sail on a bone mast, sailing leftward through a luminous wake of billowing ivory dust. Very tiny cloaked figures on the deck carrying obsidian spears. The silhouette of the boat fills the right middle third, its sail offset to the right of the sun so that the sun is still readable. Beyond the skiff, monumental eroded flat-topped mesas, a distant steep terraced mudbrick ziggurat rising through the haze at far right, small pterodactyl-like creatures on the thermals. Left, a receding dark canyon wall and windswept sand. Sweeping dune rhythms, barren and utterly alien. Painted in fierce, saturated sun-scorched desert oils with dry-brush texture, dusty marigold, deep blood orange, red oxide, aubergine shadows, cream salt dust, sun-bleached bone. Epic silence and thirst. No green vegetation, no blue water, no metal machinery, no wheels, no extra sun, no modern elements."
+    },
+    {
+      "key": "worlds/covers/athas-card.webp",
+      "status": "done",
+      "kind": "world-cover",
+      "size": [
+        960,
+        384
+      ],
+      "aspect": "5:2",
+      "format": "webp",
+      "usedBy": "世界志 · 浩劫残阳 · 总目录",
+      "brief": "一艘骨架帆船穿过阿塔斯的粉砂海，天边悬着暗红的太阳。",
+      "reference": [
+        "worlds/covers/athas.webp"
+      ],
+      "visualPlan": {
+        "colors": "铁锈红、橙黄、骨白",
+        "style": "干笔沙漠油画",
+        "light": "赤日照亮扬起的砂尘",
+        "scene": "阿塔斯粉砂海、台地与阶梯塔",
+        "composition": "船帆偏右与暗红太阳错落，左边峡谷退入阴影"
+      },
+      "artDirectionVersion": 2,
+      "source": "imagegen:exec-0aa05b2c-bb3a-4ca5-b2bf-c85f24366f89",
+      "notes": "由同卷原画等比例缩小导出。"
+    },
+    {
       "key": "aurelia/portrait.webp",
       "status": "done",
       "kind": "portrait",

@@ -2,35 +2,41 @@
 export const WORLD_IDS = ['faerun', 'dragonlance', 'greyhawk', 'eberron', 'ravenloft', 'athas'] as const;
 export type World = typeof WORLD_IDS[number];
 
-export const SETTINGS: Record<World, { name: string; en: string; setting: string; place: string; cover: string; intro: string }> = {
+export const SETTINGS: Record<World, { name: string; en: string; setting: string; place: string; cover: string; card: string; coverAlt: string; intro: string }> = {
   faerun: {
     name: '费伦', en: 'Faerûn', setting: '被遗忘的国度', place: '托瑞尔 · 费伦大陆',
-    cover: 'faerun/lands/waterdeep.webp',
+    cover: 'worlds/covers/faerun.webp', card: 'worlds/covers/faerun-card.webp',
+    coverAlt: '蓝披风的狮鹫骑士掠过深水城，剑湾的白帆与远山在晨光里展开。',
     intro: '从剑湾的深水城到塞尔的高原，从幽暗地域到世界树上诸神的国度。',
   },
   dragonlance: {
     name: '龙枪', en: 'Dragonlance', setting: '克莱恩', place: '三轮月亮下的安塞隆大陆',
-    cover: 'worlds/dragonlance/lands/tower-of-palanthas.webp',
+    cover: 'worlds/covers/dragonlance.webp', card: 'worlds/covers/dragonlance-card.webp',
+    coverAlt: '银月、红月和黑月高悬，持龙枪的骑士驾驭银龙迎向远方的红龙。',
     intro: '大灾变改变了安塞隆的海岸线。诸神离去，又在长枪战争中回到凡人身边。',
   },
   greyhawk: {
     name: '灰鹰', en: 'Greyhawk', setting: '奥斯', place: '奥瑞克大陆 · 法兰尼斯',
-    cover: 'worlds/greyhawk/lands/city-of-greyhawk.webp',
+    cover: 'worlds/covers/greyhawk.webp', card: 'worlds/covers/greyhawk-card.webp',
+    coverAlt: '三名冒险者沿着荒原小径走向灰鹰城堡的三座残塔，鹰在高空盘旋。',
     intro: '自由都市灰鹰坐落在塞林坦河畔，八杰议会的法师们注视着战后的法兰尼斯。',
   },
   eberron: {
     name: '艾伯伦', en: 'Eberron', setting: '五国与龙纹家族', place: '终末战争后的科瓦雷大陆',
-    cover: 'worlds/eberron/lands/breland.webp',
+    cover: 'worlds/covers/eberron.webp', card: 'worlds/covers/eberron-card.webp',
+    coverAlt: '一艘带着火元素环的飞空船穿过萨恩的高塔和云桥。',
     intro: '百年战火刚刚熄灭，闪电列车和飞空船穿行于五国的废墟与新兴都市之间。',
   },
   ravenloft: {
     name: '魔域传奇', en: 'Ravenloft', setting: '恐惧国度', place: '以太迷雾里的半位面',
-    cover: 'worlds/ravenloft/lands/barovia.webp',
+    cover: 'worlds/covers/ravenloft.webp', card: 'worlds/covers/ravenloft-card.webp',
+    coverAlt: '渡鸦飞过巴罗维亚的林海，闪电照亮断崖上的魔域古堡。',
     intro: '迷雾从诸界卷来土地与囚徒。在巴罗维亚，黑暗领主仍在古堡中等待。',
   },
   athas: {
     name: '浩劫残阳', en: 'Dark Sun', setting: '阿塔斯', place: '高山与荒漠',
-    cover: 'bestiary/aarakocra.webp',
+    cover: 'worlds/covers/athas.webp', card: 'worlds/covers/athas-card.webp',
+    coverAlt: '一艘骨架帆船穿过阿塔斯的粉砂海，天边悬着暗红的太阳。',
     intro: '在阿塔斯的高山上，阿拉柯剌人张开双翼，乘着热风飞过岩壁。',
   },
 };

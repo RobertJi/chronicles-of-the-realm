@@ -4,6 +4,7 @@
 import { readFileSync, readdirSync, statSync } from 'node:fs';
 import { join, resolve, sep } from 'node:path';
 import { ASSETS_BASE } from '../assets.config.mjs';
+import { SETTINGS } from '../src/lib/settings.ts';
 
 const root = new URL('..', import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1');
 const remote = process.argv.includes('--remote');
@@ -34,6 +35,13 @@ for (const file of walk(join(root, 'src/content'))) {
   for (const m of content.matchAll(KEY)) {
     if (/^https?:/.test(m[1])) continue;
     used.set(m[1], [...(used.get(m[1]) ?? []), file.slice(root.length)]);
+  }
+}
+
+// 世界志封面随全站世界目录登记，独立于地理卷条目。
+for (const { cover, card } of Object.values(SETTINGS)) {
+  for (const key of [cover, card]) {
+    used.set(key, [...(used.get(key) ?? []), 'src/lib/settings.ts']);
   }
 }
 

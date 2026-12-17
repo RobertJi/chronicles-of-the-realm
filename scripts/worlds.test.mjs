@@ -15,6 +15,24 @@ test('世界标识同时覆盖导航与地理卷', () => {
   assert.equal(isWorld('toString'), false);
 });
 
+test('各卷使用专属横幅和目录小图，交付比例相同', () => {
+  const { tasks } = JSON.parse(readFileSync(new URL('../art/tasks.json', import.meta.url), 'utf8'));
+  const art = new Map(tasks.map(t => [t.key, t]));
+  const used = new Set();
+  for (const { cover, card, coverAlt } of Object.values(SETTINGS)) {
+    assert.ok(coverAlt.trim());
+    for (const key of [cover, card]) {
+      const task = art.get(key);
+      assert.equal(task?.kind, 'world-cover', key);
+      assert.equal(task.status, 'done', key);
+      assert.equal(task.size[0] * 2, task.size[1] * 5, key);
+      assert.ok(!used.has(key), key);
+      used.add(key);
+    }
+    assert.ok(art.get(cover).size[0] > art.get(card).size[0]);
+  }
+});
+
 test('保留锚点和既有查询，切换世界不会污染另一卷或外站', () => {
   assert.equal(scoped('/characters/#figures', 'faerun'), '/characters/?world=faerun#figures');
   assert.equal(scoped('/bestiary/?cr=6&world=faerun', 'dragonlance', true), '/bestiary/?cr=6&world=dragonlance&shared=1');
