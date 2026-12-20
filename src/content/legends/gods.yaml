@@ -2643,6 +2643,7 @@
   portrait: gods/giant/vaprak.webp
   emblem: gods/giant/emblems/vaprak.webp
 - id: monstrous/great-mother
+  text: "大神，眼魔的神，掌管魔法、繁殖和暴政。阵营混乱邪恶。3 版《信仰与神系》的怪物神祇表给她的领域是混乱、死亡、邪恶、仇恨、力量，偏好武器是巨斧。早一年的《信仰守护者》只列混乱、死亡、邪恶、力量四个领域，偏好武器写的是她自己的啮咬，还说她要眼魔防着敌人，头一个是卓尔。"
   portrait: gods/monstrous/great-mother.webp
   emblem: gods/monstrous/emblems/great-mother.webp
   symbol: "中间长着一只眼睛的蛋"
@@ -5358,6 +5359,7 @@
   portrait: gods/monstrous/hruggek.webp
   emblem: gods/monstrous/emblems/hruggek.webp
 - id: monstrous/laogzed
+  text: "半神，战蜥人的神，掌管饥饿和破坏。阵营混乱邪恶，圣徽是一只流脓的蟾蜍蜥蜴。3 版《信仰与神系》的怪物神祇表给它的领域是混乱、死亡、破坏、黏液，偏好武器是巨木棒。早一年的《信仰守护者》叫它吞噬者、食魂者，说它是吃、暴食和肆意破坏的神，领域是混乱、死亡、破坏、邪恶，偏好武器是标枪。"
   portrait: gods/monstrous/laogzed.webp
   emblem: gods/monstrous/emblems/laogzed.webp
 - id: monstrous/maglubiyet
