@@ -7,6 +7,7 @@ import { PLANES, type Plane } from '../../lib/planes';
 import { SECTIONS, sectionOfKind } from '../../lib/cosmos';
 import { createLinker } from '../../lib/lexicon.mjs';
 import Sidebars from '../sidebar/Sidebars.astro';
+import { describe, named, titled } from '../../lib/seo';
 import Figures from '../sidebar/Figures.astro';
 import '../../styles/abyss.css';
 
@@ -22,9 +23,16 @@ const lk = createLinker();
 const body = entry.rendered?.html;
 // 支配者一栏：文字说明与领主名字相同时只显示领主卡
 const showRulerText = d.rulerText !== rulers.map((r) => r.data.name).join('、');
+// 搜索结果里的描述：哪一卷的第几层、别名、谁管，再接那一句话
+const meta = describe(
+  `${titled(d.name, d.en)}，${P.name}第 ${d.number} 层${d.alias ? `，又叫${d.alias}` : ''}`,
+  d.rulerText && `支配者：${d.rulerText}`,
+  d.tagline,
+  d.sites.length > 0 && `地点：${d.sites.slice(0, 4).map((s) => s.name).join('、')}`,
+);
 ---
 
-<Base title={`${d.name} · ${P.name}第 ${d.number} 层`} description={d.tagline} worlds={d.worlds}>
+<Base title={`${named(d.name, d.en)} · ${P.name}第 ${d.number} 层`} description={meta} image={d.cover} worlds={d.worlds}>
   <article class:list={['abyss', P.theme]}>
     <div class="wrap">
       <p class="crumb"><a href="/gazetteer/">地理志</a><span>/</span><a href={section.href}>{section.name}</a><span>/</span><a href={`${P.base}/`}>{P.name}</a><span>/</span><a href={`${P.base}/#layers`}>层面图志</a></p>

@@ -9,6 +9,7 @@ import Sidebars from '../../components/sidebar/Sidebars.astro';
 import { scene } from '../../lib/abyss-art';
 import { getCreatures } from '../../lib/content';
 import { createLinker, findMentions } from '../../lib/lexicon.mjs';
+import { describe, named, titled } from '../../lib/seo';
 import '../../styles/abyss.css';
 
 export async function getStaticPaths() {
@@ -34,9 +35,15 @@ const f = d.facts;
 /** 简介条目后来补了数据卡的：书名和页码留着，数据卡的来源排在后面 */
 const bookLine = f && d.source ? (f.page ? `${d.source}，第 ${f.page} 页` : d.source) : null;
 const sourceFull = bookLine ? [bookLine, ...books.filter((b) => b !== d.source)].join('；') : sourceText;
+// 搜索结果里的描述：类型、挑战等级、阵营，再接那一句话和出处
+const card = d.stats[0];
+const crLine = f?.crText ?? (d.cr != null ? crText(d.cr) : '');
+const metaFacts = [f?.type ?? card?.type, crLine && `挑战等级 ${crLine}`, f?.alignment ?? card?.alignment].filter(Boolean).join('，');
+const metaBooks = [...new Set([d.source, ...books])].filter((b): b is string => Boolean(b) && b!.includes('《'));
+const meta = describe(`${titled(d.name, d.en)}，D&D ${card?.edition ?? '3E '}生物`, metaFacts, d.tagline, metaBooks.length > 0 && `出自${metaBooks.join('、')}`);
 ---
 
-<Base title={`${d.name} · 生物库`} description={d.tagline} worlds={d.worlds} common={d.common}>
+<Base title={`${named(d.name, d.en)} · 生物库`} description={meta} image={d.portrait} worlds={d.worlds} common={d.common}>
   <article class="abyss">
     <div class="wrap">
       <p class="crumb"><a href="/bestiary/">生物库</a><span>/</span>{d.family}</p>

@@ -8,6 +8,7 @@ import PromptNote from '../../components/PromptNote.astro';
 import ChronicleList from '../../components/ChronicleList.astro';
 import { getCharacters, getChronicles } from '../../lib/content';
 import { classLine } from '../../lib/dnd';
+import { describe, named, titled } from '../../lib/seo';
 
 export async function getStaticPaths() {
   const characters = await getCharacters();
@@ -20,7 +21,7 @@ const { Content } = await render(entry);
 const related = (await getChronicles()).filter((c) => c.data.characters.some((r) => r.id === entry.id));
 ---
 
-<Base title={data.name} description={data.summary} worlds={data.worlds}>
+<Base title={`${named(data.name, data.nameEn)} · 人物志`} description={describe(data.epithet ? `${titled(data.name, data.nameEn)}，${data.epithet}` : titled(data.name, data.nameEn), data.summary)} image={data.portrait} worlds={data.worlds}>
   <article>
     <header class="wrap hero">
       <div class="portrait">

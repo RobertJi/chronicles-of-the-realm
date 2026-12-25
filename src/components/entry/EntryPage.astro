@@ -11,6 +11,7 @@ import type { Shelf } from '../../lib/faerun';
 import { crText } from '../../lib/cr';
 import { createLinker } from '../../lib/lexicon.mjs';
 import Sidebars from '../sidebar/Sidebars.astro';
+import { describe, named, titled } from '../../lib/seo';
 import Figures from '../sidebar/Figures.astro';
 import PhaseTimeline from '../PhaseTimeline.astro';
 import '../../styles/abyss.css';
@@ -37,7 +38,7 @@ const phases = bio?.data.phases ?? [];
 const bioBody = bio?.rendered?.html ?? '';
 ---
 
-<Base title={`${d.name} · ${up.label}`} description={d.tagline} worlds={d.worlds}>
+<Base title={`${named(d.name, d.en)} · ${up.label}`} description={describe(d.role ? `${titled(d.name, d.en)}，${d.role}` : titled(d.name, d.en), d.tagline)} image={d.image} worlds={d.worlds}>
   <article class="abyss entry">
     <div class="wrap">
       <p class="crumb">

@@ -9,14 +9,19 @@ import '../styles/global.css';
 import { SITE } from '../site';
 import { getGazetteer } from '../lib/content';
 import { isWorld, overview, SETTINGS, WORLD_IDS, type World } from '../lib/settings';
+import { shareImage } from '../lib/seo';
 
 interface Props {
   title?: string;
   description?: string;
+  /** 分享卡片的配图：R2 路径。不写用全站的那一张 */
+  image?: string;
+  /** 不让搜索引擎收录，404 页用 */
+  noindex?: boolean;
   worlds?: readonly World[];
   common?: boolean;
 }
-const { title, description = SITE.description } = Astro.props;
+const { title, description = SITE.metaDescription } = Astro.props;
 const fullTitle = title ? `${title}｜${SITE.title}` : `${SITE.title} · ${SITE.titleEn}`;
 const path = Astro.url.pathname.replace(/\/?$/, '/');
 const [, section, slug] = path.split('/');
@@ -36,6 +41,25 @@ const nav: { href: string; label: string; also?: string[] }[] = [
 const current = nav.find(item => [item.href, ...(item.also ?? [])].some(p => path.startsWith(p)));
 const category = current?.href ?? '/worlds/';
 const directory = path === category || path === '/gazetteer/material/' || /^\/legends\/pantheons\/[^/]+\/$/.test(path);
+
+// 搜索引擎和分享卡片用的信息：正式网址、配图、结构化数据
+const { noindex = false } = Astro.props;
+const home = path === '/';
+const canonical = new URL(path, Astro.site).href;
+const image = shareImage(Astro.props.image) ?? shareImage(SITE.shareImage);
+const crumbs = [
+  { name: '首页', href: '/' },
+  ...(current && !home ? [{ name: current.label, href: current.href }] : []),
+  ...(title && path !== current?.href ? [{ name: title.split(/ · |｜/)[0], href: path }] : []),
+];
+const ld = home
+  ? { '@context': 'https://schema.org', '@type': 'WebSite', name: SITE.title, alternateName: SITE.titleEn, url: canonical, description, inLanguage: 'zh-CN' }
+  : {
+      '@context': 'https://schema.org',
+      '@type': 'BreadcrumbList',
+      itemListElement: crumbs.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, item: new URL(c.href, Astro.site).href })),
+    };
+const ldJson = JSON.stringify(ld).replace(/</g, '\\u003c');
 ---
 
 <!doctype html>
@@ -45,8 +69,21 @@ const directory = path === category || path === '/gazetteer/material/' || /^\/le
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
+    {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={canonical} />}
+    <meta property="og:type" content={home ? 'website' : 'article'} />
+    <meta property="og:site_name" content={SITE.title} />
+    <meta property="og:locale" content="zh_CN" />
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
+    {!noindex && <meta property="og:url" content={canonical} />}
+    {image && <meta property="og:image" content={image} />}
+    {image && <meta property="og:image:alt" content={title ?? SITE.title} />}
+    <meta name="twitter:card" content={image ? 'summary_large_image' : 'summary'} />
+    <meta name="twitter:title" content={fullTitle} />
+    <meta name="twitter:description" content={description} />
+    {image && <meta name="twitter:image" content={image} />}
+    <link rel="sitemap" type="application/xml" href="/sitemap.xml" />
+    {!noindex && <script type="application/ld+json" set:html={ldJson} />}
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   </head>
   <body>

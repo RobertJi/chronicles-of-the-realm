@@ -10,6 +10,7 @@ import { PLANES, type Plane } from '../../lib/planes';
 import { SECTIONS, sectionOfKind } from '../../lib/cosmos';
 import { createLinker } from '../../lib/lexicon.mjs';
 import Sidebars from '../sidebar/Sidebars.astro';
+import { describe, named, titled } from '../../lib/seo';
 import '../../styles/abyss.css';
 import '../../styles/sidebar.css';
 
@@ -24,9 +25,16 @@ const { Content } = await render(entry);
 const href = `${P.base}/lords/${entry.id}/`;
 const lk = createLinker({ self: href });
 const body = entry.rendered?.html;
+// 搜索结果里的描述：称号、哪一卷的什么人、领地、挑战等级，再接那一句话
+const meta = describe(
+  `${titled(d.name, d.en)}，${d.epithet}`,
+  [`${P.name}的${P.lordWord}`, d.race, d.realm && `领地在${d.realm}`, d.cr != null && `挑战等级 ${d.cr}`].filter(Boolean).join('，'),
+  d.tagline,
+  d.stats.length > 0 && `附${[...new Set(d.stats.map((s) => s.source))].join('、')}的数据卡`,
+);
 ---
 
-<Base title={`${d.name} · ${P.name}`} description={d.tagline} worlds={await lordWorlds(href, d.worlds)}>
+<Base title={`${named(d.name, d.en)} · ${P.name}`} description={meta} image={d.portrait} worlds={await lordWorlds(href, d.worlds)}>
   <article class:list={['abyss', P.theme]}>
     <div class="wrap">
       <p class="crumb"><a href="/gazetteer/">地理志</a><span>/</span><a href={section.href}>{section.name}</a><span>/</span><a href={`${P.base}/`}>{P.name}</a><span>/</span><a href={`${P.base}/#lords`}>{P.lordWord}图鉴</a></p>

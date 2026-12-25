@@ -6,6 +6,7 @@ import StatCards from '../../../../components/abyss/StatCards.astro';
 import { getPantheons } from '../../../../lib/legends';
 import { godWorlds } from '../../../../lib/settings';
 import { createLinker } from '../../../../lib/lexicon.mjs';
+import { describe, named, titled } from '../../../../lib/seo';
 import '../../../../styles/abyss.css';
 
 export async function getStaticPaths() {
@@ -28,10 +29,19 @@ const facts: [string, string][] = [
   ['阵营', g.alignment],
   ['圣徽', g.symbol],
 ].filter(([, v]) => v) as [string, string][];
+// 搜索结果里的描述：神系、神力、掌管、阵营、圣徽、住所
+const home = g.homes[0];
+const meta = describe(
+  `${titled(g.name, g.en)}，${p.name.endsWith('神') ? `${p.name}之一${g.rankName ? `，${g.rankName}` : ''}` : `${p.name}的${g.rankName || '一位神'}`}`,
+  g.portfolio,
+  [g.alignment && `阵营${g.alignment}`, g.symbol && `圣徽是${g.symbol}`].filter(Boolean).join('，'),
+  home && `住在${home.plane}${home.realm ? `的${home.realm}` : ''}`,
+  !g.portfolio && g.more,
+);
 const frames: Record<string, string> = { '3 版': '3 版《神祇与半神》', 费伦: '费伦诸界', 地理志: '地理志', 龙枪: '《龙枪战役设定》' };
 ---
 
-<Base title={`${g.name} · ${p.name}`} description={summary || `${p.name}的一位神。`} worlds={godWorlds(g)}>
+<Base title={`${named(g.name, g.en)} · ${p.name}`} description={meta} image={g.portrait} worlds={godWorlds(g)}>
   <article class="abyss god">
     <div class="wrap">
       <p class="crumb"><a href="/legends/">神明和传奇</a><span>/</span><a href={up}>{p.name}</a></p>
